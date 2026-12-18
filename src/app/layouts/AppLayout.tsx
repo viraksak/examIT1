@@ -1,5 +1,4 @@
 import {
-  GraduationCap,
   LogIn,
   Menu,
   Moon,
@@ -37,9 +36,11 @@ export function AppLayout() {
       >
         <div className="flex items-center justify-between px-4 h-16 border-b border-[var(--border)]">
           <Link to="/subjects" className="flex items-center gap-2.5 min-w-0">
-            <div className="h-9 w-9 shrink-0 rounded-xl bg-[var(--primary)] text-white flex items-center justify-center shadow-[0_4px_12px_rgba(169,154,232,0.4)]">
-              <GraduationCap className="h-5 w-5" />
-            </div>
+            <img
+              src="/logo.jpg"
+              alt="examIT1 logo"
+              className="h-9 w-9 shrink-0 rounded-full object-cover shadow-sm"
+            />
             {!collapsed ? (
               <div className="truncate">
                 <span className="font-display font-bold text-base tracking-tight block leading-tight">
@@ -147,9 +148,11 @@ export function AppLayout() {
       {/* Mobile Header */}
       <header className="lg:hidden sticky top-0 z-30 h-14 bg-[var(--surface)]/95 backdrop-blur border-b border-[var(--border)] px-4 flex items-center justify-between">
         <Link to="/subjects" className="flex items-center gap-2">
-          <div className="h-8 w-8 rounded-xl bg-[var(--primary)] text-white flex items-center justify-center">
-            <GraduationCap className="h-4.5 w-4.5" />
-          </div>
+          <img
+            src="/logo.jpg"
+            alt="examIT1 logo"
+            className="h-8 w-8 rounded-full object-cover shadow-sm"
+          />
           <span className="font-display font-bold text-base">examIT1</span>
         </Link>
         <div className="flex items-center gap-2">
