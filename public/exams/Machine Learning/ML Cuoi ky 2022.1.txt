@@ -1,0 +1,193 @@
+Câu 1: Hold-out có phải là một phương pháp để tiền xử lý và hiểu dữ liệu? (Select one)
+a. Không, nó là một phương pháp để huấn luyện một mô hình từ một tập dữ liệu cho trước
+b. Đúng, tất nhiên rồi
+*** c. Không, nó là một chiến lược để đánh giá một mô hình [ĐÁP ÁN ĐÚNG] ***
+
+Câu 2: Cây quyết định ... (Select one)
+a. không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát
+*** b. là một phương pháp học có giám sát [ĐÁP ÁN ĐÚNG] ***
+c. là một phương pháp học không giám sát
+d. là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát
+
+Câu 3: Một nút thắt cổ chai nghiêm trọng của thuật toán Apriori là: (Select one)
+*** a. sinh ứng viên [ĐÁP ÁN ĐÚNG] ***
+b. tìm các tập mục thường xuyên
+c. số vòng lặp
+d. cắt tỉa
+
+Câu 4: Phân loại Bayes là: (Select one)
+a. Một lớp các thuật toán mà sử dụng information gain
+b. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện
+*** c. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm [ĐÁP ÁN ĐÚNG] ***
+
+Câu 5: Trong mạng nơ-ron, đâu là lợi ích của hàm kích hoạt ReLU so với hàm kích hoạt Sigmoid? (Select one)
+*** a. ReLUs chấp nhận tính toán lan truyền ngược gradient nhanh hơn [ĐÁP ÁN ĐÚNG] ***
+b. ReLUs có thể sử dụng cho tầng đầu ra, trong khi hàm sigmoid thì không thể
+c. ReLUs chấp nhận mô hình học một đường quyết định phi tuyến
+
+Câu 6: Thuật toán K-means cho phân cụm đảm bảo hội tụ tới một điểm cực trị địa phương hoặc điểm dừng? (Select one)
+*** a. True [ĐÁP ÁN ĐÚNG] ***
+b. False
+
+Câu 7: Số vòng lặp của thuật toán Apriori: (Select one)
+a. giảm khi kích thước tập mục thường xuyên lớn nhất tăng kích thước
+b. tăng theo kích thước của dữ liệu
+*** c. tăng theo kích thước của tập mục thường xuyên lớn nhất [ĐÁP ÁN ĐÚNG] ***
+
+Câu 8: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? (Select one)
+a. Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.
+b. Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.
+*** c. Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị. [ĐÁP ÁN ĐÚNG] ***
+
+Câu 9: Lựa chọn nào sau đây không là một bài toán của Khai phá dữ liệu? (Select one)
+a. Khám phá dữ liệu (Data exploration)
+b. Phân cụm (Cluster analysis)
+*** c. Biến đổi dữ liệu (Data Transformation) [ĐÁP ÁN ĐÚNG] ***
+d. Trích rút tri thức (Knowledge extraction)
+
+Câu 10: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)
+*** a. Đúng [ĐÁP ÁN ĐÚNG] ***
+b. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính
+c. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính
+
+Câu 11: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo)... (Select one)
+a. tất cả các đường đi trong cây
+*** b. một đường đi duy nhất trong cây [ĐÁP ÁN ĐÚNG] ***
+c. đường đi có độ sâu lớn nhất trong cây
+d. đường đi có độ sâu nhỏ nhất trong cây
+
+Câu 12: Một biến quan sát được có thể biểu diễn: (Select one)
+a. bất kể thứ gì
+b. một sự kiện mà có thể quan sát được hoặc không
+c. một sự kiện mà không thể quan sát được
+*** d. một sự kiện mà có thể quan sát được trong thực tế [ĐÁP ÁN ĐÚNG] ***
+
+Câu 13: Trong hard-margin SVM cho dữ liệu phân tách tuyến tính, các vector hỗ trợ nằm: (Select one)
+a. nằm ở vùng giữa đường phân tách âm hoặc đường phân tách dương
+b. trên đường phân tách âm
+c. trên đường phân tách dương
+*** d. trên đường phân tách âm hoặc đường phân tách dương [ĐÁP ÁN ĐÚNG] ***
+
+Câu 14: Xét tập huấn luyện như sau ghi lại các trường hợp khách hàng có hay không mua máy tính. Mỗi ví dụ huấn luyện được biểu diễn bởi 3 thuộc tính:
+- Age: mức độ tuổi của khách hàng.
+- Income: mức độ thu nhập của khách hàng.
+- Buy a computer: khách hàng mua hay không mua máy tính.
+
+Age | Income | Buy a computer
+Young | Low | No
+Young | High | Yes
+Medium | Low | Yes
+Old | Low | No
+Old | High | Yes
+Old | High | Yes
+Medium | High | Yes
+Young | Low | No
+Young | High | Yes
+Old | Low | No
+
+Áp dụng giải thuật học cây quyết định ID3, hãy xác định thuộc tính kiểm tra cho nút gốc của cây quyết định học được? (Select one)
+*** a. Income [ĐÁP ÁN ĐÚNG] ***
+b. Age
+
+Câu 15: Những phát biểu nào sau đây SAI về thuật toán K-means? (Select one or more)
+*** a. K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện [ĐÁP ÁN ĐÚNG] ***
+b. Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau
+c. Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm
+d. Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm
+*** e. K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm [ĐÁP ÁN ĐÚNG] ***
+
+Câu 16: Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.? (Select one)
+*** a. True [ĐÁP ÁN ĐÚNG] ***
+b. False
+
+Câu 17: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước $m$? (Select one or more)
+*** a. Số lượng vector hỗ trợ độc lập với $m$ [ĐÁP ÁN ĐÚNG] ***
+b. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện
+c. Số lượng vector hỗ trợ phụ thuộc vào $m$
+d. Số lượng vector hỗ trợ phụ thuộc vào chọn hằng số phạt $C$
+*** e. Có thể không có vector hỗ trợ [ĐÁP ÁN ĐÚNG] ***
+
+Câu 18: Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó? (Select one)
+a. True
+*** b. False [ĐÁP ÁN ĐÚNG] ***
+
+Câu 19: Giải thuật học cây quyết định ID3: (Select one)
+a. có thể dùng cho bài toán hồi quy
+*** b. có thể dùng cho bài toán phân loại [ĐÁP ÁN ĐÚNG] ***
+c. có thể dùng cho cả bài toán phân loại và bài toán hồi quy
+d. không thể dùng cho bài toán phân loại cũng như bài toán hồi quy
+
+Câu 20: Rời rạc hoá dữ liệu (Data discretization) là: (Select one)
+*** a. chuyển đổi từ liên tục thành rời rạc [ĐÁP ÁN ĐÚNG] ***
+b. chuyển đổi dữ liệu từ rời rạc thành liên tục
+c. tìm ngoại lai (outliers)
+d. mở rộng dữ liệu (scale up data)
+
+Câu 21: Những hàm khoảng cách nào sau đây có thể được dùng trong giải thuật học láng giềng gần nhất đối với các biến (thuộc tính) kiểu định danh?
+1. Hàm khoảng cách Hamming
+2. Hàm khoảng cách Manhattan
+3. Hàm khoảng cách Euclidean (Select one)
+a. 1, 2 and 3
+*** b. 1 [ĐÁP ÁN ĐÚNG] ***
+c. 3
+d. 2
+e. 1 and 2
+f. 2 and 3
+g. 1 and 3
+
+Câu 22: Thuật toán Perceptron sẽ hội tụ: (Select one)
+a. luôn luôn hội tụ
+b. dù cho dữ liệu không phân tách tuyến tính
+*** c. nếu dữ liệu phân tách tuyến tính [ĐÁP ÁN ĐÚNG] ***
+d. nếu chúng ta khởi tạo tất cả các tham số mạng bằng 0
+
+Câu 23: Tiền xử lý dữ liệu có thể xem như: (Select one)
+a. là quá trình quyết định định dạng về dữ liệu và thu thập dữ liệu
+*** b. là quá trình biến đổi dữ liệu thô tới một dạng thích hợp để cho bước phân tích [ĐÁP ÁN ĐÚNG] ***
+c. phân tích một số tính chất chính của tập dữ liệu
+
+Câu 24: Cây quyết định: (Select one)
+*** a. là một phương pháp học có giám sát [ĐÁP ÁN ĐÚNG] ***
+b. không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát
+c. là một phương pháp học không giám sát
+d. là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát
+
+Câu 25: Trong khai phá luật kết hợp, tổng số hỗ trợ (support count) của tập mục (itemset) A được định nghĩa là gì? (Select one)
+a. Tỷ lệ tổng số giao dịch chứa A và tổng số tất cả giao dịch
+*** b. Tổng số lượng giao dịch chứa A [ĐÁP ÁN ĐÚNG] ***
+c. Tỷ lệ tổng số giao dịch không chứa A và tổng số tất cả giao dịch
+d. Tổng số giao dịch không chứa A
+
+Câu 26: Giả sử có ma trận nhầm lẫn dưới đây. Độ chính xác của bộ phân loại là bao nhiêu nếu nó phán đoán một người có mua máy tính hay không?
+
+Buy.computer = yes | Buy.computer = no | Total
+Buy.computer = yes | 6954 | 46 | 7000
+Buy.computer = no | 412 | 258 | 670
+Total | 7366 | 2634 | 10000
+
+(Select one)
+*** a. $(6954+258)/10000$ [ĐÁP ÁN ĐÚNG] ***
+b. $(6954+412)/10000$
+c. $(6954 \times 258)/10000$
+d. $(46 \times 412)/10000$
+
+Câu 27: Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không? (Select one)
+a. True
+*** b. False [ĐÁP ÁN ĐÚNG] ***
+
+Câu 28: Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\|w\|^2 + C\sum_i \xi_i$. Giảm giá trị của $C$ có thể dẫn đến: (Select one)
+*** a. giảm khả năng overfitting [ĐÁP ÁN ĐÚNG] ***
+b. ít nhạy cảm với ngoại lai (outliers)
+c. lề nhỏ hơn
+d. tăng khả năng overfitting
+
+Câu 29: Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất? (Select one)
+a. Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn.
+*** b. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác. [ĐÁP ÁN ĐÚNG] ***
+c. Lý do chính là thời gian tính toán lớn.
+
+Câu 30: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\xi_i$ khác 0? (Select one or more)
+*** a. Tất cả các mẫu nằm bên trong lề [ĐÁP ÁN ĐÚNG] ***
+b. Tất cả các mẫu nằm trên siêu phẳng lề
+*** c. Tất cả các mẫu bị sai lớp [ĐÁP ÁN ĐÚNG] ***
+d. Tất cả các mẫu nằm ngoài lề
