@@ -36,6 +36,8 @@ function autoSyncExamsPlugin(): Plugin {
         const normalized = path.resolve(filePath)
         if (!normalized.startsWith(examsDir)) return
         if (path.basename(normalized).startsWith('.')) return
+        // Ignore auto-extracted diagram PNGs inside /images/ to prevent sync loops
+        if (normalized.split(path.sep).includes('images')) return
         if (timer) clearTimeout(timer)
         timer = setTimeout(() => {
           triggerSync()

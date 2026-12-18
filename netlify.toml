@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Required for React Router SPA routes (/subjects, /exams, /explorer, /practice, etc.)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

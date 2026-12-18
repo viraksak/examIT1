@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import zlib from 'node:zlib'
 import * as pdfjsLib from 'pdfjs-dist/legacy/build/pdf.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
@@ -51,6 +52,24 @@ function cleanMarkedOptionText(raw) {
     .replace(/\*{2,3}\s*$/g, '')
     .replace(/\s+/g, ' ')
     .trim()
+}
+
+function resolveImageRefs(text, subjectName) {
+  const resolveUrl = (rawPath) => {
+    const trimmed = rawPath.trim().replace(/\\/g, '/').replace(/^\.\//, '')
+    if (/^(https?:\/\/|data:|\/)/i.test(trimmed)) return trimmed
+    const encodedSubject = encodeURIComponent(subjectName)
+    const encodedSubPath = trimmed
+      .split('/')
+      .filter(Boolean)
+      .map((part) => encodeURIComponent(part))
+      .join('/')
+    return `/exams/${encodedSubject}/${encodedSubPath}`
+  }
+
+  return text
+    .replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (_, alt, url) => `![${alt}](${resolveUrl(url)})`)
+    .replace(/\[(?:img|image)\s*:\s*([^\]]+)\]/gi, (_, url) => `![Exam diagram](${resolveUrl(url)})`)
 }
 
 function formatQuestionLinesWithTables(lines) {
@@ -278,15 +297,141 @@ function boxesOverlap(a, b, padY = 2) {
   return horiz && vert
 }
 
+// Pure-Node PNG encoder (zero external deps) for saving extracted PDF diagrams
+const CRC_TABLE = (() => {
+  const tbl = new Uint32Array(256)
+  for (let n = 0; n < 256; n += 1) {
+    let c = n
+    for (let k = 0; k < 8; k += 1) {
+      c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1
+    }
+    tbl[n] = c >>> 0
+  }
+  return tbl
+})()
+
+function crc32(buf) {
+  let c = 0xffffffff
+  for (let i = 0; i < buf.length; i += 1) {
+    c = CRC_TABLE[(c ^ buf[i]) & 0xff] ^ (c >>> 8)
+  }
+  return (c ^ 0xffffffff) >>> 0
+}
+
+function pngChunk(type, data) {
+  const typeBuf = Buffer.from(type, 'ascii')
+  const lenBuf = Buffer.alloc(4)
+  lenBuf.writeUInt32BE(data.length, 0)
+  const crcBuf = Buffer.alloc(4)
+  crcBuf.writeUInt32BE(crc32(Buffer.concat([typeBuf, data])), 0)
+  return Buffer.concat([lenBuf, typeBuf, data, crcBuf])
+}
+
+function encodePngFromPdfImage(imgObj) {
+  const { width, height, data, kind } = imgObj
+  if (!width || !height || !data) return null
+
+  const rgba = Buffer.alloc(width * height * 4)
+  if (kind === 3 || data.length === width * height * 4) {
+    // RGBA_32BPP
+    rgba.set(data.subarray(0, width * height * 4))
+  } else if (kind === 2 || data.length === width * height * 3) {
+    // RGB_24BPP
+    for (let i = 0, j = 0; i < width * height; i += 1, j += 3) {
+      rgba[i * 4] = data[j]
+      rgba[i * 4 + 1] = data[j + 1]
+      rgba[i * 4 + 2] = data[j + 2]
+      rgba[i * 4 + 3] = 255
+    }
+  } else if (kind === 1) {
+    // GRAYSCALE_1BPP
+    const rowBytes = Math.ceil(width / 8)
+    for (let y = 0; y < height; y += 1) {
+      for (let x = 0; x < width; x += 1) {
+        const byte = data[y * rowBytes + (x >> 3)] ?? 0
+        const bit = (byte >> (7 - (x & 7))) & 1
+        const val = bit ? 255 : 0
+        const idx = (y * width + x) * 4
+        rgba[idx] = val
+        rgba[idx + 1] = val
+        rgba[idx + 2] = val
+        rgba[idx + 3] = 255
+      }
+    }
+  } else if (data.length === width * height) {
+    // 8-bit grayscale
+    for (let i = 0; i < width * height; i += 1) {
+      const val = data[i]
+      rgba[i * 4] = val
+      rgba[i * 4 + 1] = val
+      rgba[i * 4 + 2] = val
+      rgba[i * 4 + 3] = 255
+    }
+  } else {
+    return null
+  }
+
+  const stride = width * 4
+  const raw = Buffer.alloc((stride + 1) * height)
+  for (let y = 0; y < height; y += 1) {
+    raw[y * (stride + 1)] = 0 // filter type 0 (None)
+    rgba.copy(raw, y * (stride + 1) + 1, y * stride, (y + 1) * stride)
+  }
+
+  const ihdr = Buffer.alloc(13)
+  ihdr.writeUInt32BE(width, 0)
+  ihdr.writeUInt32BE(height, 4)
+  ihdr[8] = 8 // bit depth
+  ihdr[9] = 6 // color type RGBA
+  ihdr[10] = 0
+  ihdr[11] = 0
+  ihdr[12] = 0
+
+  const signature = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])
+  return Buffer.concat([
+    signature,
+    pngChunk('IHDR', ihdr),
+    pngChunk('IDAT', zlib.deflateSync(raw)),
+    pngChunk('IEND', Buffer.alloc(0)),
+  ])
+}
+
+function multiplyMatrix(m1, m2) {
+  return [
+    m1[0] * m2[0] + m1[2] * m2[1],
+    m1[1] * m2[0] + m1[3] * m2[1],
+    m1[0] * m2[2] + m1[2] * m2[3],
+    m1[1] * m2[2] + m1[3] * m2[3],
+    m1[0] * m2[4] + m1[2] * m2[5] + m1[4],
+    m1[1] * m2[4] + m1[3] * m2[5] + m1[5],
+  ]
+}
+
+function getPdfObjAsync(objs, name) {
+  return new Promise((resolve) => {
+    try {
+      objs.get(name, (val) => resolve(val))
+    } catch {
+      resolve(null)
+    }
+  })
+}
+
 /**
- * Extracts text lines with bounding boxes AND detects PDF highlight annotations
- * overlapping answer option rows (e.g., a., b., c., d., e.).
+ * Extracts text lines with bounding boxes, detects PDF highlight annotations
+ * overlapping answer option rows, AND auto-extracts embedded diagram images
+ * (e.g., UML diagrams, figures) mapped to their corresponding question/option.
  */
-async function extractPdfPagesAndHighlights(filePath) {
+async function extractPdfPagesAndHighlights(filePath, subjectName, examSlug) {
   const bytes = new Uint8Array(fs.readFileSync(filePath))
   const pdf = await pdfjsLib.getDocument({ data: bytes, verbosity: 0 }).promise
   const pages = []
   const highlightedAnswersByQ = new Map() // questionNumber -> Set<optionLabel>
+  const extractedImagesByTarget = new Map() // `${qNum}` or `${qNum}:${label}` -> string[] (URLs)
+  let extractedImageCount = 0
+
+  const imagesDir = path.join(EXAMS_PUBLIC_DIR, subjectName, 'images')
+  const OPS = pdfjsLib.OPS
 
   let activeQuestionNumber = null
   let activeOptionLabel = null
@@ -338,7 +483,10 @@ async function extractPdfPagesAndHighlights(filePath) {
     }
     if (currentLine) lineRecords.push(currentLine)
 
+    // Track anchor positions of questions & options on this page for diagram placement
+    const anchorsOnPage = []
     const pageLinesText = []
+
     for (const rec of lineRecords) {
       const trimmed = rec.text.trim()
       if (!trimmed) continue
@@ -349,10 +497,20 @@ async function extractPdfPagesAndHighlights(filePath) {
       if (qMatch) {
         activeQuestionNumber = Number.parseInt(qMatch[1], 10)
         activeOptionLabel = null
+        anchorsOnPage.push({
+          y: rec.y,
+          questionNumber: activeQuestionNumber,
+          optionLabel: null,
+        })
       } else {
         const optMatch = trimmed.match(OPTION_START_RE)
         if (optMatch && activeQuestionNumber !== null) {
           activeOptionLabel = optMatch[1].toUpperCase()
+          anchorsOnPage.push({
+            y: rec.y,
+            questionNumber: activeQuestionNumber,
+            optionLabel: activeOptionLabel,
+          })
         }
       }
 
@@ -367,10 +525,71 @@ async function extractPdfPagesAndHighlights(filePath) {
       }
     }
 
+    // Extract embedded diagram images on this page via Operator List
+    try {
+      const opList = await page.getOperatorList()
+      let ctm = [1, 0, 0, 1, 0, 0]
+      const stack = []
+      let pageImgIndex = 0
+
+      for (let i = 0; i < opList.fnArray.length; i += 1) {
+        const fn = opList.fnArray[i]
+        const args = opList.argsArray[i]
+        if (fn === OPS.save) {
+          stack.push([...ctm])
+        } else if (fn === OPS.restore) {
+          ctm = stack.pop() ?? [1, 0, 0, 1, 0, 0]
+        } else if (fn === OPS.transform && Array.isArray(args)) {
+          ctm = multiplyMatrix(ctm, args)
+        } else if (
+          fn === OPS.paintImageXObject ||
+          fn === OPS.paintInlineImageXObject ||
+          fn === OPS.paintImageXObjectRepeat
+        ) {
+          const imgObj =
+            fn === OPS.paintInlineImageXObject
+              ? args[0]
+              : await getPdfObjAsync(page.objs, args[0])
+
+          if (!imgObj || (imgObj.width ?? 0) < 40 || (imgObj.height ?? 0) < 40) {
+            continue
+          }
+
+          const pngBuffer = encodePngFromPdfImage(imgObj)
+          if (!pngBuffer) continue
+
+          pageImgIndex += 1
+          extractedImageCount += 1
+          fs.mkdirSync(imagesDir, { recursive: true })
+          const imgFileName = `${examSlug}_p${p}_img${pageImgIndex}.png`
+          fs.writeFileSync(path.join(imagesDir, imgFileName), pngBuffer)
+
+          const imgUrl = `/exams/${encodeURIComponent(subjectName)}/images/${encodeURIComponent(imgFileName)}`
+          const imgTopY = ctm[5] + Math.abs(ctm[3])
+
+          // Attach to the nearest anchor above this image on the same page (in PDF coords, higher Y = higher on page)
+          const preceding = anchorsOnPage
+            .filter((a) => a.y >= imgTopY - 12)
+            .sort((a, b) => a.y - b.y)
+          const anchor = preceding[0] ?? anchorsOnPage[anchorsOnPage.length - 1]
+          const targetQ = anchor?.questionNumber ?? activeQuestionNumber
+          const targetOpt = anchor?.optionLabel ?? null
+
+          if (targetQ !== null) {
+            const key = targetOpt ? `${targetQ}:${targetOpt}` : String(targetQ)
+            if (!extractedImagesByTarget.has(key)) extractedImagesByTarget.set(key, [])
+            extractedImagesByTarget.get(key).push(imgUrl)
+          }
+        }
+      }
+    } catch {
+      // Non-fatal: continue even if a page has unsupported image streams
+    }
+
     pages.push({ pageNumber: p, text: pageLinesText.join('\n') })
   }
 
-  return { pages, highlightedAnswersByQ }
+  return { pages, highlightedAnswersByQ, extractedImagesByTarget, extractedImageCount }
 }
 
 async function main() {
@@ -383,6 +602,7 @@ async function main() {
   const questions = []
   const solutions = {}
   let totalHighlightVerified = 0
+  let totalDiagramsExtracted = 0
 
   const entries = fs.readdirSync(EXAMS_PUBLIC_DIR, { withFileTypes: true })
   for (const entry of entries) {
@@ -428,13 +648,20 @@ async function main() {
 
       let extractedPages = []
       let highlightedAnswersByQ = new Map()
+      let extractedImagesByTarget = new Map()
       let isScanned = !isPdf && !isTextFile
 
       if (isPdf) {
         try {
-          const pdfResult = await extractPdfPagesAndHighlights(fullPath)
+          const pdfResult = await extractPdfPagesAndHighlights(
+            fullPath,
+            subjectName,
+            slugify(title),
+          )
           extractedPages = pdfResult.pages
           highlightedAnswersByQ = pdfResult.highlightedAnswersByQ
+          extractedImagesByTarget = pdfResult.extractedImagesByTarget
+          totalDiagramsExtracted += pdfResult.extractedImageCount
           const totalChars = extractedPages.reduce((sum, p) => sum + p.text.trim().length, 0)
           isScanned = extractedPages.length > 0 && totalChars / extractedPages.length < 30
         } catch (err) {
@@ -486,13 +713,17 @@ async function main() {
 
       for (const draft of drafts) {
         const qId = `${examId}_q${draft.questionNumber}`
-        const options = draft.options.map((opt, idx) => ({
-          id: `${qId}_opt_${opt.label.toLowerCase()}`,
-          questionId: qId,
-          label: opt.label,
-          text: opt.text,
-          orderIndex: idx,
-        }))
+        const options = draft.options.map((opt, idx) => {
+          const optImgs = extractedImagesByTarget.get(`${draft.questionNumber}:${opt.label}`) ?? []
+          const imgSuffix = optImgs.map((u) => `\n![Option ${opt.label} diagram](${u})`).join('')
+          return {
+            id: `${qId}_opt_${opt.label.toLowerCase()}`,
+            questionId: qId,
+            label: opt.label,
+            text: `${resolveImageRefs(opt.text, subjectName)}${imgSuffix}`,
+            orderIndex: idx,
+          }
+        })
 
         const pdfHighlightSet = highlightedAnswersByQ.get(draft.questionNumber)
         const highlightLabels = pdfHighlightSet ? Array.from(pdfHighlightSet).sort() : []
@@ -516,12 +747,15 @@ async function main() {
             ? 'multiple_select'
             : draft.type
 
+        const qImgs = extractedImagesByTarget.get(String(draft.questionNumber)) ?? []
+        const qImgSuffix = qImgs.map((u) => `\n![Question ${draft.questionNumber} diagram](${u})`).join('')
+
         questions.push({
           id: qId,
           examId,
           documentId: docId,
           questionNumber: draft.questionNumber,
-          text: draft.text,
+          text: `${resolveImageRefs(draft.text, subjectName)}${qImgSuffix}`,
           type: finalType,
           options,
           topics: [],
@@ -622,7 +856,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = ${JSON.stri
   fs.mkdirSync(path.dirname(OUTPUT_FILE), { recursive: true })
   fs.writeFileSync(OUTPUT_FILE, output, 'utf8')
   console.log(
-    `[sync-exams] Synced ${subjects.length} subject(s), ${exams.length} exam(s), ${questions.length} question(s) (${totalHighlightVerified} verified via PDF highlights).`,
+    `[sync-exams] Synced ${subjects.length} subject(s), ${exams.length} exam(s), ${questions.length} question(s) (${totalHighlightVerified} verified, ${totalDiagramsExtracted} PDF diagram(s) extracted).`,
   )
 }
 
