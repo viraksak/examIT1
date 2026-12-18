@@ -167,20 +167,17 @@ export function ExamLibraryPage() {
           }
         />
       ) : (
-        <div className="grid md:grid-cols-2 gap-4">
+        <div className="space-y-3">
           {filteredExams.map((exam) => (
-            <Card key={exam.id} hoverable className="flex flex-col justify-between gap-4">
-              <div className="space-y-3">
-                <div className="flex items-start justify-between gap-3">
-                  <div className="space-y-1 min-w-0">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <h2 className="font-display font-bold text-base leading-snug">
-                        {exam.title}
-                      </h2>
-                      {exam.isSample ? <Badge tone="secondary">Sample</Badge> : null}
-                    </div>
-                    <p className="text-xs text-[var(--muted)]">{exam.university}</p>
-                  </div>
+            <Card
+              key={exam.id}
+              hoverable
+              className="flex flex-col lg:flex-row lg:items-center justify-between gap-4"
+            >
+              <div className="space-y-2 min-w-0 flex-1">
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <h2 className="font-display font-bold text-base leading-snug">{exam.title}</h2>
+                  {exam.isSample ? <Badge tone="secondary">Sample</Badge> : null}
                   <ProcessingStatusBadge status={exam.processingStatus} />
                 </div>
 
@@ -191,61 +188,58 @@ export function ExamLibraryPage() {
                   <Badge tone="neutral">
                     {exam.questionCount} Qs ({exam.verifiedCount} verified)
                   </Badge>
+                  <span className="text-[11px] text-[var(--muted)] ml-1">
+                    • {formatRelativeDate(exam.createdAt)}
+                  </span>
                 </div>
 
                 {exam.description ? (
-                  <p className="text-xs text-[var(--muted)] line-clamp-2 leading-relaxed">
+                  <p className="text-xs text-[var(--muted)] line-clamp-1 leading-relaxed">
                     {exam.description}
                   </p>
                 ) : null}
               </div>
 
-              <div className="pt-3 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
-                <span className="text-[11px] text-[var(--muted)]">
-                  Published {formatRelativeDate(exam.createdAt)}
-                </span>
-
-                <div className="flex flex-wrap items-center gap-1.5">
-                  <Button
-                    size="xs"
-                    variant="outline"
-                    onClick={() => setPreviewExam({ exam, page: 1 })}
-                  >
-                    <FileText className="h-3.5 w-3.5" /> View PDF
-                  </Button>
-                  <Button
-                    size="xs"
-                    variant="soft"
-                    onClick={() => navigate(`/explorer?examId=${exam.id}`)}
-                  >
-                    <Compass className="h-3.5 w-3.5" /> All Questions
-                  </Button>
-                  <Button
-                    size="xs"
-                    disabled={exam.questionCount === 0}
-                    onClick={() => {
-                      const examQuestionIds = questions
-                        .filter((q) => q.examId === exam.id)
-                        .sort((a, b) => a.questionNumber - b.questionNumber)
-                        .map((q) => q.id)
-                      if (examQuestionIds.length === 0) return
-                      requireAuth(() => {
-                        const session = startPracticeSession({
-                          examId: exam.id,
-                          title: exam.title,
-                          questionIds: examQuestionIds,
-                          mode: 'practice',
-                          questionOrder: 'original',
-                          answerOrder: 'original',
-                          timeLimitMinutes: null,
-                        })
-                        navigate(`/practice/session/${session.id}`)
+              <div className="flex flex-wrap items-center gap-2 shrink-0 pt-2 lg:pt-0 border-t lg:border-t-0 border-[var(--border)]">
+                <Button
+                  size="sm"
+                  variant="outline"
+                  onClick={() => setPreviewExam({ exam, page: 1 })}
+                >
+                  <FileText className="h-3.5 w-3.5" /> View PDF
+                </Button>
+                <Button
+                  size="sm"
+                  variant="soft"
+                  onClick={() => navigate(`/explorer?examId=${exam.id}`)}
+                >
+                  <Compass className="h-3.5 w-3.5" /> All Questions
+                </Button>
+                <Button
+                  size="sm"
+                  disabled={exam.questionCount === 0}
+                  onClick={() => {
+                    const examQuestionIds = questions
+                      .filter((q) => q.examId === exam.id)
+                      .sort((a, b) => a.questionNumber - b.questionNumber)
+                      .map((q) => q.id)
+                    if (examQuestionIds.length === 0) return
+                    requireAuth(() => {
+                      const session = startPracticeSession({
+                        examId: exam.id,
+                        title: exam.title,
+                        questionIds: examQuestionIds,
+                        mode: 'practice',
+                        questionOrder: 'original',
+                        answerOrder: 'original',
+                        timeLimitMinutes: null,
                       })
-                    }}
-                  >
-                    <PlayCircle className="h-3.5 w-3.5" /> Practice
-                  </Button>
-                </div>
+                      navigate(`/practice/session/${session.id}`)
+                    })
+                  }}
+                >
+                  <PlayCircle className="h-3.5 w-3.5" /> Practice
+                </Button>
               </div>
             </Card>
           ))}
