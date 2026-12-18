@@ -38,10 +38,11 @@ function guessYear(title) {
   return match ? match[1].replace(/\s+/g, '') : String(new Date().getFullYear())
 }
 
+const PREFIXED_QUESTION_START_RE = /^(?:Question|Q\.?|Câu|Bài)\s*(\d{1,3})\s*[.):-]\s+(.+)$/i
 const QUESTION_START_RE = /^(?:(?:Question|Q\.?|Câu|Bài)\s*)?(\d{1,3})\s*[.):-]\s+(.+)$/i
-const OPTION_START_RE = /^(?:\*{1,3}\s*|>>\s*)?\(?([A-Fa-f])\s*[.):-]\s+(.+)$/
+const OPTION_START_RE = /^(?:\*{1,3}\s*|>>\s*)?\(?([A-Ha-h])\s*[.):-]\s+(.+)$/
 const INLINE_ANSWER_RE =
-  /^(?:Answer|Correct\s*Answer|Đáp\s*án)\s*[:-]\s*([A-F](?:\s*[,&/]\s*[A-F])*)$/i
+  /^(?:Answer|Correct\s*Answer|Đáp\s*án)\s*[:-]\s*([A-H](?:\s*[,&/]\s*[A-H])*)$/i
 const FILL_ANSWER_RE =
   /^(?:\*{1,3}\s*)?(?:Fill|Answer|Correct\s*Answer|Đáp\s*án(?:\s*đúng)?)\s*[:-]\s*(.+)$/i
 const ANSWER_KEY_HEADER_RE = /^(?:answer\s+key|solutions?|corrig[eé]|đáp\s+án)\s*:?$/i
@@ -198,6 +199,14 @@ function parseQcmFromPages(pages) {
 
   let inAnswerKeySection = false
 
+  // If the document uses explicit question prefixes (e.g. "Câu 1:", "Question 1:"),
+  // require that prefix so numbered sub-statements ("1. ...", "2. ...") inside a question
+  // are never mistaken for new questions.
+  const hasExplicitPrefixes = pages.some((p) =>
+    p.text.split(/\r?\n/).some((l) => PREFIXED_QUESTION_START_RE.test(l.trim())),
+  )
+  const activeQuestionRe = hasExplicitPrefixes ? PREFIXED_QUESTION_START_RE : QUESTION_START_RE
+
   for (const page of pages) {
     const rawLines = page.text
       .split(/\r?\n/)
@@ -234,7 +243,7 @@ function parseQcmFromPages(pages) {
         continue
       }
 
-      const qMatch = line.match(QUESTION_START_RE)
+      const qMatch = line.match(activeQuestionRe)
       if (qMatch) {
         flushCurrent()
         current = {

@@ -80,9 +80,13 @@ export function PracticeSessionPage() {
   }, [currentIndex, Math.floor(elapsedSeconds / 5)])
 
   const questionMap = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions])
-  const totalQuestions = session?.questionIds.length ?? 0
+  const validQuestionIds = useMemo(
+    () => (session?.questionIds ?? []).filter((id) => questionMap.has(id)),
+    [session?.questionIds, questionMap],
+  )
+  const totalQuestions = validQuestionIds.length
   const safeIndex = Math.min(Math.max(0, currentIndex), Math.max(0, totalQuestions - 1))
-  const currentQuestionId = session?.questionIds[safeIndex] ?? ''
+  const currentQuestionId = validQuestionIds[safeIndex] ?? ''
   const currentQuestion = currentQuestionId ? questionMap.get(currentQuestionId) : undefined
 
   const orderedOptions = useMemo(() => {
@@ -118,7 +122,7 @@ export function PracticeSessionPage() {
       ? getSolutionForReview(currentQuestion.id)
       : undefined
 
-  const answeredCount = session.questionIds.filter((qId) => {
+  const answeredCount = validQuestionIds.filter((qId) => {
     const rec = session.answers[qId]
     return (
       (rec?.selectedOptionIds?.length ?? 0) > 0 || (rec?.textAnswer?.trim().length ?? 0) > 0
@@ -437,7 +441,7 @@ export function PracticeSessionPage() {
         <Card className="lg:col-span-4 space-y-4">
           <h2 className="font-display font-semibold text-sm">Question Navigator</h2>
           <div className="grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-5 gap-2">
-            {session.questionIds.map((qId, idx) => {
+            {validQuestionIds.map((qId, idx) => {
               const rec = session.answers[qId]
               const isAnswered =
                 (rec?.selectedOptionIds?.length ?? 0) > 0 ||

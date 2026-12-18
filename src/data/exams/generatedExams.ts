@@ -46,6 +46,46 @@ export const GENERATED_EXAMS: Exam[] = [
     ],
     "createdAt": "2026-12-18T14:29:21.430Z",
     "updatedAt": "2026-12-18T14:29:21.430Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "ownerId": "project",
+    "title": "ML Cuoi ky 2024.2",
+    "university": "examIT1",
+    "subject": "Machine Learning",
+    "academicYear": "2024",
+    "semester": "Main",
+    "examType": "Final",
+    "description": "",
+    "processingStatus": "verified",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 39,
+    "verifiedCount": 39,
+    "documents": [
+      {
+        "id": "doc_machine_learning_ml_cuoi_ky_2024_2",
+        "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+        "fileName": "ML Cuoi ky 2024.2.txt",
+        "mimeType": "text/plain",
+        "fileSize": 16940,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Machine%20Learning/ML%20Cuoi%20ky%202024.2.txt",
+        "uploadedAt": "2026-12-18T15:34:08.718Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_machine_learning_ml_cuoi_ky_2024_2_p1",
+        "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+        "pageNumber": 1,
+        "extractedText": "Câu 1: Xét một mô hình hồi quy tuyến tính. Sau khi cực tiểu hoá hàm lỗi thực nghiệm, ta sẽ thu được một hàm $f^*(x)$ mà có lỗi thực nghiệm là 0. Phát biểu nào sau đây là SAI? (Select one)\n*** a. $f^*(x)$ có khả năng tổng quát cao nhất trong lớp hàm dạng tuyến tính [ĐÁP ÁN ĐÚNG] ***\nb. $f^*(x)$ có thể bị overfitting\nc. $f^*(x)$ có thể bị underfitting\nd. $f^*(x)$ có thể có khả năng tổng quát hoá cao\ne. $f^*(x)$ có thể có khả năng tổng quát hoá tệ\n\nCâu 2: Độ chính xác phân loại (Classification accuracy) là: (Select one)\n*** a. Độ đo để đo đạc chất lượng của một mô hình phân loại đối với tập huấn luyện [ĐÁP ÁN ĐÚNG] ***\nb. Một nhiệm vụ gán nhãn lớp cho một tập dữ liệu\n\nCâu 3: Giả sử bạn huấn luyện một mô hình phân loại trên một tập huấn luyện gồm 10,000 điểm và thu được độ chính xác trên tập đó là 99%. Tuy nhiên, khi bạn gửi nó lên Kaggle thì thu được độ chính xác là 67%. Cách làm nào sau đây có khả năng giúp bạn tăng hiệu quả trên Kaggle? (Select one)\na. Đặt hệ số hiệu chỉnh (nếu có) bằng 0\nb. Huấn luyện trên nhiều dữ liệu hơn\n*** c. Dùng bước tối ưu/lựa chọn tham số [ĐÁP ÁN ĐÚNG] ***\nd. Bỏ bớt dữ liệu một cách ngẫu nhiên khi huấn luyện\n\nCâu 4: Những phát biểu nào sau đây SAI về thuật toán K-means: (Select one or more)\na. Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm\n*** b. K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện [ĐÁP ÁN ĐÚNG] ***\n*** c. K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm [ĐÁP ÁN ĐÚNG] ***\nd. Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm\ne. Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau\n\nCâu 5: Trong quá trình phát triển cây quyết định cho bài toán phân loại, độ phân biệt (discriminativeness) được dùng để lựa chọn thuộc tính kiểm tra cho 1 nút trung gian. Một thuộc tính có độ phân biệt cao: (Select one)\na. nhằm giảm độ phân biệt (discriminativeness) của tập học khi được phân chia vào các nhánh mới.\nb. nhằm tăng độ hỗn tạp của tập học khi được phân chia vào các nhánh mới.\n*** c. nhằm giảm độ hỗn tạp của tập học khi được phân chia vào các nhánh mới. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 6: Trong hard-margin SVM cho dữ liệu phân tách tuyến tính, các vector hỗ trợ nằm: (Select one)\na. trên đường phân tách dương\nb. trên đường phân tách âm\nc. nằm ở vùng giữa đường phân tách âm hoặc đường phân tách dương\n*** d. trên đường phân tách âm hoặc đường phân tách dương [ĐÁP ÁN ĐÚNG] ***\n\nCâu 7: Những công việc nào dưới đây mà sử dụng phân cụm có thể là cách tiếp cận phù hợp? (Select one or more)\na. Cho trước dữ liệu bán hàng từ một số lượng lớn sản phẩm trong siêu thị, hãy dự đoán doanh số bán hàng trong tương lai cho từng sản phẩm này.\n*** b. Cho trước cơ sở dữ liệu về người dùng, tự động nhóm họ thành các phân khúc thị trường khác nhau. [ĐÁP ÁN ĐÚNG] ***\n*** c. Từ các kiểu sử dụng của người dùng trên một trang web, hãy xác định các nhóm người dùng khác nhau. [ĐÁP ÁN ĐÚNG] ***\nd. Cho trước dữ liệu lịch sử thời tiết, hãy dự đoán xem thời tiết ngày mai là nắng hay mưa.\n\nCâu 8: Phát biểu nào sau đây là SAI? (Select one)\na. Lựa chọn mô hình là một bước bắt buộc khi muốn so sánh nhiều mô hình (hoặc phương pháp) học máy khác nhau\n*** b. Đánh giá mô hình và lựa chọn mô hình trong Học máy là hai thứ độc lập với nhau [ĐÁP ÁN ĐÚNG] ***\nc. Đánh giá mô hình thường yêu cầu thực hiện bước lựa chọn mô hình\n\nCâu 9: Chuẩn hóa dữ liệu (Normalization / Feature Scaling) là: (Select one)\n*** a. biến đổi dữ liệu để chuyển vào trong một khoảng phổ biến [ĐÁP ÁN ĐÚNG] ***\nb. thay thế giá trị khuyết (missing values)\nc. xóa ngoại lai (outliers)\n\nCâu 10: Những phát biểu nào sau đây là SAI? (Select one or more)\na. Rừng ngẫu nhiên (Random forest) kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học quá khớp\n*** b. Rừng ngẫu nhiên kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học chưa khớp (underfitting) [ĐÁP ÁN ĐÚNG] ***\n*** c. Để đạt độ chính xác cao hơn, rừng ngẫu nhiên cần thực hiện việc cắt tỉa (pruning) đối với các cây để giảm bớt vấn đề học quá khớp [ĐÁP ÁN ĐÚNG] ***\nd. Các cây quyết định riêng lẻ có thể không tốt trong dự đoán, nhưng sự kết hợp đơn giản của chúng có thể mạnh hơn nhiều\n\nCâu 11: Phân loại Bayes là: (Select one)\na. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện\nb. Một lớp các thuật toán mà sử dụng information gain\n*** c. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm [ĐÁP ÁN ĐÚNG] ***\n\nCâu 12: Một biến quan sát được có thể biểu diễn: (Select one)\n*** a. một sự kiện mà có thể quan sát được trong thực tế [ĐÁP ÁN ĐÚNG] ***\nb. một sự kiện mà không thể quan sát được\nc. bất kể thứ gì\n\nCâu 13: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo)... (Select one)\na. đường đi có độ sâu nhỏ nhất trong cây\n*** b. một đường đi duy nhất trong cây [ĐÁP ÁN ĐÚNG] ***\nc. đường đi có độ sâu lớn nhất trong cây\nd. tất cả các đường đi trong cây\n\nCâu 14: Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\\|w\\|^2 + C\\sum_i \\xi_i$. Giá trị nào của $C$ rất có thể dẫn đến quá khớp (overfitting)? (Select one)\na. $C = 0.001$\n*** b. $C = 100$ [ĐÁP ÁN ĐÚNG] ***\nc. $C = 0.01$\nd. $C = 1$\n\nCâu 15: Giá trị trả về của hàm khoảng cách Euclidean giữa 2 điểm dữ liệu $X(1,7)$ và $Y(4,3)$ là bao nhiêu? (Select one)\na. 9\nb. 7\nc. 3\n*** d. 5 [ĐÁP ÁN ĐÚNG] ***\n\nCâu 16: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\alpha_i$ (hoặc $\\xi_i$) khác 0? (Select one)\na. Tất cả các mẫu bị sai lớp\n*** b. Tất cả các mẫu nằm bên trong lề [ĐÁP ÁN ĐÚNG] ***\nc. Tất cả các mẫu nằm trên siêu phẳng lề\nd. Tất cả các mẫu nằm ngoài lề\n\nCâu 17: Công việc của bạn yêu cầu xây dựng một bộ phân loại mà có thể phán đoán một email cho trước là thường hay rác. Tuy nhiên bạn chỉ có thể thu thập được một tập dữ liệu rất mất cân đối, trong đó có 99.9% là email rác. Độ đo nào sau đây bạn nên dùng để đánh giá hiệu quả của bộ phân loại? (Select one or more)\na. Accuracy\n*** b. Precision cho từng lớp [ĐÁP ÁN ĐÚNG] ***\n*** c. Recall cho từng lớp [ĐÁP ÁN ĐÚNG] ***\nd. Trung bình bình phương lỗi (Mean squared error)\n\nCâu 18: Những cách nào sau đây được xem là giải pháp cho khuyết dữ liệu (missing value)? (Select one or more)\n*** a. Điền thủ công những ô thiếu dữ liệu [ĐÁP ÁN ĐÚNG] ***\n*** b. Sử dụng giá trị trung bình (mean) và trung vị (median) cho các điểm thuộc cùng lớp [ĐÁP ÁN ĐÚNG] ***\nc. Chuẩn hóa dữ liệu (Normalization)\n\nCâu 19: Lựa chọn các phương án phù hợp: (Select one)\na. 2\nb. 3\n*** c. 2 and 3 [ĐÁP ÁN ĐÚNG] ***\nd. 1\ne. 1 and 3\nf. 1, 2 and 3\ng. 1 and 2\n\nCâu 20: Cực đại hoá khả năng (Maximum Likelihood estimation) có thể được sử dụng để: (Select one)\na. thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát)\nb. khám phá tri thức của một mô hình đã học\nc. ước lượng khả năng cực đại của một mô hình\n*** d. học một mô hình từ một tập huấn luyện [ĐÁP ÁN ĐÚNG] ***\ne. suy diễn sự chính xác của một mô hình\n\nCâu 21: Những phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất?\n1. Nếu số lượng các láng giềng gần nhất là rất lớn, giải thuật học láng giềng gần nhất rất dễ đưa các ví dụ có nhãn lớp khác nhau vào trong tập láng giềng gần nhất.\n2. Nếu số lượng các láng giềng gần nhất là rất nhỏ, giải thuật học láng giềng gần nhất rất dễ mắc lỗi dự đoán vì các ví dụ nhiễu (lỗi). (Select one)\na. 2\n*** b. 1 và 2 [ĐÁP ÁN ĐÚNG] ***\nc. Không phải 1, cũng không phải 2\n\nCâu 22: Quá khớp (Overfitting) có thể do: (Select one or more)\n*** a. Nhiễu trong dữ liệu [ĐÁP ÁN ĐÚNG] ***\n*** b. Mô hình đang dùng quá phức tạp [ĐÁP ÁN ĐÚNG] ***\nc. Lựa chọn mô hình không phù hợp\nd. Một lỗi nào đó trong quá trình huấn luyện\ne. Độ phức tạp của bài toán học\n\nCâu 23: K-means là: (Select one)\na. một thuật toán giám sát làm việc trên dữ liệu không có nhãn\nb. một thuật toán giám sát làm việc trên dữ liệu có nhãn\nc. một thuật toán không giám sát làm việc trên dữ liệu có nhãn\n*** d. một thuật toán không giám sát làm việc trên dữ liệu không có nhãn [ĐÁP ÁN ĐÚNG] ***\n\nCâu 24: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \\ldots, w_n^*)$, trong đó: (Select one)\na. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})$\n*** b. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2 [ĐÁP ÁN ĐÚNG] ***\nc. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2 + \\lambda \\|w\\|_2^2$\n\nCâu 25: Mô hình nào sau đây thuộc nhóm mô hình phi tham số / dựa trên mẫu (Instance-based / Non-parametric model)? (Select one)\na. Neural nets\nb. linear SVM\n*** c. K-NN [ĐÁP ÁN ĐÚNG] ***\n\nCâu 26: Phát biểu nào sau đây sai? (Select one)\n*** a. Tiền xử lý giữ toàn bộ thông tin từ tập dữ liệu gốc [ĐÁP ÁN ĐÚNG] ***\nb. Tiền xử lý thường dẫn đến một số mất mát thông tin trên một tập dữ liệu cho trước\nc. Tiền xử lý thường được yêu cầu trước bất kỳ một bước phân tích sâu hơn trên một tập dữ liệu cho trước\n\nCâu 27: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? (Select one)\na. Giải thuật học láng giềng gần nhất học một mô hình để đưa ra dự đoán cho các ví dụ mới.\nb. Giải thuật học láng giềng gần nhất học nhiều mô hình để đưa ra dự đoán cho các ví dụ mới.\nc. Độ phức tạp tính toán của giải thuật học láng giềng gần nhất không phụ thuộc vào số lượng các ví dụ học.\n*** d. Độ phức tạp tính toán của giải thuật học láng giềng gần nhất phụ thuộc vào số lượng các ví dụ học. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 28: Cho tập dữ liệu sau (Buy a computer: khách hàng mua hay không mua máy tính):\nAge | Income | Buy a computer\nYoung | Low | No\nYoung | High | Yes\nMedium | Low | Yes\nOld | Low | No\nOld | High | Yes\nOld | High | Yes\nMedium | High | Yes\nYoung | Low | No\nYoung | High | Yes\nOld | Low | No\nÁp dụng giải thuật học cây quyết định ID3, hãy xác định thuộc tính kiểm tra cho nút gốc của cây quyết định học được? (Select one)\n*** a. Income [ĐÁP ÁN ĐÚNG] ***\nb. Age\n\nCâu 29: Cái gì là nhược điểm của Hold-out, nhưng lại có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)\na. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé\nb. Ảnh hưởng xấu của thời gian đánh giá\n*** c. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp [ĐÁP ÁN ĐÚNG] ***\n\nCâu 30: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)\n*** a. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn [ĐÁP ÁN ĐÚNG] ***\nb. Tất cả các lựa chọn khác là sai\nc. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai\n\nCâu 31: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\na. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính\n*** c. Đúng [ĐÁP ÁN ĐÚNG] ***\n\nCâu 32: Một máy học có thể: (Select one or more)\n*** a. Học từ một tập dữ liệu cho trước và sau đó tạo ra các phán đoán cho dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***\n*** b. Học một hàm mà có thể ánh xạ từ một đầu vào tới một đầu ra [ĐÁP ÁN ĐÚNG] ***\nc. Học mà không cần dữ liệu\nd. Phán đoán mà không cần học từ dữ liệu\n\nCâu 33: Giải thuật học cây quyết định ID3... (Select one)\n*** a. có thể dùng cho bài toán phân loại [ĐÁP ÁN ĐÚNG] ***\nb. có thể dùng cho cả bài toán phân loại và bài toán hồi quy\nc. không thể dùng cho bài toán phân loại cũng như bài toán hồi quy\nd. có thể dùng cho bài toán hồi quy\n\nCâu 34: K-means điều chỉnh số lượng cụm một cách tự động? (Select one)\na. Đúng\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\n\nCâu 35: Trong hồi quy tuyến tính, ta thường muốn tìm một hàm $f(x;w) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ không gian hàm $F$, trong đó $w = (w_0, w_1, \\ldots, w_n)$ thuộc một không gian tham số $W$. Ta có thể nói gì về $F$ và $W$? (Select one)\na. Chúng có thể giao nhau\n*** b. Chúng không giao nhau [ĐÁP ÁN ĐÚNG] ***\nc. Ta không thể nói chúng giao nhau hay không giao nhau\nd. Chúng là một\n\nCâu 36: Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ trong đó $w_0, w_1, \\ldots, w_n$ là các hệ số hồi quy: (Select one)\na. Mô hình phi tham số\n*** b. Mô hình tuyến tính [ĐÁP ÁN ĐÚNG] ***\nc. Mô hình phi tuyến\n\nCâu 37: Định nghĩa nào sau đây đúng về Quá khớp (Overfitting)? (Select one)\n*** a. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***\nb. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn\nc. Tất cả các lựa chọn khác là sai\n\nCâu 38: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)\na. Đúng\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\n\nCâu 39: Cho tập dữ liệu gồm các điểm dữ liệu sau: $A=(0;2)$, $B=(0;1)$ và $C=(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)\na. A và C\nb. A và B\n*** c. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***\nd. C và trung điểm AB"
+      }
+    ],
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
   }
 ]
 
@@ -1852,6 +1892,1610 @@ export const GENERATED_QUESTIONS: Question[] = [
     "hasAnswerKey": true,
     "createdAt": "2026-12-18T14:29:21.430Z",
     "updatedAt": "2026-12-18T14:29:21.430Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q1",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 1,
+    "text": "Xét một mô hình hồi quy tuyến tính. Sau khi cực tiểu hoá hàm lỗi thực nghiệm, ta sẽ thu được một hàm $f^*(x)$ mà có lỗi thực nghiệm là 0. Phát biểu nào sau đây là SAI? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q1_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q1",
+        "label": "A",
+        "text": "$f^*(x)$ có khả năng tổng quát cao nhất trong lớp hàm dạng tuyến tính",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q1_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q1",
+        "label": "B",
+        "text": "$f^*(x)$ có thể bị overfitting",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q1_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q1",
+        "label": "C",
+        "text": "$f^*(x)$ có thể bị underfitting",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q1_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q1",
+        "label": "D",
+        "text": "$f^*(x)$ có thể có khả năng tổng quát hoá cao",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q1_opt_e",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q1",
+        "label": "E",
+        "text": "$f^*(x)$ có thể có khả năng tổng quát hoá tệ",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q2",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 2,
+    "text": "Độ chính xác phân loại (Classification accuracy) là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q2_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q2",
+        "label": "A",
+        "text": "Độ đo để đo đạc chất lượng của một mô hình phân loại đối với tập huấn luyện",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q2_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q2",
+        "label": "B",
+        "text": "Một nhiệm vụ gán nhãn lớp cho một tập dữ liệu",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q3",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 3,
+    "text": "Giả sử bạn huấn luyện một mô hình phân loại trên một tập huấn luyện gồm 10,000 điểm và thu được độ chính xác trên tập đó là 99%. Tuy nhiên, khi bạn gửi nó lên Kaggle thì thu được độ chính xác là 67%. Cách làm nào sau đây có khả năng giúp bạn tăng hiệu quả trên Kaggle? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q3_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q3",
+        "label": "A",
+        "text": "Đặt hệ số hiệu chỉnh (nếu có) bằng 0",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q3_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q3",
+        "label": "B",
+        "text": "Huấn luyện trên nhiều dữ liệu hơn",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q3_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q3",
+        "label": "C",
+        "text": "Dùng bước tối ưu/lựa chọn tham số",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q3_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q3",
+        "label": "D",
+        "text": "Bỏ bớt dữ liệu một cách ngẫu nhiên khi huấn luyện",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q4",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 4,
+    "text": "Những phát biểu nào sau đây SAI về thuật toán K-means: (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q4_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q4",
+        "label": "A",
+        "text": "Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q4_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q4",
+        "label": "B",
+        "text": "K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q4_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q4",
+        "label": "C",
+        "text": "K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q4_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q4",
+        "label": "D",
+        "text": "Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q4_opt_e",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q4",
+        "label": "E",
+        "text": "Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q5",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 5,
+    "text": "Trong quá trình phát triển cây quyết định cho bài toán phân loại, độ phân biệt (discriminativeness) được dùng để lựa chọn thuộc tính kiểm tra cho 1 nút trung gian. Một thuộc tính có độ phân biệt cao: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q5_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q5",
+        "label": "A",
+        "text": "nhằm giảm độ phân biệt (discriminativeness) của tập học khi được phân chia vào các nhánh mới.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q5_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q5",
+        "label": "B",
+        "text": "nhằm tăng độ hỗn tạp của tập học khi được phân chia vào các nhánh mới.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q5_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q5",
+        "label": "C",
+        "text": "nhằm giảm độ hỗn tạp của tập học khi được phân chia vào các nhánh mới.",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q6",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 6,
+    "text": "Trong hard-margin SVM cho dữ liệu phân tách tuyến tính, các vector hỗ trợ nằm: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q6_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q6",
+        "label": "A",
+        "text": "trên đường phân tách dương",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q6_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q6",
+        "label": "B",
+        "text": "trên đường phân tách âm",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q6_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q6",
+        "label": "C",
+        "text": "nằm ở vùng giữa đường phân tách âm hoặc đường phân tách dương",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q6_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q6",
+        "label": "D",
+        "text": "trên đường phân tách âm hoặc đường phân tách dương",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q7",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 7,
+    "text": "Những công việc nào dưới đây mà sử dụng phân cụm có thể là cách tiếp cận phù hợp? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q7_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q7",
+        "label": "A",
+        "text": "Cho trước dữ liệu bán hàng từ một số lượng lớn sản phẩm trong siêu thị, hãy dự đoán doanh số bán hàng trong tương lai cho từng sản phẩm này.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q7_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q7",
+        "label": "B",
+        "text": "Cho trước cơ sở dữ liệu về người dùng, tự động nhóm họ thành các phân khúc thị trường khác nhau.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q7_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q7",
+        "label": "C",
+        "text": "Từ các kiểu sử dụng của người dùng trên một trang web, hãy xác định các nhóm người dùng khác nhau.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q7_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q7",
+        "label": "D",
+        "text": "Cho trước dữ liệu lịch sử thời tiết, hãy dự đoán xem thời tiết ngày mai là nắng hay mưa.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q8",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 8,
+    "text": "Phát biểu nào sau đây là SAI? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q8_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q8",
+        "label": "A",
+        "text": "Lựa chọn mô hình là một bước bắt buộc khi muốn so sánh nhiều mô hình (hoặc phương pháp) học máy khác nhau",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q8_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q8",
+        "label": "B",
+        "text": "Đánh giá mô hình và lựa chọn mô hình trong Học máy là hai thứ độc lập với nhau",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q8_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q8",
+        "label": "C",
+        "text": "Đánh giá mô hình thường yêu cầu thực hiện bước lựa chọn mô hình",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q9",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 9,
+    "text": "Chuẩn hóa dữ liệu (Normalization / Feature Scaling) là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q9_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q9",
+        "label": "A",
+        "text": "biến đổi dữ liệu để chuyển vào trong một khoảng phổ biến",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q9_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q9",
+        "label": "B",
+        "text": "thay thế giá trị khuyết (missing values)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q9_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q9",
+        "label": "C",
+        "text": "xóa ngoại lai (outliers)",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q10",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 10,
+    "text": "Những phát biểu nào sau đây là SAI? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q10_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q10",
+        "label": "A",
+        "text": "Rừng ngẫu nhiên (Random forest) kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học quá khớp",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q10_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q10",
+        "label": "B",
+        "text": "Rừng ngẫu nhiên kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học chưa khớp (underfitting)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q10_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q10",
+        "label": "C",
+        "text": "Để đạt độ chính xác cao hơn, rừng ngẫu nhiên cần thực hiện việc cắt tỉa (pruning) đối với các cây để giảm bớt vấn đề học quá khớp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q10_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q10",
+        "label": "D",
+        "text": "Các cây quyết định riêng lẻ có thể không tốt trong dự đoán, nhưng sự kết hợp đơn giản của chúng có thể mạnh hơn nhiều",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q11",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 11,
+    "text": "Phân loại Bayes là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q11_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q11",
+        "label": "A",
+        "text": "Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q11_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q11",
+        "label": "B",
+        "text": "Một lớp các thuật toán mà sử dụng information gain",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q11_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q11",
+        "label": "C",
+        "text": "Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q12",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 12,
+    "text": "Một biến quan sát được có thể biểu diễn: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q12_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q12",
+        "label": "A",
+        "text": "một sự kiện mà có thể quan sát được trong thực tế",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q12_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q12",
+        "label": "B",
+        "text": "một sự kiện mà không thể quan sát được",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q12_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q12",
+        "label": "C",
+        "text": "bất kể thứ gì",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q13",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 13,
+    "text": "Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo)... (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q13_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q13",
+        "label": "A",
+        "text": "đường đi có độ sâu nhỏ nhất trong cây",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q13_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q13",
+        "label": "B",
+        "text": "một đường đi duy nhất trong cây",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q13_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q13",
+        "label": "C",
+        "text": "đường đi có độ sâu lớn nhất trong cây",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q13_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q13",
+        "label": "D",
+        "text": "tất cả các đường đi trong cây",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q14",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 14,
+    "text": "Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\\ | w\\ | ^2 + C\\sum_i \\xi_i$. Giá trị nào của $C$ rất có thể dẫn đến quá khớp (overfitting)? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q14_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q14",
+        "label": "A",
+        "text": "$C = 0.001$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q14_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q14",
+        "label": "B",
+        "text": "$C = 100$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q14_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q14",
+        "label": "C",
+        "text": "$C = 0.01$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q14_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q14",
+        "label": "D",
+        "text": "$C = 1$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q15",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 15,
+    "text": "Giá trị trả về của hàm khoảng cách Euclidean giữa 2 điểm dữ liệu $X(1,7)$ và $Y(4,3)$ là bao nhiêu? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q15_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q15",
+        "label": "A",
+        "text": "9",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q15_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q15",
+        "label": "B",
+        "text": "7",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q15_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q15",
+        "label": "C",
+        "text": "3",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q15_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q15",
+        "label": "D",
+        "text": "5",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q16",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 16,
+    "text": "Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\alpha_i$ (hoặc $\\xi_i$) khác 0? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q16_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q16",
+        "label": "A",
+        "text": "Tất cả các mẫu bị sai lớp",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q16_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q16",
+        "label": "B",
+        "text": "Tất cả các mẫu nằm bên trong lề",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q16_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q16",
+        "label": "C",
+        "text": "Tất cả các mẫu nằm trên siêu phẳng lề",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q16_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q16",
+        "label": "D",
+        "text": "Tất cả các mẫu nằm ngoài lề",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q17",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 17,
+    "text": "Công việc của bạn yêu cầu xây dựng một bộ phân loại mà có thể phán đoán một email cho trước là thường hay rác. Tuy nhiên bạn chỉ có thể thu thập được một tập dữ liệu rất mất cân đối, trong đó có 99.9% là email rác. Độ đo nào sau đây bạn nên dùng để đánh giá hiệu quả của bộ phân loại? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q17_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q17",
+        "label": "A",
+        "text": "Accuracy",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q17_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q17",
+        "label": "B",
+        "text": "Precision cho từng lớp",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q17_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q17",
+        "label": "C",
+        "text": "Recall cho từng lớp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q17_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q17",
+        "label": "D",
+        "text": "Trung bình bình phương lỗi (Mean squared error)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q18",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 18,
+    "text": "Những cách nào sau đây được xem là giải pháp cho khuyết dữ liệu (missing value)? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q18_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q18",
+        "label": "A",
+        "text": "Điền thủ công những ô thiếu dữ liệu",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q18_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q18",
+        "label": "B",
+        "text": "Sử dụng giá trị trung bình (mean) và trung vị (median) cho các điểm thuộc cùng lớp",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q18_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q18",
+        "label": "C",
+        "text": "Chuẩn hóa dữ liệu (Normalization)",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q19",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 19,
+    "text": "Lựa chọn các phương án phù hợp: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q19_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q19",
+        "label": "A",
+        "text": "2",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q19_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q19",
+        "label": "B",
+        "text": "3",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q19_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q19",
+        "label": "C",
+        "text": "2 and 3",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q19_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q19",
+        "label": "D",
+        "text": "1",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q19_opt_e",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q19",
+        "label": "E",
+        "text": "1 and 3",
+        "orderIndex": 4
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q19_opt_f",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q19",
+        "label": "F",
+        "text": "1, 2 and 3",
+        "orderIndex": 5
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q19_opt_g",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q19",
+        "label": "G",
+        "text": "1 and 2",
+        "orderIndex": 6
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q20",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 20,
+    "text": "Cực đại hoá khả năng (Maximum Likelihood estimation) có thể được sử dụng để: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q20_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q20",
+        "label": "A",
+        "text": "thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q20_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q20",
+        "label": "B",
+        "text": "khám phá tri thức của một mô hình đã học",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q20_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q20",
+        "label": "C",
+        "text": "ước lượng khả năng cực đại của một mô hình",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q20_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q20",
+        "label": "D",
+        "text": "học một mô hình từ một tập huấn luyện",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q20_opt_e",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q20",
+        "label": "E",
+        "text": "suy diễn sự chính xác của một mô hình",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q21",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 21,
+    "text": "Những phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? 1. Nếu số lượng các láng giềng gần nhất là rất lớn, giải thuật học láng giềng gần nhất rất dễ đưa các ví dụ có nhãn lớp khác nhau vào trong tập láng giềng gần nhất. 2. Nếu số lượng các láng giềng gần nhất là rất nhỏ, giải thuật học láng giềng gần nhất rất dễ mắc lỗi dự đoán vì các ví dụ nhiễu (lỗi). (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q21_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q21",
+        "label": "A",
+        "text": "2",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q21_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q21",
+        "label": "B",
+        "text": "1 và 2",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q21_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q21",
+        "label": "C",
+        "text": "Không phải 1, cũng không phải 2",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q22",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 22,
+    "text": "Quá khớp (Overfitting) có thể do: (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q22_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q22",
+        "label": "A",
+        "text": "Nhiễu trong dữ liệu",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q22_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q22",
+        "label": "B",
+        "text": "Mô hình đang dùng quá phức tạp",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q22_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q22",
+        "label": "C",
+        "text": "Lựa chọn mô hình không phù hợp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q22_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q22",
+        "label": "D",
+        "text": "Một lỗi nào đó trong quá trình huấn luyện",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q22_opt_e",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q22",
+        "label": "E",
+        "text": "Độ phức tạp của bài toán học",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q23",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 23,
+    "text": "K-means là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q23_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q23",
+        "label": "A",
+        "text": "một thuật toán giám sát làm việc trên dữ liệu không có nhãn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q23_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q23",
+        "label": "B",
+        "text": "một thuật toán giám sát làm việc trên dữ liệu có nhãn",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q23_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q23",
+        "label": "C",
+        "text": "một thuật toán không giám sát làm việc trên dữ liệu có nhãn",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q23_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q23",
+        "label": "D",
+        "text": "một thuật toán không giám sát làm việc trên dữ liệu không có nhãn",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q24",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 24,
+    "text": "Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \\ldots, w_n^*)$, trong đó: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q24_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q24",
+        "label": "A",
+        "text": "$w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q24_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q24",
+        "label": "B",
+        "text": "$w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q24_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q24",
+        "label": "C",
+        "text": "$w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2 + \\lambda \\|w\\|_2^2$",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q25",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 25,
+    "text": "Mô hình nào sau đây thuộc nhóm mô hình phi tham số / dựa trên mẫu (Instance-based / Non-parametric model)? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q25_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q25",
+        "label": "A",
+        "text": "Neural nets",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q25_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q25",
+        "label": "B",
+        "text": "linear SVM",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q25_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q25",
+        "label": "C",
+        "text": "K-NN",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q26",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 26,
+    "text": "Phát biểu nào sau đây sai? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q26_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q26",
+        "label": "A",
+        "text": "Tiền xử lý giữ toàn bộ thông tin từ tập dữ liệu gốc",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q26_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q26",
+        "label": "B",
+        "text": "Tiền xử lý thường dẫn đến một số mất mát thông tin trên một tập dữ liệu cho trước",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q26_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q26",
+        "label": "C",
+        "text": "Tiền xử lý thường được yêu cầu trước bất kỳ một bước phân tích sâu hơn trên một tập dữ liệu cho trước",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q27",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 27,
+    "text": "Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q27_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q27",
+        "label": "A",
+        "text": "Giải thuật học láng giềng gần nhất học một mô hình để đưa ra dự đoán cho các ví dụ mới.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q27_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q27",
+        "label": "B",
+        "text": "Giải thuật học láng giềng gần nhất học nhiều mô hình để đưa ra dự đoán cho các ví dụ mới.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q27_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q27",
+        "label": "C",
+        "text": "Độ phức tạp tính toán của giải thuật học láng giềng gần nhất không phụ thuộc vào số lượng các ví dụ học.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q27_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q27",
+        "label": "D",
+        "text": "Độ phức tạp tính toán của giải thuật học láng giềng gần nhất phụ thuộc vào số lượng các ví dụ học.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q28",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 28,
+    "text": "Cho tập dữ liệu sau (Buy a computer: khách hàng mua hay không mua máy tính): $$\\begin{array}{c|c|c} \\text{Age} & \\text{Income} & \\text{Buy a computer} \\\\ \\hline \\text{Young} & \\text{Low} & \\text{No} \\\\ \\text{Young} & \\text{High} & \\text{Yes} \\\\ \\text{Medium} & \\text{Low} & \\text{Yes} \\\\ \\text{Old} & \\text{Low} & \\text{No} \\\\ \\text{Old} & \\text{High} & \\text{Yes} \\\\ \\text{Old} & \\text{High} & \\text{Yes} \\\\ \\text{Medium} & \\text{High} & \\text{Yes} \\\\ \\text{Young} & \\text{Low} & \\text{No} \\\\ \\text{Young} & \\text{High} & \\text{Yes} \\\\ \\text{Old} & \\text{Low} & \\text{No} \\end{array}$$ Áp dụng giải thuật học cây quyết định ID3, hãy xác định thuộc tính kiểm tra cho nút gốc của cây quyết định học được? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q28_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q28",
+        "label": "A",
+        "text": "Income",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q28_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q28",
+        "label": "B",
+        "text": "Age",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q29",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 29,
+    "text": "Cái gì là nhược điểm của Hold-out, nhưng lại có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q29_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q29",
+        "label": "A",
+        "text": "Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q29_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q29",
+        "label": "B",
+        "text": "Ảnh hưởng xấu của thời gian đánh giá",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q29_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q29",
+        "label": "C",
+        "text": "Ảnh hưởng xấu của sự mất cân bằng giữa các lớp",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q30",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 30,
+    "text": "Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q30_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q30",
+        "label": "A",
+        "text": "Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q30_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q30",
+        "label": "B",
+        "text": "Tất cả các lựa chọn khác là sai",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q30_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q30",
+        "label": "C",
+        "text": "Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q31",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 31,
+    "text": "Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q31_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q31",
+        "label": "A",
+        "text": "Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q31_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q31",
+        "label": "B",
+        "text": "Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q31_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q31",
+        "label": "C",
+        "text": "Đúng",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q32",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 32,
+    "text": "Một máy học có thể: (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q32_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q32",
+        "label": "A",
+        "text": "Học từ một tập dữ liệu cho trước và sau đó tạo ra các phán đoán cho dữ liệu trong tương lai",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q32_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q32",
+        "label": "B",
+        "text": "Học một hàm mà có thể ánh xạ từ một đầu vào tới một đầu ra",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q32_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q32",
+        "label": "C",
+        "text": "Học mà không cần dữ liệu",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q32_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q32",
+        "label": "D",
+        "text": "Phán đoán mà không cần học từ dữ liệu",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q33",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 33,
+    "text": "Giải thuật học cây quyết định ID3... (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q33_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q33",
+        "label": "A",
+        "text": "có thể dùng cho bài toán phân loại",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q33_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q33",
+        "label": "B",
+        "text": "có thể dùng cho cả bài toán phân loại và bài toán hồi quy",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q33_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q33",
+        "label": "C",
+        "text": "không thể dùng cho bài toán phân loại cũng như bài toán hồi quy",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q33_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q33",
+        "label": "D",
+        "text": "có thể dùng cho bài toán hồi quy",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q34",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 34,
+    "text": "K-means điều chỉnh số lượng cụm một cách tự động? (Select one)",
+    "type": "true_false",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q34_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q34",
+        "label": "A",
+        "text": "Đúng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q34_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q34",
+        "label": "B",
+        "text": "Sai",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q35",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 35,
+    "text": "Trong hồi quy tuyến tính, ta thường muốn tìm một hàm $f(x;w) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ không gian hàm $F$, trong đó $w = (w_0, w_1, \\ldots, w_n)$ thuộc một không gian tham số $W$. Ta có thể nói gì về $F$ và $W$? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q35_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q35",
+        "label": "A",
+        "text": "Chúng có thể giao nhau",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q35_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q35",
+        "label": "B",
+        "text": "Chúng không giao nhau",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q35_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q35",
+        "label": "C",
+        "text": "Ta không thể nói chúng giao nhau hay không giao nhau",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q35_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q35",
+        "label": "D",
+        "text": "Chúng là một",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q36",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 36,
+    "text": "Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ trong đó $w_0, w_1, \\ldots, w_n$ là các hệ số hồi quy: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q36_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q36",
+        "label": "A",
+        "text": "Mô hình phi tham số",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q36_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q36",
+        "label": "B",
+        "text": "Mô hình tuyến tính",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q36_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q36",
+        "label": "C",
+        "text": "Mô hình phi tuyến",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q37",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 37,
+    "text": "Định nghĩa nào sau đây đúng về Quá khớp (Overfitting)? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q37_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q37",
+        "label": "A",
+        "text": "Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q37_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q37",
+        "label": "B",
+        "text": "Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q37_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q37",
+        "label": "C",
+        "text": "Tất cả các lựa chọn khác là sai",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q38",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 38,
+    "text": "Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)",
+    "type": "true_false",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q38_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q38",
+        "label": "A",
+        "text": "Đúng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q38_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q38",
+        "label": "B",
+        "text": "Sai",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q39",
+    "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
+    "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
+    "questionNumber": 39,
+    "text": "Cho tập dữ liệu gồm các điểm dữ liệu sau: $A=(0;2)$, $B=(0;1)$ và $C=(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q39_opt_a",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q39",
+        "label": "A",
+        "text": "A và C",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q39_opt_b",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q39",
+        "label": "B",
+        "text": "A và B",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q39_opt_c",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q39",
+        "label": "C",
+        "text": "A và trung điểm BC",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q39_opt_d",
+        "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q39",
+        "label": "D",
+        "text": "C và trung điểm AB",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T15:34:08.718Z",
+    "updatedAt": "2026-12-18T15:34:08.718Z"
   }
 ]
 
@@ -2349,6 +3993,442 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q1": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q1",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q1",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q1_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q2": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q2",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q2",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q2_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q3": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q3",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q3",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q3_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q4": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q4",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q4",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q4_opt_b",
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q4_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q5": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q5",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q5",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q5_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q6": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q6",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q6",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q6_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q7": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q7",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q7",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q7_opt_b",
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q7_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q8": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q8",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q8",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q8_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q9": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q9",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q9",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q9_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q10": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q10",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q10",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q10_opt_b",
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q10_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q11": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q11",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q11",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q11_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q12": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q12",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q12",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q12_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q13": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q13",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q13",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q13_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q14": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q14",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q14",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q14_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q15": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q15",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q15",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q15_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q16": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q16",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q16",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q16_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q17": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q17",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q17",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q17_opt_b",
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q17_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q18": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q18",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q18",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q18_opt_a",
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q18_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q19": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q19",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q19",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q19_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q20": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q20",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q20",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q20_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q21": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q21",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q21",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q21_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q22": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q22",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q22",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q22_opt_a",
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q22_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q23": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q23",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q23",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q23_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q24": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q24",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q24",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q24_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q25": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q25",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q25",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q25_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q26": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q26",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q26",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q26_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q27": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q27",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q27",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q27_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q28": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q28",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q28",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q28_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q29": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q29",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q29",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q29_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q30": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q30",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q30",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q30_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q31": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q31",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q31",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q31_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q32": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q32",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q32",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q32_opt_a",
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q32_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q33": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q33",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q33",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q33_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q34": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q34",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q34",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q34_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q35": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q35",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q35",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q35_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q36": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q36",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q36",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q36_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q37": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q37",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q37",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q37_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q38": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q38",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q38",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q38_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_ml_cuoi_ky_2024_2_q39": {
+    "id": "sol_exam_machine_learning_ml_cuoi_ky_2024_2_q39",
+    "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q39",
+    "correctOptionIds": [
+      "exam_machine_learning_ml_cuoi_ky_2024_2_q39_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T15:34:08.718Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   }
 }
