@@ -3,7 +3,6 @@ import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useExamStore } from '@/app/providers/ExamStoreProvider'
 import { EmptyState } from '@/components/shared/EmptyState'
-import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { Card } from '@/components/ui/Card'
 import { Input } from '@/components/ui/Input'
@@ -107,13 +106,8 @@ export function SubjectsPage() {
               onClick={() => navigate(`/exams?subject=${encodeURIComponent(subject.name)}`)}
             >
               <div className="space-y-3">
-                <div className="flex items-start justify-between gap-3">
-                  <div className="h-11 w-11 rounded-2xl bg-[var(--primary-soft)] text-[var(--primary-strong)] flex items-center justify-center shrink-0">
-                    <BookOpen className="h-5 w-5" />
-                  </div>
-                  <Badge tone={subject.examCount > 0 ? 'primary' : 'neutral'}>
-                    {subject.examCount} {subject.examCount === 1 ? 'exam' : 'exams'}
-                  </Badge>
+                <div className="h-11 w-11 rounded-2xl bg-[var(--primary-soft)] text-[var(--primary-strong)] flex items-center justify-center shrink-0">
+                  <BookOpen className="h-5 w-5" />
                 </div>
 
                 <div>
@@ -121,7 +115,7 @@ export function SubjectsPage() {
                     {subject.name}
                   </h2>
                   <p className="text-xs text-[var(--muted)] mt-1">
-                    {subject.questionCount} questions • {subject.verifiedCount} verified
+                    {subject.examCount} {subject.examCount === 1 ? 'exam' : 'exams'}
                   </p>
                 </div>
               </div>
