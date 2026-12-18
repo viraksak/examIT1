@@ -17,7 +17,7 @@ interface SubjectSummary {
 }
 
 export function SubjectsPage() {
-  const { subjects: managedSubjects, exams, questions, startPracticeSession } = useExamStore()
+  const { subjects: managedSubjects, exams, questions } = useExamStore()
   const navigate = useNavigate()
   const [query, setQuery] = useState('')
 
@@ -160,18 +160,10 @@ export function SubjectsPage() {
                   </Button>
                   <Button
                     size="xs"
-                    disabled={subjectQuestionIds.length === 0}
-                    onClick={() => {
-                      const session = startPracticeSession({
-                        title: `${subject.name} — Practice`,
-                        questionIds: subjectQuestionIds,
-                        mode: 'practice',
-                        questionOrder: 'original',
-                        answerOrder: 'original',
-                        timeLimitMinutes: null,
-                      })
-                      navigate(`/practice/session/${session.id}`)
-                    }}
+                    disabled={subject.examCount === 0}
+                    onClick={() =>
+                      navigate(`/practice?subject=${encodeURIComponent(subject.name)}`)
+                    }
                   >
                     <PlayCircle className="h-3.5 w-3.5" /> Practice
                   </Button>

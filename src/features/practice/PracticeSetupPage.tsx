@@ -7,7 +7,7 @@ import {
   Shuffle,
 } from 'lucide-react'
 import { useMemo, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useExamStore } from '@/app/providers/ExamStoreProvider'
 import { EmptyState } from '@/components/shared/EmptyState'
 import { Badge } from '@/components/ui/Badge'
@@ -19,7 +19,17 @@ import type { PracticeMode } from '@/types/exam'
 export function PracticeSetupPage() {
   const { exams, questions, bookmarks, mistakes, sessions, startPracticeSession } = useExamStore()
   const navigate = useNavigate()
+  const [searchParams, setSearchParams] = useSearchParams()
+  const subjectFilter = searchParams.get('subject') ?? 'all'
   const [mode, setMode] = useState<PracticeMode>('practice')
+
+  const visibleExams = useMemo(
+    () =>
+      subjectFilter === 'all'
+        ? exams
+        : exams.filter((e) => e.subject === subjectFilter),
+    [exams, subjectFilter],
+  )
 
   const inProgressSessions = useMemo(
     () => sessions.filter((s) => s.status === 'in_progress'),
@@ -63,9 +73,25 @@ export function PracticeSetupPage() {
     <div className="max-w-4xl mx-auto space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="font-display text-2xl sm:text-3xl font-bold">Practice</h1>
+          <div className="flex items-center gap-2.5 flex-wrap">
+            <h1 className="font-display text-2xl sm:text-3xl font-bold">
+              {subjectFilter === 'all' ? 'Practice' : `${subjectFilter} — Practice`}
+            </h1>
+            {subjectFilter !== 'all' ? (
+              <Button
+                size="xs"
+                variant="ghost"
+                onClick={() => {
+                  searchParams.delete('subject')
+                  setSearchParams(searchParams, { replace: true })
+                }}
+              >
+                Show All Subjects
+              </Button>
+            ) : null}
+          </div>
           <p className="text-sm text-[var(--muted)] mt-1">
-            Click any exam or quick set below to jump straight into the QCM.
+            Choose an exam file below to start practicing immediately.
           </p>
         </div>
 
@@ -144,80 +170,88 @@ export function PracticeSetupPage() {
         </Card>
       ) : null}
 
-      {/* One-Click Quick Start Cards */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-        <button
-          type="button"
-          onClick={() =>
-            launchNow(
-              'All Questions Practice',
-              questions.map((q) => q.id),
-            )
-          }
-          className="soft-card soft-card-hover p-4 text-left cursor-pointer"
-        >
-          <div className="h-9 w-9 rounded-xl bg-[var(--primary-soft)] text-[var(--primary-strong)] flex items-center justify-center mb-2.5">
-            <Layers className="h-4.5 w-4.5" />
-          </div>
-          <p className="text-sm font-semibold">All Questions</p>
-          <p className="text-xs text-[var(--muted)] mt-0.5">{questions.length} Qs • Click to start</p>
-        </button>
+      {/* One-Click Quick Start Cards (only shown on unfiltered /practice view) */}
+      {subjectFilter === 'all' ? (
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <button
+            type="button"
+            onClick={() =>
+              launchNow(
+                'All Questions Practice',
+                questions.map((q) => q.id),
+              )
+            }
+            className="soft-card soft-card-hover p-4 text-left cursor-pointer"
+          >
+            <div className="h-9 w-9 rounded-xl bg-[var(--primary-soft)] text-[var(--primary-strong)] flex items-center justify-center mb-2.5">
+              <Layers className="h-4.5 w-4.5" />
+            </div>
+            <p className="text-sm font-semibold">All Questions</p>
+            <p className="text-xs text-[var(--muted)] mt-0.5">
+              {questions.length} Qs • Click to start
+            </p>
+          </button>
 
-        <button
-          type="button"
-          onClick={() =>
-            launchNow(
-              'Random Mix Practice',
-              questions.map((q) => q.id),
-              { random: true },
-            )
-          }
-          className="soft-card soft-card-hover p-4 text-left cursor-pointer"
-        >
-          <div className="h-9 w-9 rounded-xl bg-[var(--secondary-soft)] text-[#3B6B9A] dark:text-[var(--secondary)] flex items-center justify-center mb-2.5">
-            <Shuffle className="h-4.5 w-4.5" />
-          </div>
-          <p className="text-sm font-semibold">Random Mix</p>
-          <p className="text-xs text-[var(--muted)] mt-0.5">Shuffled • Click to start</p>
-        </button>
+          <button
+            type="button"
+            onClick={() =>
+              launchNow(
+                'Random Mix Practice',
+                questions.map((q) => q.id),
+                { random: true },
+              )
+            }
+            className="soft-card soft-card-hover p-4 text-left cursor-pointer"
+          >
+            <div className="h-9 w-9 rounded-xl bg-[var(--secondary-soft)] text-[#3B6B9A] dark:text-[var(--secondary)] flex items-center justify-center mb-2.5">
+              <Shuffle className="h-4.5 w-4.5" />
+            </div>
+            <p className="text-sm font-semibold">Random Mix</p>
+            <p className="text-xs text-[var(--muted)] mt-0.5">Shuffled • Click to start</p>
+          </button>
 
-        <button
-          type="button"
-          disabled={bookmarkedIds.length === 0}
-          onClick={() => launchNow('Bookmarked Questions', bookmarkedIds)}
-          className="soft-card soft-card-hover p-4 text-left cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
-        >
-          <div className="h-9 w-9 rounded-xl bg-[var(--warning-soft)] text-[var(--warning-strong)] flex items-center justify-center mb-2.5">
-            <Bookmark className="h-4.5 w-4.5" />
-          </div>
-          <p className="text-sm font-semibold">Bookmarked</p>
-          <p className="text-xs text-[var(--muted)] mt-0.5">{bookmarkedIds.length} saved</p>
-        </button>
+          <button
+            type="button"
+            disabled={bookmarkedIds.length === 0}
+            onClick={() => launchNow('Bookmarked Questions', bookmarkedIds)}
+            className="soft-card soft-card-hover p-4 text-left cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+          >
+            <div className="h-9 w-9 rounded-xl bg-[var(--warning-soft)] text-[var(--warning-strong)] flex items-center justify-center mb-2.5">
+              <Bookmark className="h-4.5 w-4.5" />
+            </div>
+            <p className="text-sm font-semibold">Bookmarked</p>
+            <p className="text-xs text-[var(--muted)] mt-0.5">{bookmarkedIds.length} saved</p>
+          </button>
 
-        <button
-          type="button"
-          disabled={mistakeIds.length === 0}
-          onClick={() => launchNow('Retry Mistakes', mistakeIds)}
-          className="soft-card soft-card-hover p-4 text-left cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
-        >
-          <div className="h-9 w-9 rounded-xl bg-[var(--danger-soft)] text-[var(--danger-strong)] flex items-center justify-center mb-2.5">
-            <AlertTriangle className="h-4.5 w-4.5" />
-          </div>
-          <p className="text-sm font-semibold">My Mistakes</p>
-          <p className="text-xs text-[var(--muted)] mt-0.5">{mistakeIds.length} pending</p>
-        </button>
-      </div>
+          <button
+            type="button"
+            disabled={mistakeIds.length === 0}
+            onClick={() => launchNow('Retry Mistakes', mistakeIds)}
+            className="soft-card soft-card-hover p-4 text-left cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+          >
+            <div className="h-9 w-9 rounded-xl bg-[var(--danger-soft)] text-[var(--danger-strong)] flex items-center justify-center mb-2.5">
+              <AlertTriangle className="h-4.5 w-4.5" />
+            </div>
+            <p className="text-sm font-semibold">My Mistakes</p>
+            <p className="text-xs text-[var(--muted)] mt-0.5">{mistakeIds.length} pending</p>
+          </button>
+        </div>
+      ) : null}
 
       {/* Click Any Exam to Start Immediately */}
       <Card>
         <CardHeader>
           <div>
-            <CardTitle>Start an Exam Directly</CardTitle>
-            <CardDescription>Click any exam below to begin immediately.</CardDescription>
+            <CardTitle>
+              {subjectFilter === 'all'
+                ? 'Choose an Exam File'
+                : `${subjectFilter} Exam Files (${visibleExams.length})`}
+            </CardTitle>
+            <CardDescription>Click any exam file below to begin immediately.</CardDescription>
           </div>
         </CardHeader>
         <div className="space-y-2.5">
-          {exams.map((exam) => {
+          {visibleExams.map((exam) => {
             const examQIds = questions
               .filter((q) => q.examId === exam.id)
               .sort((a, b) => a.questionNumber - b.questionNumber)
