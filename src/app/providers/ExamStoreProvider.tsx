@@ -98,6 +98,7 @@ interface ExamStoreContextValue {
     questionId: string,
     selectedOptionIds: string[],
     checkImmediately?: boolean,
+    textAnswer?: string,
   ) => { isCorrect: boolean | null } | null
   toggleSessionFlag: (sessionId: string, questionId: string) => void
   updateSessionProgress: (
@@ -124,6 +125,16 @@ function evaluateAnswer(selected: string[], correct: string[]): boolean {
   const sortedSel = [...selected].sort()
   const sortedCor = [...correct].sort()
   return sortedSel.every((id, idx) => id === sortedCor[idx])
+}
+
+function normalizeTextAnswer(value: string): string {
+  return value.trim().toLowerCase().replace(/\s+/g, ' ')
+}
+
+function evaluateTextAnswer(input: string, accepted: string[]): boolean {
+  const norm = normalizeTextAnswer(input)
+  if (!norm || accepted.length === 0) return false
+  return accepted.some((ans) => normalizeTextAnswer(ans) === norm)
 }
 
 export interface ExamDatasetOverride {
@@ -296,6 +307,7 @@ export function ExamStoreProvider({
       questionId: string,
       selectedOptionIds: string[],
       checkImmediately = false,
+      textAnswer?: string,
     ): { isCorrect: boolean | null } | null => {
       let computedResult: { isCorrect: boolean | null } | null = null
 
@@ -304,10 +316,17 @@ export function ExamStoreProvider({
         if (!session || session.status === 'completed') return prev
 
         let isCorrect: boolean | null | undefined = session.answers[questionId]?.isCorrect
+        const question = activeQuestions.find((q) => q.id === questionId)
 
         if (checkImmediately && session.mode === 'practice') {
           const sol = activeSolutions[questionId]
-          if (sol && sol.correctOptionIds.length > 0) {
+          if (question?.type === 'fill_blank') {
+            if (sol?.acceptedTextAnswers && sol.acceptedTextAnswers.length > 0) {
+              isCorrect = evaluateTextAnswer(textAnswer ?? '', sol.acceptedTextAnswers)
+            } else {
+              isCorrect = null
+            }
+          } else if (sol && sol.correctOptionIds.length > 0) {
             isCorrect = evaluateAnswer(selectedOptionIds, sol.correctOptionIds)
           } else {
             isCorrect = null
@@ -321,6 +340,7 @@ export function ExamStoreProvider({
           [questionId]: {
             questionId,
             selectedOptionIds,
+            textAnswer: textAnswer !== undefined ? textAnswer : existing?.textAnswer,
             isFlagged: existing?.isFlagged ?? false,
             isChecked: checkImmediately && session.mode === 'practice',
             isCorrect: checkImmediately && session.mode === 'practice' ? isCorrect : undefined,
@@ -338,7 +358,7 @@ export function ExamStoreProvider({
 
       return computedResult
     },
-    [activeSolutions],
+    [activeSolutions, activeQuestions],
   )
 
   const toggleSessionFlag = useCallback((sessionId: string, questionId: string) => {
@@ -409,28 +429,37 @@ export function ExamStoreProvider({
       for (const qId of target.questionIds) {
         const record = gradedAnswers[qId]
         const selected = record?.selectedOptionIds ?? []
+        const typedText = record?.textAnswer ?? ''
         const sol = activeSolutions[qId]
         const question = activeQuestions.find((q) => q.id === qId)
         const exam = question ? activeExams.find((e) => e.id === question.examId) : undefined
+        const isFillBlank = question?.type === 'fill_blank'
 
-        if (selected.length === 0) {
+        const hasResponse = isFillBlank ? typedText.trim().length > 0 : selected.length > 0
+        const hasSolution = isFillBlank
+          ? Boolean(sol?.acceptedTextAnswers && sol.acceptedTextAnswers.length > 0)
+          : Boolean(sol && sol.correctOptionIds.length > 0)
+
+        if (!hasResponse) {
           scoreUnanswered += 1
           gradedAnswers[qId] = {
             questionId: qId,
             selectedOptionIds: [],
+            textAnswer: typedText,
             isFlagged: record?.isFlagged ?? false,
             isChecked: true,
-            isCorrect: sol && sol.correctOptionIds.length > 0 ? false : null,
+            isCorrect: hasSolution ? false : null,
             timeSpentSeconds: record?.timeSpentSeconds ?? 0,
           }
           continue
         }
 
-        if (!sol || sol.correctOptionIds.length === 0) {
+        if (!hasSolution) {
           scoreUngraded += 1
           gradedAnswers[qId] = {
             questionId: qId,
             selectedOptionIds: selected,
+            textAnswer: typedText,
             isFlagged: record?.isFlagged ?? false,
             isChecked: true,
             isCorrect: null,
@@ -439,10 +468,13 @@ export function ExamStoreProvider({
           continue
         }
 
-        const isCorrect = evaluateAnswer(selected, sol.correctOptionIds)
+        const isCorrect = isFillBlank
+          ? evaluateTextAnswer(typedText, sol!.acceptedTextAnswers!)
+          : evaluateAnswer(selected, sol!.correctOptionIds)
         gradedAnswers[qId] = {
           questionId: qId,
           selectedOptionIds: selected,
+          textAnswer: typedText,
           isFlagged: record?.isFlagged ?? false,
           isChecked: true,
           isCorrect,

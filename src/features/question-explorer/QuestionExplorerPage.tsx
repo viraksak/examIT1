@@ -42,6 +42,7 @@ type StatusFilter =
 const PAGE_SIZE = 10
 
 function formatQuestionType(type: QuestionType): string {
+  if (type === 'fill_blank') return 'Fill in the Blank'
   if (type === 'multiple_select') return 'Multiple Select'
   if (type === 'true_false') return 'True / False'
   return 'Multiple Choice'
@@ -331,6 +332,7 @@ export function QuestionExplorerPage() {
               <option value="multiple_choice">Multiple Choice</option>
               <option value="multiple_select">Multiple Select</option>
               <option value="true_false">True / False</option>
+              <option value="fill_blank">Fill in the Blank</option>
             </Select>
 
             <Select
@@ -596,44 +598,65 @@ export function QuestionExplorerPage() {
 
                   {!isCollapsed ? (
                     <>
-                      {/* Options */}
-                      <div className="grid sm:grid-cols-2 gap-2.5">
-                        {q.options.map((opt) => {
-                          const isCorrectOption =
-                            showAnswerDetails &&
-                            Boolean(solution?.correctOptionIds.includes(opt.id))
-                          return (
-                            <div
-                              key={opt.id}
-                              className={`flex items-start gap-2.5 p-3 rounded-xl border text-sm transition-colors ${
-                                isCorrectOption
-                                  ? 'bg-[var(--success-soft)] border-[var(--success)] text-[var(--text)]'
-                                  : 'bg-[var(--surface-subtle)] border-[var(--border)] text-[var(--text)]'
-                              }`}
-                            >
-                              <span
-                                className={`h-6 w-6 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 ${
+                      {/* Fill-in-the-blank answer OR Options */}
+                      {q.type === 'fill_blank' ? (
+                        showAnswerDetails && solution?.acceptedTextAnswers?.length ? (
+                          <div className="soft-inset p-3.5 text-sm flex flex-wrap items-center gap-2">
+                            <span className="text-xs font-semibold text-[var(--success-strong)]">
+                              Accepted Answer{solution.acceptedTextAnswers.length > 1 ? 's' : ''}:
+                            </span>
+                            {solution.acceptedTextAnswers.map((ans) => (
+                              <Badge key={ans} tone="success" size="md">
+                                <MathText text={ans} />
+                              </Badge>
+                            ))}
+                          </div>
+                        ) : (
+                          <div className="soft-inset p-3 text-xs text-[var(--muted)]">
+                            Short answer / fill-in-the-blank question.
+                          </div>
+                        )
+                      ) : (
+                        <div className="grid sm:grid-cols-2 gap-2.5">
+                          {q.options.map((opt) => {
+                            const isCorrectOption =
+                              showAnswerDetails &&
+                              Boolean(solution?.correctOptionIds.includes(opt.id))
+                            return (
+                              <div
+                                key={opt.id}
+                                className={`flex items-start gap-2.5 p-3 rounded-xl border text-sm transition-colors ${
                                   isCorrectOption
-                                    ? 'bg-[var(--success)] text-[#1A3F32]'
-                                    : 'bg-[var(--surface)] border border-[var(--border)] text-[var(--muted)]'
+                                    ? 'bg-[var(--success-soft)] border-[var(--success)] text-[var(--text)]'
+                                    : 'bg-[var(--surface-subtle)] border-[var(--border)] text-[var(--text)]'
                                 }`}
                               >
-                                {opt.label}
-                              </span>
-                              <div className="flex-1 min-w-0">
-                                <MathText text={opt.text} />
+                                <span
+                                  className={`h-6 w-6 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 ${
+                                    isCorrectOption
+                                      ? 'bg-[var(--success)] text-[#1A3F32]'
+                                      : 'bg-[var(--surface)] border border-[var(--border)] text-[var(--muted)]'
+                                  }`}
+                                >
+                                  {opt.label}
+                                </span>
+                                <div className="flex-1 min-w-0">
+                                  <MathText text={opt.text} />
+                                </div>
+                                {isCorrectOption ? (
+                                  <CheckCircle2 className="h-4 w-4 text-[var(--success-strong)] shrink-0 mt-0.5" />
+                                ) : null}
                               </div>
-                              {isCorrectOption ? (
-                                <CheckCircle2 className="h-4 w-4 text-[var(--success-strong)] shrink-0 mt-0.5" />
-                              ) : null}
-                            </div>
-                          )
-                        })}
-                      </div>
+                            )
+                          })}
+                        </div>
+                      )}
 
                       {/* Review Mode Explanation / Unverified Notice */}
                       {showAnswerDetails ? (
-                        solution && solution.correctOptionIds.length > 0 ? (
+                        solution &&
+                        (solution.correctOptionIds.length > 0 ||
+                          (solution.acceptedTextAnswers?.length ?? 0) > 0) ? (
                           <div className="soft-inset p-3.5 text-xs space-y-1">
                             <div className="flex items-center justify-between gap-2">
                               <span className="font-semibold text-[var(--success-strong)] inline-flex items-center gap-1.5">

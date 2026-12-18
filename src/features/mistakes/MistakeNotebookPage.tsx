@@ -213,31 +213,40 @@ export function MistakeNotebookPage() {
                   <MathText text={q.text} />
                 </div>
 
-                <div className="grid sm:grid-cols-2 gap-2">
-                  {q.options.map((opt) => {
-                    const isCorrect = Boolean(solution?.correctOptionIds.includes(opt.id))
-                    const wasPicked = entry.lastSelectedOptionIds.includes(opt.id)
-                    return (
-                      <div
-                        key={opt.id}
-                        className={`flex items-start gap-2.5 p-3 rounded-xl border text-sm ${
-                          isCorrect
-                            ? 'bg-[var(--success-soft)] border-[var(--success)]'
-                            : wasPicked
-                              ? 'bg-[var(--danger-soft)] border-[var(--danger)]'
-                              : 'bg-[var(--surface-subtle)] border-[var(--border)]'
-                        }`}
-                      >
-                        <span className="h-6 w-6 rounded-lg bg-[var(--surface)] border border-[var(--border)] text-xs font-bold flex items-center justify-center shrink-0">
-                          {opt.label}
-                        </span>
-                        <div className="flex-1 min-w-0">
-                          <MathText text={opt.text} />
+                {q.type === 'fill_blank' ? (
+                  <div className="p-3 rounded-2xl border bg-[var(--success-soft)] border-[var(--success)] text-sm">
+                    <span className="text-xs font-semibold text-[var(--success-strong)] block mb-1">
+                      Accepted Answer(s)
+                    </span>
+                    <span>{solution?.acceptedTextAnswers?.join(' / ') || 'Not set'}</span>
+                  </div>
+                ) : (
+                  <div className="grid sm:grid-cols-2 gap-2">
+                    {q.options.map((opt) => {
+                      const isCorrect = Boolean(solution?.correctOptionIds.includes(opt.id))
+                      const wasPicked = entry.lastSelectedOptionIds.includes(opt.id)
+                      return (
+                        <div
+                          key={opt.id}
+                          className={`flex items-start gap-2.5 p-3 rounded-xl border text-sm ${
+                            isCorrect
+                              ? 'bg-[var(--success-soft)] border-[var(--success)]'
+                              : wasPicked
+                                ? 'bg-[var(--danger-soft)] border-[var(--danger)]'
+                                : 'bg-[var(--surface-subtle)] border-[var(--border)]'
+                          }`}
+                        >
+                          <span className="h-6 w-6 rounded-lg bg-[var(--surface)] border border-[var(--border)] text-xs font-bold flex items-center justify-center shrink-0">
+                            {opt.label}
+                          </span>
+                          <div className="flex-1 min-w-0">
+                            <MathText text={opt.text} />
+                          </div>
                         </div>
-                      </div>
-                    )
-                  })}
-                </div>
+                      )
+                    })}
+                  </div>
+                )}
 
                 {solution?.explanation ? (
                   <div className="soft-inset p-3 text-xs sm:text-sm">

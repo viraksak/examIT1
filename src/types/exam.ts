@@ -8,7 +8,7 @@ export type ProcessingStatus =
   | 'verified'
   | 'failed'
 
-export type QuestionType = 'multiple_choice' | 'multiple_select' | 'true_false'
+export type QuestionType = 'multiple_choice' | 'multiple_select' | 'true_false' | 'fill_blank'
 
 export type DifficultyLevel = 'easy' | 'medium' | 'hard'
 
@@ -79,6 +79,7 @@ export interface QuestionSolution {
   id: string
   questionId: string
   correctOptionIds: string[]
+  acceptedTextAnswers?: string[]
   explanation?: string
   isVerified: boolean
   verifiedBy?: string
@@ -147,6 +148,7 @@ export interface PracticeConfig {
 export interface PracticeAnswerRecord {
   questionId: string
   selectedOptionIds: string[]
+  textAnswer?: string
   isFlagged: boolean
   isChecked?: boolean
   isCorrect?: boolean | null // null if question has no verified answer key

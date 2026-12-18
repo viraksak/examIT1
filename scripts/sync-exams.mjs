@@ -41,7 +41,9 @@ function guessYear(title) {
 const QUESTION_START_RE = /^(?:(?:Question|Q\.?|Câu|Bài)\s*)?(\d{1,3})\s*[.):-]\s+(.+)$/i
 const OPTION_START_RE = /^(?:\*{1,3}\s*|>>\s*)?\(?([A-Fa-f])\s*[.):-]\s+(.+)$/
 const INLINE_ANSWER_RE =
-  /^(?:Answer|Correct\s*Answer|Đáp\s*án)\s*[:-]\s*([A-F](?:\s*[,&/]\s*[A-F])*)/i
+  /^(?:Answer|Correct\s*Answer|Đáp\s*án)\s*[:-]\s*([A-F](?:\s*[,&/]\s*[A-F])*)$/i
+const FILL_ANSWER_RE =
+  /^(?:\*{1,3}\s*)?(?:Fill|Answer|Correct\s*Answer|Đáp\s*án(?:\s*đúng)?)\s*[:-]\s*(.+)$/i
 const ANSWER_KEY_HEADER_RE = /^(?:answer\s+key|solutions?|corrig[eé]|đáp\s+án)\s*:?$/i
 const DIVIDER_LINE_RE = /^[-=_*]{4,}$/
 const MARKED_CORRECT_RE = /(?:^\*{2,3}\s*|\[\s*(?:ĐÁP\s*ÁN\s*ĐÚNG|CORRECT|ANSWER)\s*\]|\*{2,3}\s*$)/i
@@ -142,8 +144,18 @@ function parseQcmFromPages(pages) {
 
     let options = current.options
     let type = 'multiple_choice'
+    const fillAnswers = current.fillAnswers
 
-    if (options.length === 0 && /\b(true\s+or\s+false|đúng\s+hay\s+sai)\b/i.test(text)) {
+    if (
+      options.length === 0 &&
+      (fillAnswers.length > 0 ||
+        /\b(fill\s+in\s+the\s+blank|short\s+answer|điền\s+đáp\s+án|điền\s+vào\s+chỗ\s+trống)\b/i.test(
+          text,
+        ) ||
+        /_{3,}/.test(text))
+    ) {
+      type = 'fill_blank'
+    } else if (options.length === 0 && /\b(true\s+or\s+false|đúng\s+hay\s+sai)\b/i.test(text)) {
       type = 'true_false'
       options = [
         { label: 'A', text: 'True' },
@@ -167,7 +179,7 @@ function parseQcmFromPages(pages) {
           ? current.inlineAnswers
           : (globalAnswerKey.get(current.questionNumber) ?? [])
 
-    if (detected.length > 1) {
+    if (type !== 'fill_blank' && detected.length > 1) {
       type = 'multiple_select'
     }
 
@@ -177,8 +189,9 @@ function parseQcmFromPages(pages) {
       type,
       options,
       sourcePage: current.sourcePage,
-      detectedAnswerLabels: detected,
-      verifiedFromMarker: current.markedAnswers.length > 0,
+      detectedAnswerLabels: type === 'fill_blank' ? [] : detected,
+      acceptedTextAnswers: fillAnswers,
+      verifiedFromMarker: current.markedAnswers.length > 0 || fillAnswers.length > 0,
     })
     current = null
   }
@@ -200,11 +213,24 @@ function parseQcmFromPages(pages) {
       if (inAnswerKeySection) continue
 
       const ansMatch = line.match(INLINE_ANSWER_RE)
-      if (ansMatch && current) {
+      if (ansMatch && current && current.options.length > 0) {
         current.inlineAnswers = ansMatch[1]
           .toUpperCase()
           .split(/[,&/\s]+/)
           .filter(Boolean)
+        continue
+      }
+
+      const fillMatch = line.match(FILL_ANSWER_RE)
+      if (fillMatch && current && current.options.length === 0) {
+        const cleaned = cleanMarkedOptionText(fillMatch[1])
+        const variants = cleaned
+          .split('|')
+          .map((v) => v.trim())
+          .filter(Boolean)
+        if (variants.length > 0) {
+          current.fillAnswers.push(...variants)
+        }
         continue
       }
 
@@ -218,6 +244,7 @@ function parseQcmFromPages(pages) {
           sourcePage: page.pageNumber,
           inlineAnswers: [],
           markedAnswers: [],
+          fillAnswers: [],
         }
         continue
       }
@@ -732,10 +759,13 @@ async function main() {
         const isVerifiedKey = fromHighlight || fromMarker
         const finalLabels = fromHighlight ? highlightLabels : draft.detectedAnswerLabels
 
-        const correctIds = options
-          .filter((o) => finalLabels.includes(o.label))
-          .map((o) => o.id)
-        const hasAnswerKey = correctIds.length > 0
+        const acceptedTextAnswers = draft.acceptedTextAnswers ?? []
+        const isFillBlank = draft.type === 'fill_blank'
+
+        const correctIds = isFillBlank
+          ? []
+          : options.filter((o) => finalLabels.includes(o.label)).map((o) => o.id)
+        const hasAnswerKey = isFillBlank ? acceptedTextAnswers.length > 0 : correctIds.length > 0
 
         if (isVerifiedKey && hasAnswerKey) {
           verifiedCount += 1
@@ -743,7 +773,7 @@ async function main() {
         }
 
         const finalType =
-          correctIds.length > 1 && draft.type !== 'multiple_select'
+          !isFillBlank && correctIds.length > 1 && draft.type !== 'multiple_select'
             ? 'multiple_select'
             : draft.type
 
@@ -776,13 +806,14 @@ async function main() {
             id: `sol_${qId}`,
             questionId: qId,
             correctOptionIds: correctIds,
+            acceptedTextAnswers: isFillBlank ? acceptedTextAnswers : undefined,
             isVerified: isVerifiedKey,
             verifiedBy: fromHighlight ? 'PDF Highlight' : fromMarker ? 'Exam File Marker' : undefined,
             verifiedAt: isVerifiedKey ? createdAt : undefined,
             sourceNote: fromHighlight
               ? 'Detected from PDF highlight annotation.'
               : fromMarker
-                ? 'Detected from marked correct option in exam file.'
+                ? 'Detected from marked correct answer in exam file.'
                 : 'Extracted from document answer key.',
           }
         }

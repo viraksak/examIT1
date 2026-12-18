@@ -239,36 +239,53 @@ export function ResultsPage() {
                 <MathText text={q.text} />
               </div>
 
-              <div className="grid sm:grid-cols-2 gap-2">
-                {q.options.map((opt) => {
-                  const isStudentChoice = selected.includes(opt.id)
-                  const isCorrectChoice = correctIds.includes(opt.id)
-                  return (
-                    <div
-                      key={opt.id}
-                      className={`flex items-start gap-2.5 p-3 rounded-xl border text-sm ${
-                        isCorrectChoice
-                          ? 'bg-[var(--success-soft)] border-[var(--success)]'
-                          : isStudentChoice && !isCorrectChoice
-                            ? 'bg-[var(--danger-soft)] border-[var(--danger)]'
-                            : 'bg-[var(--surface-subtle)] border-[var(--border)]'
-                      }`}
-                    >
-                      <span className="h-6 w-6 rounded-lg bg-[var(--surface)] border border-[var(--border)] text-xs font-bold flex items-center justify-center shrink-0">
-                        {opt.label}
-                      </span>
-                      <div className="flex-1 min-w-0">
-                        <MathText text={opt.text} />
+              {q.type === 'fill_blank' ? (
+                <div className="grid sm:grid-cols-2 gap-2.5 text-sm">
+                  <div className="soft-inset p-3">
+                    <span className="text-xs font-semibold text-[var(--muted)] block mb-1">
+                      Your Answer
+                    </span>
+                    <span>{rec?.textAnswer?.trim() || '— (Unanswered)'}</span>
+                  </div>
+                  <div className="p-3 rounded-2xl border bg-[var(--success-soft)] border-[var(--success)]">
+                    <span className="text-xs font-semibold text-[var(--success-strong)] block mb-1">
+                      Accepted Answer(s)
+                    </span>
+                    <span>{solution?.acceptedTextAnswers?.join(' / ') || 'Not set'}</span>
+                  </div>
+                </div>
+              ) : (
+                <div className="grid sm:grid-cols-2 gap-2">
+                  {q.options.map((opt) => {
+                    const isStudentChoice = selected.includes(opt.id)
+                    const isCorrectChoice = correctIds.includes(opt.id)
+                    return (
+                      <div
+                        key={opt.id}
+                        className={`flex items-start gap-2.5 p-3 rounded-xl border text-sm ${
+                          isCorrectChoice
+                            ? 'bg-[var(--success-soft)] border-[var(--success)]'
+                            : isStudentChoice && !isCorrectChoice
+                              ? 'bg-[var(--danger-soft)] border-[var(--danger)]'
+                              : 'bg-[var(--surface-subtle)] border-[var(--border)]'
+                        }`}
+                      >
+                        <span className="h-6 w-6 rounded-lg bg-[var(--surface)] border border-[var(--border)] text-xs font-bold flex items-center justify-center shrink-0">
+                          {opt.label}
+                        </span>
+                        <div className="flex-1 min-w-0">
+                          <MathText text={opt.text} />
+                        </div>
+                        {isStudentChoice ? (
+                          <Badge tone={isCorrectChoice ? 'success' : 'danger'} size="sm">
+                            Your choice
+                          </Badge>
+                        ) : null}
                       </div>
-                      {isStudentChoice ? (
-                        <Badge tone={isCorrectChoice ? 'success' : 'danger'} size="sm">
-                          Your choice
-                        </Badge>
-                      ) : null}
-                    </div>
-                  )
-                })}
-              </div>
+                    )
+                  })}
+                </div>
+              )}
 
               {solution?.explanation ? (
                 <div className="soft-inset p-3.5 text-xs sm:text-sm">

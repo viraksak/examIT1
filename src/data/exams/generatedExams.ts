@@ -1865,7 +1865,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q2": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q2",
@@ -1876,7 +1876,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q3": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q3",
@@ -1887,7 +1887,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q4": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q4",
@@ -1898,7 +1898,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q5": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q5",
@@ -1909,7 +1909,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q6": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q6",
@@ -1920,7 +1920,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q7": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q7",
@@ -1931,7 +1931,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q8": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q8",
@@ -1942,7 +1942,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q9": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q9",
@@ -1955,7 +1955,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q10": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q10",
@@ -1968,7 +1968,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q11": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q11",
@@ -1979,7 +1979,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q12": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q12",
@@ -1990,7 +1990,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q13": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q13",
@@ -2001,7 +2001,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q14": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q14",
@@ -2013,7 +2013,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q15": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q15",
@@ -2025,7 +2025,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q16": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q16",
@@ -2036,7 +2036,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q17": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q17",
@@ -2047,7 +2047,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q18": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q18",
@@ -2058,7 +2058,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q19": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q19",
@@ -2070,7 +2070,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q20": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q20",
@@ -2081,7 +2081,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q21": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q21",
@@ -2092,7 +2092,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q22": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q22",
@@ -2103,7 +2103,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q23": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q23",
@@ -2114,7 +2114,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q24": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q24",
@@ -2125,7 +2125,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q25": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q25",
@@ -2136,7 +2136,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q26": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q26",
@@ -2147,7 +2147,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q27": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q27",
@@ -2158,7 +2158,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q28": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q28",
@@ -2169,7 +2169,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q29": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q29",
@@ -2180,7 +2180,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q30": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q30",
@@ -2191,7 +2191,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q31": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q31",
@@ -2202,7 +2202,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q32": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q32",
@@ -2213,7 +2213,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q33": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q33",
@@ -2224,7 +2224,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q34": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q34",
@@ -2236,7 +2236,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q35": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q35",
@@ -2247,7 +2247,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q36": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q36",
@@ -2258,7 +2258,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q37": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q37",
@@ -2270,7 +2270,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q38": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q38",
@@ -2281,7 +2281,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q39": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q39",
@@ -2292,7 +2292,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q40": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q40",
@@ -2304,7 +2304,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q41": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q41",
@@ -2315,7 +2315,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q42": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q42",
@@ -2326,7 +2326,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q43": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q43",
@@ -2337,7 +2337,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_q44": {
     "id": "sol_exam_machine_learning_ml_cuoi_ky_2022_q44",
@@ -2349,6 +2349,6 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T14:29:21.430Z",
-    "sourceNote": "Detected from marked correct option in exam file."
+    "sourceNote": "Detected from marked correct answer in exam file."
   }
 }
