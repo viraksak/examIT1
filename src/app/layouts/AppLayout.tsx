@@ -19,11 +19,10 @@ import { AuthModal } from '@/features/auth/AuthModal'
 import { cn } from '@/lib/utils'
 
 export function AppLayout() {
-  const { user, mistakes } = useExamStore()
+  const { user, mistakes, authModalOpen, openAuthModal, closeAuthModal } = useExamStore()
   const { theme, toggleTheme } = useTheme()
   const [collapsed, setCollapsed] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
-  const [authModalOpen, setAuthModalOpen] = useState(false)
 
   const activeMistakeCount = mistakes.filter((m) => !m.mastered).length
 
@@ -136,7 +135,7 @@ export function AppLayout() {
               variant="outline"
               size="sm"
               className="w-full"
-              onClick={() => setAuthModalOpen(true)}
+              onClick={() => openAuthModal()}
             >
               <LogIn className="h-4 w-4" />
               {!collapsed ? <span>Sign In</span> : null}
@@ -223,7 +222,7 @@ export function AppLayout() {
                   className="w-full"
                   onClick={() => {
                     setMobileMenuOpen(false)
-                    setAuthModalOpen(true)
+                    openAuthModal()
                   }}
                 >
                   <LogIn className="h-4 w-4" /> Sign In
@@ -266,7 +265,7 @@ export function AppLayout() {
         })}
       </nav>
 
-      <AuthModal open={authModalOpen} onClose={() => setAuthModalOpen(false)} />
+      <AuthModal open={authModalOpen} onClose={closeAuthModal} />
     </div>
   )
 }

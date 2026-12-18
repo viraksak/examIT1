@@ -28,6 +28,7 @@ export function MistakeNotebookPage() {
     updateMistakeNote,
     removeMistake,
     startPracticeSession,
+    requireAuth,
   } = useExamStore()
   const navigate = useNavigate()
 
@@ -68,15 +69,17 @@ export function MistakeNotebookPage() {
   const handleRetryFiltered = () => {
     const ids = pendingIds.length > 0 ? pendingIds : filteredMistakes.map((m) => m.questionId)
     if (ids.length === 0) return
-    const session = startPracticeSession({
-      title: `Mistake Notebook Retry (${ids.length} Questions)`,
-      questionIds: ids,
-      mode: 'practice',
-      questionOrder: 'original',
-      answerOrder: 'original',
-      timeLimitMinutes: null,
+    requireAuth(() => {
+      const session = startPracticeSession({
+        title: `Mistake Notebook Retry (${ids.length} Questions)`,
+        questionIds: ids,
+        mode: 'practice',
+        questionOrder: 'original',
+        answerOrder: 'original',
+        timeLimitMinutes: null,
+      })
+      navigate(`/practice/session/${session.id}`)
     })
-    navigate(`/practice/session/${session.id}`)
   }
 
   return (

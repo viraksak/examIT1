@@ -13,6 +13,7 @@ import {
   PROJECT_SOLUTIONS,
   PROJECT_SUBJECTS,
 } from '@/data/exams'
+import { trackEvent } from '@/lib/analytics'
 import { generateId, shuffleArray } from '@/lib/utils'
 import type {
   Exam,
@@ -26,6 +27,15 @@ import type {
 } from '@/types/exam'
 
 const STORAGE_KEY = 'examit1_student_progress_v1'
+const ACCOUNTS_KEY = 'examit1_accounts_v1'
+
+interface StoredAccount {
+  email: string
+  password: string
+  fullName: string
+  university?: string
+  createdAt: string
+}
 
 interface StudentProgressState {
   user: UserProfile | null
@@ -34,19 +44,29 @@ interface StudentProgressState {
   mistakes: MistakeEntry[]
 }
 
-const DEFAULT_STUDENT: UserProfile = {
-  id: 'local_student_1',
-  email: 'student@sis.hust.edu.vn',
-  fullName: 'Student',
-  university: 'Hanoi University of Science and Technology',
-  role: 'student',
-  avatarInitials: 'ST',
-  createdAt: new Date().toISOString(),
+function loadAccounts(): StoredAccount[] {
+  if (typeof window === 'undefined') return []
+  try {
+    const raw = window.localStorage.getItem(ACCOUNTS_KEY)
+    if (!raw) return []
+    const parsed = JSON.parse(raw)
+    return Array.isArray(parsed) ? (parsed as StoredAccount[]) : []
+  } catch {
+    return []
+  }
+}
+
+function saveAccounts(accounts: StoredAccount[]) {
+  try {
+    window.localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts))
+  } catch {
+    // Ignore storage quota errors
+  }
 }
 
 function createDefaultProgress(): StudentProgressState {
   return {
-    user: DEFAULT_STUDENT,
+    user: null,
     bookmarks: [],
     sessions: [],
     mistakes: [],
@@ -60,7 +80,7 @@ function loadProgress(): StudentProgressState {
     if (!raw) return createDefaultProgress()
     const parsed = JSON.parse(raw) as Partial<StudentProgressState>
     return {
-      user: parsed.user === undefined ? DEFAULT_STUDENT : parsed.user,
+      user: parsed.user ?? null,
       bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
       sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
       mistakes: Array.isArray(parsed.mistakes) ? parsed.mistakes : [],
@@ -79,8 +99,18 @@ interface ExamStoreContextValue {
   sessions: PracticeSession[]
   mistakes: MistakeEntry[]
 
-  // Local student profile
-  signIn: (email: string, fullName: string, university?: string) => void
+  // Local student profile & auth gate
+  authModalOpen: boolean
+  openAuthModal: (onSuccess?: () => void) => void
+  closeAuthModal: () => void
+  requireAuth: (action: () => void) => void
+  signIn: (email: string, password: string) => { ok: boolean; error?: string }
+  signUp: (
+    email: string,
+    password: string,
+    fullName: string,
+    university?: string,
+  ) => { ok: boolean; error?: string }
   signOut: () => void
   updateProfile: (patch: Partial<Pick<UserProfile, 'fullName' | 'university' | 'email'>>) => void
   resetProgress: () => void
@@ -142,6 +172,7 @@ export interface ExamDatasetOverride {
   exams: Exam[]
   questions: Question[]
   solutions: Record<string, QuestionSolution>
+  initialUser?: UserProfile | null
 }
 
 export function ExamStoreProvider({
@@ -156,7 +187,15 @@ export function ExamStoreProvider({
   const activeSolutions = datasetOverride?.solutions ?? PROJECT_SOLUTIONS
   const activeBaseSubjects = datasetOverride?.subjects ?? PROJECT_SUBJECTS
 
-  const [progress, setProgress] = useState<StudentProgressState>(() => loadProgress())
+  const [progress, setProgress] = useState<StudentProgressState>(() => {
+    const loaded = loadProgress()
+    if (datasetOverride?.initialUser !== undefined) {
+      return { ...loaded, user: datasetOverride.initialUser }
+    }
+    return loaded
+  })
+  const [authModalOpen, setAuthModalOpen] = useState(false)
+  const [pendingAuthAction, setPendingAuthAction] = useState<(() => void) | null>(null)
 
   useEffect(() => {
     try {
@@ -176,26 +215,122 @@ export function ExamStoreProvider({
     return Array.from(set).sort((a, b) => a.localeCompare(b))
   }, [activeBaseSubjects, activeExams])
 
-  const signIn = useCallback((email: string, fullName: string, university?: string) => {
-    const trimmedName = fullName.trim() || email.split('@')[0] || 'Student'
-    const initials = trimmedName
-      .split(/\s+/)
-      .slice(0, 2)
-      .map((part) => part[0]?.toUpperCase() ?? '')
-      .join('')
-    setProgress((prev) => ({
-      ...prev,
-      user: {
-        id: prev.user?.id ?? generateId('user'),
-        email: email.trim(),
+  const openAuthModal = useCallback((onSuccess?: () => void) => {
+    setPendingAuthAction(() => onSuccess ?? null)
+    setAuthModalOpen(true)
+  }, [])
+
+  const closeAuthModal = useCallback(() => {
+    setAuthModalOpen(false)
+    setPendingAuthAction(null)
+  }, [])
+
+  const requireAuth = useCallback(
+    (action: () => void) => {
+      if (progress.user) {
+        action()
+      } else {
+        setPendingAuthAction(() => action)
+        setAuthModalOpen(true)
+      }
+    },
+    [progress.user],
+  )
+
+  const completeAuthSuccess = useCallback(
+    (profile: UserProfile) => {
+      setProgress((prev) => ({ ...prev, user: profile }))
+      setAuthModalOpen(false)
+      const next = pendingAuthAction
+      setPendingAuthAction(null)
+      if (next) {
+        window.setTimeout(() => next(), 0)
+      }
+    },
+    [pendingAuthAction],
+  )
+
+  const signUp = useCallback(
+    (
+      email: string,
+      password: string,
+      fullName: string,
+      university?: string,
+    ): { ok: boolean; error?: string } => {
+      const normEmail = email.trim().toLowerCase()
+      const accounts = loadAccounts()
+      if (accounts.some((a) => a.email === normEmail)) {
+        return { ok: false, error: 'An account with this email already exists. Please Sign In.' }
+      }
+      const trimmedName = fullName.trim() || normEmail.split('@')[0] || 'Student'
+      const now = new Date().toISOString()
+      const nextAccounts: StoredAccount[] = [
+        ...accounts,
+        {
+          email: normEmail,
+          password,
+          fullName: trimmedName,
+          university: university?.trim() || undefined,
+          createdAt: now,
+        },
+      ]
+      saveAccounts(nextAccounts)
+
+      const initials = trimmedName
+        .split(/\s+/)
+        .slice(0, 2)
+        .map((part) => part[0]?.toUpperCase() ?? '')
+        .join('')
+
+      trackEvent('sign_up', { method: 'email' })
+      completeAuthSuccess({
+        id: generateId('user'),
+        email: normEmail,
         fullName: trimmedName,
-        university: university?.trim() || prev.user?.university || 'University Student',
+        university: university?.trim() || 'University Student',
         role: 'student',
         avatarInitials: initials || 'ST',
-        createdAt: prev.user?.createdAt ?? new Date().toISOString(),
-      },
-    }))
-  }, [])
+        createdAt: now,
+      })
+      return { ok: true }
+    },
+    [completeAuthSuccess],
+  )
+
+  const signIn = useCallback(
+    (email: string, password: string): { ok: boolean; error?: string } => {
+      const normEmail = email.trim().toLowerCase()
+      const accounts = loadAccounts()
+      const found = accounts.find((a) => a.email === normEmail)
+      if (!found) {
+        return {
+          ok: false,
+          error: 'No account found for this email. Please switch to Create Account first.',
+        }
+      }
+      if (found.password !== password) {
+        return { ok: false, error: 'Incorrect password. Please try again.' }
+      }
+      const initials = found.fullName
+        .split(/\s+/)
+        .slice(0, 2)
+        .map((part) => part[0]?.toUpperCase() ?? '')
+        .join('')
+
+      trackEvent('login', { method: 'email' })
+      completeAuthSuccess({
+        id: generateId('user'),
+        email: found.email,
+        fullName: found.fullName,
+        university: found.university || 'University Student',
+        role: 'student',
+        avatarInitials: initials || 'ST',
+        createdAt: found.createdAt,
+      })
+      return { ok: true }
+    },
+    [completeAuthSuccess],
+  )
 
   const signOut = useCallback(() => {
     setProgress((prev) => ({ ...prev, user: null }))
@@ -295,6 +430,11 @@ export function ExamStoreProvider({
         ...prev,
         sessions: [session, ...prev.sessions],
       }))
+      trackEvent('exam_started', {
+        exam_title: config.title,
+        mode: config.mode,
+        question_count: orderedIds.length,
+      })
 
       return session
     },
@@ -598,7 +738,12 @@ export function ExamStoreProvider({
       bookmarks,
       sessions: progress.sessions,
       mistakes: progress.mistakes,
+      authModalOpen,
+      openAuthModal,
+      closeAuthModal,
+      requireAuth,
       signIn,
+      signUp,
       signOut,
       updateProfile,
       resetProgress,
@@ -619,7 +764,12 @@ export function ExamStoreProvider({
       activeExams,
       activeQuestions,
       bookmarks,
+      authModalOpen,
+      openAuthModal,
+      closeAuthModal,
+      requireAuth,
       signIn,
+      signUp,
       signOut,
       updateProfile,
       resetProgress,

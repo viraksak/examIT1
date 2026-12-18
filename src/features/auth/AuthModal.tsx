@@ -1,5 +1,5 @@
 import { zodResolver } from '@hookform/resolvers/zod'
-import { Eye, EyeOff, Lock, Mail, User } from 'lucide-react'
+import { AlertCircle, Eye, EyeOff, Lock, Mail, User } from 'lucide-react'
 import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { z } from 'zod'
@@ -29,19 +29,11 @@ function inferUniversityFromEmail(email: string): string | undefined {
   return undefined
 }
 
-function inferNameFromEmail(email: string): string {
-  const local = email.split('@')[0] ?? 'Student'
-  return local
-    .split(/[._-]+/)
-    .filter(Boolean)
-    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
-    .join(' ')
-}
-
 export function AuthModal({ open, onClose }: { open: boolean; onClose: () => void }) {
-  const { signIn } = useExamStore()
-  const [tab, setTab] = useState<'signin' | 'signup'>('signin')
+  const { signIn, signUp } = useExamStore()
+  const [tab, setTab] = useState<'signup' | 'signin'>('signup')
   const [showPassword, setShowPassword] = useState(false)
+  const [authError, setAuthError] = useState<string | null>(null)
 
   const signInForm = useForm<SignInValues>({
     resolver: zodResolver(signInSchema),
@@ -54,45 +46,41 @@ export function AuthModal({ open, onClose }: { open: boolean; onClose: () => voi
   })
 
   const handleSignIn = (values: SignInValues) => {
-    signIn(
-      values.email,
-      inferNameFromEmail(values.email),
-      inferUniversityFromEmail(values.email),
-    )
+    setAuthError(null)
+    const result = signIn(values.email, values.password)
+    if (!result.ok) {
+      setAuthError(result.error ?? 'Sign in failed.')
+      return
+    }
     signInForm.reset()
-    onClose()
   }
 
   const handleSignUp = (values: SignUpValues) => {
+    setAuthError(null)
     const university = values.university?.trim() || inferUniversityFromEmail(values.email)
-    signIn(values.email, values.fullName, university)
+    const result = signUp(values.email, values.password, values.fullName, university)
+    if (!result.ok) {
+      setAuthError(result.error ?? 'Account creation failed.')
+      return
+    }
     signUpForm.reset()
-    onClose()
   }
 
   return (
     <Modal
       open={open}
       onClose={onClose}
-      title={tab === 'signin' ? 'Sign in to examIT1' : 'Create Student Account'}
-      description="Personalize your local study profile, bookmarks, and mistake notebook."
+      title={tab === 'signup' ? 'Create Account to Start Exam' : 'Sign in to examIT1'}
+      description="Create a student account or sign in to practice exams, track accuracy, and save your mistakes."
       maxWidthClass="max-w-md"
     >
       <div className="grid grid-cols-2 p-1 rounded-2xl bg-[var(--surface-subtle)] border border-[var(--border)] mb-5">
         <button
           type="button"
-          onClick={() => setTab('signin')}
-          className={`py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
-            tab === 'signin'
-              ? 'bg-[var(--surface)] text-[var(--text)] shadow-sm'
-              : 'text-[var(--muted)] hover:text-[var(--text)]'
-          }`}
-        >
-          Sign In
-        </button>
-        <button
-          type="button"
-          onClick={() => setTab('signup')}
+          onClick={() => {
+            setTab('signup')
+            setAuthError(null)
+          }}
           className={`py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
             tab === 'signup'
               ? 'bg-[var(--surface)] text-[var(--text)] shadow-sm'
@@ -101,7 +89,28 @@ export function AuthModal({ open, onClose }: { open: boolean; onClose: () => voi
         >
           Create Account
         </button>
+        <button
+          type="button"
+          onClick={() => {
+            setTab('signin')
+            setAuthError(null)
+          }}
+          className={`py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
+            tab === 'signin'
+              ? 'bg-[var(--surface)] text-[var(--text)] shadow-sm'
+              : 'text-[var(--muted)] hover:text-[var(--text)]'
+          }`}
+        >
+          Sign In
+        </button>
       </div>
+
+      {authError ? (
+        <div className="mb-4 p-3 rounded-xl bg-[var(--danger-soft)] text-[var(--danger-strong)] text-xs flex items-center gap-2">
+          <AlertCircle className="h-4 w-4 shrink-0" />
+          <span>{authError}</span>
+        </div>
+      ) : null}
 
       {tab === 'signin' ? (
         <form onSubmit={signInForm.handleSubmit(handleSignIn)} className="space-y-4">
@@ -245,7 +254,7 @@ export function AuthModal({ open, onClose }: { open: boolean; onClose: () => voi
           </div>
 
           <Button type="submit" size="lg" className="w-full mt-2">
-            Create Account
+            Create Account & Continue
           </Button>
         </form>
       )}

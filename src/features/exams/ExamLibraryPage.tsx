@@ -14,7 +14,7 @@ import { formatRelativeDate } from '@/lib/utils'
 import type { Exam } from '@/types/exam'
 
 export function ExamLibraryPage() {
-  const { exams, questions, startPracticeSession } = useExamStore()
+  const { exams, questions, startPracticeSession, requireAuth } = useExamStore()
   const navigate = useNavigate()
   const [searchParams, setSearchParams] = useSearchParams()
 
@@ -229,16 +229,18 @@ export function ExamLibraryPage() {
                         .sort((a, b) => a.questionNumber - b.questionNumber)
                         .map((q) => q.id)
                       if (examQuestionIds.length === 0) return
-                      const session = startPracticeSession({
-                        examId: exam.id,
-                        title: exam.title,
-                        questionIds: examQuestionIds,
-                        mode: 'practice',
-                        questionOrder: 'original',
-                        answerOrder: 'original',
-                        timeLimitMinutes: null,
+                      requireAuth(() => {
+                        const session = startPracticeSession({
+                          examId: exam.id,
+                          title: exam.title,
+                          questionIds: examQuestionIds,
+                          mode: 'practice',
+                          questionOrder: 'original',
+                          answerOrder: 'original',
+                          timeLimitMinutes: null,
+                        })
+                        navigate(`/practice/session/${session.id}`)
                       })
-                      navigate(`/practice/session/${session.id}`)
                     }}
                   >
                     <PlayCircle className="h-3.5 w-3.5" /> Practice

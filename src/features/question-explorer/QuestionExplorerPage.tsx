@@ -57,6 +57,7 @@ export function QuestionExplorerPage() {
     toggleBookmark,
     getSolutionForReview,
     startPracticeSession,
+    requireAuth,
   } = useExamStore()
   const [searchParams, setSearchParams] = useSearchParams()
   const navigate = useNavigate()
@@ -203,16 +204,18 @@ export function QuestionExplorerPage() {
   const launchPracticeWithSelected = () => {
     const ids = Array.from(selectedIds)
     if (ids.length === 0) return
-    const session = startPracticeSession({
-      examId: examFilter !== 'all' ? examFilter : undefined,
-      title: `Practice (${ids.length} Selected Questions)`,
-      questionIds: ids,
-      mode: 'practice',
-      questionOrder: 'original',
-      answerOrder: 'original',
-      timeLimitMinutes: null,
+    requireAuth(() => {
+      const session = startPracticeSession({
+        examId: examFilter !== 'all' ? examFilter : undefined,
+        title: `Practice (${ids.length} Selected Questions)`,
+        questionIds: ids,
+        mode: 'practice',
+        questionOrder: 'original',
+        answerOrder: 'original',
+        timeLimitMinutes: null,
+      })
+      navigate(`/practice/session/${session.id}`)
     })
-    navigate(`/practice/session/${session.id}`)
   }
 
   const jumpToQuestion = (q: Question, idxInFiltered: number) => {

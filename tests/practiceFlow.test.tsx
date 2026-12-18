@@ -17,7 +17,19 @@ describe('Interactive QCM Practice & Results Flow', () => {
     render(
       <MemoryRouter initialEntries={['/practice']}>
         <ThemeProvider>
-          <ExamStoreProvider datasetOverride={sample}>
+          <ExamStoreProvider
+            datasetOverride={{
+              ...sample,
+              initialUser: {
+                id: 'test_user',
+                email: 'student@sis.hust.edu.vn',
+                fullName: 'Test Student',
+                role: 'student',
+                avatarInitials: 'TS',
+                createdAt: new Date().toISOString(),
+              },
+            }}
+          >
             <Routes>
               <Route path="/practice" element={<PracticeSetupPage />} />
               <Route path="/practice/session/:sessionId" element={<PracticeSessionPage />} />

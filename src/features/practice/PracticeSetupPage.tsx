@@ -17,7 +17,8 @@ import { formatDuration, formatRelativeDate } from '@/lib/utils'
 import type { PracticeMode } from '@/types/exam'
 
 export function PracticeSetupPage() {
-  const { exams, questions, bookmarks, mistakes, sessions, startPracticeSession } = useExamStore()
+  const { exams, questions, bookmarks, mistakes, sessions, startPracticeSession, requireAuth } =
+    useExamStore()
   const navigate = useNavigate()
   const [searchParams, setSearchParams] = useSearchParams()
   const subjectFilter = searchParams.get('subject') ?? 'all'
@@ -47,16 +48,18 @@ export function PracticeSetupPage() {
     opts?: { examId?: string; random?: boolean },
   ) => {
     if (questionIds.length === 0) return
-    const session = startPracticeSession({
-      examId: opts?.examId,
-      title,
-      questionIds,
-      mode,
-      questionOrder: opts?.random ? 'random' : 'original',
-      answerOrder: 'original',
-      timeLimitMinutes: mode === 'exam' ? 30 : null,
+    requireAuth(() => {
+      const session = startPracticeSession({
+        examId: opts?.examId,
+        title,
+        questionIds,
+        mode,
+        questionOrder: opts?.random ? 'random' : 'original',
+        answerOrder: 'original',
+        timeLimitMinutes: mode === 'exam' ? 30 : null,
+      })
+      navigate(`/practice/session/${session.id}`)
     })
-    navigate(`/practice/session/${session.id}`)
   }
 
   if (questions.length === 0) {
