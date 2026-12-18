@@ -1,0 +1,129 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #F7F6F2;
+  --surface: #FFFFFF;
+  --surface-subtle: #FBFBF9;
+  --primary: #A99AE8;
+  --primary-strong: #8B78DC;
+  --primary-soft: #EFEBFD;
+  --secondary: #A8C7E8;
+  --secondary-soft: #EDF4FC;
+  --success: #A9DCC9;
+  --success-strong: #2E7D63;
+  --success-soft: #EAF7F2;
+  --warning: #F2D6A5;
+  --warning-strong: #9C6B19;
+  --warning-soft: #FDF5E6;
+  --danger: #E9AAAA;
+  --danger-strong: #B04444;
+  --danger-soft: #FCEFEF;
+  --text: #292B36;
+  --muted: #858391;
+  --border: #ECEAF0;
+  --shadow-soft: 0 2px 8px rgba(41, 43, 54, 0.04), 0 10px 28px rgba(41, 43, 54, 0.035);
+  --shadow-card-hover: 0 6px 20px rgba(139, 120, 220, 0.10), 0 2px 6px rgba(41, 43, 54, 0.04);
+  --shadow-float: 0 12px 32px rgba(41, 43, 54, 0.12), 0 2px 8px rgba(139, 120, 220, 0.14);
+}
+
+.dark {
+  --bg: #171823;
+  --surface: #222432;
+  --surface-subtle: #1D1F2C;
+  --primary: #B5A5F2;
+  --primary-strong: #C5B8F8;
+  --primary-soft: rgba(181, 165, 242, 0.16);
+  --secondary: #9EC8E8;
+  --secondary-soft: rgba(158, 200, 232, 0.15);
+  --success: #8FD1BA;
+  --success-strong: #9EE2C9;
+  --success-soft: rgba(143, 209, 186, 0.15);
+  --warning: #EBC98E;
+  --warning-strong: #F4D8A4;
+  --warning-soft: rgba(235, 201, 142, 0.15);
+  --danger: #E59898;
+  --danger-strong: #F2B1B1;
+  --danger-soft: rgba(229, 152, 152, 0.16);
+  --text: #F5F4FA;
+  --muted: #A19FB2;
+  --border: #303347;
+  --shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.24), 0 10px 28px rgba(0, 0, 0, 0.18);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.34), 0 0 0 1px rgba(181, 165, 242, 0.22);
+  --shadow-float: 0 16px 36px rgba(0, 0, 0, 0.45);
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+}
+
+.soft-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+.soft-card-hover {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.soft-card-hover:hover {
+  box-shadow: var(--shadow-card-hover);
+  border-color: color-mix(in srgb, var(--primary) 45%, var(--border));
+}
+
+.soft-inset {
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+/* KaTeX readability adjustments */
+.katex {
+  font-size: 1.04em;
+}
+
+.katex-display {
+  margin: 0.75em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.25rem;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--muted) 32%, transparent);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--muted) 52%, transparent);
+}
