@@ -3,7 +3,8 @@
 import type { Exam, Question, QuestionSolution } from '@/types/exam'
 
 export const GENERATED_SUBJECTS: string[] = [
-  "Machine Learning"
+  "Machine Learning",
+  "Software Engineering"
 ]
 
 export const GENERATED_EXAMS: Exam[] = [
@@ -28,12 +29,12 @@ export const GENERATED_EXAMS: Exam[] = [
         "examId": "exam_machine_learning_ml_cuoi_ky_2022_1",
         "fileName": "ML Cuoi ky 2022.1.txt",
         "mimeType": "text/plain",
-        "fileSize": 11915,
+        "fileSize": 12107,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Machine%20Learning/ML%20Cuoi%20ky%202022.1.txt",
-        "uploadedAt": "2026-12-18T16:18:26.162Z"
+        "uploadedAt": "2026-12-18T16:21:39.615Z"
       }
     ],
     "pages": [
@@ -41,11 +42,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_machine_learning_ml_cuoi_ky_2022_1_p1",
         "documentId": "doc_machine_learning_ml_cuoi_ky_2022_1",
         "pageNumber": 1,
-        "extractedText": "Câu 1: Hold-out có phải là một phương pháp để tiền xử lý và hiểu dữ liệu? (Select one)\na. Không, nó là một phương pháp để huấn luyện một mô hình từ một tập dữ liệu cho trước\nb. Đúng, tất nhiên rồi\n*** c. Không, nó là một chiến lược để đánh giá một mô hình [ĐÁP ÁN ĐÚNG] ***\n\nCâu 2: Cây quyết định ... (Select one)\na. không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát\n*** b. là một phương pháp học có giám sát [ĐÁP ÁN ĐÚNG] ***\nc. là một phương pháp học không giám sát\nd. là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát\n\nCâu 3: Một nút thắt cổ chai nghiêm trọng của thuật toán Apriori là: (Select one)\n*** a. sinh ứng viên [ĐÁP ÁN ĐÚNG] ***\nb. tìm các tập mục thường xuyên\nc. số vòng lặp\nd. cắt tỉa\n\nCâu 4: Phân loại Bayes là: (Select one)\na. Một lớp các thuật toán mà sử dụng information gain\nb. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện\n*** c. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm [ĐÁP ÁN ĐÚNG] ***\n\nCâu 5: Trong mạng nơ-ron, đâu là lợi ích của hàm kích hoạt ReLU so với hàm kích hoạt Sigmoid? (Select one)\n*** a. ReLUs chấp nhận tính toán lan truyền ngược gradient nhanh hơn [ĐÁP ÁN ĐÚNG] ***\nb. ReLUs có thể sử dụng cho tầng đầu ra, trong khi hàm sigmoid thì không thể\nc. ReLUs chấp nhận mô hình học một đường quyết định phi tuyến\n\nCâu 6: Thuật toán K-means cho phân cụm đảm bảo hội tụ tới một điểm cực trị địa phương hoặc điểm dừng? (Select one)\n*** a. True [ĐÁP ÁN ĐÚNG] ***\nb. False\n\nCâu 7: Số vòng lặp của thuật toán Apriori: (Select one)\na. giảm khi kích thước tập mục thường xuyên lớn nhất tăng kích thước\nb. tăng theo kích thước của dữ liệu\n*** c. tăng theo kích thước của tập mục thường xuyên lớn nhất [ĐÁP ÁN ĐÚNG] ***\n\nCâu 8: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? (Select one)\na. Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\nb. Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\n*** c. Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 9: Lựa chọn nào sau đây không là một bài toán của Khai phá dữ liệu? (Select one)\na. Khám phá dữ liệu (Data exploration)\nb. Phân cụm (Cluster analysis)\n*** c. Biến đổi dữ liệu (Data Transformation) [ĐÁP ÁN ĐÚNG] ***\nd. Trích rút tri thức (Knowledge extraction)\n\nCâu 10: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\n*** a. Đúng [ĐÁP ÁN ĐÚNG] ***\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính\nc. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính\n\nCâu 11: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo)... (Select one)\na. tất cả các đường đi trong cây\n*** b. một đường đi duy nhất trong cây [ĐÁP ÁN ĐÚNG] ***\nc. đường đi có độ sâu lớn nhất trong cây\nd. đường đi có độ sâu nhỏ nhất trong cây\n\nCâu 12: Một biến quan sát được có thể biểu diễn: (Select one)\na. bất kể thứ gì\nb. một sự kiện mà có thể quan sát được hoặc không\nc. một sự kiện mà không thể quan sát được\n*** d. một sự kiện mà có thể quan sát được trong thực tế [ĐÁP ÁN ĐÚNG] ***\n\nCâu 13: Trong hard-margin SVM cho dữ liệu phân tách tuyến tính, các vector hỗ trợ nằm: (Select one)\na. nằm ở vùng giữa đường phân tách âm hoặc đường phân tách dương\nb. trên đường phân tách âm\nc. trên đường phân tách dương\n*** d. trên đường phân tách âm hoặc đường phân tách dương [ĐÁP ÁN ĐÚNG] ***\n\nCâu 14: Xét tập huấn luyện như sau ghi lại các trường hợp khách hàng có hay không mua máy tính. Mỗi ví dụ huấn luyện được biểu diễn bởi 3 thuộc tính:\n- Age: mức độ tuổi của khách hàng.\n- Income: mức độ thu nhập của khách hàng.\n- Buy a computer: khách hàng mua hay không mua máy tính.\n\nAge | Income | Buy a computer\nYoung | Low | No\nYoung | High | Yes\nMedium | Low | Yes\nOld | Low | No\nOld | High | Yes\nOld | High | Yes\nMedium | High | Yes\nYoung | Low | No\nYoung | High | Yes\nOld | Low | No\n\nÁp dụng giải thuật học cây quyết định ID3, hãy xác định thuộc tính kiểm tra cho nút gốc của cây quyết định học được? (Select one)\n*** a. Income [ĐÁP ÁN ĐÚNG] ***\nb. Age\n\nCâu 15: Những phát biểu nào sau đây SAI về thuật toán K-means? (Select one or more)\n*** a. K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện [ĐÁP ÁN ĐÚNG] ***\nb. Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau\nc. Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm\nd. Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm\n*** e. K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm [ĐÁP ÁN ĐÚNG] ***\n\nCâu 16: Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.? (Select one)\n*** a. True [ĐÁP ÁN ĐÚNG] ***\nb. False\n\nCâu 17: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước $m$? (Select one or more)\n*** a. Số lượng vector hỗ trợ độc lập với $m$ [ĐÁP ÁN ĐÚNG] ***\nb. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện\nc. Số lượng vector hỗ trợ phụ thuộc vào $m$\nd. Số lượng vector hỗ trợ phụ thuộc vào chọn hằng số phạt $C$\n*** e. Có thể không có vector hỗ trợ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 18: Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 19: Giải thuật học cây quyết định ID3: (Select one)\na. có thể dùng cho bài toán hồi quy\n*** b. có thể dùng cho bài toán phân loại [ĐÁP ÁN ĐÚNG] ***\nc. có thể dùng cho cả bài toán phân loại và bài toán hồi quy\nd. không thể dùng cho bài toán phân loại cũng như bài toán hồi quy\n\nCâu 20: Rời rạc hoá dữ liệu (Data discretization) là: (Select one)\n*** a. chuyển đổi từ liên tục thành rời rạc [ĐÁP ÁN ĐÚNG] ***\nb. chuyển đổi dữ liệu từ rời rạc thành liên tục\nc. tìm ngoại lai (outliers)\nd. mở rộng dữ liệu (scale up data)\n\nCâu 21: Những hàm khoảng cách nào sau đây có thể được dùng trong giải thuật học láng giềng gần nhất đối với các biến (thuộc tính) kiểu định danh?\n1. Hàm khoảng cách Hamming\n2. Hàm khoảng cách Manhattan\n3. Hàm khoảng cách Euclidean (Select one)\na. 1, 2 and 3\n*** b. 1 [ĐÁP ÁN ĐÚNG] ***\nc. 3\nd. 2\ne. 1 and 2\nf. 2 and 3\ng. 1 and 3\n\nCâu 22: Thuật toán Perceptron sẽ hội tụ: (Select one)\na. luôn luôn hội tụ\nb. dù cho dữ liệu không phân tách tuyến tính\n*** c. nếu dữ liệu phân tách tuyến tính [ĐÁP ÁN ĐÚNG] ***\nd. nếu chúng ta khởi tạo tất cả các tham số mạng bằng 0\n\nCâu 23: Tiền xử lý dữ liệu có thể xem như: (Select one)\na. là quá trình quyết định định dạng về dữ liệu và thu thập dữ liệu\n*** b. là quá trình biến đổi dữ liệu thô tới một dạng thích hợp để cho bước phân tích [ĐÁP ÁN ĐÚNG] ***\nc. phân tích một số tính chất chính của tập dữ liệu\n\nCâu 24: Cây quyết định: (Select one)\n*** a. là một phương pháp học có giám sát [ĐÁP ÁN ĐÚNG] ***\nb. không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát\nc. là một phương pháp học không giám sát\nd. là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát\n\nCâu 25: Trong khai phá luật kết hợp, tổng số hỗ trợ (support count) của tập mục (itemset) A được định nghĩa là gì? (Select one)\na. Tỷ lệ tổng số giao dịch chứa A và tổng số tất cả giao dịch\n*** b. Tổng số lượng giao dịch chứa A [ĐÁP ÁN ĐÚNG] ***\nc. Tỷ lệ tổng số giao dịch không chứa A và tổng số tất cả giao dịch\nd. Tổng số giao dịch không chứa A\n\nCâu 26: Giả sử có ma trận nhầm lẫn dưới đây. Độ chính xác của bộ phân loại là bao nhiêu nếu nó phán đoán một người có mua máy tính hay không?\n\nBuy.computer = yes | Buy.computer = no | Total\nBuy.computer = yes | 6954 | 46 | 7000\nBuy.computer = no | 412 | 258 | 670\nTotal | 7366 | 2634 | 10000\n\n(Select one)\n*** a. $(6954+258)/10000$ [ĐÁP ÁN ĐÚNG] ***\nb. $(6954+412)/10000$\nc. $(6954 \\times 258)/10000$\nd. $(46 \\times 412)/10000$\n\nCâu 27: Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 28: Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\\|w\\|^2 + C\\sum_i \\xi_i$. Giảm giá trị của $C$ có thể dẫn đến: (Select one)\n*** a. giảm khả năng overfitting [ĐÁP ÁN ĐÚNG] ***\nb. ít nhạy cảm với ngoại lai (outliers)\nc. lề nhỏ hơn\nd. tăng khả năng overfitting\n\nCâu 29: Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất? (Select one)\na. Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn.\n*** b. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác. [ĐÁP ÁN ĐÚNG] ***\nc. Lý do chính là thời gian tính toán lớn.\n\nCâu 30: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\xi_i$ khác 0? (Select one or more)\n*** a. Tất cả các mẫu nằm bên trong lề [ĐÁP ÁN ĐÚNG] ***\nb. Tất cả các mẫu nằm trên siêu phẳng lề\n*** c. Tất cả các mẫu bị sai lớp [ĐÁP ÁN ĐÚNG] ***\nd. Tất cả các mẫu nằm ngoài lề"
+        "extractedText": "Câu 1: Hold-out có phải là một phương pháp để tiền xử lý và hiểu dữ liệu? (Select one)\r\na. Không, nó là một phương pháp để huấn luyện một mô hình từ một tập dữ liệu cho trước\r\nb. Đúng, tất nhiên rồi\r\n*** c. Không, nó là một chiến lược để đánh giá một mô hình [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 2: Cây quyết định ... (Select one)\r\na. không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát\r\n*** b. là một phương pháp học có giám sát [ĐÁP ÁN ĐÚNG] ***\r\nc. là một phương pháp học không giám sát\r\nd. là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát\r\n\r\nCâu 3: Một nút thắt cổ chai nghiêm trọng của thuật toán Apriori là: (Select one)\r\n*** a. sinh ứng viên [ĐÁP ÁN ĐÚNG] ***\r\nb. tìm các tập mục thường xuyên\r\nc. số vòng lặp\r\nd. cắt tỉa\r\n\r\nCâu 4: Phân loại Bayes là: (Select one)\r\na. Một lớp các thuật toán mà sử dụng information gain\r\nb. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện\r\n*** c. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 5: Trong mạng nơ-ron, đâu là lợi ích của hàm kích hoạt ReLU so với hàm kích hoạt Sigmoid? (Select one)\r\n*** a. ReLUs chấp nhận tính toán lan truyền ngược gradient nhanh hơn [ĐÁP ÁN ĐÚNG] ***\r\nb. ReLUs có thể sử dụng cho tầng đầu ra, trong khi hàm sigmoid thì không thể\r\nc. ReLUs chấp nhận mô hình học một đường quyết định phi tuyến\r\n\r\nCâu 6: Thuật toán K-means cho phân cụm đảm bảo hội tụ tới một điểm cực trị địa phương hoặc điểm dừng? (Select one)\r\n*** a. True [ĐÁP ÁN ĐÚNG] ***\r\nb. False\r\n\r\nCâu 7: Số vòng lặp của thuật toán Apriori: (Select one)\r\na. giảm khi kích thước tập mục thường xuyên lớn nhất tăng kích thước\r\nb. tăng theo kích thước của dữ liệu\r\n*** c. tăng theo kích thước của tập mục thường xuyên lớn nhất [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 8: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? (Select one)\r\na. Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\r\nb. Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\r\n*** c. Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 9: Lựa chọn nào sau đây không là một bài toán của Khai phá dữ liệu? (Select one)\r\na. Khám phá dữ liệu (Data exploration)\r\nb. Phân cụm (Cluster analysis)\r\n*** c. Biến đổi dữ liệu (Data Transformation) [ĐÁP ÁN ĐÚNG] ***\r\nd. Trích rút tri thức (Knowledge extraction)\r\n\r\nCâu 10: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\r\n*** a. Đúng [ĐÁP ÁN ĐÚNG] ***\r\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính\r\nc. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính\r\n\r\nCâu 11: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo)... (Select one)\r\na. tất cả các đường đi trong cây\r\n*** b. một đường đi duy nhất trong cây [ĐÁP ÁN ĐÚNG] ***\r\nc. đường đi có độ sâu lớn nhất trong cây\r\nd. đường đi có độ sâu nhỏ nhất trong cây\r\n\r\nCâu 12: Một biến quan sát được có thể biểu diễn: (Select one)\r\na. bất kể thứ gì\r\nb. một sự kiện mà có thể quan sát được hoặc không\r\nc. một sự kiện mà không thể quan sát được\r\n*** d. một sự kiện mà có thể quan sát được trong thực tế [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 13: Trong hard-margin SVM cho dữ liệu phân tách tuyến tính, các vector hỗ trợ nằm: (Select one)\r\na. nằm ở vùng giữa đường phân tách âm hoặc đường phân tách dương\r\nb. trên đường phân tách âm\r\nc. trên đường phân tách dương\r\n*** d. trên đường phân tách âm hoặc đường phân tách dương [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 14: Xét tập huấn luyện như sau ghi lại các trường hợp khách hàng có hay không mua máy tính. Mỗi ví dụ huấn luyện được biểu diễn bởi 3 thuộc tính:\r\n- Age: mức độ tuổi của khách hàng.\r\n- Income: mức độ thu nhập của khách hàng.\r\n- Buy a computer: khách hàng mua hay không mua máy tính.\r\n\r\nAge | Income | Buy a computer\r\nYoung | Low | No\r\nYoung | High | Yes\r\nMedium | Low | Yes\r\nOld | Low | No\r\nOld | High | Yes\r\nOld | High | Yes\r\nMedium | High | Yes\r\nYoung | Low | No\r\nYoung | High | Yes\r\nOld | Low | No\r\n\r\nÁp dụng giải thuật học cây quyết định ID3, hãy xác định thuộc tính kiểm tra cho nút gốc của cây quyết định học được? (Select one)\r\n*** a. Income [ĐÁP ÁN ĐÚNG] ***\r\nb. Age\r\n\r\nCâu 15: Những phát biểu nào sau đây SAI về thuật toán K-means? (Select one or more)\r\n*** a. K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện [ĐÁP ÁN ĐÚNG] ***\r\nb. Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau\r\nc. Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm\r\nd. Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm\r\n*** e. K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 16: Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.? (Select one)\r\n*** a. True [ĐÁP ÁN ĐÚNG] ***\r\nb. False\r\n\r\nCâu 17: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước $m$? (Select one or more)\r\n*** a. Số lượng vector hỗ trợ độc lập với $m$ [ĐÁP ÁN ĐÚNG] ***\r\nb. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện\r\nc. Số lượng vector hỗ trợ phụ thuộc vào $m$\r\nd. Số lượng vector hỗ trợ phụ thuộc vào chọn hằng số phạt $C$\r\n*** e. Có thể không có vector hỗ trợ [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 18: Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 19: Giải thuật học cây quyết định ID3: (Select one)\r\na. có thể dùng cho bài toán hồi quy\r\n*** b. có thể dùng cho bài toán phân loại [ĐÁP ÁN ĐÚNG] ***\r\nc. có thể dùng cho cả bài toán phân loại và bài toán hồi quy\r\nd. không thể dùng cho bài toán phân loại cũng như bài toán hồi quy\r\n\r\nCâu 20: Rời rạc hoá dữ liệu (Data discretization) là: (Select one)\r\n*** a. chuyển đổi từ liên tục thành rời rạc [ĐÁP ÁN ĐÚNG] ***\r\nb. chuyển đổi dữ liệu từ rời rạc thành liên tục\r\nc. tìm ngoại lai (outliers)\r\nd. mở rộng dữ liệu (scale up data)\r\n\r\nCâu 21: Những hàm khoảng cách nào sau đây có thể được dùng trong giải thuật học láng giềng gần nhất đối với các biến (thuộc tính) kiểu định danh?\r\n1. Hàm khoảng cách Hamming\r\n2. Hàm khoảng cách Manhattan\r\n3. Hàm khoảng cách Euclidean (Select one)\r\na. 1, 2 and 3\r\n*** b. 1 [ĐÁP ÁN ĐÚNG] ***\r\nc. 3\r\nd. 2\r\ne. 1 and 2\r\nf. 2 and 3\r\ng. 1 and 3\r\n\r\nCâu 22: Thuật toán Perceptron sẽ hội tụ: (Select one)\r\na. luôn luôn hội tụ\r\nb. dù cho dữ liệu không phân tách tuyến tính\r\n*** c. nếu dữ liệu phân tách tuyến tính [ĐÁP ÁN ĐÚNG] ***\r\nd. nếu chúng ta khởi tạo tất cả các tham số mạng bằng 0\r\n\r\nCâu 23: Tiền xử lý dữ liệu có thể xem như: (Select one)\r\na. là quá trình quyết định định dạng về dữ liệu và thu thập dữ liệu\r\n*** b. là quá trình biến đổi dữ liệu thô tới một dạng thích hợp để cho bước phân tích [ĐÁP ÁN ĐÚNG] ***\r\nc. phân tích một số tính chất chính của tập dữ liệu\r\n\r\nCâu 24: Cây quyết định: (Select one)\r\n*** a. là một phương pháp học có giám sát [ĐÁP ÁN ĐÚNG] ***\r\nb. không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát\r\nc. là một phương pháp học không giám sát\r\nd. là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát\r\n\r\nCâu 25: Trong khai phá luật kết hợp, tổng số hỗ trợ (support count) của tập mục (itemset) A được định nghĩa là gì? (Select one)\r\na. Tỷ lệ tổng số giao dịch chứa A và tổng số tất cả giao dịch\r\n*** b. Tổng số lượng giao dịch chứa A [ĐÁP ÁN ĐÚNG] ***\r\nc. Tỷ lệ tổng số giao dịch không chứa A và tổng số tất cả giao dịch\r\nd. Tổng số giao dịch không chứa A\r\n\r\nCâu 26: Giả sử có ma trận nhầm lẫn dưới đây. Độ chính xác của bộ phân loại là bao nhiêu nếu nó phán đoán một người có mua máy tính hay không?\r\n\r\nBuy.computer = yes | Buy.computer = no | Total\r\nBuy.computer = yes | 6954 | 46 | 7000\r\nBuy.computer = no | 412 | 258 | 670\r\nTotal | 7366 | 2634 | 10000\r\n\r\n(Select one)\r\n*** a. $(6954+258)/10000$ [ĐÁP ÁN ĐÚNG] ***\r\nb. $(6954+412)/10000$\r\nc. $(6954 \\times 258)/10000$\r\nd. $(46 \\times 412)/10000$\r\n\r\nCâu 27: Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 28: Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\\|w\\|^2 + C\\sum_i \\xi_i$. Giảm giá trị của $C$ có thể dẫn đến: (Select one)\r\n*** a. giảm khả năng overfitting [ĐÁP ÁN ĐÚNG] ***\r\nb. ít nhạy cảm với ngoại lai (outliers)\r\nc. lề nhỏ hơn\r\nd. tăng khả năng overfitting\r\n\r\nCâu 29: Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất? (Select one)\r\na. Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn.\r\n*** b. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác. [ĐÁP ÁN ĐÚNG] ***\r\nc. Lý do chính là thời gian tính toán lớn.\r\n\r\nCâu 30: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\xi_i$ khác 0? (Select one or more)\r\n*** a. Tất cả các mẫu nằm bên trong lề [ĐÁP ÁN ĐÚNG] ***\r\nb. Tất cả các mẫu nằm trên siêu phẳng lề\r\n*** c. Tất cả các mẫu bị sai lớp [ĐÁP ÁN ĐÚNG] ***\r\nd. Tất cả các mẫu nằm ngoài lề"
       }
     ],
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2",
@@ -68,12 +69,12 @@ export const GENERATED_EXAMS: Exam[] = [
         "examId": "exam_machine_learning_ml_cuoi_ky_2022_2",
         "fileName": "ML Cuoi ky 2022.2.txt",
         "mimeType": "text/plain",
-        "fileSize": 21293,
+        "fileSize": 21559,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Machine%20Learning/ML%20Cuoi%20ky%202022.2.txt",
-        "uploadedAt": "2026-12-18T14:29:21.430Z"
+        "uploadedAt": "2026-12-18T16:21:39.616Z"
       }
     ],
     "pages": [
@@ -81,11 +82,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_machine_learning_ml_cuoi_ky_2022_2_p1",
         "documentId": "doc_machine_learning_ml_cuoi_ky_2022_2",
         "pageNumber": 1,
-        "extractedText": "ĐỀ ÔN TẬP TRẮC NGHIỆM CUỐI KỲ – HỌC MÁY (2022)\nPrepared by sak\n(Đáp án đúng được đánh dấu nổi bật bằng *** và [ĐÁP ÁN ĐÚNG])\n\n------------------------------------------------------------\nCâu 1: Cho tập dữ liệu gồm các điểm dữ liệu sau: A(0;2), B(0;1) và C(1;0). Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)\na. A và C\n*** b. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***\nc. C và trung điểm AB\nd. A và B\n\nCâu 2: Trong mạng nơ-ron, ưu điểm của hàm kích hoạt ReLU so với Sigmoid là gì? (Select one)\n*** a. ReLU chấp nhận tính toán lan truyền ngược gradient nhanh hơn. [ĐÁP ÁN ĐÚNG] ***\nb. ReLU có thể sử dụng cho từng đầu ra, trong khi hàm Sigmoid thì không thể.\nc. ReLU chấp nhận mô hình học một đường quyết định phi tuyến.\nd. ... (lựa chọn bị khuất trong ảnh)\n\nCâu 3: Cây quyết định (Decision Tree): (Select one)\na. Không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát.\nb. Là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát.\n*** c. Là một phương pháp học có giám sát. [ĐÁP ÁN ĐÚNG] ***\nd. Là một phương pháp học không giám sát.\n\nCâu 4: Một biến quan sát được có thể biểu diễn: (Select one)\na. Bất kể thứ gì.\nb. Một sự kiện mà không thể quan sát được.\nc. Một sự kiện mà có thể quan sát được hoặc không.\n*** d. Một sự kiện mà có thể quan sát được trong thực tế. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 5: Hàm đánh giá nào để chọn thuộc tính kiểm tra là phù hợp nhất đối với các biến (thuộc tính) kiểu định danh có nhiều giá trị? (Select one)\na. Entropy\n*** b. Gain Ratio [ĐÁP ÁN ĐÚNG] ***\nc. Information Gain\nd. Gini Index (nếu có)\n\nCâu 6: Cho trước tập dữ liệu không có nhãn gồm N điểm dữ liệu {x1, x2, ..., xN}. Chúng ta chạy K-means với 50 lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm K) và thu được 50 bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn 1 kết quả từ 50 kết quả trên để sử dụng? (Select one)\na. Chỉ có cách duy nhất để chọn là yêu cầu dữ liệu phải có nhãn trước.\n*** b. Chọn kết quả mà (1/N) * sum_{i=1}^N ||x_i - m_{z_i}||^2 đạt giá trị nhỏ nhất trong 50 lần, với m_{z_i} là tâm cụm mà x_i được gán vào. [ĐÁP ÁN ĐÚNG] ***\nc. Luôn chọn lần cuối cùng thứ 50, vì lần này có khả năng đã hội tụ thành một giải pháp tốt.\n\nCâu 7: Hãy chọn phát biểu đúng về Quá khớp (Overfitting): (Select one)\na. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.\nb. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn.\n*** c. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai. [ĐÁP ÁN ĐÚNG] ***\nd. Tất cả các lựa chọn khác là sai.\n\nCâu 8: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 9: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước m? (Select one or more)\n*** a. Có thể không có vector hỗ trợ. [ĐÁP ÁN ĐÚNG] ***\nb. Số lượng vector hỗ trợ phụ thuộc vào việc chọn hằng số phạt C.\nc. Số lượng vector hỗ trợ phụ thuộc vào m.\n*** d. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***\n*** e. Số lượng vector hỗ trợ độc lập với m. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 10: Với soft-margin SVM, những mẫu nào sẽ có giá trị alpha_i khác 0? (Select one or more)\n*** a. Tất cả các mẫu nằm trên siêu phẳng lề. [ĐÁP ÁN ĐÚNG] ***\nb. Tất cả các mẫu nằm ngoài lề.\n*** c. Tất cả các mẫu bị phân sai lớp. [ĐÁP ÁN ĐÚNG] ***\n*** d. Tất cả các mẫu nằm bên trong lề. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 11: Trong hồi quy tuyến tính ta thường muốn tìm một hàm f(x;w) từ không gian hàm F, trong đó w thuộc một không gian tham số W. Ta có thể nói gì về F và W? (Select one)\na. Chúng có thể giao nhau.\n*** b. Chúng không giao nhau. [ĐÁP ÁN ĐÚNG] ***\nc. Chúng là một.\nd. Là không thể nói chúng giao nhau hay không giao nhau.\n\nCâu 12: Mô hình hồi quy sau đây thuộc lớp nào? f(x) = w_0 + w_1*x_1 + ... + w_n*x_n trong đó w_0, w_1, ..., w_n là các hệ số hồi quy: (Select one)\n*** a. Mô hình tuyến tính. [ĐÁP ÁN ĐÚNG] ***\nb. Mô hình phi tuyến.\nc. Mô hình phi tham số.\n\nCâu 13: Định nghĩa \"mode\": (Select one)\n*** a. Giá trị lặp lại nhiều nhất. [ĐÁP ÁN ĐÚNG] ***\nb. Giá trị trung bình.\nc. Giá trị nằm ở giữa.\nd. Độ phân tán dữ liệu.\n\nCâu 14: Mình đang sử dụng một mạng nơ-ron nhiều tầng và nhận thấy rằng lỗi huấn luyện đang giảm và hội tụ tới một cực tiểu cục bộ. Sau đó, khi kiểm tra trên dữ liệu mới, lỗi cao bất thường. Có lẽ những điều gì đang xảy ra và chúng ta khuyên nên làm gì? (Select one or more)\na. Sử dụng cùng dữ liệu huấn luyện nhưng thêm nhiều tầng ẩn hơn.\n*** b. Dữ liệu huấn luyện không đủ lớn. Thu thập một tập dữ liệu lớn hơn và huấn luyện lại nó. [ĐÁP ÁN ĐÚNG] ***\nc. Sử dụng cách khởi tạo khác và huấn luyện mạng nhiều lần, sử dụng kết quả dự đoán trung bình của các mạng đã được huấn luyện để đưa ra dự đoán cho dữ liệu kiểm thử.\n*** d. Thử nghiệm với các tốc độ học khác nhau (learning rate) và bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 15: Hồi quy Ridge sẽ tìm w = arg min_w [ sum_{k=1}^M (y_k - w_0 - w_1*x_{k1} - ...)^2 + lambda * ||w||^2 ] khi cần học một hàm từ một tập học {(x_1,y_1), ..., (x_M,y_M)}. Tham số lambda gợi ý điều gì? (Select one or more)\n*** a. Khi lambda -> vô cùng; hàm học được sẽ có xu hướng bị underfitting. [ĐÁP ÁN ĐÚNG] ***\nb. Khi lambda -> vô cùng, hàm học được sẽ có xu hướng bị overfitting.\nc. Khi lambda -> 0 hàm học được sẽ có xu hướng bị underfitting.\nd. lambda chẳng liên quan gì đến overfitting hay underfitting.\n*** e. Khi lambda -> 0 hàm học được sẽ có xu hướng bị overfitting. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 16: Điều gì có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)\n*** a. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp. [ĐÁP ÁN ĐÚNG] ***\nb. Ảnh hưởng xấu của thời gian đánh giá.\nc. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé.\n\nCâu 17: Xét tập học sau đây (x1, x2 là các thuộc tính đầu vào và C1, C2 là các nhãn lớp):\nx1 | x2 | Class\n-1 |  1 | C2\n 0 |  1 | C1\n 0 |  2 | C2\n 1 | -1 | C2\n 1 |  0 | C2\n 1 |  2 | C1\n 2 |  2 | C2\n 2 |  3 | C1\nÁp dụng giải thuật học láng giềng gần nhất và hàm khoảng cách Euclid, sử dụng 7 láng giềng gần nhất, hãy xác định nhãn lớp cho ví dụ (x1=1, x2=1)? (Select one)\na. Không xác định\nb. C1\n*** c. C2 [ĐÁP ÁN ĐÚNG] ***\n\nCâu 18: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất (k-NN)? (Select one)\na. Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\n*** b. Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị. [ĐÁP ÁN ĐÚNG] ***\nc. Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\n\nCâu 19: Maximum A Posteriori estimation (MAP): (Select one or more)\n*** a. MAP cần biết trước phân phối tiên nghiệm về các (siêu) tham số của mô hình. [ĐÁP ÁN ĐÚNG] ***\n*** b. MAP có thể được dùng để học một mô hình từ dữ liệu. [ĐÁP ÁN ĐÚNG] ***\nc. MAP không cần biết bất kỳ thông tin gì về các siêu tham số của mô hình.\nd. MAP có thể ước lượng phân bố hậu nghiệm đầy đủ từ một tập dữ liệu.\ne. MAP có thể thực hiện suy diễn và phán đoán cho các ví dụ (quan sát) cụ thể.\n\nCâu 20: Đánh giá mô hình là: (Select one)\na. Việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu chỉ bằng cách sử dụng các kịch bản thực tế.\n*** b. Việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu bằng cách sử dụng một hoặc nhiều tập dữ liệu. [ĐÁP ÁN ĐÚNG] ***\nc. Việc khám phá của chúng ta về một mô hình đã được học để tìm ra tri thức mới.\n\nCâu 21: Với một tập dữ liệu huấn luyện rất lớn, thuật toán nào có thời gian huấn luyện nhỏ nhất? (Select one)\na. Random forests\n*** b. k-NN [ĐÁP ÁN ĐÚNG] ***\nc. SVM\nd. Neural nets\n\nCâu 22: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)\na. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai.\n*** b. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn. [ĐÁP ÁN ĐÚNG] ***\nc. Tất cả các lựa chọn khác là sai.\nd. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.\n\nCâu 23: Thuật toán Apriori làm những gì? (Select one)\na. Sinh ra những luật có confidence lớn hơn ngưỡng minconf.\nb. Sinh ra những luật có confidence nhỏ hơn ngưỡng minconf.\nc. Cắt đi những luật (tập mục) có support lớn hơn ngưỡng minsup.\n*** d. Cắt đi những luật (tập mục) có support nhỏ hơn ngưỡng minsup. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 24: Cực đại hóa khả năng (Maximum Likelihood Estimation – MLE) có thể được sử dụng để: (Select one or more)\na. Thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát).\nb. Ước lượng khả năng cực đại của một mô hình.\n*** c. Học một mô hình từ một tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***\nd. Khám phá tri thức từ mô hình đã học.\n\nCâu 25: Phát biểu nào sau đây là đúng về hàm khoảng cách Manhattan? (Select one)\na. Hàm khoảng cách Manhattan được dùng cho các biến kiểu định danh.\n*** b. Hàm khoảng cách Manhattan được dùng cho các biến thuộc tính kiểu liên tục. [ĐÁP ÁN ĐÚNG] ***\nc. Hàm khoảng cách Manhattan không dùng được cho các biến kiểu liên tục hoặc kiểu định danh.\nd. Hàm khoảng cách Manhattan được dùng cho cả biến kiểu liên tục hoặc kiểu định danh.\n\nCâu 26: Một cụm (cluster) là: (Select one)\na. Một phép toán làm việc trên cơ sở dữ liệu để biến đổi hoặc đơn giản hóa dữ liệu nhằm chuẩn bị cho thuật toán máy học hoặc khai phá dữ liệu.\nb. Là nhóm các đối tượng giống và khác nhau.\nc. Dữ liệu điển tượng trưng về một thực thể hoặc ý tưởng mà từ đó thông tin có thể được trích xuất.\n*** d. Là một nhóm các đối tượng giống nhau và chúng khác biệt lớn với các đối tượng của nhóm khác. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 27: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo): (Select one)\n*** a. Một đường đi duy nhất trong cây. [ĐÁP ÁN ĐÚNG] ***\nb. Đường đi có độ sâu lớn nhất trong cây.\nc. Tất cả các đường đi trong cây.\nd. Đường đi có độ sâu nhỏ nhất trong cây.\n\nCâu 28: Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 29: Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất? (Select one)\na. Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn.\nb. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác.\n*** c. Lý do chính là thời gian tính toán lớn. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 30: Hàm đánh giá Information Gain có xu hướng: (Select one)\na. Đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn các nút lá.\n*** b. Đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn nút gốc. [ĐÁP ÁN ĐÚNG] ***\nc. Đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn nút gốc.\nd. Đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn các nút lá.\n\nCâu 31: Rời rạc hóa dữ liệu (Discretization) là: (Select one)\n*** a. Chuyển đổi từ liên tục thành rời rạc. [ĐÁP ÁN ĐÚNG] ***\nb. Loại bỏ nhiễu/ngoại lai (outliers).\nc. Chuyển đổi từ rời rạc thành liên tục.\nd. Mở rộng dữ liệu (scale up data).\n\nCâu 32: Cho trước các tập mục kích thước là 2 (2-itemsets) và tổng số hỗ trợ (support count) của chúng như trong bảng sau đây:\n2-itemset | Count\n{i1, i2}  | 6\n{i1, i3}  | 7\n{i1, i4}  | 4\n{i2, i3}  | 6\n{i2, i4}  | 9\n{i3, i4}  | 6\nNếu ngưỡng của support count là 6, theo thuật toán Apriori, tập mục 3-itemset nào sau đây không phải là tập mục thường xuyên? (Select one)\na. {i2, i3, i4}\n*** b. {i1, i2, i4} [ĐÁP ÁN ĐÚNG] ***\nc. Tất cả các tập mục kích thước 3 (3-itemsets)\nd. {i1, i2, i3}\n\nCâu 33: Phương pháp bình phương tối thiểu học một hàm f(x) = w_0 + w_1*x_1 + ... + w_n*x_n từ một tập học có cỡ M bằng cách tìm véctơ w* = (w_0*, w_1*, ..., w_n*), trong đó: (Select one)\na. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})^2 + lambda * ||w||_2^2\nb. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})\n*** c. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})^2 [ĐÁP ÁN ĐÚNG] ***\n\nCâu 34: Đối với giải thuật học láng giềng gần nhất (k-NN), điều gì xảy ra nếu sử dụng một số lượng rất lớn các láng giềng gần nhất (k) để đưa ra dự đoán? (Select one or more)\na. Kết quả dự đoán sẽ có xu hướng trở nên chính xác hơn.\n*** b. Kết quả dự đoán sẽ có xu hướng là hiển nhiên (trivial). [ĐÁP ÁN ĐÚNG] ***\nc. Giải thuật học láng giềng gần nhất sẽ có xu hướng học quá khớp (overfitting).\n*** d. Giải thuật học láng giềng gần nhất sẽ có xu hướng học chưa khớp (underfitting). [ĐÁP ÁN ĐÚNG] ***\n\nCâu 35: Một mạng nơ-ron nhân tạo có thể được coi là một hàm phi tuyến. Hàm phi tuyến đó theo gì? (Select one)\n*** a. Tín hiệu vào x và bộ trọng số w. [ĐÁP ÁN ĐÚNG] ***\nb. Tín hiệu vào x.\nc. Bộ trọng số w.\n\nCâu 36: Tại hàm mục tiêu của soft-margin SVM có dạng (1/2)*||w||^2 + C * sum_i(xi_i). Giảm giá trị của C có thể dẫn đến: (Select one)\na. Tăng khả năng overfitting.\n*** b. Giảm khả năng overfitting. [ĐÁP ÁN ĐÚNG] ***\nc. Nhạy cảm với ngoại lai (outliers).\n\nCâu 37: Thuật toán K-means: (Select one or more)\n*** a. Có thể hội tụ tới các cụm khác nhau phụ thuộc vào cách khởi tạo tâm cụm. [ĐÁP ÁN ĐÚNG] ***\nb. Luôn hội tụ tới một cách phân cụm duy nhất.\n*** c. Nhạy cảm với dữ liệu ngoại lai (outliers). [ĐÁP ÁN ĐÚNG] ***\n\nCâu 38: Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 39: Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.? (Select one)\n*** a. True [ĐÁP ÁN ĐÚNG] ***\nb. False\n\nCâu 40: Những phát biểu nào sau đây là đúng về bài toán đối ngẫu và SVM? (Select one or more)\n*** a. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức tuyến tính. [ĐÁP ÁN ĐÚNG] ***\n*** b. Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của x_i và x_j cho tất cả i, j, và không cần thông tin cụ thể của phi(x_i). [ĐÁP ÁN ĐÚNG] ***\nc. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức bậc 2.\n\nCâu 41: Phân loại Bayes là: (Select one)\na. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện.\n*** b. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm. [ĐÁP ÁN ĐÚNG] ***\nc. Một lớp các thuật toán mà sử dụng Information Gain.\n\nCâu 42: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\n*** a. Đúng. [ĐÁP ÁN ĐÚNG] ***\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính.\nc. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính.\n\nCâu 43: Phát biểu nào sau đây là phù hợp nhất về lựa chọn mô hình (model selection)? (Select one)\n*** a. Lựa chọn mô hình quan tâm đến việc tìm thiết đặt tốt nhất về dữ liệu, tham số trong một mô hình khi huấn luyện nó từ một tập dữ liệu. Đôi khi nó cũng nói đến việc lựa chọn một trong số các mô hình đang có. [ĐÁP ÁN ĐÚNG] ***\nb. Các phát biểu khác đều sai.\nc. Chỉ quan tâm đến việc lựa chọn một mô hình tốt nhất từ một tập đang có.\n\nCâu 44: Hãy chọn phát biểu đúng về đánh giá chéo (Cross-validation): (Select one or more)\n*** a. Đánh giá chéo có thể được dùng để đánh giá hiệu quả và lựa chọn tham số cho một mô hình học máy. [ĐÁP ÁN ĐÚNG] ***\nb. Đánh giá chéo không tốn kém thời gian.\n*** c. Đánh giá chéo có thể tốn thời gian. [ĐÁP ÁN ĐÚNG] ***\nd. Đánh giá chéo không bị ảnh hưởng bởi sự ngẫu nhiên, nghĩa là việc chia tập dữ liệu một cách ngẫu nhiên không làm ảnh hưởng nhiều đến kết quả đánh giá.\ne. Đánh giá chéo (Cross-validation) chỉ được sử dụng để đánh giá hiệu quả của một mô hình học máy."
+        "extractedText": "ĐỀ ÔN TẬP TRẮC NGHIỆM CUỐI KỲ – HỌC MÁY (2022)\r\nPrepared by sak\r\n(Đáp án đúng được đánh dấu nổi bật bằng *** và [ĐÁP ÁN ĐÚNG])\r\n\r\n------------------------------------------------------------\r\nCâu 1: Cho tập dữ liệu gồm các điểm dữ liệu sau: A(0;2), B(0;1) và C(1;0). Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)\r\na. A và C\r\n*** b. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***\r\nc. C và trung điểm AB\r\nd. A và B\r\n\r\nCâu 2: Trong mạng nơ-ron, ưu điểm của hàm kích hoạt ReLU so với Sigmoid là gì? (Select one)\r\n*** a. ReLU chấp nhận tính toán lan truyền ngược gradient nhanh hơn. [ĐÁP ÁN ĐÚNG] ***\r\nb. ReLU có thể sử dụng cho từng đầu ra, trong khi hàm Sigmoid thì không thể.\r\nc. ReLU chấp nhận mô hình học một đường quyết định phi tuyến.\r\nd. ... (lựa chọn bị khuất trong ảnh)\r\n\r\nCâu 3: Cây quyết định (Decision Tree): (Select one)\r\na. Không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát.\r\nb. Là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát.\r\n*** c. Là một phương pháp học có giám sát. [ĐÁP ÁN ĐÚNG] ***\r\nd. Là một phương pháp học không giám sát.\r\n\r\nCâu 4: Một biến quan sát được có thể biểu diễn: (Select one)\r\na. Bất kể thứ gì.\r\nb. Một sự kiện mà không thể quan sát được.\r\nc. Một sự kiện mà có thể quan sát được hoặc không.\r\n*** d. Một sự kiện mà có thể quan sát được trong thực tế. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 5: Hàm đánh giá nào để chọn thuộc tính kiểm tra là phù hợp nhất đối với các biến (thuộc tính) kiểu định danh có nhiều giá trị? (Select one)\r\na. Entropy\r\n*** b. Gain Ratio [ĐÁP ÁN ĐÚNG] ***\r\nc. Information Gain\r\nd. Gini Index (nếu có)\r\n\r\nCâu 6: Cho trước tập dữ liệu không có nhãn gồm N điểm dữ liệu {x1, x2, ..., xN}. Chúng ta chạy K-means với 50 lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm K) và thu được 50 bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn 1 kết quả từ 50 kết quả trên để sử dụng? (Select one)\r\na. Chỉ có cách duy nhất để chọn là yêu cầu dữ liệu phải có nhãn trước.\r\n*** b. Chọn kết quả mà (1/N) * sum_{i=1}^N ||x_i - m_{z_i}||^2 đạt giá trị nhỏ nhất trong 50 lần, với m_{z_i} là tâm cụm mà x_i được gán vào. [ĐÁP ÁN ĐÚNG] ***\r\nc. Luôn chọn lần cuối cùng thứ 50, vì lần này có khả năng đã hội tụ thành một giải pháp tốt.\r\n\r\nCâu 7: Hãy chọn phát biểu đúng về Quá khớp (Overfitting): (Select one)\r\na. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.\r\nb. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn.\r\n*** c. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai. [ĐÁP ÁN ĐÚNG] ***\r\nd. Tất cả các lựa chọn khác là sai.\r\n\r\nCâu 8: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 9: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước m? (Select one or more)\r\n*** a. Có thể không có vector hỗ trợ. [ĐÁP ÁN ĐÚNG] ***\r\nb. Số lượng vector hỗ trợ phụ thuộc vào việc chọn hằng số phạt C.\r\nc. Số lượng vector hỗ trợ phụ thuộc vào m.\r\n*** d. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***\r\n*** e. Số lượng vector hỗ trợ độc lập với m. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 10: Với soft-margin SVM, những mẫu nào sẽ có giá trị alpha_i khác 0? (Select one or more)\r\n*** a. Tất cả các mẫu nằm trên siêu phẳng lề. [ĐÁP ÁN ĐÚNG] ***\r\nb. Tất cả các mẫu nằm ngoài lề.\r\n*** c. Tất cả các mẫu bị phân sai lớp. [ĐÁP ÁN ĐÚNG] ***\r\n*** d. Tất cả các mẫu nằm bên trong lề. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 11: Trong hồi quy tuyến tính ta thường muốn tìm một hàm f(x;w) từ không gian hàm F, trong đó w thuộc một không gian tham số W. Ta có thể nói gì về F và W? (Select one)\r\na. Chúng có thể giao nhau.\r\n*** b. Chúng không giao nhau. [ĐÁP ÁN ĐÚNG] ***\r\nc. Chúng là một.\r\nd. Là không thể nói chúng giao nhau hay không giao nhau.\r\n\r\nCâu 12: Mô hình hồi quy sau đây thuộc lớp nào? f(x) = w_0 + w_1*x_1 + ... + w_n*x_n trong đó w_0, w_1, ..., w_n là các hệ số hồi quy: (Select one)\r\n*** a. Mô hình tuyến tính. [ĐÁP ÁN ĐÚNG] ***\r\nb. Mô hình phi tuyến.\r\nc. Mô hình phi tham số.\r\n\r\nCâu 13: Định nghĩa \"mode\": (Select one)\r\n*** a. Giá trị lặp lại nhiều nhất. [ĐÁP ÁN ĐÚNG] ***\r\nb. Giá trị trung bình.\r\nc. Giá trị nằm ở giữa.\r\nd. Độ phân tán dữ liệu.\r\n\r\nCâu 14: Mình đang sử dụng một mạng nơ-ron nhiều tầng và nhận thấy rằng lỗi huấn luyện đang giảm và hội tụ tới một cực tiểu cục bộ. Sau đó, khi kiểm tra trên dữ liệu mới, lỗi cao bất thường. Có lẽ những điều gì đang xảy ra và chúng ta khuyên nên làm gì? (Select one or more)\r\na. Sử dụng cùng dữ liệu huấn luyện nhưng thêm nhiều tầng ẩn hơn.\r\n*** b. Dữ liệu huấn luyện không đủ lớn. Thu thập một tập dữ liệu lớn hơn và huấn luyện lại nó. [ĐÁP ÁN ĐÚNG] ***\r\nc. Sử dụng cách khởi tạo khác và huấn luyện mạng nhiều lần, sử dụng kết quả dự đoán trung bình của các mạng đã được huấn luyện để đưa ra dự đoán cho dữ liệu kiểm thử.\r\n*** d. Thử nghiệm với các tốc độ học khác nhau (learning rate) và bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 15: Hồi quy Ridge sẽ tìm w = arg min_w [ sum_{k=1}^M (y_k - w_0 - w_1*x_{k1} - ...)^2 + lambda * ||w||^2 ] khi cần học một hàm từ một tập học {(x_1,y_1), ..., (x_M,y_M)}. Tham số lambda gợi ý điều gì? (Select one or more)\r\n*** a. Khi lambda -> vô cùng; hàm học được sẽ có xu hướng bị underfitting. [ĐÁP ÁN ĐÚNG] ***\r\nb. Khi lambda -> vô cùng, hàm học được sẽ có xu hướng bị overfitting.\r\nc. Khi lambda -> 0 hàm học được sẽ có xu hướng bị underfitting.\r\nd. lambda chẳng liên quan gì đến overfitting hay underfitting.\r\n*** e. Khi lambda -> 0 hàm học được sẽ có xu hướng bị overfitting. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 16: Điều gì có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)\r\n*** a. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp. [ĐÁP ÁN ĐÚNG] ***\r\nb. Ảnh hưởng xấu của thời gian đánh giá.\r\nc. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé.\r\n\r\nCâu 17: Xét tập học sau đây (x1, x2 là các thuộc tính đầu vào và C1, C2 là các nhãn lớp):\r\nx1 | x2 | Class\r\n-1 |  1 | C2\r\n 0 |  1 | C1\r\n 0 |  2 | C2\r\n 1 | -1 | C2\r\n 1 |  0 | C2\r\n 1 |  2 | C1\r\n 2 |  2 | C2\r\n 2 |  3 | C1\r\nÁp dụng giải thuật học láng giềng gần nhất và hàm khoảng cách Euclid, sử dụng 7 láng giềng gần nhất, hãy xác định nhãn lớp cho ví dụ (x1=1, x2=1)? (Select one)\r\na. Không xác định\r\nb. C1\r\n*** c. C2 [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 18: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất (k-NN)? (Select one)\r\na. Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\r\n*** b. Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị. [ĐÁP ÁN ĐÚNG] ***\r\nc. Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\r\n\r\nCâu 19: Maximum A Posteriori estimation (MAP): (Select one or more)\r\n*** a. MAP cần biết trước phân phối tiên nghiệm về các (siêu) tham số của mô hình. [ĐÁP ÁN ĐÚNG] ***\r\n*** b. MAP có thể được dùng để học một mô hình từ dữ liệu. [ĐÁP ÁN ĐÚNG] ***\r\nc. MAP không cần biết bất kỳ thông tin gì về các siêu tham số của mô hình.\r\nd. MAP có thể ước lượng phân bố hậu nghiệm đầy đủ từ một tập dữ liệu.\r\ne. MAP có thể thực hiện suy diễn và phán đoán cho các ví dụ (quan sát) cụ thể.\r\n\r\nCâu 20: Đánh giá mô hình là: (Select one)\r\na. Việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu chỉ bằng cách sử dụng các kịch bản thực tế.\r\n*** b. Việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu bằng cách sử dụng một hoặc nhiều tập dữ liệu. [ĐÁP ÁN ĐÚNG] ***\r\nc. Việc khám phá của chúng ta về một mô hình đã được học để tìm ra tri thức mới.\r\n\r\nCâu 21: Với một tập dữ liệu huấn luyện rất lớn, thuật toán nào có thời gian huấn luyện nhỏ nhất? (Select one)\r\na. Random forests\r\n*** b. k-NN [ĐÁP ÁN ĐÚNG] ***\r\nc. SVM\r\nd. Neural nets\r\n\r\nCâu 22: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)\r\na. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai.\r\n*** b. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn. [ĐÁP ÁN ĐÚNG] ***\r\nc. Tất cả các lựa chọn khác là sai.\r\nd. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.\r\n\r\nCâu 23: Thuật toán Apriori làm những gì? (Select one)\r\na. Sinh ra những luật có confidence lớn hơn ngưỡng minconf.\r\nb. Sinh ra những luật có confidence nhỏ hơn ngưỡng minconf.\r\nc. Cắt đi những luật (tập mục) có support lớn hơn ngưỡng minsup.\r\n*** d. Cắt đi những luật (tập mục) có support nhỏ hơn ngưỡng minsup. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 24: Cực đại hóa khả năng (Maximum Likelihood Estimation – MLE) có thể được sử dụng để: (Select one or more)\r\na. Thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát).\r\nb. Ước lượng khả năng cực đại của một mô hình.\r\n*** c. Học một mô hình từ một tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***\r\nd. Khám phá tri thức từ mô hình đã học.\r\n\r\nCâu 25: Phát biểu nào sau đây là đúng về hàm khoảng cách Manhattan? (Select one)\r\na. Hàm khoảng cách Manhattan được dùng cho các biến kiểu định danh.\r\n*** b. Hàm khoảng cách Manhattan được dùng cho các biến thuộc tính kiểu liên tục. [ĐÁP ÁN ĐÚNG] ***\r\nc. Hàm khoảng cách Manhattan không dùng được cho các biến kiểu liên tục hoặc kiểu định danh.\r\nd. Hàm khoảng cách Manhattan được dùng cho cả biến kiểu liên tục hoặc kiểu định danh.\r\n\r\nCâu 26: Một cụm (cluster) là: (Select one)\r\na. Một phép toán làm việc trên cơ sở dữ liệu để biến đổi hoặc đơn giản hóa dữ liệu nhằm chuẩn bị cho thuật toán máy học hoặc khai phá dữ liệu.\r\nb. Là nhóm các đối tượng giống và khác nhau.\r\nc. Dữ liệu điển tượng trưng về một thực thể hoặc ý tưởng mà từ đó thông tin có thể được trích xuất.\r\n*** d. Là một nhóm các đối tượng giống nhau và chúng khác biệt lớn với các đối tượng của nhóm khác. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 27: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo): (Select one)\r\n*** a. Một đường đi duy nhất trong cây. [ĐÁP ÁN ĐÚNG] ***\r\nb. Đường đi có độ sâu lớn nhất trong cây.\r\nc. Tất cả các đường đi trong cây.\r\nd. Đường đi có độ sâu nhỏ nhất trong cây.\r\n\r\nCâu 28: Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 29: Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất? (Select one)\r\na. Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn.\r\nb. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác.\r\n*** c. Lý do chính là thời gian tính toán lớn. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 30: Hàm đánh giá Information Gain có xu hướng: (Select one)\r\na. Đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn các nút lá.\r\n*** b. Đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn nút gốc. [ĐÁP ÁN ĐÚNG] ***\r\nc. Đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn nút gốc.\r\nd. Đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn các nút lá.\r\n\r\nCâu 31: Rời rạc hóa dữ liệu (Discretization) là: (Select one)\r\n*** a. Chuyển đổi từ liên tục thành rời rạc. [ĐÁP ÁN ĐÚNG] ***\r\nb. Loại bỏ nhiễu/ngoại lai (outliers).\r\nc. Chuyển đổi từ rời rạc thành liên tục.\r\nd. Mở rộng dữ liệu (scale up data).\r\n\r\nCâu 32: Cho trước các tập mục kích thước là 2 (2-itemsets) và tổng số hỗ trợ (support count) của chúng như trong bảng sau đây:\r\n2-itemset | Count\r\n{i1, i2}  | 6\r\n{i1, i3}  | 7\r\n{i1, i4}  | 4\r\n{i2, i3}  | 6\r\n{i2, i4}  | 9\r\n{i3, i4}  | 6\r\nNếu ngưỡng của support count là 6, theo thuật toán Apriori, tập mục 3-itemset nào sau đây không phải là tập mục thường xuyên? (Select one)\r\na. {i2, i3, i4}\r\n*** b. {i1, i2, i4} [ĐÁP ÁN ĐÚNG] ***\r\nc. Tất cả các tập mục kích thước 3 (3-itemsets)\r\nd. {i1, i2, i3}\r\n\r\nCâu 33: Phương pháp bình phương tối thiểu học một hàm f(x) = w_0 + w_1*x_1 + ... + w_n*x_n từ một tập học có cỡ M bằng cách tìm véctơ w* = (w_0*, w_1*, ..., w_n*), trong đó: (Select one)\r\na. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})^2 + lambda * ||w||_2^2\r\nb. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})\r\n*** c. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})^2 [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 34: Đối với giải thuật học láng giềng gần nhất (k-NN), điều gì xảy ra nếu sử dụng một số lượng rất lớn các láng giềng gần nhất (k) để đưa ra dự đoán? (Select one or more)\r\na. Kết quả dự đoán sẽ có xu hướng trở nên chính xác hơn.\r\n*** b. Kết quả dự đoán sẽ có xu hướng là hiển nhiên (trivial). [ĐÁP ÁN ĐÚNG] ***\r\nc. Giải thuật học láng giềng gần nhất sẽ có xu hướng học quá khớp (overfitting).\r\n*** d. Giải thuật học láng giềng gần nhất sẽ có xu hướng học chưa khớp (underfitting). [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 35: Một mạng nơ-ron nhân tạo có thể được coi là một hàm phi tuyến. Hàm phi tuyến đó theo gì? (Select one)\r\n*** a. Tín hiệu vào x và bộ trọng số w. [ĐÁP ÁN ĐÚNG] ***\r\nb. Tín hiệu vào x.\r\nc. Bộ trọng số w.\r\n\r\nCâu 36: Tại hàm mục tiêu của soft-margin SVM có dạng (1/2)*||w||^2 + C * sum_i(xi_i). Giảm giá trị của C có thể dẫn đến: (Select one)\r\na. Tăng khả năng overfitting.\r\n*** b. Giảm khả năng overfitting. [ĐÁP ÁN ĐÚNG] ***\r\nc. Nhạy cảm với ngoại lai (outliers).\r\n\r\nCâu 37: Thuật toán K-means: (Select one or more)\r\n*** a. Có thể hội tụ tới các cụm khác nhau phụ thuộc vào cách khởi tạo tâm cụm. [ĐÁP ÁN ĐÚNG] ***\r\nb. Luôn hội tụ tới một cách phân cụm duy nhất.\r\n*** c. Nhạy cảm với dữ liệu ngoại lai (outliers). [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 38: Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 39: Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.? (Select one)\r\n*** a. True [ĐÁP ÁN ĐÚNG] ***\r\nb. False\r\n\r\nCâu 40: Những phát biểu nào sau đây là đúng về bài toán đối ngẫu và SVM? (Select one or more)\r\n*** a. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức tuyến tính. [ĐÁP ÁN ĐÚNG] ***\r\n*** b. Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của x_i và x_j cho tất cả i, j, và không cần thông tin cụ thể của phi(x_i). [ĐÁP ÁN ĐÚNG] ***\r\nc. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức bậc 2.\r\n\r\nCâu 41: Phân loại Bayes là: (Select one)\r\na. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện.\r\n*** b. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm. [ĐÁP ÁN ĐÚNG] ***\r\nc. Một lớp các thuật toán mà sử dụng Information Gain.\r\n\r\nCâu 42: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\r\n*** a. Đúng. [ĐÁP ÁN ĐÚNG] ***\r\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính.\r\nc. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính.\r\n\r\nCâu 43: Phát biểu nào sau đây là phù hợp nhất về lựa chọn mô hình (model selection)? (Select one)\r\n*** a. Lựa chọn mô hình quan tâm đến việc tìm thiết đặt tốt nhất về dữ liệu, tham số trong một mô hình khi huấn luyện nó từ một tập dữ liệu. Đôi khi nó cũng nói đến việc lựa chọn một trong số các mô hình đang có. [ĐÁP ÁN ĐÚNG] ***\r\nb. Các phát biểu khác đều sai.\r\nc. Chỉ quan tâm đến việc lựa chọn một mô hình tốt nhất từ một tập đang có.\r\n\r\nCâu 44: Hãy chọn phát biểu đúng về đánh giá chéo (Cross-validation): (Select one or more)\r\n*** a. Đánh giá chéo có thể được dùng để đánh giá hiệu quả và lựa chọn tham số cho một mô hình học máy. [ĐÁP ÁN ĐÚNG] ***\r\nb. Đánh giá chéo không tốn kém thời gian.\r\n*** c. Đánh giá chéo có thể tốn thời gian. [ĐÁP ÁN ĐÚNG] ***\r\nd. Đánh giá chéo không bị ảnh hưởng bởi sự ngẫu nhiên, nghĩa là việc chia tập dữ liệu một cách ngẫu nhiên không làm ảnh hưởng nhiều đến kết quả đánh giá.\r\ne. Đánh giá chéo (Cross-validation) chỉ được sử dụng để đánh giá hiệu quả của một mô hình học máy."
       }
     ],
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2",
@@ -126,6 +127,46 @@ export const GENERATED_EXAMS: Exam[] = [
     ],
     "createdAt": "2026-12-18T15:34:08.718Z",
     "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222",
+    "ownerId": "project",
+    "title": "SE Final 20222",
+    "university": "examIT1",
+    "subject": "Software Engineering",
+    "academicYear": "2026",
+    "semester": "Main",
+    "examType": "Final",
+    "description": "",
+    "processingStatus": "extracted",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 45,
+    "verifiedCount": 41,
+    "documents": [
+      {
+        "id": "doc_software_engineering_se_final_20222",
+        "examId": "exam_software_engineering_se_final_20222",
+        "fileName": "SE_Final_20222.txt",
+        "mimeType": "text/plain",
+        "fileSize": 19553,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Software%20Engineering/SE_Final_20222.txt",
+        "uploadedAt": "2026-12-18T16:21:39.457Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_software_engineering_se_final_20222_p1",
+        "documentId": "doc_software_engineering_se_final_20222",
+        "pageNumber": 1,
+        "extractedText": "Câu 1: Lựa chọn nào dưới đây để chỉ một yêu cầu chức năng của hệ thống? (Select one)\r\na. Khả năng bảo trì được\r\nb. Tính khả chuyển của hệ thống\r\nc. Không lựa chọn nào đúng\r\n*** d. Tính đúng đắn của hệ thống [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 2: Chọn phát biểu đúng nhất của Kho dữ liệu trong mô hình hướng luồng dữ liệu DFD (Select one)\r\na. Là tiền đề để xây dựng các thực thể dữ liệu khi PT Hệ thống về dữ liệu\r\nb. Là 1 trong 5 thành phần của mô hình DFD\r\n*** c. Là nơi lưu trữ dữ liệu cần thiết, lâu dài cho các tiến trình xử lý của hệ thống [ĐÁP ÁN ĐÚNG] ***\r\nd. Là nơi lưu trữ dữ liệu cho Hệ thống\r\n\r\nCâu 3: Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là: (Select one)\r\na. Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình\r\nb. Trực quan hóa các module chương trình\r\nc. Kiểm tra độ chính xác của chương trình so với yêu cầu\r\n*** d. Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 4: Phát biểu nào sau đây đúng cho mô hình thác nước? (Select one)\r\na. Vòng đời phát triển liên quan đến khách hàng để cải thiện năng suất và giảm rủi ro thay đổi\r\nb. Vòng đời phát triển là một chuỗi các giai đoạn tuyến tính, trong đó đầu ra của giai đoạn trước được sử dụng làm đầu vào của giai đoạn hiện tại và có thể quay lại các giai đoạn trước để sửa đổi hoặc sửa lỗi (nếu có)\r\n*** c. Việc phát triển phần mềm được thực hiện tuần tự, kết quả của giai đoạn trước được sử dụng làm đầu vào cho giai đoạn tiếp theo và không thể quay lại các giai đoạn trước [ĐÁP ÁN ĐÚNG] ***\r\nd. Một ứng dụng được chia thành nhiều phần khác nhau, mỗi phần được phát triển độc lập với nhau, các bản phát hành của sản phẩm được tạo ra bởi sự tích hợp dần dần của các bộ phận này\r\n\r\nCâu 5: Chọn phát biểu đúng nhất về dự án: (Select one)\r\n*** a. Một dự án là một tập công việc có thời hạn nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất. [ĐÁP ÁN ĐÚNG] ***\r\nb. Dự án là quá trình làm ra sản phẩm là phần mềm.\r\nc. Một dự án là một tập công việc có thời hạn nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất và luôn thành công.\r\nd. Một dự án là một tập công việc nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất thỏa mãn các ràng buộc về chất lượng, thời hạn và kinh phí\r\n\r\nCâu 6: Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây? (Select one)\r\n[img: images/q6.png]\r\na. Một Tenant có thể liên kết với cùng 1 Flat nhiều lần qua các Leasing Contract khác nhau\r\n*** b. Một Flat có thể liên kết với nhiều Tenant thông qua cùng 1 Leasing Contract [ĐÁP ÁN ĐÚNG] ***\r\nc. Nếu 1 Flat bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo\r\nd. Nếu 1 Tenant bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo\r\ne. Một Flat có thể liên kết với nhiều Tenant thông qua các Leasing Contract khác nhau\r\n\r\nCâu 7: Nhiệm vụ của thiết kế chi tiết: (Select one)\r\na. Là thiết kế đi sau thiết kế tổng thể chuẩn bị cho bước cài đặt\r\nb. Là thiết các lớp/mô đun cùng với giải thuật và cấu trúc dữ liệu; thiết kế giao diện\r\nc. Là thiết kế cơ sở dữ liệu\r\n*** d. Tất cả các mục trên [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 8: Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)\r\na. Tuyến tính - Linear\r\n*** b. Incremental & Iterative [ĐÁP ÁN ĐÚNG] ***\r\nc. Lặp - Iterative\r\nd. Tăng dần - Incremental\r\n\r\nCâu 9: Một chu trình động (dynamic process) cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm theo các yêu cầu của khách hàng hay không. (Select one)\r\na. Đảm bảo chất lượng\r\nb. Quản lý chất lượng\r\nc. Verification - Xác minh\r\n*** d. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 10: Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)\r\na. Waterfall\r\nb. RAD\r\nc. Prototype\r\n*** d. Spiral [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 11: Trong mô hình Agile Scrum, đâu là vai trò của kĩ sư kiểm thử phần mềm? (Select one)\r\na. Tạo kịch bản kiểm thử tự động\r\nb. Trong Scrum không có vai trò Kĩ sư kiểm thử (Tester)\r\nc. Gửi báo cáo thực hiện kiểm thử cho các bên liên quan (người phát triển, quản lý dự án, khách hàng, đối tác,...)\r\n*** d. Tìm lỗi của thành phần phát triển trong sprint hiện tại [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 12: Công nghệ phần mềm được hiểu là một lĩnh vực ...... nhằm phát triển phần mềm. (Select one)\r\na. Nghiên cứu các quy trình mới, các phương pháp và kỹ thuật liên quan\r\nb. Áp dụng các phương pháp luận và các kỹ thuật\r\nc. Áp dụng các quy trình một cách có hệ thống\r\n*** d. Tất cả các đáp án [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 13: Theo định nghĩa về baseline trong quản lý cấu hình phần mềm, phát biểu nào sau đây là đúng? (Select one)\r\na. Khi có một thay đổi được tạo ra, có thể cập nhật trực tiếp vào baseline và thông báo cho các bên có liên quan về thay đổi này một cách chính thống\r\nb. Baseline chứa tất cả các yếu tố khác nhau được biết đến với tên chúng là yếu tố cấu hình phần mềm (software configuration items)\r\n*** c. Baseline là cơ sở để phát triển hệ thống tại các cột mốc của quá trình phát triển, khi một thay đổi được tạo ra cần phải có sự đồng thuận của tất cả các bên trong dự án mới được cập nhật vào baseline. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 14: Một cấu hình PM thường gồm: (Select one)\r\na. Chương trình (code)\r\n*** b. Tất cả các thành phần trên [ĐÁP ÁN ĐÚNG] ***\r\nc. Tài liệu (Document)\r\nd. Dữ liệu Data\r\n\r\nCâu 15: Mô hình tăng dần (incremental) khác với mô hình xoáy ốc (spiral) ở điểm nào? (Select one)\r\n*** a. Tiến độ dự án có thể ước tính được với mô hình tăng dần [ĐÁP ÁN ĐÚNG] ***\r\nb. Tất cả các lựa chọn trên đều đúng\r\nc. Khách hàng có thể nhìn thấy toàn bộ hệ thống từ các pha sớm trong mô hình tăng dần\r\nd. Thay đổi yêu cầu phần mềm có thể được thêm vào trong mô hình tăng dần\r\n\r\nCâu 16: Nhược điểm lớn nhất của mô hình xoắn ốc là gì? (Select one)\r\na. Làm việc không tốt lắm với các dự án vừa và nhỏ\r\nb. Tài liệu hoá mỗi giai đoạn và đảm bảo sự đồng thuận giữa các bên liên quan\r\nc. Các chức năng mới có thể được thêm vào dự án ở các pha muộn\r\n*** d. Phân tích rủi ro quá nhiều mà đây là một hoạt động tương đối phức tạp [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 17: Lựa chọn nào sau đây đúng là một giá trị trong những Tuyên ngôn về Agile? (Select one)\r\na. Đáp ứng sự thay đổi dựa trên tài liệu toàn diện\r\nb. Các cá nhân và tương tác giữa các cá nhân để tuân thủ kế hoạch\r\nc. Cộng tác với khách hàng trong quá trình đàm phán hợp\r\nd. Phần mềm làm việc dựa trên các quy trình và công cụ\r\n\r\nCâu 18: Trong những vấn đề sau, vấn đề nào không thuộc phạm vi quản trị dự án? (Select one)\r\na. Lập kế hoạch dự án\r\nb. Tất cả các vấn đề liệt kê ở đây đều thuộc phạm vi quản trị dự án\r\nc. Đảm bảo chất lượng\r\nd. Kiểm tra phạm vi\r\n\r\nCâu 19: Thông báo cho kỹ sư phát triển loại bug nào cần được sửa chữa trước được gọi là ...... (Select one)\r\na. thiết lập mức độ nghiêm trọng của bug\r\n*** b. thiết lập mức độ ưu tiên của bug [ĐÁP ÁN ĐÚNG] ***\r\nc. khả năng có thể sửa chữa được của bug\r\nd. khả năng theo vết bug\r\n\r\nCâu 20: Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)\r\n*** a. Chú thích cho từng dòng lệnh trong mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\nb. Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết\r\nc. Mỗi function/method phải có một nhiệm vụ rõ ràng\r\nd. Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả\r\n\r\nCâu 21: Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)\r\na. MySQL, Access, Python\r\nb. Windows, Office, Unikey\r\n*** c. Windows, Partition Magic, Antivirus, File Management [ĐÁP ÁN ĐÚNG] ***\r\nd. Tất cả các lựa chọn trên đều đúng\r\n\r\nCâu 22: Đâu là phát biểu đúng về mức độ kiểm thử? (Select one)\r\n*** a. Kiểm thử hệ thống và kiểm thử tích hợp [ĐÁP ÁN ĐÚNG] ***\r\nb. Kiểm thử đơn vị và kiểm thử cấu trúc\r\nc. Kiểm thử hồi quy\r\nd. Kiểm thử vận hành\r\n\r\nCâu 23: Khái niệm về thiết kế phần mềm: (Select one)\r\na. Là các thiết kế tổng thể và thiết kế chi tiết\r\nb. Thiết kế chương trình, dữ liệu và giao diện\r\nc. Là 1 trong các giai đoạn của vòng đời phần mềm\r\nd. Là giai đoạn tiếp theo của PT nhằm xây dựng mô hình vật lý của PM về xử lý, dữ liệu, giao diện\r\n\r\nCâu 24: Kiểm thử được thực hiện bằng cách xác thực mã nguồn được gọi là gì?. (Select one)\r\n*** a. Kiểm thử hộp trắng [ĐÁP ÁN ĐÚNG] ***\r\nb. Kiểm thử đơn vị\r\nc. Kiểm thử hộp đen\r\nd. Kiểm thử hồi quy\r\n\r\nCâu 25: Hình vẽ sau đây mô tả loại mô hình chế thử nào? (Select one)\r\n[img: images/q25.png]\r\na. Throwaway Prototype\r\nb. Evolutionary Prototype\r\nc. Requirement Prototype\r\nd. Incremental Prototype\r\n\r\nCâu 26: Thực hiện kiểm thử lại toàn bộ hệ thống phần mềm sau khi một thay đổi được tạo ra được gọi là gì? (Select one)\r\na. Kiểm thử hệ thống\r\nb. Kiểm thử tích hợp\r\nc. Kiểm thử lại (retesting)\r\n*** d. Kiểm thử hồi quy [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 27: Hình ảnh sau đây mô tả kiến trúc đơn giản của một hệ điều hành, hãy cho biết hình ảnh phù hợp với kiểu kiến trúc nào? (Select one)\r\n[img: images/q27.png]\r\na. Kiến trúc lấy dữ liệu làm trung tâm\r\nb. Kiến trúc luồng dữ liệu (đường ống và bộ lọc)\r\n*** c. Kiến trúc phân lớp [ĐÁP ÁN ĐÚNG] ***\r\nd. Kiến trúc gọi và trả về\r\n\r\nCâu 28: Mục đích của lược đồ Burndown Chart là gì? (Select one)\r\na. Hiển thị tiến độ của dự án\r\n*** b. Đánh giá lượng công việc còn lại theo thời gian [ĐÁP ÁN ĐÚNG] ***\r\nc. Tốc độ hoàn thành công việc của các thành viên trong Sprint\r\nd. Đánh giá mức độ hoàn thành công việc theo thời gian\r\n\r\nCâu 29: Trong mô hình Agile Scrum, đâu là vai trò của kĩ sư kiểm thử phần mềm? (Select one)\r\na. Gửi báo cáo thực hiện kiểm thử cho các bên liên quan (người phát triển, quản lý dự án, khách hàng, đối tác,...)\r\nb. Tạo kịch bản kiểm thử tự động\r\n*** c. Tìm lỗi của thành phần phát triển trong sprint hiện tại [ĐÁP ÁN ĐÚNG] ***\r\nd. Trong Scrum không có vai trò Kĩ sư kiểm thử (Tester)\r\n\r\nCâu 30: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)\r\na. Waterfall & Spiral\r\n*** b. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***\r\nc. Incremental & Prototype\r\nd. Waterfall & RAD\r\n\r\nCâu 31: Kĩ thuật cho phép tính toán ngày bắt đầu sớm và ngày kết thúc sớm trong mạng lịch trình? (Select one)\r\n*** a. Forward Pass - thực hiện từ node đầu tiên đến node cuối cùng trong mạng [ĐÁP ÁN ĐÚNG] ***\r\nb. Kỹ thuật phân tích\r\nc. Backward Pass - thực hiện ngược từ node cuối cùng trở về node đầu tiên trong mạng\r\nd. Kỹ thuật ước lượng 3 điểm\r\n\r\nCâu 32: Lựa chọn nào chỉ ra ưu điểm quan trọng nhất của mô hình tăng dần? (Select one)\r\na. Dễ dàng kiểm thử và sửa lỗi\r\nb. Mô hình này thường được dùng khi muốn phát triển một sản phẩm nhanh chóng đẩy ra thị trường\r\nc. Dễ dàng kiểm thử và sửa lỗi, nhanh chóng đẩy sản phẩm ra thị trường\r\n*** d. Khách hàng có thể phản hồi về từng phiên bản ”tăng dần” [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 33: Lựa chọn nào sau đây không phải là một mục tiêu của việc xây dựng phần mềm? (Select one)\r\na. Thực hiện các tác vụ theo chỉ định của thiết kế\r\n*** b. Làm cho mã nguồn dễ đọc, dễ hiểu hơn [ĐÁP ÁN ĐÚNG] ***\r\nc. Giảm chi phí của các giai đoạn kiểm thử và bảo trì\r\nd. Biên soạn tài liệu đi kèm với mã nguồn\r\n\r\nCâu 34: Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây (Select one)\r\n[img: images/q34.png]\r\na. Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 và A2\r\n*** b. Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 [ĐÁP ÁN ĐÚNG] ***\r\nc. Một thể hiện không trực tiếp của lớp A có thể liên kết với một thể hiện của lớp A2\r\nd. Một đối tượng của lớp A1 có quan hệ với lớp A thông qua quan hệ ”là một phần”\r\n\r\nCâu 35: Hình vẽ sau mô tả loại mô hình chế thử nào? (Select one)\r\n[img: images/q35.png]\r\na. Incremental Prototype\r\nb. Throwaway Prototype\r\n*** c. Requirement Prototype [ĐÁP ÁN ĐÚNG] ***\r\nd. Evolutionary Prototype\r\n\r\nCâu 36: Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): {\\it A mother cooks dinner together with her daughter. In the course of that, the mother always has to mix the cocktail - Một người mẹ nấu bữa tối cùng với con gái, trong quá trình thực hiện điều đó, người mẹ luôn luôn là người thực hiện việc pha chế cốc-tai}. (Select one)\r\n*** a. [img: images/q36_a.png] [ĐÁP ÁN ĐÚNG] ***\r\nb. [img: images/q36_b.png]\r\nc. [img: images/q36_c.png]\r\nd. [img: images/q36_d.png]\r\n\r\nCâu 37: Công cụ đặc tả hình thức các yêu cầu chức năng của phần mềm theo tiếp cận cấu trúc. Chọn phát biểu đúng nhất. (Select one)\r\na. Tất cả các mục trên\r\nb. Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri, ngôn ngữ đặc tả Z\r\nc. Đặc tả bằng ngôn ngữ tự nhiên có cấu trúc\r\n*** d. Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 38: Lựa chọn nào là quá trình cải thiện mã nguồn mà không cần viết thêm các chức năng mới, làm cho mã nguồn sạch hơn và chuyển đổi thiết kế phức tạp khó hiểu thành đơn giản. (Select one)\r\na. Rà soát mã nguồn\r\nb. Gỡ lỗi mã nguồn\r\nc. Biên soạn tài liệu đi kèm mã nguồn\r\n*** d. Tái cấu trúc mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 39: Theo Pressman, công nghệ phần mềm là bộ môn tích hợp … để phát triển phần mềm máy tính. (Select one)\r\na. các kỹ thuật, phương pháp luận công nghệ học\r\n*** b. quy trình, các phương pháp, các công cụ [ĐÁP ÁN ĐÚNG] ***\r\nc. các nguyên tắc công nghệ\r\nd. các phương pháp tiếp cận có hệ thống\r\n\r\nCâu 40: Sự cần thiết của QL cấu hình phần mềm: (Select one)\r\na. Giúp xác định các tác động của thay đổi và kiểm soát trong pha “Xác định yêu cầu, PT Hệ thống và TK Hệ thống”\r\n*** b. Giúp xác định các tác động của thay đổi và kiểm soát trong tất cả các pha trong vòng đời phần mềm. [ĐÁP ÁN ĐÚNG] ***\r\nc. SCM ngăn ngừa các lỗi có thể tránh được phát sinh từ các thay đổi xung đột\r\nd. Giúp xác định các tác động của thay đổi và kiểm soát trong pha “Xác định yêu cầu và PT Hệ thống”\r\n\r\nCâu 41: Mô tả nào sau đây không phải là một hoạt động chính trong quy trình thiết kế giao diện người dùng? (Select one)\r\na. System prototyping (Phát triển một loạt các bản mẫu để thử nghiệm)\r\nb. User analysis (Tìm hiểu người dùng sẽ làm gì với hệ thống)\r\nc. Interface evaluation (Thử nghiệm các bản mẫu cùng với người dùng)\r\n*** d. Interface programming (Lập trình giao diện) [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 42: Đâu không là định nghĩa của công nghệ phần mềm? (Select one)\r\na. Là lĩnh vực liên quan đến lý thuyết, phương pháp và công cụ dùng cho phát triển phần mềm\r\n*** b. Là việc xây dựng phần mềm nhiều phiên bản bởi nhiều người [ĐÁP ÁN ĐÚNG] ***\r\nc. Là lĩnh vực khoa học về các phương pháp luận, kỹ thuật và công cụ tích hợp trong quy trình sản xuất và vận hành phần mềm nhằm tạo ra phần mềm với những chất lượng mong muốn\r\nd. Là lĩnh vực khoa học để tạo ra chương trình máy tính, dữ liệu và các tài liệu liên quan\r\n\r\nCâu 43: Câu lệnh cho phép chuyển tới một nhánh tên {\\it new-email} là gì? (Select one)\r\na. git branch new-email\r\nb. git checkout branch new-email\r\n*** c. git checkout new-email [ĐÁP ÁN ĐÚNG] ***\r\nd. git branch -move new-email\r\n\r\nCâu 44: Nhóm phát triển phần mềm cần phải hiểu ....... (Select one)\r\na. Mong đợi của người dùng về phần mềm\r\nb. Mong đợi của khách hàng và tổ chức của khách hàng nơi họ làm việc về phần mềm\r\n*** c. Mong đợi của khách hàng, tổ chức của khách hàng, của người dùng cuối sản phẩm phần mềm về phần mềm [ĐÁP ÁN ĐÚNG] ***\r\nd. Mong đợi của khách hàng về phần mềm\r\n\r\nCâu 45: Hoạt động nhằm đảm bảo rằng sự phát triển của hệ thống là một quá trình được quản lý và ưu tiên dành cho những thay đổi cấp bách nhất và tiết kiệm chi phí. (Select one)\r\na. Nhận dạng mục cấu hình\r\n*** b. Quản lý thay đổi [ĐÁP ÁN ĐÚNG] ***\r\nc. Quản lý phiên bản\r\nd. Kiểm toán cấu hình"
+      }
+    ],
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
   }
 ]
 
@@ -164,8 +205,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q2",
@@ -208,8 +249,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q3",
@@ -252,8 +293,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q4",
@@ -289,8 +330,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q5",
@@ -326,8 +367,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q6",
@@ -356,8 +397,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q7",
@@ -393,8 +434,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q8",
@@ -430,8 +471,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q9",
@@ -474,8 +515,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q10",
@@ -511,8 +552,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q11",
@@ -555,8 +596,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q12",
@@ -599,8 +640,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q13",
@@ -643,8 +684,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q14",
@@ -673,8 +714,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q15",
@@ -724,8 +765,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q16",
@@ -754,8 +795,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q17",
@@ -805,8 +846,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q18",
@@ -835,8 +876,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q19",
@@ -879,8 +920,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q20",
@@ -923,8 +964,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q21",
@@ -988,8 +1029,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q22",
@@ -1032,8 +1073,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q23",
@@ -1069,8 +1110,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q24",
@@ -1113,8 +1154,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q25",
@@ -1157,8 +1198,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q26",
@@ -1201,8 +1242,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q27",
@@ -1231,8 +1272,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q28",
@@ -1275,8 +1316,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q29",
@@ -1312,8 +1353,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_1_q30",
@@ -1356,8 +1397,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:18:26.162Z",
-    "updatedAt": "2026-12-18T16:18:26.162Z"
+    "createdAt": "2026-12-18T16:21:39.615Z",
+    "updatedAt": "2026-12-18T16:21:39.615Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q1",
@@ -1400,8 +1441,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q2",
@@ -1444,8 +1485,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q3",
@@ -1488,8 +1529,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q4",
@@ -1532,8 +1573,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q5",
@@ -1576,8 +1617,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q6",
@@ -1613,8 +1654,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q7",
@@ -1657,8 +1698,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q8",
@@ -1687,8 +1728,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q9",
@@ -1738,8 +1779,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q10",
@@ -1782,8 +1823,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q11",
@@ -1826,8 +1867,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q12",
@@ -1863,8 +1904,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q13",
@@ -1907,8 +1948,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q14",
@@ -1951,8 +1992,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q15",
@@ -2002,8 +2043,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q16",
@@ -2039,8 +2080,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q17",
@@ -2076,8 +2117,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q18",
@@ -2113,8 +2154,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q19",
@@ -2164,8 +2205,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q20",
@@ -2201,8 +2242,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q21",
@@ -2245,8 +2286,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q22",
@@ -2289,8 +2330,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q23",
@@ -2333,8 +2374,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q24",
@@ -2377,8 +2418,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q25",
@@ -2421,8 +2462,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q26",
@@ -2465,8 +2506,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q27",
@@ -2509,8 +2550,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q28",
@@ -2539,8 +2580,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q29",
@@ -2576,8 +2617,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q30",
@@ -2620,8 +2661,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q31",
@@ -2664,8 +2705,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q32",
@@ -2708,8 +2749,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q33",
@@ -2745,8 +2786,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q34",
@@ -2789,8 +2830,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q35",
@@ -2826,8 +2867,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q36",
@@ -2863,8 +2904,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q37",
@@ -2900,8 +2941,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q38",
@@ -2930,8 +2971,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q39",
@@ -2960,8 +3001,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q40",
@@ -2997,8 +3038,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q41",
@@ -3034,8 +3075,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q42",
@@ -3071,8 +3112,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q43",
@@ -3108,8 +3149,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q44",
@@ -3159,8 +3200,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T14:29:21.430Z",
-    "updatedAt": "2026-12-18T14:29:21.430Z"
+    "createdAt": "2026-12-18T16:21:39.616Z",
+    "updatedAt": "2026-12-18T16:21:39.616Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q1",
@@ -4765,6 +4806,1986 @@ export const GENERATED_QUESTIONS: Question[] = [
     "hasAnswerKey": true,
     "createdAt": "2026-12-18T15:34:08.718Z",
     "updatedAt": "2026-12-18T15:34:08.718Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q1",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 1,
+    "text": "Lựa chọn nào dưới đây để chỉ một yêu cầu chức năng của hệ thống? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q1_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q1",
+        "label": "A",
+        "text": "Khả năng bảo trì được",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q1_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q1",
+        "label": "B",
+        "text": "Tính khả chuyển của hệ thống",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q1_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q1",
+        "label": "C",
+        "text": "Không lựa chọn nào đúng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q1_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q1",
+        "label": "D",
+        "text": "Tính đúng đắn của hệ thống",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q2",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 2,
+    "text": "Chọn phát biểu đúng nhất của Kho dữ liệu trong mô hình hướng luồng dữ liệu DFD (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q2_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q2",
+        "label": "A",
+        "text": "Là tiền đề để xây dựng các thực thể dữ liệu khi PT Hệ thống về dữ liệu",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q2_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q2",
+        "label": "B",
+        "text": "Là 1 trong 5 thành phần của mô hình DFD",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q2_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q2",
+        "label": "C",
+        "text": "Là nơi lưu trữ dữ liệu cần thiết, lâu dài cho các tiến trình xử lý của hệ thống",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q2_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q2",
+        "label": "D",
+        "text": "Là nơi lưu trữ dữ liệu cho Hệ thống",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q3",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 3,
+    "text": "Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q3_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q3",
+        "label": "A",
+        "text": "Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q3_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q3",
+        "label": "B",
+        "text": "Trực quan hóa các module chương trình",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q3_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q3",
+        "label": "C",
+        "text": "Kiểm tra độ chính xác của chương trình so với yêu cầu",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q3_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q3",
+        "label": "D",
+        "text": "Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q4",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 4,
+    "text": "Phát biểu nào sau đây đúng cho mô hình thác nước? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q4_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q4",
+        "label": "A",
+        "text": "Vòng đời phát triển liên quan đến khách hàng để cải thiện năng suất và giảm rủi ro thay đổi",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q4_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q4",
+        "label": "B",
+        "text": "Vòng đời phát triển là một chuỗi các giai đoạn tuyến tính, trong đó đầu ra của giai đoạn trước được sử dụng làm đầu vào của giai đoạn hiện tại và có thể quay lại các giai đoạn trước để sửa đổi hoặc sửa lỗi (nếu có)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q4_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q4",
+        "label": "C",
+        "text": "Việc phát triển phần mềm được thực hiện tuần tự, kết quả của giai đoạn trước được sử dụng làm đầu vào cho giai đoạn tiếp theo và không thể quay lại các giai đoạn trước",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q4_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q4",
+        "label": "D",
+        "text": "Một ứng dụng được chia thành nhiều phần khác nhau, mỗi phần được phát triển độc lập với nhau, các bản phát hành của sản phẩm được tạo ra bởi sự tích hợp dần dần của các bộ phận này",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q5",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 5,
+    "text": "Chọn phát biểu đúng nhất về dự án: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q5_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q5",
+        "label": "A",
+        "text": "Một dự án là một tập công việc có thời hạn nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q5_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q5",
+        "label": "B",
+        "text": "Dự án là quá trình làm ra sản phẩm là phần mềm.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q5_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q5",
+        "label": "C",
+        "text": "Một dự án là một tập công việc có thời hạn nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất và luôn thành công.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q5_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q5",
+        "label": "D",
+        "text": "Một dự án là một tập công việc nhằm tạo ra một sản phẩm, dịch vụ hay kết quả duy nhất thỏa mãn các ràng buộc về chất lượng, thời hạn và kinh phí",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q6",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 6,
+    "text": "Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q6.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q6_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q6",
+        "label": "A",
+        "text": "Một Tenant có thể liên kết với cùng 1 Flat nhiều lần qua các Leasing Contract khác nhau",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q6_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q6",
+        "label": "B",
+        "text": "Một Flat có thể liên kết với nhiều Tenant thông qua cùng 1 Leasing Contract",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q6_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q6",
+        "label": "C",
+        "text": "Nếu 1 Flat bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q6_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q6",
+        "label": "D",
+        "text": "Nếu 1 Tenant bị xoá thì toàn bộ Leasing Contract liên kết với nó cũng bị xoá theo",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q6_opt_e",
+        "questionId": "exam_software_engineering_se_final_20222_q6",
+        "label": "E",
+        "text": "Một Flat có thể liên kết với nhiều Tenant thông qua các Leasing Contract khác nhau",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q7",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 7,
+    "text": "Nhiệm vụ của thiết kế chi tiết: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q7_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q7",
+        "label": "A",
+        "text": "Là thiết kế đi sau thiết kế tổng thể chuẩn bị cho bước cài đặt",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q7_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q7",
+        "label": "B",
+        "text": "Là thiết các lớp/mô đun cùng với giải thuật và cấu trúc dữ liệu; thiết kế giao diện",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q7_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q7",
+        "label": "C",
+        "text": "Là thiết kế cơ sở dữ liệu",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q7_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q7",
+        "label": "D",
+        "text": "Tất cả các mục trên",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q8",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 8,
+    "text": "Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q8_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q8",
+        "label": "A",
+        "text": "Tuyến tính - Linear",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q8_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q8",
+        "label": "B",
+        "text": "Incremental & Iterative",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q8_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q8",
+        "label": "C",
+        "text": "Lặp - Iterative",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q8_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q8",
+        "label": "D",
+        "text": "Tăng dần - Incremental",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q9",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 9,
+    "text": "Một chu trình động (dynamic process) cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm theo các yêu cầu của khách hàng hay không. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q9_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q9",
+        "label": "A",
+        "text": "Đảm bảo chất lượng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q9_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q9",
+        "label": "B",
+        "text": "Quản lý chất lượng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q9_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q9",
+        "label": "C",
+        "text": "Verification - Xác minh",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q9_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q9",
+        "label": "D",
+        "text": "Validation - Kiểm chứng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q10",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 10,
+    "text": "Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q10_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q10",
+        "label": "A",
+        "text": "Waterfall",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q10_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q10",
+        "label": "B",
+        "text": "RAD",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q10_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q10",
+        "label": "C",
+        "text": "Prototype",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q10_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q10",
+        "label": "D",
+        "text": "Spiral",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q11",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 11,
+    "text": "Trong mô hình Agile Scrum, đâu là vai trò của kĩ sư kiểm thử phần mềm? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q11_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q11",
+        "label": "A",
+        "text": "Tạo kịch bản kiểm thử tự động",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q11_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q11",
+        "label": "B",
+        "text": "Trong Scrum không có vai trò Kĩ sư kiểm thử (Tester)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q11_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q11",
+        "label": "C",
+        "text": "Gửi báo cáo thực hiện kiểm thử cho các bên liên quan (người phát triển, quản lý dự án, khách hàng, đối tác,...)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q11_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q11",
+        "label": "D",
+        "text": "Tìm lỗi của thành phần phát triển trong sprint hiện tại",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q12",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 12,
+    "text": "Công nghệ phần mềm được hiểu là một lĩnh vực ...... nhằm phát triển phần mềm. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q12_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q12",
+        "label": "A",
+        "text": "Nghiên cứu các quy trình mới, các phương pháp và kỹ thuật liên quan",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q12_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q12",
+        "label": "B",
+        "text": "Áp dụng các phương pháp luận và các kỹ thuật",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q12_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q12",
+        "label": "C",
+        "text": "Áp dụng các quy trình một cách có hệ thống",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q12_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q12",
+        "label": "D",
+        "text": "Tất cả các đáp án",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q13",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 13,
+    "text": "Theo định nghĩa về baseline trong quản lý cấu hình phần mềm, phát biểu nào sau đây là đúng? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q13_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q13",
+        "label": "A",
+        "text": "Khi có một thay đổi được tạo ra, có thể cập nhật trực tiếp vào baseline và thông báo cho các bên có liên quan về thay đổi này một cách chính thống",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q13_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q13",
+        "label": "B",
+        "text": "Baseline chứa tất cả các yếu tố khác nhau được biết đến với tên chúng là yếu tố cấu hình phần mềm (software configuration items)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q13_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q13",
+        "label": "C",
+        "text": "Baseline là cơ sở để phát triển hệ thống tại các cột mốc của quá trình phát triển, khi một thay đổi được tạo ra cần phải có sự đồng thuận của tất cả các bên trong dự án mới được cập nhật vào baseline.",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q14",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 14,
+    "text": "Một cấu hình PM thường gồm: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q14_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q14",
+        "label": "A",
+        "text": "Chương trình (code)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q14_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q14",
+        "label": "B",
+        "text": "Tất cả các thành phần trên",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q14_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q14",
+        "label": "C",
+        "text": "Tài liệu (Document)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q14_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q14",
+        "label": "D",
+        "text": "Dữ liệu Data",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q15",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 15,
+    "text": "Mô hình tăng dần (incremental) khác với mô hình xoáy ốc (spiral) ở điểm nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q15_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q15",
+        "label": "A",
+        "text": "Tiến độ dự án có thể ước tính được với mô hình tăng dần",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q15_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q15",
+        "label": "B",
+        "text": "Tất cả các lựa chọn trên đều đúng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q15_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q15",
+        "label": "C",
+        "text": "Khách hàng có thể nhìn thấy toàn bộ hệ thống từ các pha sớm trong mô hình tăng dần",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q15_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q15",
+        "label": "D",
+        "text": "Thay đổi yêu cầu phần mềm có thể được thêm vào trong mô hình tăng dần",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q16",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 16,
+    "text": "Nhược điểm lớn nhất của mô hình xoắn ốc là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q16_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q16",
+        "label": "A",
+        "text": "Làm việc không tốt lắm với các dự án vừa và nhỏ",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q16_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q16",
+        "label": "B",
+        "text": "Tài liệu hoá mỗi giai đoạn và đảm bảo sự đồng thuận giữa các bên liên quan",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q16_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q16",
+        "label": "C",
+        "text": "Các chức năng mới có thể được thêm vào dự án ở các pha muộn",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q16_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q16",
+        "label": "D",
+        "text": "Phân tích rủi ro quá nhiều mà đây là một hoạt động tương đối phức tạp",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q17",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 17,
+    "text": "Lựa chọn nào sau đây đúng là một giá trị trong những Tuyên ngôn về Agile? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q17_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q17",
+        "label": "A",
+        "text": "Đáp ứng sự thay đổi dựa trên tài liệu toàn diện",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q17_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q17",
+        "label": "B",
+        "text": "Các cá nhân và tương tác giữa các cá nhân để tuân thủ kế hoạch",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q17_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q17",
+        "label": "C",
+        "text": "Cộng tác với khách hàng trong quá trình đàm phán hợp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q17_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q17",
+        "label": "D",
+        "text": "Phần mềm làm việc dựa trên các quy trình và công cụ",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q18",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 18,
+    "text": "Trong những vấn đề sau, vấn đề nào không thuộc phạm vi quản trị dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q18_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q18",
+        "label": "A",
+        "text": "Lập kế hoạch dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q18_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q18",
+        "label": "B",
+        "text": "Tất cả các vấn đề liệt kê ở đây đều thuộc phạm vi quản trị dự án",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q18_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q18",
+        "label": "C",
+        "text": "Đảm bảo chất lượng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q18_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q18",
+        "label": "D",
+        "text": "Kiểm tra phạm vi",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q19",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 19,
+    "text": "Thông báo cho kỹ sư phát triển loại bug nào cần được sửa chữa trước được gọi là ...... (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q19_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q19",
+        "label": "A",
+        "text": "thiết lập mức độ nghiêm trọng của bug",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q19_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q19",
+        "label": "B",
+        "text": "thiết lập mức độ ưu tiên của bug",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q19_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q19",
+        "label": "C",
+        "text": "khả năng có thể sửa chữa được của bug",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q19_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q19",
+        "label": "D",
+        "text": "khả năng theo vết bug",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q20",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 20,
+    "text": "Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q20_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q20",
+        "label": "A",
+        "text": "Chú thích cho từng dòng lệnh trong mã nguồn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q20_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q20",
+        "label": "B",
+        "text": "Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q20_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q20",
+        "label": "C",
+        "text": "Mỗi function/method phải có một nhiệm vụ rõ ràng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q20_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q20",
+        "label": "D",
+        "text": "Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q21",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 21,
+    "text": "Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q21_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q21",
+        "label": "A",
+        "text": "MySQL, Access, Python",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q21_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q21",
+        "label": "B",
+        "text": "Windows, Office, Unikey",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q21_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q21",
+        "label": "C",
+        "text": "Windows, Partition Magic, Antivirus, File Management",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q21_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q21",
+        "label": "D",
+        "text": "Tất cả các lựa chọn trên đều đúng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q22",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 22,
+    "text": "Đâu là phát biểu đúng về mức độ kiểm thử? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q22_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q22",
+        "label": "A",
+        "text": "Kiểm thử hệ thống và kiểm thử tích hợp",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q22_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q22",
+        "label": "B",
+        "text": "Kiểm thử đơn vị và kiểm thử cấu trúc",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q22_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q22",
+        "label": "C",
+        "text": "Kiểm thử hồi quy",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q22_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q22",
+        "label": "D",
+        "text": "Kiểm thử vận hành",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q23",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 23,
+    "text": "Khái niệm về thiết kế phần mềm: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q23_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q23",
+        "label": "A",
+        "text": "Là các thiết kế tổng thể và thiết kế chi tiết",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q23_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q23",
+        "label": "B",
+        "text": "Thiết kế chương trình, dữ liệu và giao diện",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q23_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q23",
+        "label": "C",
+        "text": "Là 1 trong các giai đoạn của vòng đời phần mềm",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q23_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q23",
+        "label": "D",
+        "text": "Là giai đoạn tiếp theo của PT nhằm xây dựng mô hình vật lý của PM về xử lý, dữ liệu, giao diện",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q24",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 24,
+    "text": "Kiểm thử được thực hiện bằng cách xác thực mã nguồn được gọi là gì?. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q24_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q24",
+        "label": "A",
+        "text": "Kiểm thử hộp trắng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q24_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q24",
+        "label": "B",
+        "text": "Kiểm thử đơn vị",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q24_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q24",
+        "label": "C",
+        "text": "Kiểm thử hộp đen",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q24_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q24",
+        "label": "D",
+        "text": "Kiểm thử hồi quy",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q25",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 25,
+    "text": "Hình vẽ sau đây mô tả loại mô hình chế thử nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q25.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q25_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q25",
+        "label": "A",
+        "text": "Throwaway Prototype",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q25_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q25",
+        "label": "B",
+        "text": "Evolutionary Prototype",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q25_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q25",
+        "label": "C",
+        "text": "Requirement Prototype",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q25_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q25",
+        "label": "D",
+        "text": "Incremental Prototype",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q26",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 26,
+    "text": "Thực hiện kiểm thử lại toàn bộ hệ thống phần mềm sau khi một thay đổi được tạo ra được gọi là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q26_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q26",
+        "label": "A",
+        "text": "Kiểm thử hệ thống",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q26_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q26",
+        "label": "B",
+        "text": "Kiểm thử tích hợp",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q26_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q26",
+        "label": "C",
+        "text": "Kiểm thử lại (retesting)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q26_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q26",
+        "label": "D",
+        "text": "Kiểm thử hồi quy",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q27",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 27,
+    "text": "Hình ảnh sau đây mô tả kiến trúc đơn giản của một hệ điều hành, hãy cho biết hình ảnh phù hợp với kiểu kiến trúc nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q27.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q27_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q27",
+        "label": "A",
+        "text": "Kiến trúc lấy dữ liệu làm trung tâm",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q27_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q27",
+        "label": "B",
+        "text": "Kiến trúc luồng dữ liệu (đường ống và bộ lọc)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q27_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q27",
+        "label": "C",
+        "text": "Kiến trúc phân lớp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q27_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q27",
+        "label": "D",
+        "text": "Kiến trúc gọi và trả về",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q28",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 28,
+    "text": "Mục đích của lược đồ Burndown Chart là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q28_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q28",
+        "label": "A",
+        "text": "Hiển thị tiến độ của dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q28_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q28",
+        "label": "B",
+        "text": "Đánh giá lượng công việc còn lại theo thời gian",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q28_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q28",
+        "label": "C",
+        "text": "Tốc độ hoàn thành công việc của các thành viên trong Sprint",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q28_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q28",
+        "label": "D",
+        "text": "Đánh giá mức độ hoàn thành công việc theo thời gian",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q29",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 29,
+    "text": "Trong mô hình Agile Scrum, đâu là vai trò của kĩ sư kiểm thử phần mềm? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q29_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q29",
+        "label": "A",
+        "text": "Gửi báo cáo thực hiện kiểm thử cho các bên liên quan (người phát triển, quản lý dự án, khách hàng, đối tác,...)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q29_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q29",
+        "label": "B",
+        "text": "Tạo kịch bản kiểm thử tự động",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q29_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q29",
+        "label": "C",
+        "text": "Tìm lỗi của thành phần phát triển trong sprint hiện tại",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q29_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q29",
+        "label": "D",
+        "text": "Trong Scrum không có vai trò Kĩ sư kiểm thử (Tester)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q30",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 30,
+    "text": "Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q30_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q30",
+        "label": "A",
+        "text": "Waterfall & Spiral",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q30_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q30",
+        "label": "B",
+        "text": "Spiral & Prototype",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q30_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q30",
+        "label": "C",
+        "text": "Incremental & Prototype",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q30_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q30",
+        "label": "D",
+        "text": "Waterfall & RAD",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q31",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 31,
+    "text": "Kĩ thuật cho phép tính toán ngày bắt đầu sớm và ngày kết thúc sớm trong mạng lịch trình? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q31_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q31",
+        "label": "A",
+        "text": "Forward Pass - thực hiện từ node đầu tiên đến node cuối cùng trong mạng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q31_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q31",
+        "label": "B",
+        "text": "Kỹ thuật phân tích",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q31_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q31",
+        "label": "C",
+        "text": "Backward Pass - thực hiện ngược từ node cuối cùng trở về node đầu tiên trong mạng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q31_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q31",
+        "label": "D",
+        "text": "Kỹ thuật ước lượng 3 điểm",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q32",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 32,
+    "text": "Lựa chọn nào chỉ ra ưu điểm quan trọng nhất của mô hình tăng dần? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q32_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q32",
+        "label": "A",
+        "text": "Dễ dàng kiểm thử và sửa lỗi",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q32_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q32",
+        "label": "B",
+        "text": "Mô hình này thường được dùng khi muốn phát triển một sản phẩm nhanh chóng đẩy ra thị trường",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q32_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q32",
+        "label": "C",
+        "text": "Dễ dàng kiểm thử và sửa lỗi, nhanh chóng đẩy sản phẩm ra thị trường",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q32_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q32",
+        "label": "D",
+        "text": "Khách hàng có thể phản hồi về từng phiên bản ”tăng dần”",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q33",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 33,
+    "text": "Lựa chọn nào sau đây không phải là một mục tiêu của việc xây dựng phần mềm? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q33_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q33",
+        "label": "A",
+        "text": "Thực hiện các tác vụ theo chỉ định của thiết kế",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q33_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q33",
+        "label": "B",
+        "text": "Làm cho mã nguồn dễ đọc, dễ hiểu hơn",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q33_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q33",
+        "label": "C",
+        "text": "Giảm chi phí của các giai đoạn kiểm thử và bảo trì",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q33_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q33",
+        "label": "D",
+        "text": "Biên soạn tài liệu đi kèm với mã nguồn",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q34",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 34,
+    "text": "Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q34.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q34_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q34",
+        "label": "A",
+        "text": "Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 và A2",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q34_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q34",
+        "label": "B",
+        "text": "Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q34_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q34",
+        "label": "C",
+        "text": "Một thể hiện không trực tiếp của lớp A có thể liên kết với một thể hiện của lớp A2",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q34_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q34",
+        "label": "D",
+        "text": "Một đối tượng của lớp A1 có quan hệ với lớp A thông qua quan hệ ”là một phần”",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q35",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 35,
+    "text": "Hình vẽ sau mô tả loại mô hình chế thử nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q35.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q35_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q35",
+        "label": "A",
+        "text": "Incremental Prototype",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q35_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q35",
+        "label": "B",
+        "text": "Throwaway Prototype",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q35_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q35",
+        "label": "C",
+        "text": "Requirement Prototype",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q35_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q35",
+        "label": "D",
+        "text": "Evolutionary Prototype",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q36",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 36,
+    "text": "Hãy mô hình hoá tình huống sau đây bằng biểu đồ UML usecase (2.0): {\\it A mother cooks dinner together with her daughter. In the course of that, the mother always has to mix the cocktail - Một người mẹ nấu bữa tối cùng với con gái, trong quá trình thực hiện điều đó, người mẹ luôn luôn là người thực hiện việc pha chế cốc-tai}. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q36_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q36",
+        "label": "A",
+        "text": "![Exam diagram](/exams/Software%20Engineering/images/q36_a.png)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q36_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q36",
+        "label": "B",
+        "text": "![Exam diagram](/exams/Software%20Engineering/images/q36_b.png)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q36_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q36",
+        "label": "C",
+        "text": "![Exam diagram](/exams/Software%20Engineering/images/q36_c.png)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q36_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q36",
+        "label": "D",
+        "text": "![Exam diagram](/exams/Software%20Engineering/images/q36_d.png)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q37",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 37,
+    "text": "Công cụ đặc tả hình thức các yêu cầu chức năng của phần mềm theo tiếp cận cấu trúc. Chọn phát biểu đúng nhất. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q37_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q37",
+        "label": "A",
+        "text": "Tất cả các mục trên",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q37_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q37",
+        "label": "B",
+        "text": "Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri, ngôn ngữ đặc tả Z",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q37_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q37",
+        "label": "C",
+        "text": "Đặc tả bằng ngôn ngữ tự nhiên có cấu trúc",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q37_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q37",
+        "label": "D",
+        "text": "Biểu đồ luồng dữ liệu DFD, Máy trạng thái hữu hạn FSM, Mạng Petri",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q38",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 38,
+    "text": "Lựa chọn nào là quá trình cải thiện mã nguồn mà không cần viết thêm các chức năng mới, làm cho mã nguồn sạch hơn và chuyển đổi thiết kế phức tạp khó hiểu thành đơn giản. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q38_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q38",
+        "label": "A",
+        "text": "Rà soát mã nguồn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q38_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q38",
+        "label": "B",
+        "text": "Gỡ lỗi mã nguồn",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q38_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q38",
+        "label": "C",
+        "text": "Biên soạn tài liệu đi kèm mã nguồn",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q38_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q38",
+        "label": "D",
+        "text": "Tái cấu trúc mã nguồn",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q39",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 39,
+    "text": "Theo Pressman, công nghệ phần mềm là bộ môn tích hợp … để phát triển phần mềm máy tính. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q39_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q39",
+        "label": "A",
+        "text": "các kỹ thuật, phương pháp luận công nghệ học",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q39_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q39",
+        "label": "B",
+        "text": "quy trình, các phương pháp, các công cụ",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q39_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q39",
+        "label": "C",
+        "text": "các nguyên tắc công nghệ",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q39_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q39",
+        "label": "D",
+        "text": "các phương pháp tiếp cận có hệ thống",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q40",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 40,
+    "text": "Sự cần thiết của QL cấu hình phần mềm: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q40_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q40",
+        "label": "A",
+        "text": "Giúp xác định các tác động của thay đổi và kiểm soát trong pha “Xác định yêu cầu, PT Hệ thống và TK Hệ thống”",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q40_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q40",
+        "label": "B",
+        "text": "Giúp xác định các tác động của thay đổi và kiểm soát trong tất cả các pha trong vòng đời phần mềm.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q40_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q40",
+        "label": "C",
+        "text": "SCM ngăn ngừa các lỗi có thể tránh được phát sinh từ các thay đổi xung đột",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q40_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q40",
+        "label": "D",
+        "text": "Giúp xác định các tác động của thay đổi và kiểm soát trong pha “Xác định yêu cầu và PT Hệ thống”",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q41",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 41,
+    "text": "Mô tả nào sau đây không phải là một hoạt động chính trong quy trình thiết kế giao diện người dùng? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q41_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q41",
+        "label": "A",
+        "text": "System prototyping (Phát triển một loạt các bản mẫu để thử nghiệm)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q41_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q41",
+        "label": "B",
+        "text": "User analysis (Tìm hiểu người dùng sẽ làm gì với hệ thống)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q41_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q41",
+        "label": "C",
+        "text": "Interface evaluation (Thử nghiệm các bản mẫu cùng với người dùng)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q41_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q41",
+        "label": "D",
+        "text": "Interface programming (Lập trình giao diện)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q42",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 42,
+    "text": "Đâu không là định nghĩa của công nghệ phần mềm? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q42_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q42",
+        "label": "A",
+        "text": "Là lĩnh vực liên quan đến lý thuyết, phương pháp và công cụ dùng cho phát triển phần mềm",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q42_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q42",
+        "label": "B",
+        "text": "Là việc xây dựng phần mềm nhiều phiên bản bởi nhiều người",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q42_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q42",
+        "label": "C",
+        "text": "Là lĩnh vực khoa học về các phương pháp luận, kỹ thuật và công cụ tích hợp trong quy trình sản xuất và vận hành phần mềm nhằm tạo ra phần mềm với những chất lượng mong muốn",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q42_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q42",
+        "label": "D",
+        "text": "Là lĩnh vực khoa học để tạo ra chương trình máy tính, dữ liệu và các tài liệu liên quan",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q43",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 43,
+    "text": "Câu lệnh cho phép chuyển tới một nhánh tên {\\it new-email} là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q43_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q43",
+        "label": "A",
+        "text": "git branch new-email",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q43_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q43",
+        "label": "B",
+        "text": "git checkout branch new-email",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q43_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q43",
+        "label": "C",
+        "text": "git checkout new-email",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q43_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q43",
+        "label": "D",
+        "text": "git branch -move new-email",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q44",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 44,
+    "text": "Nhóm phát triển phần mềm cần phải hiểu ....... (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q44_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q44",
+        "label": "A",
+        "text": "Mong đợi của người dùng về phần mềm",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q44_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q44",
+        "label": "B",
+        "text": "Mong đợi của khách hàng và tổ chức của khách hàng nơi họ làm việc về phần mềm",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q44_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q44",
+        "label": "C",
+        "text": "Mong đợi của khách hàng, tổ chức của khách hàng, của người dùng cuối sản phẩm phần mềm về phần mềm",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q44_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q44",
+        "label": "D",
+        "text": "Mong đợi của khách hàng về phần mềm",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_20222_q45",
+    "examId": "exam_software_engineering_se_final_20222",
+    "documentId": "doc_software_engineering_se_final_20222",
+    "questionNumber": 45,
+    "text": "Hoạt động nhằm đảm bảo rằng sự phát triển của hệ thống là một quá trình được quản lý và ưu tiên dành cho những thay đổi cấp bách nhất và tiết kiệm chi phí. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_20222_q45_opt_a",
+        "questionId": "exam_software_engineering_se_final_20222_q45",
+        "label": "A",
+        "text": "Nhận dạng mục cấu hình",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q45_opt_b",
+        "questionId": "exam_software_engineering_se_final_20222_q45",
+        "label": "B",
+        "text": "Quản lý thay đổi",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q45_opt_c",
+        "questionId": "exam_software_engineering_se_final_20222_q45",
+        "label": "C",
+        "text": "Quản lý phiên bản",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_20222_q45_opt_d",
+        "questionId": "exam_software_engineering_se_final_20222_q45",
+        "label": "D",
+        "text": "Kiểm toán cấu hình",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-18T16:21:39.457Z",
+    "updatedAt": "2026-12-18T16:21:39.457Z"
   }
 ]
 
@@ -4777,7 +6798,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q2": {
@@ -4788,7 +6809,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q3": {
@@ -4799,7 +6820,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q4": {
@@ -4810,7 +6831,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q5": {
@@ -4821,7 +6842,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q6": {
@@ -4832,7 +6853,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q7": {
@@ -4843,7 +6864,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q8": {
@@ -4854,7 +6875,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q9": {
@@ -4865,7 +6886,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q10": {
@@ -4876,7 +6897,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q11": {
@@ -4887,7 +6908,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q12": {
@@ -4898,7 +6919,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q13": {
@@ -4909,7 +6930,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q14": {
@@ -4920,7 +6941,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q15": {
@@ -4932,7 +6953,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q16": {
@@ -4943,7 +6964,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q17": {
@@ -4955,7 +6976,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q18": {
@@ -4966,7 +6987,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q19": {
@@ -4977,7 +6998,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q20": {
@@ -4988,7 +7009,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q21": {
@@ -4999,7 +7020,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q22": {
@@ -5010,7 +7031,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q23": {
@@ -5021,7 +7042,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q24": {
@@ -5032,7 +7053,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q25": {
@@ -5043,7 +7064,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q26": {
@@ -5054,7 +7075,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q27": {
@@ -5065,7 +7086,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q28": {
@@ -5076,7 +7097,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q29": {
@@ -5087,7 +7108,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_1_q30": {
@@ -5099,7 +7120,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:18:26.162Z",
+    "verifiedAt": "2026-12-18T16:21:39.615Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q1": {
@@ -5110,7 +7131,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q2": {
@@ -5121,7 +7142,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q3": {
@@ -5132,7 +7153,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q4": {
@@ -5143,7 +7164,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q5": {
@@ -5154,7 +7175,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q6": {
@@ -5165,7 +7186,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q7": {
@@ -5176,7 +7197,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q8": {
@@ -5187,7 +7208,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q9": {
@@ -5200,7 +7221,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q10": {
@@ -5213,7 +7234,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q11": {
@@ -5224,7 +7245,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q12": {
@@ -5235,7 +7256,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q13": {
@@ -5246,7 +7267,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q14": {
@@ -5258,7 +7279,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q15": {
@@ -5270,7 +7291,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q16": {
@@ -5281,7 +7302,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q17": {
@@ -5292,7 +7313,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q18": {
@@ -5303,7 +7324,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q19": {
@@ -5315,7 +7336,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q20": {
@@ -5326,7 +7347,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q21": {
@@ -5337,7 +7358,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q22": {
@@ -5348,7 +7369,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q23": {
@@ -5359,7 +7380,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q24": {
@@ -5370,7 +7391,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q25": {
@@ -5381,7 +7402,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q26": {
@@ -5392,7 +7413,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q27": {
@@ -5403,7 +7424,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q28": {
@@ -5414,7 +7435,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q29": {
@@ -5425,7 +7446,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q30": {
@@ -5436,7 +7457,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q31": {
@@ -5447,7 +7468,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q32": {
@@ -5458,7 +7479,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q33": {
@@ -5469,7 +7490,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q34": {
@@ -5481,7 +7502,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q35": {
@@ -5492,7 +7513,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q36": {
@@ -5503,7 +7524,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q37": {
@@ -5515,7 +7536,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q38": {
@@ -5526,7 +7547,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q39": {
@@ -5537,7 +7558,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q40": {
@@ -5549,7 +7570,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q41": {
@@ -5560,7 +7581,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q42": {
@@ -5571,7 +7592,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q43": {
@@ -5582,7 +7603,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q44": {
@@ -5594,7 +7615,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T14:29:21.430Z",
+    "verifiedAt": "2026-12-18T16:21:39.616Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q1": {
@@ -6031,6 +8052,457 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q1": {
+    "id": "sol_exam_software_engineering_se_final_20222_q1",
+    "questionId": "exam_software_engineering_se_final_20222_q1",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q1_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q2": {
+    "id": "sol_exam_software_engineering_se_final_20222_q2",
+    "questionId": "exam_software_engineering_se_final_20222_q2",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q2_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q3": {
+    "id": "sol_exam_software_engineering_se_final_20222_q3",
+    "questionId": "exam_software_engineering_se_final_20222_q3",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q3_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q4": {
+    "id": "sol_exam_software_engineering_se_final_20222_q4",
+    "questionId": "exam_software_engineering_se_final_20222_q4",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q4_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q5": {
+    "id": "sol_exam_software_engineering_se_final_20222_q5",
+    "questionId": "exam_software_engineering_se_final_20222_q5",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q5_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q6": {
+    "id": "sol_exam_software_engineering_se_final_20222_q6",
+    "questionId": "exam_software_engineering_se_final_20222_q6",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q6_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q7": {
+    "id": "sol_exam_software_engineering_se_final_20222_q7",
+    "questionId": "exam_software_engineering_se_final_20222_q7",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q7_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q8": {
+    "id": "sol_exam_software_engineering_se_final_20222_q8",
+    "questionId": "exam_software_engineering_se_final_20222_q8",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q8_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q9": {
+    "id": "sol_exam_software_engineering_se_final_20222_q9",
+    "questionId": "exam_software_engineering_se_final_20222_q9",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q9_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q10": {
+    "id": "sol_exam_software_engineering_se_final_20222_q10",
+    "questionId": "exam_software_engineering_se_final_20222_q10",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q10_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q11": {
+    "id": "sol_exam_software_engineering_se_final_20222_q11",
+    "questionId": "exam_software_engineering_se_final_20222_q11",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q11_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q12": {
+    "id": "sol_exam_software_engineering_se_final_20222_q12",
+    "questionId": "exam_software_engineering_se_final_20222_q12",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q12_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q13": {
+    "id": "sol_exam_software_engineering_se_final_20222_q13",
+    "questionId": "exam_software_engineering_se_final_20222_q13",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q13_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q14": {
+    "id": "sol_exam_software_engineering_se_final_20222_q14",
+    "questionId": "exam_software_engineering_se_final_20222_q14",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q14_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q15": {
+    "id": "sol_exam_software_engineering_se_final_20222_q15",
+    "questionId": "exam_software_engineering_se_final_20222_q15",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q15_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q16": {
+    "id": "sol_exam_software_engineering_se_final_20222_q16",
+    "questionId": "exam_software_engineering_se_final_20222_q16",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q16_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q19": {
+    "id": "sol_exam_software_engineering_se_final_20222_q19",
+    "questionId": "exam_software_engineering_se_final_20222_q19",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q19_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q20": {
+    "id": "sol_exam_software_engineering_se_final_20222_q20",
+    "questionId": "exam_software_engineering_se_final_20222_q20",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q20_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q21": {
+    "id": "sol_exam_software_engineering_se_final_20222_q21",
+    "questionId": "exam_software_engineering_se_final_20222_q21",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q21_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q22": {
+    "id": "sol_exam_software_engineering_se_final_20222_q22",
+    "questionId": "exam_software_engineering_se_final_20222_q22",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q22_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q24": {
+    "id": "sol_exam_software_engineering_se_final_20222_q24",
+    "questionId": "exam_software_engineering_se_final_20222_q24",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q24_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q26": {
+    "id": "sol_exam_software_engineering_se_final_20222_q26",
+    "questionId": "exam_software_engineering_se_final_20222_q26",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q26_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q27": {
+    "id": "sol_exam_software_engineering_se_final_20222_q27",
+    "questionId": "exam_software_engineering_se_final_20222_q27",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q27_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q28": {
+    "id": "sol_exam_software_engineering_se_final_20222_q28",
+    "questionId": "exam_software_engineering_se_final_20222_q28",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q28_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q29": {
+    "id": "sol_exam_software_engineering_se_final_20222_q29",
+    "questionId": "exam_software_engineering_se_final_20222_q29",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q29_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q30": {
+    "id": "sol_exam_software_engineering_se_final_20222_q30",
+    "questionId": "exam_software_engineering_se_final_20222_q30",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q30_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q31": {
+    "id": "sol_exam_software_engineering_se_final_20222_q31",
+    "questionId": "exam_software_engineering_se_final_20222_q31",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q31_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q32": {
+    "id": "sol_exam_software_engineering_se_final_20222_q32",
+    "questionId": "exam_software_engineering_se_final_20222_q32",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q32_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q33": {
+    "id": "sol_exam_software_engineering_se_final_20222_q33",
+    "questionId": "exam_software_engineering_se_final_20222_q33",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q33_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q34": {
+    "id": "sol_exam_software_engineering_se_final_20222_q34",
+    "questionId": "exam_software_engineering_se_final_20222_q34",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q34_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q35": {
+    "id": "sol_exam_software_engineering_se_final_20222_q35",
+    "questionId": "exam_software_engineering_se_final_20222_q35",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q35_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q36": {
+    "id": "sol_exam_software_engineering_se_final_20222_q36",
+    "questionId": "exam_software_engineering_se_final_20222_q36",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q36_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q37": {
+    "id": "sol_exam_software_engineering_se_final_20222_q37",
+    "questionId": "exam_software_engineering_se_final_20222_q37",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q37_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q38": {
+    "id": "sol_exam_software_engineering_se_final_20222_q38",
+    "questionId": "exam_software_engineering_se_final_20222_q38",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q38_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q39": {
+    "id": "sol_exam_software_engineering_se_final_20222_q39",
+    "questionId": "exam_software_engineering_se_final_20222_q39",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q39_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q40": {
+    "id": "sol_exam_software_engineering_se_final_20222_q40",
+    "questionId": "exam_software_engineering_se_final_20222_q40",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q40_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q41": {
+    "id": "sol_exam_software_engineering_se_final_20222_q41",
+    "questionId": "exam_software_engineering_se_final_20222_q41",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q41_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q42": {
+    "id": "sol_exam_software_engineering_se_final_20222_q42",
+    "questionId": "exam_software_engineering_se_final_20222_q42",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q42_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q43": {
+    "id": "sol_exam_software_engineering_se_final_20222_q43",
+    "questionId": "exam_software_engineering_se_final_20222_q43",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q43_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q44": {
+    "id": "sol_exam_software_engineering_se_final_20222_q44",
+    "questionId": "exam_software_engineering_se_final_20222_q44",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q44_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_20222_q45": {
+    "id": "sol_exam_software_engineering_se_final_20222_q45",
+    "questionId": "exam_software_engineering_se_final_20222_q45",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_20222_q45_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-18T16:21:39.457Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   }
 }
