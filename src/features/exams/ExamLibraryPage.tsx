@@ -20,7 +20,7 @@ export function ExamLibraryPage() {
 
   const publishedExams = useMemo(() => exams.filter((e) => e.isPublic), [exams])
 
-  const [query, setQuery] = useState('')
+  const [query, setQuery] = useState(searchParams.get('q') ?? '')
   const [subjectFilter, setSubjectFilter] = useState(searchParams.get('subject') ?? 'all')
   const [typeFilter, setTypeFilter] = useState('all')
   const [sortBy, setSortBy] = useState<'recent' | 'title' | 'questions'>('recent')
