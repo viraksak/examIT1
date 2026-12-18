@@ -1,0 +1,243 @@
+Câu 1: Chuỗi hành động nào sau đây là phù hợp nhất khi bạn muốn xây dựng một sản phẩm dựa trên Học máy? (Select one)
+a. Thu thập dữ liệu, tiền xử lý dữ liệu, đánh giá kết quả, mô hình hoá
+b. Mô hình hoá, thu thập dữ liệu, tiền xử lý dữ liệu, đánh giá kết quả
+*** c. Thu thập dữ liệu, tiền xử lý dữ liệu, mô hình hoá, đánh giá kết quả [ĐÁP ÁN ĐÚNG] ***
+
+Câu 2: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)
+a. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính
+*** b. Đúng [ĐÁP ÁN ĐÚNG] ***
+c. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính
+
+Câu 3: Hãy chọn phát biểu đúng về Quá khớp (Overfitting): (Select one)
+a. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai
+b. Tất cả các lựa chọn khác là sai
+c. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn
+*** d. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***
+
+Câu 4: Kỹ thuật nào dưới đây có thể giúp giảm Overfitting? (Select one)
+*** a. Sử dụng Hiệu chỉnh (regularization), nhằm giới hạn lại không gian tìm kiếm của hàm cần học [ĐÁP ÁN ĐÚNG] ***
+b. Bỏ bớt dữ liệu nếu nó có kích cỡ quá lớn
+c. Thay đổi mô hình mới hoặc phương pháp học mới
+
+Câu 5: K-means là: (Select one)
+*** a. một thuật toán không giám sát làm việc trên dữ liệu không có nhãn [ĐÁP ÁN ĐÚNG] ***
+b. một thuật toán giám sát làm việc trên dữ liệu có nhãn
+c. một thuật toán giám sát làm việc trên dữ liệu không có nhãn
+d. một thuật toán không giám sát làm việc trên dữ liệu có nhãn
+
+Câu 6: Những phát biểu nào sau đây SAI về thuật toán K-means? (Select one or more)
+a. Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau
+b. Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm
+*** c. K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm [ĐÁP ÁN ĐÚNG] ***
+d. Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm
+*** e. K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện [ĐÁP ÁN ĐÚNG] ***
+
+Câu 7: Những công việc nào dưới đây mà sử dụng phân cụm có thể là cách tiếp cận phù hợp? (Select one or more)
+*** a. Cho trước cơ sở dữ liệu về người dùng, tự động nhóm họ thành các phân khúc thị trường khác nhau. [ĐÁP ÁN ĐÚNG] ***
+b. Cho trước dữ liệu bán hàng từ một số lượng lớn sản phẩm trong siêu thị, hãy dự đoán doanh số bán hàng trong tương lai cho từng sản phẩm này.
+c. Cho trước dữ liệu lịch sử thời tiết, hãy dự đoán xem thời tiết ngày mai là nắng hay mưa.
+*** d. Từ các kiểu sử dụng của người dùng trên một trang web, hãy xác định các nhóm người dùng khác nhau. [ĐÁP ÁN ĐÚNG] ***
+
+Câu 8: K-means điều chỉnh số lượng cụm một cách tự động? (Select one)
+a. True
+*** b. False [ĐÁP ÁN ĐÚNG] ***
+
+Câu 9: Trong hồi quy tuyến tính, ta thường muốn tìm một hàm $f(x;w) = w_0 + w_1x_1 + \cdots + w_nx_n$ từ không gian hàm $F$, trong đó $w = (w_0, w_1, \ldots, w_n)$ thuộc một không gian tham số $W$. Ta có thể nói gì về $F$ và $W$? (Select one)
+a. Chúng là một
+b. Chúng có thể giao nhau
+*** c. Chúng không giao nhau [ĐÁP ÁN ĐÚNG] ***
+d. Ta không thể nói chúng giao nhau hay không giao nhau
+
+Câu 10: Phát biểu nào dưới đây về hồi quy tuyến tính là ĐÚNG? (Select one)
+A. Một mô hình hồi quy tuyến tính được học bằng cách lấy trung bình sai khác giữa hàm hồi quy và dữ liệu huấn luyện
+B. Một mô hình hồi quy tuyến tính có thể được học bằng cách cực tiểu hoá sự sai khác giữa hàm hồi quy và dữ liệu huấn luyện
+C. Hồi quy tuyến tính có thể được dùng cho các bài toán hồi quy và phân loại
+D. Hồi quy tuyến tính chỉ được dùng cho bài toán phân loại
+E. Hồi quy tuyến tính chỉ được dùng cho bài toán hồi quy
+a. A và C
+b. A, B, C, D và E
+c. B và C
+d. A và E
+*** e. B và E [ĐÁP ÁN ĐÚNG] ***
+f. A, B và C
+
+Câu 11: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1x_1 + \cdots + w_nx_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \ldots, w_n^*)$, trong đó: (Select one)
+*** a. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \cdots - w_nx_{in})^2$ [ĐÁP ÁN ĐÚNG] ***
+b. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \cdots - w_nx_{in})$
+c. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \cdots - w_nx_{in})^2 + \lambda\|w\|_2^2$
+
+Câu 12: Hồi quy Ridge sẽ tìm $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \cdots - w_nx_{in})^2 + \lambda\|w\|_2^2$ khi cần học một hàm từ một tập học $\{(x_1, y_1), \ldots, (x_M, y_M)\}$. Tham số $\lambda$ gợi ý điều gì? (Select one or more)
+a. $\lambda$ chẳng liên quan gì đến overfitting hay underfitting
+*** b. Khi $\lambda \to 0$, hàm học được sẽ có xu hướng bị overfitting [ĐÁP ÁN ĐÚNG] ***
+*** c. Khi $\lambda \to +\infty$, hàm học được sẽ có xu hướng bị underfitting [ĐÁP ÁN ĐÚNG] ***
+d. Khi $\lambda \to 0$, hàm học được sẽ có xu hướng bị underfitting
+e. Khi $\lambda \to +\infty$, hàm học được sẽ có xu hướng bị overfitting
+
+Câu 13: Phát biểu nào sau đây là phù hợp nhất về lựa chọn mô hình (model selection)? (Select one)
+*** a. Lựa chọn mô hình quan tâm đến việc tìm thiết đặt tốt nhất về bộ (siêu) tham số trong một mô hình khi huấn luyện nó từ một tập dữ liệu. Đôi khi nó cũng nói đến việc lựa chọn một trong số các mô hình đang có. [ĐÁP ÁN ĐÚNG] ***
+b. Lựa chọn mô hình chỉ quan tâm đến việc lựa chọn một mô hình tốt nhất từ một tập đang có.
+c. Các phát biểu khác đều sai.
+
+Câu 14: Đánh giá mô hình là: (Select one)
+a. việc khám phá của chúng ta về một mô hình đã được học để tìm ra tri thức mới
+b. việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu, chỉ bằng cách sử dụng các kịch bản thực tế
+*** c. việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu, bằng cách sử dụng một hoặc nhiều tập dữ liệu [ĐÁP ÁN ĐÚNG] ***
+
+Câu 15: Công việc của bạn yêu cầu xây dựng một bộ phân loại mà có thể phán đoán một email cho trước là thường hay rác. Tuy nhiên bạn chỉ có thể thu thập được một tập dữ liệu rất mất cân đối, trong đó có 99.9% là email rác. Độ đo nào sau đây bạn nên dùng để đánh giá hiệu quả của bộ phân loại? (Select one or more)
+a. Accuracy
+*** b. Precision cho từng lớp [ĐÁP ÁN ĐÚNG] ***
+c. Trung bình bình phương lỗi (Mean squared error)
+*** d. Recall cho từng lớp [ĐÁP ÁN ĐÚNG] ***
+
+Câu 16: Giả sử bạn huấn luyện một mô hình phân loại trên một tập huấn luyện gồm 10,000 điểm và thu được độ chính xác trên tập đó là 99%. Tuy nhiên, khi bạn gửi nó lên Kaggle thì thu được độ chính xác là 67%. Cách làm nào sau đây có khả năng giúp bạn tăng hiệu quả trên Kaggle? (Select one or more)
+*** a. Dùng bước tối ưu/lựa chọn tham số [ĐÁP ÁN ĐÚNG] ***
+b. Đặt hệ số hiệu chỉnh (nếu có) bằng 0
+c. Huấn luyện trên nhiều dữ liệu hơn
+d. Bỏ bớt dữ liệu một cách ngẫu nhiên khi huấn luyện
+
+Câu 17: Xét tập học sau đây, trong đó $x_1$ và $x_2$ là các biến (thuộc tính) đầu vào và $c_1, c_2$ là các nhãn lớp:
+
+x1 | x2 | Class
+-1 | 1 | $c_2$
+0 | 1 | $c_1$
+0 | 2 | $c_2$
+1 | -1 | $c_2$
+1 | 0 | $c_1$
+1 | 2 | $c_1$
+2 | 2 | $c_2$
+2 | 3 | $c_1$
+
+Áp dụng giải thuật học láng giềng gần nhất và hàm khoảng cách Euclid và sử dụng 3 láng giềng gần nhất, hãy xác định nhãn lớp cho ví dụ $(x_1 = 1, x_2 = 1)$? (Select one)
+a. Không xác định
+b. $c_2$
+*** c. $c_1$ [ĐÁP ÁN ĐÚNG] ***
+
+Câu 18: Các ưu điểm của giải thuật học láng giềng gần nhất so với giải thuật máy vectơ hỗ trợ là... (Select one or more)
+a. Giải thuật học láng giềng gần nhất đòi hỏi ít thời gian tính toán hơn giải thuật máy vectơ hỗ trợ
+*** b. Giải thuật học láng giềng gần nhất không tốn chi phí xây dựng (học) mô hình trong giai đoạn huấn luyện [ĐÁP ÁN ĐÚNG] ***
+*** c. Giải thuật học láng giềng gần nhất có thể là tối ưu Bayes với các điều kiện phù hợp [ĐÁP ÁN ĐÚNG] ***
+d. Giải thuật học láng giềng gần nhất tốn ít chi phí hơn cho việc đưa ra dự đoán
+e. Giải thuật học láng giềng gần nhất có độ chính xác cao hơn giải thuật máy vectơ hỗ trợ tuyến tính (linear SVM) trong thực tế
+
+Câu 19: Đối với giải thuật học láng giềng gần nhất, điều gì xảy ra nếu sử dụng một số lượng rất lớn các láng giềng gần nhất để đưa ra dự đoán? (Select one or more)
+a. Giải thuật học láng giềng gần nhất sẽ có xu hướng học quá khớp (overfitting)
+b. Kết quả dự đoán sẽ có xu hướng trở nên chính xác hơn
+*** c. Kết quả dự đoán sẽ có xu hướng là hiển nhiên (trivial) [ĐÁP ÁN ĐÚNG] ***
+*** d. Giải thuật học láng giềng gần nhất sẽ có xu hướng học chưa khớp (underfitting) [ĐÁP ÁN ĐÚNG] ***
+
+Câu 20: Xét tập học sau đây, trong đó $x_1$ và $x_2$ là các biến (thuộc tính) đầu vào và $c_1, c_2$ là các nhãn lớp:
+
+x1 | x2 | Class
+-1 | 1 | $c_2$
+0 | 1 | $c_1$
+0 | 2 | $c_2$
+1 | -1 | $c_2$
+1 | 0 | $c_1$
+1 | 2 | $c_1$
+2 | 2 | $c_2$
+2 | 3 | $c_1$
+
+Áp dụng giải thuật học láng giềng gần nhất và hàm khoảng cách Euclid và sử dụng 7 láng giềng gần nhất, hãy xác định nhãn lớp cho ví dụ $(x_1 = 1, x_2 = 1)$? (Select one)
+*** a. $c_1$ [ĐÁP ÁN ĐÚNG] ***
+b. Không xác định
+c. $c_2$
+
+Câu 21: Định nghĩa "mode" là gì? (Select one)
+*** a. giá trị lặp lại nhiều nhất [ĐÁP ÁN ĐÚNG] ***
+b. giá trị trung bình
+c. độ phân tách dữ liệu
+d. giá trị nằm ở giữa
+
+Câu 22: Tiền xử lý dữ liệu có thể xem như: (Select one)
+a. là quá trình quyết định định dạng về dữ liệu và thu thập dữ liệu
+*** b. là quá trình biến đổi dữ liệu thô tới một dạng thích hợp để cho bước phân tích [ĐÁP ÁN ĐÚNG] ***
+c. phân tích một số tính chất chính của tập dữ liệu
+
+Câu 23: Phát biểu nào sau đây sai? (Select one)
+*** a. Tiền xử lý giữ toàn bộ thông tin từ tập dữ liệu gốc [ĐÁP ÁN ĐÚNG] ***
+b. Tiền xử lý thường được yêu cầu trước bất kỳ một bước phân tích sâu hơn trên một tập dữ liệu cho trước
+c. Tiền xử lý thường dẫn đến một số mất mát thông tin trên một tập dữ liệu cho trước
+
+Câu 24: Khi mô hình hoá dữ liệu, sự không chắc chắn có thể xuất hiện trong: (Select one)
+*** a. những nơi đã được liệt kê trong các lựa chọn khác [ĐÁP ÁN ĐÚNG] ***
+b. bộ tham số của một mô hình (hàm) đã học được
+c. lớp mô hình (lớp hàm) đang dùng
+d. tập dữ liệu thu thập được
+
+Câu 25: Xác suất hậu nghiệm (Posterior probability) nói đến: (Select one)
+a. xác suất để một quan sát (sự kiện) xuất hiện khi biết trước một mô hình hoặc giả thuyết
+b. tri thức của một mô hình
+*** c. xác suất của một mô hình hoặc giả thuyết khi cho trước (một tập) dữ liệu [ĐÁP ÁN ĐÚNG] ***
+
+Câu 26: Phân loại Bayes là: (Select one)
+a. Một lớp các thuật toán mà sử dụng information gain
+*** b. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm [ĐÁP ÁN ĐÚNG] ***
+c. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện
+
+Câu 27: Những phát biểu nào sau đây là đúng về bài toán đối ngẫu và SVM? (Select one or more)
+*** a. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức tuyến tính [ĐÁP ÁN ĐÚNG] ***
+b. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức bậc 2
+*** c. Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của $x_i$ và $x_j$ cho tất cả $i, j$, và không cần thông tin của $\phi(x_i)$ [ĐÁP ÁN ĐÚNG] ***
+
+Câu 28: Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\|w\|^2 + C\sum_i \xi_i$. Giá trị nào của $C$ rất có thể dẫn đến quá khớp (overfitting)? (Select one)
+*** a. $C = 100$ [ĐÁP ÁN ĐÚNG] ***
+b. $C = 0.001$
+c. $C = 0.01$
+d. $C = 1$
+
+Câu 29: SVM trực tiếp mang lại xác suất hậu nghiệm $P(y=1|x)$ và $P(y=0|x)$? (Select one)
+a. True
+*** b. False [ĐÁP ÁN ĐÚNG] ***
+
+Câu 31: Những phát biểu nào sau đây đúng về SVM? (Select one or more)
+*** a. Tăng tham số $C$ hướng tới giảm lỗi huấn luyện [ĐÁP ÁN ĐÚNG] ***
+*** b. Tăng tham số $C$ hướng tới giảm lề [ĐÁP ÁN ĐÚNG] ***
+c. Hard-margin SVM là một trường hợp đặc biệt của soft-margin SVM khi $C$ được cho bằng 0
+d. Tăng tham số $C$ hướng tới giảm nhạy cảm với outliers
+
+Câu 32: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo)... (Select one)
+a. đường đi có độ sâu lớn nhất trong cây
+b. đường đi có độ sâu nhỏ nhất trong cây
+*** c. một đường đi duy nhất trong cây [ĐÁP ÁN ĐÚNG] ***
+d. tất cả các đường đi trong cây
+
+Câu 33: Trong quá trình phát triển cây quyết định cho bài toán phân loại, độ phân biệt (discriminativeness) được dùng để lựa chọn thuộc tính kiểm tra cho 1 nút trung gian. Một thuộc tính có độ phân biệt cao: (Select one)
+*** a. nhằm giảm độ hỗn tạp của tập học khi được phân chia vào các nhánh mới. [ĐÁP ÁN ĐÚNG] ***
+b. nhằm tăng độ hỗn tạp của tập học khi được phân chia vào các nhánh mới.
+c. nhằm giảm độ phân biệt (discriminativeness) của tập học khi được phân chia vào các nhánh mới.
+
+Câu 34: Vấn đề học quá khớp trong phương pháp học cây quyết định có thể được xử lý bằng cách... (Select one or more)
+*** a. ngừng sớm đối với quá trình phát triển cây quyết định [ĐÁP ÁN ĐÚNG] ***
+b. phát triển hoàn chỉnh (đầy đủ) cây quyết định
+c. giảm số lượng các ví dụ huấn luyện
+d. giảm số lượng các thuộc tính đầu vào
+*** e. chuyển đổi cây quyết định thành một tập các luật, rồi tiến hành cắt tỉa các luật đó [ĐÁP ÁN ĐÚNG] ***
+
+Câu 35: Những phát biểu nào sau đây là SAI? (Select one or more)
+*** a. Để đạt độ chính xác cao hơn, rừng ngẫu nhiên cần thực hiện việc cắt tỉa (pruning) đối với các cây để giảm bớt vấn đề học quá khớp [ĐÁP ÁN ĐÚNG] ***
+b. Các cây quyết định riêng lẻ có thể không tốt trong dự đoán, nhưng sự kết hợp đơn giản của chúng có thể mạnh hơn nhiều
+c. Rừng ngẫu nhiên (Random forest) kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học quá khớp
+*** d. Rừng ngẫu nhiên kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học chưa khớp (underfitting) [ĐÁP ÁN ĐÚNG] ***
+
+Câu 36: Thuật toán K-means: (Select one or more)
+*** a. có thể hội tụ tới các nghiệm khác nhau, phụ thuộc vào cách khởi tạo tâm cụm [ĐÁP ÁN ĐÚNG] ***
+b. luôn hội tụ tới một cách phân cụm duy nhất
+*** c. nhạy cảm với dữ liệu ngoại lai (outliers) [ĐÁP ÁN ĐÚNG] ***
+
+Câu 37: Sự khác nhau giữa học có giám sát và không giám sát ở đâu? (Select one)
+a. Ở mục tiêu của thuật toán học, vì học không giám sát thường không thực hiện phán đoán nào cả
+b. Ở cách chúng ta huấn luyện một mô hình, học có giám sát đòi hỏi chúng ta phải cung cấp hướng dẫn chi tiết tại mỗi bước để máy có thể học
+*** c. Ở tập dữ liệu huấn luyện, học có giám sát thường yêu cầu biết nhãn hoặc đầu ra cho mỗi quan sát cho giai đoạn huấn luyện [ĐÁP ÁN ĐÚNG] ***
+d. Ở kiểu đầu ra, vì nó thường là các số thực trong học có giám sát
+
+Câu 38: Xét một mô hình hồi quy tuyến tính. Sau khi cực tiểu hoá hàm lỗi thực nghiệm, ta sẽ thu được một hàm $f^*(x)$ mà có lỗi thực nghiệm là 0. Phát biểu nào sau đây là SAI? (Select one or more)
+*** d. $f^*(x)$ có khả năng tổng quát cao nhất trong lớp hàm dạng tuyến tính [ĐÁP ÁN ĐÚNG] ***
+
+Câu 39: Phát biểu nào sau đây là SAI? (Select one)
+*** a. Đánh giá mô hình và lựa chọn mô hình trong Học máy là hai thứ độc lập với nhau [ĐÁP ÁN ĐÚNG] ***
+b. Lựa chọn mô hình là một bước bắt buộc khi muốn so sánh nhiều mô hình (hoặc phương pháp) học máy khác nhau
+c. Đánh giá mô hình thường yêu cầu thực hiện bước lựa chọn mô hình
+
+Câu 40: Trong 2 giai đoạn huấn luyện và dự đoán, thì giải thuật học láng giềng gần nhất tốn chi phí tính toán nhiều hơn cho giai đoạn nào? (Select one)
+*** a. Cho giai đoạn dự đoán [ĐÁP ÁN ĐÚNG] ***
+b. Cho giai đoạn huấn luyện
