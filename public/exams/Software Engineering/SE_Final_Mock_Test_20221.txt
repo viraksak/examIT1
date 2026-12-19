@@ -1,0 +1,357 @@
+Câu 1: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)
+a. Quản lý các phiển bản của hệ thống (versions)
+*** b. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***
+c. Quản lý tất cả các yếu tố trên
+d. Là quản lý con người
+
+Câu 2: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)
+a. Mũi tên
+b. Hình chữ nhật
+c. Tam giác
+*** d. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***
+
+Câu 3: Git Pull là sự kết hợp của: (Select one)
+a. commit và merge
+b. branch và checkout
+c. add và commit
+*** d. fetch và merge [ĐÁP ÁN ĐÚNG] ***
+
+Câu 4: Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)
+a. Windows, Office, Unikey
+b. MySQL, Access, Python
+c. Tất cả các lựa chọn trên đều đúng
+*** d. Windows, Partition Magic, Antivirus, File Management [ĐÁP ÁN ĐÚNG] ***
+
+Câu 5: Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả? (Select one)
+a. Kiểm thử đơn vị
+b. Tái cấu trúc mã nguồn
+c. Gỡ lỗi mã nguồn
+*** d. Rà soát mã nguồn [ĐÁP ÁN ĐÚNG] ***
+
+Câu 6: Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one)
+[img: images/thithu20221_q6.png]
+a. Kiến trúc lấy dữ liệu làm trung tâm
+*** b. Kiến trúc luồng dữ liệu (đường ống và bộ lọc) [ĐÁP ÁN ĐÚNG] ***
+c. Kiến trúc gọi và trả về
+d. Kiến trúc phân lớp
+
+Câu 7: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)
+a. Là người quản lý dự án (PM)
+b. Là QA Leader
+*** c. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***
+d. Là đại diện từ phía khách hàng
+
+Câu 8: Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)
+a. Waterfall
+*** b. Spiral [ĐÁP ÁN ĐÚNG] ***
+c. Prototype
+d. RAD
+
+Câu 9: Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one)
+[img: images/thithu20221_q9.png]
+a. A và B cùng thực hiện Y cùng nhau
+b. A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z
+*** c. A và B có thể thực hiện Z một cách riêng biệt [ĐÁP ÁN ĐÚNG] ***
+d. A và B thực hiện Z đồng thời
+
+Câu 10: Rủi ro của quá trình phát triển phần mềm đến từ việc (Select one)
+*** a. Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu [ĐÁP ÁN ĐÚNG] ***
+b. Giao diện của phần mềm gây khó hiểu cho người dùng
+c. Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng
+d. Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm
+
+Câu 11: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)
+*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***
+b. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác
+c. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm
+d. Phần mềm thường xuyên phải đối mặt với sự thay đổi
+
+Câu 12: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)
+a. Waterfall & RAD
+b. Waterfall & Spiral
+c. Incremental & Prototype
+*** d. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***
+
+Câu 13: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)
+a. Đúng
+*** b. Sai [ĐÁP ÁN ĐÚNG] ***
+
+Câu 14: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)
+*** a. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***
+b. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại
+c. Một tài liệu kiến trúc giải pháp
+d. Các wireframes thiết kế giao diện người dùng
+
+Câu 15: Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? (Select one)
+a. Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc
+b. Chỉ cần ước lượng về thời gian hoàn thành các công việc
+c. Đồ thị mạng và ma trận trách nhiệm của các thành viên
+*** d. Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram) [ĐÁP ÁN ĐÚNG] ***
+
+Câu 16: Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)
+a. Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả
+*** b. Chú thích cho từng dòng lệnh trong mã nguồn [ĐÁP ÁN ĐÚNG] ***
+c. Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết
+d. Mỗi function/method phải có một nhiệm vụ rõ ràng
+
+Câu 17: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)
+*** a. -b [ĐÁP ÁN ĐÚNG] ***
+b. -new
+c. -n
+d. -new-branch
+
+Câu 18: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)
+*** a. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***
+b. Đảm bảo chất lượng
+c. Quản lý chất lượng
+d. Verification - Xác minh
+
+Câu 19: Lựa chọn đáp án không phải là ràng buộc của một dự án. (Select one)
+*** a. Đội nhóm phát triển [ĐÁP ÁN ĐÚNG] ***
+b. Phạm vi dự án
+c. Ngân sách dự án
+d. Tài nguyên dự án
+
+Câu 20: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)
+a. EFT
+b. LST
+c. EST
+*** d. LFT [ĐÁP ÁN ĐÚNG] ***
+
+Câu 21: Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là: (Select one)
+a. Kiểm tra độ chính xác của chương trình so với yêu cầu
+b. Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình
+*** c. Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì [ĐÁP ÁN ĐÚNG] ***
+d. Trực quan hóa các module chương trình
+
+Câu 22: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)
+a. Waterfall & RAD
+*** b. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***
+c. Waterfall & Spiral
+d. Incremental & Prototype
+
+Câu 23: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)
+a. Đúng
+*** b. Sai [ĐÁP ÁN ĐÚNG] ***
+
+Câu 24: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)
+*** a. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***
+b. Verification - Xác minh
+c. Quản lý chất lượng
+d. Đảm bảo chất lượng
+
+Câu 25: Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one)
+[img: images/thithu20221_q25.png]
+*** a. A và B có thể thực hiện Z một cách riêng biệt [ĐÁP ÁN ĐÚNG] ***
+b. A và B cùng thực hiện Y cùng nhau
+c. A và B thực hiện Z đồng thời
+d. A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z
+
+Câu 26: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)
+a. EFT
+b. EST
+c. LST
+*** d. LFT [ĐÁP ÁN ĐÚNG] ***
+
+Câu 27: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)
+a. Quản lý tất cả các yếu tố trên
+b. Quản lý các phiển bản của hệ thống (versions)
+*** c. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***
+d. Là quản lý con ngừoi
+
+Câu 28: Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one)
+[img: images/thithu20221_q28.png]
+a. Kiến trúc lấy dữ liệu làm trung tâm
+b. Kiến trúc phân lớp
+*** c. Kiến trúc luồng dữ liệu (đường ống và bộ lọc) [ĐÁP ÁN ĐÚNG] ***
+d. Kiến trúc gọi và trả về
+
+Câu 29: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)
+*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***
+b. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác
+c. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm
+d. Phần mềm thường xuyên phải đối mặt với sự thay đổi
+
+Câu 30: Git Pull là sự kết hợp của: (Select one)
+*** a. fetch và merge [ĐÁP ÁN ĐÚNG] ***
+b. branch và checkout
+c. commit và merge
+d. add và commit
+
+Câu 31: Kiểm thử chấp nhận được thực hiện ở phía khách hàng, tại môi trường làm việc của khách hàng được gọi là (Select one)
+*** a. Kiểm thử beta [ĐÁP ÁN ĐÚNG] ***
+b. Kiểm thử hộp xám
+c. Kiểm thử hồi quy
+d. Kiểm thử hộp trắng
+
+Câu 32: Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: (Select one)
+a. Giao diện
+b. Kiến trúc
+*** c. Tất cả các đáp án [ĐÁP ÁN ĐÚNG] ***
+d. Dữ liệu
+
+Câu 33: Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả? (Select one)
+*** a. Rà soát mã nguồn [ĐÁP ÁN ĐÚNG] ***
+b. Kiểm thử đơn vị
+c. Tái cấu trúc mã nguồn
+d. Gỡ lỗi mã nguồn
+
+Câu 34: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)
+a. -new-branch
+b. -n
+c. -new
+*** d. -b [ĐÁP ÁN ĐÚNG] ***
+
+Câu 35: Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)
+*** a. Chú thích cho từng dòng lệnh trong mã nguồn [ĐÁP ÁN ĐÚNG] ***
+b. Mỗi function/method phải có một nhiệm vụ rõ ràng
+c. Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả
+d. Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết
+
+Câu 36: Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)
+a. Tuần tự và lặp kiểu tăng trưởng
+*** b. Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng [ĐÁP ÁN ĐÚNG] ***
+c. Đánh giá tuần tự
+d. Giao diện người dùng được đánh giá lặp qua nhiều vòng
+
+Câu 37: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)
+a. Hình chữ nhật
+b. Mũi tên
+*** c. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***
+d. Tam giác
+
+Câu 38: Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)
+a. Tăng dần - Incremental
+b. Tuyến tính - Linear
+*** c. Incremental & Iterative [ĐÁP ÁN ĐÚNG] ***
+d. Lặp - Iterative
+
+Câu 39: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)
+a. Một tài liệu kiến trúc giải pháp
+b. Các wireframes thiết kế giao diện người dùng
+*** c. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***
+d. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại
+
+Câu 40: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)
+a. Là đại diện từ phía khách hàng
+b. Là người quản lý dự án (PM)
+*** c. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***
+d. Là QA Leader
+
+Câu 41: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)
+*** a. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***
+b. Tam giác
+c. Mũi tên
+d. Hình chữ nhật
+
+Câu 42: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)
+*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***
+b. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác
+c. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm
+d. Phần mềm thường xuyên phải đối mặt với sự thay đổi
+
+Câu 43: Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: (Select one)
+a. Kiến trúc
+b. Giao diện
+*** c. Tất cả các đáp án [ĐÁP ÁN ĐÚNG] ***
+d. Dữ liệu
+
+Câu 44: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)
+*** a. LFT [ĐÁP ÁN ĐÚNG] ***
+b. EST
+c. EFT
+d. LST
+
+Câu 45: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)
+a. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại
+*** b. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***
+c. Các wireframes thiết kế giao diện người dùng
+d. Một tài liệu kiến trúc giải pháp
+
+Câu 46: Đâu là bước đầu tiên trong quá trình phân tích yêu cầu phần mềm? (Select one)
+a. Thu thập các yêu cầu
+b. Tất cả các lựa chọn trên đều đúng
+c. Liệt kê các yêu cầu
+*** d. Xác định các bên liên quan trong hệ thống [ĐÁP ÁN ĐÚNG] ***
+
+Câu 47: Git Pull là sự kết hợp của: (Select one)
+a. branch và checkout
+*** b. fetch và merge [ĐÁP ÁN ĐÚNG] ***
+c. add và commit
+d. commit và merge
+
+Câu 48: Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? (Select one)
+a. Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc
+b. Đồ thị mạng và ma trận trách nhiệm của các thành viên
+c. Chỉ cần ước lượng về thời gian hoàn thành các công việc
+*** d. Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram) [ĐÁP ÁN ĐÚNG] ***
+
+Câu 49: Lựa chọn đáp án không phải là ràng buộc của một dự án. (Select one)
+a. Phạm vi dự án
+b. Tài nguyên dự án
+c. Ngân sách dự án
+*** d. Đội nhóm phát triển [ĐÁP ÁN ĐÚNG] ***
+
+Câu 50: Rủi ro của quá trình phát triển phần mềm đến từ việc ....... (Select one)
+a. Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm
+b. Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng
+c. Giao diện của phần mềm gây khó hiểu cho người dùng
+*** d. Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu [ĐÁP ÁN ĐÚNG] ***
+
+Câu 51: Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)
+a. Tăng dần - Incremental
+b. Lặp - Iterative
+*** c. Incremental & Iterative [ĐÁP ÁN ĐÚNG] ***
+d. Tuyến tính - Linear
+
+Câu 52: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)
+a. Đúng
+*** b. Sai [ĐÁP ÁN ĐÚNG] ***
+
+Câu 53: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)
+a. Là quản lý con ngừoi
+*** b. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***
+c. Quản lý tất cả các yếu tố trên
+d. Quản lý các phiển bản của hệ thống (versions)
+
+Câu 54: Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)
+a. Đánh giá tuần tự
+b. Tuần tự và lặp kiểu tăng trưởng
+*** c. Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng [ĐÁP ÁN ĐÚNG] ***
+d. Giao diện người dùng được đánh giá lặp qua nhiều vòng
+
+Câu 55: Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)
+a. MySQL, Access, Python
+b. Tất cả các lựa chọn trên đều đúng
+*** c. Windows, Partition Magic, Antivirus, File Management [ĐÁP ÁN ĐÚNG] ***
+d. Windows, Office, Unikey
+
+Câu 56: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)
+*** a. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***
+b. Waterfall & RAD
+c. Incremental & Prototype
+d. Waterfall & Spiral
+
+Câu 57: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)
+a. Đảm bảo chất lượng
+b. Verification - Xác minh
+*** c. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***
+d. Quản lý chất lượng
+
+Câu 58: Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)
+*** a. Spiral [ĐÁP ÁN ĐÚNG] ***
+b. Prototype
+c. RAD
+d. Waterfall
+
+Câu 59: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)
+a. Là QA Leader
+*** b. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***
+c. Là người quản lý dự án (PM)
+d. Là đại diện từ phía khách hàng
+
+Câu 60: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)
+*** a. -b [ĐÁP ÁN ĐÚNG] ***
+b. -new
+c. -n
+d. -new-branch
