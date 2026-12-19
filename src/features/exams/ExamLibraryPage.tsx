@@ -1,4 +1,4 @@
-import { BookOpen, Compass, FileText, PlayCircle, Search } from 'lucide-react'
+import { BookOpen, Clock, Compass, FileText, PlayCircle, RotateCcw, Search } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useExamStore } from '@/app/providers/ExamStoreProvider'
@@ -10,15 +10,28 @@ import { Card } from '@/components/ui/Card'
 import { Input, Select } from '@/components/ui/Input'
 import { Modal } from '@/components/ui/Modal'
 import { PdfPreviewPane } from '@/features/document-studio/PdfPreviewPane'
-import { formatRelativeDate } from '@/lib/utils'
+import { formatDuration, formatRelativeDate } from '@/lib/utils'
 import type { Exam } from '@/types/exam'
 
 export function ExamLibraryPage() {
-  const { exams, questions, startPracticeSession, requireAuth } = useExamStore()
+  const { exams, questions, sessions, startPracticeSession, requireAuth } = useExamStore()
   const navigate = useNavigate()
   const [searchParams, setSearchParams] = useSearchParams()
 
   const publishedExams = useMemo(() => exams.filter((e) => e.isPublic), [exams])
+  const inProgressByExam = useMemo(() => {
+    const map = new Map<string, (typeof sessions)[number]>()
+    for (const s of sessions) {
+      if (s.status === 'in_progress' && s.examId && !map.has(s.examId)) {
+        map.set(s.examId, s)
+      }
+    }
+    return map
+  }, [sessions])
+  const latestInProgress = useMemo(
+    () => sessions.find((s) => s.status === 'in_progress'),
+    [sessions],
+  )
 
   const [query, setQuery] = useState(searchParams.get('q') ?? '')
   const [subjectFilter, setSubjectFilter] = useState(searchParams.get('subject') ?? 'all')
@@ -64,6 +77,45 @@ export function ExamLibraryPage() {
 
   return (
     <div className="space-y-6">
+      {latestInProgress ? (
+        <Card
+          padding="sm"
+          className="border-[var(--primary)]/40 bg-[var(--primary-soft)]/55 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+        >
+          <div className="space-y-0.5 min-w-0">
+            <div className="flex items-center gap-2 flex-wrap">
+              <Badge tone="primary">Resume Practice</Badge>
+              <span className="font-display font-bold text-sm truncate">
+                {latestInProgress.title}
+              </span>
+            </div>
+            <p className="text-xs text-[var(--muted)] flex items-center gap-2">
+              <span>
+                {
+                  Object.values(latestInProgress.answers).filter(
+                    (a) =>
+                      (a.selectedOptionIds?.length ?? 0) > 0 ||
+                      (a.textAnswer?.trim().length ?? 0) > 0,
+                  ).length
+                }
+                /{latestInProgress.questionIds.length} answered
+              </span>
+              <span>•</span>
+              <span className="inline-flex items-center gap-1">
+                <Clock className="h-3 w-3" /> {formatDuration(latestInProgress.elapsedSeconds)}
+              </span>
+            </p>
+          </div>
+          <Button
+            size="sm"
+            className="rounded-full px-4 shrink-0"
+            onClick={() => navigate(`/practice/session/${latestInProgress.id}`)}
+          >
+            <RotateCcw className="h-3.5 w-3.5" /> Resume
+          </Button>
+        </Card>
+      ) : null}
+
       <div>
         <h1 className="font-display text-2xl sm:text-3xl font-bold">
           {subjectFilter === 'all' ? 'Published Exams' : subjectFilter}
@@ -215,6 +267,17 @@ export function ExamLibraryPage() {
                 >
                   <Compass className="h-3.5 w-3.5" /> All Questions
                 </Button>
+                {inProgressByExam.has(exam.id) ? (
+                  <Button
+                    size="sm"
+                    variant="secondary"
+                    onClick={() =>
+                      navigate(`/practice/session/${inProgressByExam.get(exam.id)!.id}`)
+                    }
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" /> Resume
+                  </Button>
+                ) : null}
                 <Button
                   size="sm"
                   disabled={exam.questionCount === 0}

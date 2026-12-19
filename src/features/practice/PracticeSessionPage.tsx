@@ -174,22 +174,22 @@ export function PracticeSessionPage() {
   }
 
   return (
-    <div className="max-w-5xl mx-auto space-y-5">
-      {/* Top Session Bar */}
-      <Card padding="sm" className="space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 min-w-0">
+    <div className="max-w-5xl mx-auto space-y-3">
+      {/* Compact Top Session Bar */}
+      <Card padding="none" className="px-3.5 py-2.5 sm:px-4 sm:py-3 space-y-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2 min-w-0">
             <Badge tone={session.mode === 'exam' ? 'warning' : 'primary'} className="capitalize">
               {session.mode} mode
             </Badge>
-            <h1 className="font-display font-bold text-sm sm:text-base truncate">
+            <h1 className="font-display font-bold text-sm truncate">
               {session.title}
             </h1>
           </div>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-2">
             <div
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold ${
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-semibold ${
                 remainingSeconds !== null && remainingSeconds <= 60
                   ? 'bg-[var(--danger-soft)] text-[var(--danger-strong)]'
                   : 'bg-[var(--surface-subtle)] text-[var(--text)] border border-[var(--border)]'
@@ -200,7 +200,7 @@ export function PracticeSessionPage() {
                 ? `${formatDuration(remainingSeconds)} left`
                 : formatDuration(elapsedSeconds)}
             </div>
-            <Button size="sm" variant="primary" onClick={() => setConfirmSubmitOpen(true)}>
+            <Button size="xs" variant="primary" onClick={() => setConfirmSubmitOpen(true)}>
               <Send className="h-3.5 w-3.5" /> Submit
             </Button>
           </div>
@@ -208,7 +208,7 @@ export function PracticeSessionPage() {
 
         {/* Progress bar */}
         <div className="space-y-1">
-          <div className="flex items-center justify-between text-xs text-[var(--muted)]">
+          <div className="flex items-center justify-between text-[11px] text-[var(--muted)]">
             <span>
               Question <strong>{safeIndex + 1}</strong> of <strong>{totalQuestions}</strong>
             </span>
@@ -216,7 +216,7 @@ export function PracticeSessionPage() {
               {answeredCount}/{totalQuestions} answered ({progressPercent}%)
             </span>
           </div>
-          <div className="h-2 rounded-full bg-[var(--surface-subtle)] overflow-hidden">
+          <div className="h-1.5 rounded-full bg-[var(--surface-subtle)] overflow-hidden">
             <div
               className="h-full bg-[var(--primary)] transition-all duration-200"
               style={{ width: `${progressPercent}%` }}
@@ -226,11 +226,11 @@ export function PracticeSessionPage() {
       </Card>
 
       {/* Main Split: Question Card + Navigator */}
-      <div className="grid lg:grid-cols-12 gap-4 sm:gap-5 items-start">
-        <Card padding="none" className="lg:col-span-8 p-4 sm:p-6 space-y-4 sm:space-y-5 min-w-0">
+      <div className="grid lg:grid-cols-12 gap-3 sm:gap-4 items-start">
+        <Card padding="none" className="lg:col-span-8 p-3.5 sm:p-5 space-y-3 sm:space-y-3.5 min-w-0">
           <div className="flex items-center justify-between gap-2">
-            <div className="flex items-center gap-2 flex-wrap">
-              <Badge tone="primary">Question {safeIndex + 1}</Badge>
+            <div className="flex items-center gap-1.5 flex-wrap">
+              <Badge tone="primary">Q{safeIndex + 1}</Badge>
               <Badge tone="neutral">
                 {currentQuestion.type === 'fill_blank'
                   ? 'Fill in the Blank'
@@ -240,8 +240,8 @@ export function PracticeSessionPage() {
                       ? 'True / False'
                       : 'Single Choice'}
               </Badge>
-              <span className="text-xs text-[var(--muted)]">
-                PDF p.{currentQuestion.sourcePage}
+              <span className="text-[11px] text-[var(--muted)]">
+                p.{currentQuestion.sourcePage}
               </span>
             </div>
 
@@ -251,12 +251,12 @@ export function PracticeSessionPage() {
               onClick={() => toggleSessionFlag(session.id, currentQuestion.id)}
             >
               <Flag className={`h-3.5 w-3.5 ${isFlagged ? 'fill-current' : ''}`} />
-              {isFlagged ? 'Flagged' : 'Flag for review'}
+              {isFlagged ? 'Flagged' : 'Flag'}
             </Button>
           </div>
 
           {/* Question Statement */}
-          <div className="text-[15px] sm:text-lg font-medium leading-relaxed text-[var(--text)] min-w-0 overflow-hidden">
+          <div className="text-sm sm:text-[15px] font-medium leading-relaxed text-[var(--text)] min-w-0 overflow-hidden">
             <MathText text={currentQuestion.text} />
           </div>
 
@@ -303,7 +303,7 @@ export function PracticeSessionPage() {
               ) : null}
             </div>
           ) : (
-            <div className="space-y-2.5">
+            <div className="space-y-2">
               {orderedOptions.map((opt, idx) => {
                 const displayLetter = String.fromCharCode(65 + idx)
                 const isSelected = selectedIds.includes(opt.id)
@@ -329,13 +329,13 @@ export function PracticeSessionPage() {
                     key={opt.id}
                     type="button"
                     onClick={() => handleSelectOption(opt.id)}
-                    className={`w-full text-left flex items-start gap-2.5 sm:gap-3 p-3 sm:p-4 rounded-2xl border transition-all cursor-pointer min-w-0 ${optionStyle}`}
+                    className={`w-full text-left flex items-start gap-2.5 px-3 py-2.5 sm:px-3.5 sm:py-3 rounded-xl border transition-all cursor-pointer min-w-0 ${optionStyle}`}
                   >
                     {/* Circle indicator for single answer, Square indicator for multiple select */}
                     <span
                       aria-hidden="true"
-                      className={`mt-1 h-5 w-5 shrink-0 border-2 flex items-center justify-center transition-colors ${
-                        currentQuestion.type === 'multiple_select' ? 'rounded-[6px]' : 'rounded-full'
+                      className={`mt-0.5 h-4.5 w-4.5 shrink-0 border-2 flex items-center justify-center transition-colors ${
+                        currentQuestion.type === 'multiple_select' ? 'rounded-[5px]' : 'rounded-full'
                       } ${
                         isSelected
                           ? 'border-[var(--primary)] bg-[var(--primary)] text-white'
@@ -344,16 +344,16 @@ export function PracticeSessionPage() {
                     >
                       {isSelected ? (
                         currentQuestion.type === 'multiple_select' ? (
-                          <Check className="h-3.5 w-3.5 stroke-[3]" />
+                          <Check className="h-3 w-3 stroke-[3]" />
                         ) : (
-                          <span className="h-2 w-2 rounded-full bg-white" />
+                          <span className="h-1.5 w-1.5 rounded-full bg-white" />
                         )
                       ) : null}
                     </span>
-                    <span className="text-xs font-bold text-[var(--muted)] mt-1 shrink-0">
+                    <span className="text-xs font-bold text-[var(--muted)] mt-0.5 shrink-0">
                       {displayLetter}.
                     </span>
-                    <div className="flex-1 text-sm sm:text-[15px] min-w-0">
+                    <div className="flex-1 text-sm min-w-0">
                       <MathText text={opt.text} />
                     </div>
                     {isCheckedInPractice && practiceSolution && isCorrectOption ? (
@@ -438,9 +438,9 @@ export function PracticeSessionPage() {
         </Card>
 
         {/* Question Navigator */}
-        <Card className="lg:col-span-4 space-y-4">
+        <Card padding="sm" className="lg:col-span-4 space-y-3">
           <h2 className="font-display font-semibold text-sm">Question Navigator</h2>
-          <div className="grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-5 gap-2">
+          <div className="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5 max-h-[340px] overflow-y-auto pr-1">
             {validQuestionIds.map((qId, idx) => {
               const rec = session.answers[qId]
               const isAnswered =

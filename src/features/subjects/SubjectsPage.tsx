@@ -1,11 +1,13 @@
-import { ArrowRight, BookOpen, Search } from 'lucide-react'
+import { ArrowRight, BookOpen, Clock, PlayCircle, Search } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useExamStore } from '@/app/providers/ExamStoreProvider'
 import { EmptyState } from '@/components/shared/EmptyState'
+import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { Card } from '@/components/ui/Card'
 import { Input } from '@/components/ui/Input'
+import { formatDuration } from '@/lib/utils'
 
 interface SubjectSummary {
   name: string
@@ -13,9 +15,20 @@ interface SubjectSummary {
 }
 
 export function SubjectsPage() {
-  const { subjects: managedSubjects, exams } = useExamStore()
+  const { subjects: managedSubjects, exams, sessions } = useExamStore()
   const navigate = useNavigate()
   const [query, setQuery] = useState('')
+
+  const inProgressSession = useMemo(
+    () => sessions.find((s) => s.status === 'in_progress'),
+    [sessions],
+  )
+  const inProgressAnswered = useMemo(() => {
+    if (!inProgressSession) return 0
+    return Object.values(inProgressSession.answers).filter(
+      (a) => (a.selectedOptionIds?.length ?? 0) > 0 || (a.textAnswer?.trim().length ?? 0) > 0,
+    ).length
+  }, [inProgressSession])
 
   const publishedExams = useMemo(() => exams.filter((e) => e.isPublic), [exams])
 
@@ -48,6 +61,39 @@ export function SubjectsPage() {
 
   return (
     <div className="space-y-6">
+      {/* Resume Practice Banner */}
+      {inProgressSession ? (
+        <Card
+          padding="sm"
+          className="border-[var(--primary)]/40 bg-[var(--primary-soft)]/55 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+        >
+          <div className="space-y-1 min-w-0">
+            <div className="flex items-center gap-2 flex-wrap">
+              <Badge tone="primary">In Progress</Badge>
+              <span className="font-display font-bold text-sm text-[var(--text)] truncate">
+                {inProgressSession.title}
+              </span>
+            </div>
+            <p className="text-xs text-[var(--muted)] flex items-center gap-2 flex-wrap">
+              <span>
+                {inProgressAnswered}/{inProgressSession.questionIds.length} answered
+              </span>
+              <span>•</span>
+              <span className="inline-flex items-center gap-1">
+                <Clock className="h-3 w-3" /> {formatDuration(inProgressSession.elapsedSeconds)}
+              </span>
+            </p>
+          </div>
+          <Button
+            size="sm"
+            className="rounded-full px-4 shrink-0"
+            onClick={() => navigate(`/practice/session/${inProgressSession.id}`)}
+          >
+            <PlayCircle className="h-4 w-4" /> Resume Practice
+          </Button>
+        </Card>
+      ) : null}
+
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>

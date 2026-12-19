@@ -85,7 +85,7 @@ export function MathText({
                     src={segment.content}
                     alt={alt}
                     loading="lazy"
-                    className="max-h-[420px] max-w-full h-auto rounded-xl object-contain mx-auto"
+                    className="max-h-[260px] sm:max-h-[320px] max-w-full h-auto rounded-xl object-contain mx-auto"
                   />
                   <button
                     type="button"
