@@ -196,7 +196,7 @@ d. $\{i_1, i_2, i_3\}$
 Câu 34: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1x_1 + \cdots + w_nx_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \ldots, w_n^*)$, trong đó: (Select one)
 a. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \cdots - w_nx_{in})^2 + \lambda\|w\|_2^2$
 b. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \cdots - w_nx_{in})$
-*** c. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \cdots - w_nx_{in})^2 [ĐÁP ÁN ĐÚNG] ***
+*** c. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \cdots - w_nx_{in})^2$ [ĐÁP ÁN ĐÚNG] ***
 
 Câu 35: Đối với giải thuật học láng giềng gần nhất, điều gì xảy ra nếu sử dụng một số lượng rất lớn các láng giềng gần nhất để đưa ra dự đoán? (Select one or more)
 a. Kết quả dự đoán sẽ có xu hướng trở nên chính xác hơn

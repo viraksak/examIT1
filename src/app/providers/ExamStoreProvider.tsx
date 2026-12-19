@@ -28,6 +28,8 @@ import type {
 
 const STORAGE_KEY = 'examit1_student_progress_v1'
 const ACCOUNTS_KEY = 'examit1_accounts_v1'
+const LAST_EMAIL_KEY = 'examit1_last_email_v1'
+const SIGNED_OUT_KEY = 'examit1_signed_out_v1'
 
 interface StoredAccount {
   email: string
@@ -77,10 +79,38 @@ function loadProgress(): StudentProgressState {
   if (typeof window === 'undefined') return createDefaultProgress()
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY)
-    if (!raw) return createDefaultProgress()
-    const parsed = JSON.parse(raw) as Partial<StudentProgressState>
+    const parsed = raw ? (JSON.parse(raw) as Partial<StudentProgressState>) : {}
+    let user: UserProfile | null = parsed.user ?? null
+
+    // Automatically remember the student's created/signed-in account across reloads
+    // unless they explicitly clicked Sign Out.
+    const explicitlySignedOut = window.localStorage.getItem(SIGNED_OUT_KEY) === 'true'
+    if (!user && !explicitlySignedOut) {
+      const accounts = loadAccounts()
+      const lastEmail = window.localStorage.getItem(LAST_EMAIL_KEY)
+      const remembered =
+        (lastEmail ? accounts.find((a) => a.email === lastEmail) : undefined) ??
+        accounts[accounts.length - 1]
+      if (remembered) {
+        const initials = remembered.fullName
+          .split(/\s+/)
+          .slice(0, 2)
+          .map((part) => part[0]?.toUpperCase() ?? '')
+          .join('')
+        user = {
+          id: generateId('user'),
+          email: remembered.email,
+          fullName: remembered.fullName,
+          university: remembered.university || 'University Student',
+          role: 'student',
+          avatarInitials: initials || 'ST',
+          createdAt: remembered.createdAt,
+        }
+      }
+    }
+
     return {
-      user: parsed.user ?? null,
+      user,
       bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : [],
       sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
       mistakes: Array.isArray(parsed.mistakes) ? parsed.mistakes : [],
@@ -239,7 +269,21 @@ export function ExamStoreProvider({
 
   const completeAuthSuccess = useCallback(
     (profile: UserProfile) => {
-      setProgress((prev) => ({ ...prev, user: profile }))
+      try {
+        window.localStorage.setItem(LAST_EMAIL_KEY, profile.email)
+        window.localStorage.removeItem(SIGNED_OUT_KEY)
+      } catch {
+        // Ignore storage errors
+      }
+      setProgress((prev) => {
+        const nextState = { ...prev, user: profile }
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(nextState))
+        } catch {
+          // Ignore storage errors
+        }
+        return nextState
+      })
       setAuthModalOpen(false)
       const next = pendingAuthAction
       setPendingAuthAction(null)
@@ -333,7 +377,20 @@ export function ExamStoreProvider({
   )
 
   const signOut = useCallback(() => {
-    setProgress((prev) => ({ ...prev, user: null }))
+    try {
+      window.localStorage.setItem(SIGNED_OUT_KEY, 'true')
+    } catch {
+      // Ignore storage errors
+    }
+    setProgress((prev) => {
+      const nextState = { ...prev, user: null }
+      try {
+        window.localStorage.setItem(STORAGE_KEY, JSON.stringify(nextState))
+      } catch {
+        // Ignore storage errors
+      }
+      return nextState
+    })
   }, [])
 
   const updateProfile = useCallback(

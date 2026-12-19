@@ -3,7 +3,7 @@ Prepared by sak
 (Đáp án đúng được đánh dấu nổi bật bằng *** và [ĐÁP ÁN ĐÚNG])
 
 ------------------------------------------------------------
-Câu 1: Cho tập dữ liệu gồm các điểm dữ liệu sau: A(0;2), B(0;1) và C(1;0). Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)
+Câu 1: Cho tập dữ liệu gồm các điểm dữ liệu sau: $A(0;2)$, $B(0;1)$ và $C(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với $2$ cụm và tâm cụm được khởi tạo tại $A$ và $B$. Khi hội tụ, tâm cụm sẽ là: (Select one)
 a. A và C
 *** b. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***
 c. C và trung điểm AB
@@ -33,10 +33,10 @@ a. Entropy
 c. Information Gain
 d. Gini Index (nếu có)
 
-Câu 6: Cho trước tập dữ liệu không có nhãn gồm N điểm dữ liệu {x1, x2, ..., xN}. Chúng ta chạy K-means với 50 lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm K) và thu được 50 bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn 1 kết quả từ 50 kết quả trên để sử dụng? (Select one)
+Câu 6: Cho trước tập dữ liệu không có nhãn gồm $N$ điểm dữ liệu $\{x_1, x_2, \dots, x_N\}$. Chúng ta chạy K-means với $50$ lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm $K$) và thu được $50$ bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn $1$ kết quả từ $50$ kết quả trên để sử dụng? (Select one)
 a. Chỉ có cách duy nhất để chọn là yêu cầu dữ liệu phải có nhãn trước.
-*** b. Chọn kết quả mà (1/N) * sum_{i=1}^N ||x_i - m_{z_i}||^2 đạt giá trị nhỏ nhất trong 50 lần, với m_{z_i} là tâm cụm mà x_i được gán vào. [ĐÁP ÁN ĐÚNG] ***
-c. Luôn chọn lần cuối cùng thứ 50, vì lần này có khả năng đã hội tụ thành một giải pháp tốt.
+*** b. Chọn kết quả mà $\frac{1}{N} \sum_{i=1}^{N} \|x_i - m_{z_i}\|^2$ đạt giá trị nhỏ nhất trong $50$ lần, với $m_{z_i}$ là tâm cụm mà $x_i$ được gán vào. [ĐÁP ÁN ĐÚNG] ***
+c. Luôn chọn lần cuối cùng thứ $50$, vì lần này có khả năng đã hội tụ thành một giải pháp tốt.
 
 Câu 7: Hãy chọn phát biểu đúng về Quá khớp (Overfitting): (Select one)
 a. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.
@@ -55,19 +55,19 @@ c. Số lượng vector hỗ trợ phụ thuộc vào m.
 *** d. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***
 *** e. Số lượng vector hỗ trợ độc lập với m. [ĐÁP ÁN ĐÚNG] ***
 
-Câu 10: Với soft-margin SVM, những mẫu nào sẽ có giá trị alpha_i khác 0? (Select one or more)
+Câu 10: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\alpha_i$ khác $0$? (Select one or more)
 *** a. Tất cả các mẫu nằm trên siêu phẳng lề. [ĐÁP ÁN ĐÚNG] ***
 b. Tất cả các mẫu nằm ngoài lề.
 *** c. Tất cả các mẫu bị phân sai lớp. [ĐÁP ÁN ĐÚNG] ***
 *** d. Tất cả các mẫu nằm bên trong lề. [ĐÁP ÁN ĐÚNG] ***
 
-Câu 11: Trong hồi quy tuyến tính ta thường muốn tìm một hàm f(x;w) từ không gian hàm F, trong đó w thuộc một không gian tham số W. Ta có thể nói gì về F và W? (Select one)
+Câu 11: Trong hồi quy tuyến tính ta thường muốn tìm một hàm $f(x;w)$ từ không gian hàm $\mathcal{F}$, trong đó $w$ thuộc một không gian tham số $\mathcal{W}$. Ta có thể nói gì về $\mathcal{F}$ và $\mathcal{W}$? (Select one)
 a. Chúng có thể giao nhau.
 *** b. Chúng không giao nhau. [ĐÁP ÁN ĐÚNG] ***
 c. Chúng là một.
 d. Là không thể nói chúng giao nhau hay không giao nhau.
 
-Câu 12: Mô hình hồi quy sau đây thuộc lớp nào? f(x) = w_0 + w_1*x_1 + ... + w_n*x_n trong đó w_0, w_1, ..., w_n là các hệ số hồi quy: (Select one)
+Câu 12: Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1 x_1 + \cdots + w_n x_n$ trong đó $w_0, w_1, \dots, w_n$ là các hệ số hồi quy: (Select one)
 *** a. Mô hình tuyến tính. [ĐÁP ÁN ĐÚNG] ***
 b. Mô hình phi tuyến.
 c. Mô hình phi tham số.
@@ -84,12 +84,12 @@ a. Sử dụng cùng dữ liệu huấn luyện nhưng thêm nhiều tầng ẩn
 c. Sử dụng cách khởi tạo khác và huấn luyện mạng nhiều lần, sử dụng kết quả dự đoán trung bình của các mạng đã được huấn luyện để đưa ra dự đoán cho dữ liệu kiểm thử.
 *** d. Thử nghiệm với các tốc độ học khác nhau (learning rate) và bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu. [ĐÁP ÁN ĐÚNG] ***
 
-Câu 15: Hồi quy Ridge sẽ tìm w = arg min_w [ sum_{k=1}^M (y_k - w_0 - w_1*x_{k1} - ...)^2 + lambda * ||w||^2 ] khi cần học một hàm từ một tập học {(x_1,y_1), ..., (x_M,y_M)}. Tham số lambda gợi ý điều gì? (Select one or more)
-*** a. Khi lambda -> vô cùng; hàm học được sẽ có xu hướng bị underfitting. [ĐÁP ÁN ĐÚNG] ***
-b. Khi lambda -> vô cùng, hàm học được sẽ có xu hướng bị overfitting.
-c. Khi lambda -> 0 hàm học được sẽ có xu hướng bị underfitting.
-d. lambda chẳng liên quan gì đến overfitting hay underfitting.
-*** e. Khi lambda -> 0 hàm học được sẽ có xu hướng bị overfitting. [ĐÁP ÁN ĐÚNG] ***
+Câu 15: Hồi quy Ridge sẽ tìm $w = \arg\min_w \left[ \sum_{k=1}^M (y_k - w_0 - w_1 x_{k1} - \cdots)^2 + \lambda \|w\|^2 \right]$ khi cần học một hàm từ một tập học $\{(x_1,y_1), \dots, (x_M,y_M)\}$. Tham số $\lambda$ gợi ý điều gì? (Select one or more)
+*** a. Khi $\lambda \to \infty$, hàm học được sẽ có xu hướng bị underfitting. [ĐÁP ÁN ĐÚNG] ***
+b. Khi $\lambda \to \infty$, hàm học được sẽ có xu hướng bị overfitting.
+c. Khi $\lambda \to 0$, hàm học được sẽ có xu hướng bị underfitting.
+d. $\lambda$ chẳng liên quan gì đến overfitting hay underfitting.
+*** e. Khi $\lambda \to 0$, hàm học được sẽ có xu hướng bị overfitting. [ĐÁP ÁN ĐÚNG] ***
 
 Câu 16: Điều gì có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)
 *** a. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp. [ĐÁP ÁN ĐÚNG] ***
@@ -205,10 +205,10 @@ a. {i2, i3, i4}
 c. Tất cả các tập mục kích thước 3 (3-itemsets)
 d. {i1, i2, i3}
 
-Câu 33: Phương pháp bình phương tối thiểu học một hàm f(x) = w_0 + w_1*x_1 + ... + w_n*x_n từ một tập học có cỡ M bằng cách tìm véctơ w* = (w_0*, w_1*, ..., w_n*), trong đó: (Select one)
-a. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})^2 + lambda * ||w||_2^2
-b. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})
-*** c. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})^2 [ĐÁP ÁN ĐÚNG] ***
+Câu 33: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1 x_1 + \cdots + w_n x_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \dots, w_n^*)$, trong đó: (Select one)
+a. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \cdots - w_n x_{in})^2 + \lambda \|w\|_2^2$
+b. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \cdots - w_n x_{in})$
+*** c. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \cdots - w_n x_{in})^2$ [ĐÁP ÁN ĐÚNG] ***
 
 Câu 34: Đối với giải thuật học láng giềng gần nhất (k-NN), điều gì xảy ra nếu sử dụng một số lượng rất lớn các láng giềng gần nhất (k) để đưa ra dự đoán? (Select one or more)
 a. Kết quả dự đoán sẽ có xu hướng trở nên chính xác hơn.
@@ -221,7 +221,7 @@ Câu 35: Một mạng nơ-ron nhân tạo có thể được coi là một hàm 
 b. Tín hiệu vào x.
 c. Bộ trọng số w.
 
-Câu 36: Tại hàm mục tiêu của soft-margin SVM có dạng (1/2)*||w||^2 + C * sum_i(xi_i). Giảm giá trị của C có thể dẫn đến: (Select one)
+Câu 36: Tại hàm mục tiêu của soft-margin SVM có dạng $\frac{1}{2}\|w\|^2 + C \sum_i \xi_i$. Giảm giá trị của $C$ có thể dẫn đến: (Select one)
 a. Tăng khả năng overfitting.
 *** b. Giảm khả năng overfitting. [ĐÁP ÁN ĐÚNG] ***
 c. Nhạy cảm với ngoại lai (outliers).
@@ -241,7 +241,7 @@ b. False
 
 Câu 40: Những phát biểu nào sau đây là đúng về bài toán đối ngẫu và SVM? (Select one or more)
 *** a. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức tuyến tính. [ĐÁP ÁN ĐÚNG] ***
-*** b. Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của x_i và x_j cho tất cả i, j, và không cần thông tin cụ thể của phi(x_i). [ĐÁP ÁN ĐÚNG] ***
+*** b. Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của $x_i$ và $x_j$ cho tất cả $i, j$, và không cần thông tin cụ thể của $\varphi(x_i)$. [ĐÁP ÁN ĐÚNG] ***
 c. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức bậc 2.
 
 Câu 41: Phân loại Bayes là: (Select one)

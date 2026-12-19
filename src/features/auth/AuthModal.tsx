@@ -31,13 +31,15 @@ function inferUniversityFromEmail(email: string): string | undefined {
 
 export function AuthModal({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { signIn, signUp } = useExamStore()
-  const [tab, setTab] = useState<'signup' | 'signin'>('signup')
+  const rememberedEmail =
+    typeof window !== 'undefined' ? (window.localStorage.getItem('examit1_last_email_v1') ?? '') : ''
+  const [tab, setTab] = useState<'signup' | 'signin'>(rememberedEmail ? 'signin' : 'signup')
   const [showPassword, setShowPassword] = useState(false)
   const [authError, setAuthError] = useState<string | null>(null)
 
   const signInForm = useForm<SignInValues>({
     resolver: zodResolver(signInSchema),
-    defaultValues: { email: '', password: '' },
+    defaultValues: { email: rememberedEmail, password: '' },
   })
 
   const signUpForm = useForm<SignUpValues>({

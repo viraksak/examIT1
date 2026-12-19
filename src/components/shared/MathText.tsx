@@ -114,12 +114,23 @@ export function MathText({
               return (
                 <span
                   key={index}
-                  className="block my-2 overflow-x-auto"
+                  className="block my-2 max-w-full overflow-x-auto"
                   dangerouslySetInnerHTML={{ __html: html }}
                 />
               )
             }
-            return <span key={index} dangerouslySetInnerHTML={{ __html: html }} />
+            const isLongFormula = segment.content.length > 26
+            return (
+              <span
+                key={index}
+                className={
+                  isLongFormula
+                    ? 'inline-block max-w-full overflow-x-auto align-middle py-0.5'
+                    : undefined
+                }
+                dangerouslySetInnerHTML={{ __html: html }}
+              />
+            )
           } catch {
             return (
               <code

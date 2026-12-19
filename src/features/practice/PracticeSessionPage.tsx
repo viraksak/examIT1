@@ -226,8 +226,8 @@ export function PracticeSessionPage() {
       </Card>
 
       {/* Main Split: Question Card + Navigator */}
-      <div className="grid lg:grid-cols-12 gap-5 items-start">
-        <Card padding="lg" className="lg:col-span-8 space-y-5">
+      <div className="grid lg:grid-cols-12 gap-4 sm:gap-5 items-start">
+        <Card padding="none" className="lg:col-span-8 p-4 sm:p-6 space-y-4 sm:space-y-5 min-w-0">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2 flex-wrap">
               <Badge tone="primary">Question {safeIndex + 1}</Badge>
@@ -256,7 +256,7 @@ export function PracticeSessionPage() {
           </div>
 
           {/* Question Statement */}
-          <div className="text-base sm:text-lg font-medium leading-relaxed text-[var(--text)]">
+          <div className="text-[15px] sm:text-lg font-medium leading-relaxed text-[var(--text)] min-w-0 overflow-hidden">
             <MathText text={currentQuestion.text} />
           </div>
 
@@ -329,7 +329,7 @@ export function PracticeSessionPage() {
                     key={opt.id}
                     type="button"
                     onClick={() => handleSelectOption(opt.id)}
-                    className={`w-full text-left flex items-start gap-3 p-4 rounded-2xl border transition-all cursor-pointer ${optionStyle}`}
+                    className={`w-full text-left flex items-start gap-2.5 sm:gap-3 p-3 sm:p-4 rounded-2xl border transition-all cursor-pointer min-w-0 ${optionStyle}`}
                   >
                     {/* Circle indicator for single answer, Square indicator for multiple select */}
                     <span

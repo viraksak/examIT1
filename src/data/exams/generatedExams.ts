@@ -29,12 +29,12 @@ export const GENERATED_EXAMS: Exam[] = [
         "examId": "exam_machine_learning_ml_cuoi_ky_2021_1",
         "fileName": "ML Cuoi ky 2021.1.txt",
         "mimeType": "text/plain",
-        "fileSize": 21121,
+        "fileSize": 21122,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Machine%20Learning/ML%20Cuoi%20ky%202021.1.txt",
-        "uploadedAt": "2026-12-18T16:27:43.657Z"
+        "uploadedAt": "2026-12-19T00:37:31.017Z"
       }
     ],
     "pages": [
@@ -42,11 +42,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_machine_learning_ml_cuoi_ky_2021_1_p1",
         "documentId": "doc_machine_learning_ml_cuoi_ky_2021_1",
         "pageNumber": 1,
-        "extractedText": "Câu 2: Cho tập dữ liệu gồm các điểm dữ liệu sau: $A=(0;2)$, $B=(0;1)$ và $C=(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)\na. A và C\n*** b. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***\nc. C và trung điểm AB\nd. A và B\n\nCâu 3: Trong mạng nơ-ron, đâu là lợi ích của hàm kích hoạt ReLU so với hàm kích hoạt Sigmoid? (Select one)\n*** a. ReLUs chấp nhận tính toán lan truyền ngược gradient nhanh hơn [ĐÁP ÁN ĐÚNG] ***\nb. ReLUs có thể sử dụng cho tầng đầu ra, trong khi hàm sigmoid thì không thể\nc. ReLUs chấp nhận mô hình học một đường quyết định phi tuyến\n\nCâu 4: Cây quyết định: (Select one)\na. không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát\nb. là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát\n*** c. là một phương pháp học có giám sát [ĐÁP ÁN ĐÚNG] ***\nd. là một phương pháp học không giám sát\n\nCâu 5: Một biến quan sát được có thể biểu diễn: (Select one)\na. bất kể thứ gì\nb. một sự kiện mà không thể quan sát được\nc. một sự kiện mà có thể quan sát được hoặc không\n*** d. một sự kiện mà có thể quan sát được trong thực tế [ĐÁP ÁN ĐÚNG] ***\n\nCâu 6: Hàm đánh giá nào để chọn thuộc tính kiểm tra là phù hợp nhất đối với các biến (thuộc tính) kiểu định danh có nhiều giá trị? (Select one)\na. Entropy\n*** b. Gain Ratio [ĐÁP ÁN ĐÚNG] ***\nc. Information Gain\n\nCâu 7: Cho trước tập dữ liệu không có nhãn gồm $N$ điểm dữ liệu $\\{x_1, x_2, \\ldots, x_N\\}$. Chúng ta chạy K-means với 50 lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm $K$) và thu được 50 bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn 1 kết quả từ 50 kết quả trên để sử dụng? (Select one)\n*** a. Chọn kết quả mà $\\frac{1}{N}\\sum_{i=1}^N \\|x_i - m_{z_i}\\|^2$ đạt giá trị nhỏ nhất trong 50 lần, với $m_{z_i}$ là tâm cụm mà $x_i$ được gán vào. [ĐÁP ÁN ĐÚNG] ***\nb. Luôn chọn lần cuối cùng (thứ 50), vì lần này có khả năng đã hội tụ thành một giải pháp tốt.\nc. Chỉ có cách duy nhất để chọn là yêu cầu dữ liệu phải có nhãn.\n\nCâu 8: Hãy chọn phát biểu đúng về Quá khớp (Overfitting): (Select one)\na. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai\nb. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn\n*** c. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***\nd. Tất cả các lựa chọn khác là sai\n\nCâu 9: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 10: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước $m$? (Select one or more)\n*** a. Có thể không có vector hỗ trợ [ĐÁP ÁN ĐÚNG] ***\nb. Số lượng vector hỗ trợ phụ thuộc vào chọn hằng số phạt $C$\nc. Số lượng vector hỗ trợ phụ thuộc vào $m$\nd. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện\n*** e. Số lượng vector hỗ trợ độc lập với $m$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 11: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\alpha_i$ (hoặc $\\xi_i$) khác 0? (Select one or more)\na. Tất cả các mẫu nằm trên siêu phẳng lề\nb. Tất cả các mẫu nằm ngoài lề\n*** c. Tất cả các mẫu bị sai lớp [ĐÁP ÁN ĐÚNG] ***\n*** d. Tất cả các mẫu nằm bên trong lề [ĐÁP ÁN ĐÚNG] ***\n\nCâu 12: Trong hồi quy tuyến tính, ta thường muốn tìm một hàm $f(x;w) = w_0 + w_1x_1 + \\cdots + w_nx_n$ từ không gian hàm $F$, trong đó $w = (w_0, w_1, \\ldots, w_n)$ thuộc một không gian tham số $W$. Ta có thể nói gì về $F$ và $W$? (Select one)\na. Chúng có thể giao nhau\n*** b. Chúng không giao nhau [ĐÁP ÁN ĐÚNG] ***\nc. Chúng là một\nd. Ta không thể nói chúng giao nhau hay không giao nhau\n\nCâu 13: Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1x_1 + \\cdots + w_nx_n$ trong đó $w_0, w_1, \\ldots, w_n$ là các hệ số hồi quy: (Select one)\n*** a. Mô hình tuyến tính [ĐÁP ÁN ĐÚNG] ***\nb. Mô hình phi tuyến\nc. Mô hình phi tham số\n\nCâu 14: Định nghĩa \"mode\" là gì? (Select one)\n*** a. giá trị lặp lại nhiều nhất [ĐÁP ÁN ĐÚNG] ***\nb. giá trị trung bình\nc. giá trị nằm ở giữa\nd. độ phân tán dữ liệu\n\nCâu 15: Mình đang sử dụng một mạng nơ-ron nhiều tầng và nhận thấy rằng lỗi huấn luyện đang giảm và hội tụ tới một cực tiểu cục bộ. Sau đó, khi kiểm tra trên dữ liệu mới, lỗi cao bất thường. Có lẽ những điều gì đang xảy ra và chúng ta khuyên Mình nên làm gì? (Select one or more)\na. Sử dụng cùng dữ liệu huấn luyện nhưng thêm nhiều tầng ẩn hơn.\n*** b. Kích thước dữ liệu huấn luyện không đủ lớn. Thu thập một dữ liệu lớn hơn và huấn luyện lại nó. [ĐÁP ÁN ĐÚNG] ***\nc. Sử dụng cách khởi tạo khác và huấn luyện mạng nhiều lần. Sử dụng kết quả dự đoán trung bình của các mạng đã được huấn luyện để đưa ra dự đoán cho dữ liệu kiểm thử.\n*** d. Thử nghiệm với các tốc độ học khác nhau (learning rate) và bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 16: Hồi quy Ridge sẽ tìm $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \\cdots - w_nx_{in})^2 + \\lambda\\|w\\|_2^2$ khi cần học một hàm từ một tập học $\\{(x_1, y_1), \\ldots, (x_M, y_M)\\}$. Tham số $\\lambda$ gợi ý điều gì? (Select one or more)\n*** a. Khi $\\lambda \\to +\\infty$, hàm học được sẽ có xu hướng bị underfitting [ĐÁP ÁN ĐÚNG] ***\nb. Khi $\\lambda \\to +\\infty$, hàm học được sẽ có xu hướng bị overfitting\nc. Khi $\\lambda \\to 0$, hàm học được sẽ có xu hướng bị underfitting\nd. $\\lambda$ chẳng liên quan gì đến overfitting hay underfitting\n*** e. Khi $\\lambda \\to 0$, hàm học được sẽ có xu hướng bị overfitting [ĐÁP ÁN ĐÚNG] ***\n\nCâu 17: Cái gì là nhược điểm của Hold-out, nhưng lại có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)\n*** a. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp [ĐÁP ÁN ĐÚNG] ***\nb. Ảnh hưởng xấu của thời gian đánh giá\nc. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé\n\nCâu 18: Xét tập học sau đây, trong đó $x_1$ và $x_2$ là các biến (thuộc tính) đầu vào và $c_1, c_2$ là các nhãn lớp:\n\nx1 | x2 | Class\n-1 | 1 | $c_2$\n0 | 1 | $c_1$\n0 | 2 | $c_2$\n1 | -1 | $c_2$\n1 | 0 | $c_1$\n1 | 2 | $c_1$\n2 | 2 | $c_2$\n2 | 3 | $c_1$\n\nÁp dụng giải thuật học láng giềng gần nhất và hàm khoảng cách Euclid và sử dụng 7 láng giềng gần nhất, hãy xác định nhãn lớp cho ví dụ $(x_1 = 1, x_2 = 1)$? (Select one)\na. Không xác định\nb. $c_2$\n*** c. $c_1$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 19: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? (Select one)\na. Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\n*** b. Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị. [ĐÁP ÁN ĐÚNG] ***\nc. Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\n\nCâu 20: Phát biểu nào sau đây là SAI về Maximum A Posteriori estimation (MAP)? (Select one or more)\na. MAP cần biết vài tri thức về các (siêu) tham số của mô hình\nb. MAP có thể được dùng để học một mô hình từ dữ liệu\n*** c. MAP không cần biết bất kỳ tri thức nào về các (siêu) tham số của mô hình [ĐÁP ÁN ĐÚNG] ***\n*** d. MAP có thể ước lượng phân bố hậu nghiệm đầy đủ từ một tập dữ liệu [ĐÁP ÁN ĐÚNG] ***\ne. MAP có thể thực hiện suy diễn và phán đoán cho các ví dụ (quan sát) cụ thể\n\nCâu 21: Đánh giá mô hình là: (Select one)\na. việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu, chỉ bằng cách sử dụng các kịch bản thực tế\n*** b. việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu, bằng cách sử dụng một hoặc nhiều tập dữ liệu [ĐÁP ÁN ĐÚNG] ***\nc. việc khám phá của chúng ta về một mô hình đã được học để tìm ra tri thức mới\n\nCâu 22: Với một tập dữ liệu huấn luyện rất lớn, thuật toán nào có thời gian huấn luyện nhỏ nhất? (Select one)\na. Random forests\n*** b. K-NN [ĐÁP ÁN ĐÚNG] ***\nc. Linear SVM\nd. Neural nets\n\nCâu 23: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)\na. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai\n*** b. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn [ĐÁP ÁN ĐÚNG] ***\nc. Tất cả các lựa chọn khác là sai\nd. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai\n\nCâu 24: Thuật toán Apriori làm những gì? (Select one or more)\n*** a. Sinh ra những luật có confidence lớn hơn ngưỡng minconf [ĐÁP ÁN ĐÚNG] ***\nb. Sinh ra những luật có confidence nhỏ hơn ngưỡng minconf\nc. Cắt đi những luật có support lớn hơn ngưỡng minsup\n*** d. Cắt đi những luật có support nhỏ hơn ngưỡng minsup [ĐÁP ÁN ĐÚNG] ***\n\nCâu 25: Cực đại hoá khả năng (Maximum Likelihood estimation) có thể được sử dụng để: (Select one or more)\na. thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát)\nb. ước lượng khả năng cực đại của một mô hình\nc. suy diễn sự chính xác của một mô hình\n*** d. học một mô hình từ một tập huấn luyện [ĐÁP ÁN ĐÚNG] ***\ne. khám phá tri thức của một mô hình đã học\n\nCâu 26: Phát biểu nào sau đây là đúng về hàm khoảng cách Manhattan? (Select one)\na. Hàm khoảng cách Manhattan được dùng cho các biến kiểu định danh\n*** b. Hàm khoảng cách Manhattan được dùng cho các biến (thuộc tính) kiểu liên tục [ĐÁP ÁN ĐÚNG] ***\nc. Hàm khoảng cách Manhattan không dùng được cho các biến kiểu liên tục hoặc kiểu định danh\nd. Hàm khoảng cách Manhattan được dùng cho các biến kiểu liên tục hoặc kiểu định danh\n\nCâu 27: Một cụm là: (Select one)\na. phép toán làm việc trên cơ sở dữ liệu để biến đổi hoặc đơn giản hóa dữ liệu nhằm chuẩn bị cho thuật toán máy học hoặc khai phá dữ liệu\nb. nhóm các đối tượng giống và khác nhau\nc. biểu diễn tượng trưng về các sự kiện hoặc ý tưởng mà từ đó thông tin có thể được trích xuất\n*** d. là một nhóm các đối tượng giống nhau và chúng khác biệt lớn với các đối tượng của nhóm khác [ĐÁP ÁN ĐÚNG] ***\n\nCâu 28: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo): (Select one)\n*** a. một đường đi duy nhất trong cây [ĐÁP ÁN ĐÚNG] ***\nb. đường đi có độ sâu lớn nhất trong cây\nc. tất cả các đường đi trong cây\nd. đường đi có độ sâu nhỏ nhất trong cây\n\nCâu 29: Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 30: Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất? (Select one)\na. Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn.\n*** b. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác. [ĐÁP ÁN ĐÚNG] ***\nc. Lý do chính là thời gian tính toán lớn.\n\nCâu 31: Hàm đánh giá Information Gain có xu hướng: (Select one)\na. đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn các nút lá\n*** b. đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn nút gốc [ĐÁP ÁN ĐÚNG] ***\nc. đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn nút gốc\nd. đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn các nút lá\n\nCâu 32: Rời rạc hoá dữ liệu (Data discretization) là: (Select one)\n*** a. chuyển đổi từ liên tục thành rời rạc [ĐÁP ÁN ĐÚNG] ***\nb. tìm ngoại lai (outliers)\nc. chuyển đổi dữ liệu từ rời rạc thành liên tục\nd. mở rộng dữ liệu (scale up data)\n\nCâu 33: Cho trước các tập mục kích thước là 2 (2-itemsets) và tổng số hỗ trợ (support count) của chúng. Nếu ngưỡng của support count là 6, theo thuật toán Apriori, tập mục 3-itemset nào sau đây không phải là tập mục thường xuyên? (Select one)\na. $\\{i_2, i_3, i_4\\}$\nb. $\\{i_1, i_2, i_4\\}$\n*** c. Tất cả các tập mục kích thước 3 (3-itemsets) [ĐÁP ÁN ĐÚNG] ***\nd. $\\{i_1, i_2, i_3\\}$\n\nCâu 34: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1x_1 + \\cdots + w_nx_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \\ldots, w_n^*)$, trong đó: (Select one)\na. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \\cdots - w_nx_{in})^2 + \\lambda\\|w\\|_2^2$\nb. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \\cdots - w_nx_{in})$\n*** c. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \\cdots - w_nx_{in})^2 [ĐÁP ÁN ĐÚNG] ***\n\nCâu 35: Đối với giải thuật học láng giềng gần nhất, điều gì xảy ra nếu sử dụng một số lượng rất lớn các láng giềng gần nhất để đưa ra dự đoán? (Select one or more)\na. Kết quả dự đoán sẽ có xu hướng trở nên chính xác hơn\n*** b. Kết quả dự đoán sẽ có xu hướng là hiển nhiên (trivial) [ĐÁP ÁN ĐÚNG] ***\nc. Giải thuật học láng giềng gần nhất sẽ có xu hướng học quá khớp (overfitting)\n*** d. Giải thuật học láng giềng gần nhất sẽ có xu hướng học chưa khớp (underfitting) [ĐÁP ÁN ĐÚNG] ***\n\nCâu 36: Một mạng nơ-ron nhân tạo có thể được coi là một hàm phi tuyến. Hàm phi tuyến đó theo gì? (Select one)\na. Cả tín hiệu vào $x$ và bộ trọng số $w$\nb. Bộ trọng số $w$\n*** c. Tín hiệu đầu vào $x$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 37: Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\\|w\\|^2 + C\\sum_i \\xi_i$. Giảm giá trị của $C$ có thể dẫn đến: (Select one)\na. tăng khả năng overfitting\n*** b. giảm khả năng overfitting [ĐÁP ÁN ĐÚNG] ***\nc. ít nhạy cảm với ngoại lai (outliers)\nd. lề nhỏ hơn\n\nCâu 38: Thuật toán K-means: (Select one or more)\n*** a. có thể hội tụ tới các cụm khác nhau, phụ thuộc vào cách khởi tạo tâm cụm [ĐÁP ÁN ĐÚNG] ***\nb. luôn hội tụ tới một cách phân cụm duy nhất\n*** c. nhạy cảm với dữ liệu ngoại lai (outliers) [ĐÁP ÁN ĐÚNG] ***\n\nCâu 39: Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 40: Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.? (Select one)\n*** a. True [ĐÁP ÁN ĐÚNG] ***\nb. False\n\nCâu 41: Những phát biểu nào sau đây là đúng về bài toán đối ngẫu và SVM? (Select one or more)\n*** a. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức tuyến tính [ĐÁP ÁN ĐÚNG] ***\n*** b. Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của $x_i$ và $x_j$ cho tất cả $i, j$, và không cần thông tin của $\\phi(x_i)$ [ĐÁP ÁN ĐÚNG] ***\nc. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức bậc 2\n\nCâu 42: Phân loại Bayes là: (Select one)\na. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện\n*** b. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm [ĐÁP ÁN ĐÚNG] ***\nc. Một lớp các thuật toán mà sử dụng information gain\n\nCâu 43: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\n*** a. Đúng [ĐÁP ÁN ĐÚNG] ***\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính\nc. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính\n\nCâu 44: Phát biểu nào sau đây là phù hợp nhất về lựa chọn mô hình (model selection)? (Select one)\n*** a. Lựa chọn mô hình quan tâm đến việc tìm thiết đặt tốt nhất về bộ (siêu) tham số trong một mô hình khi huấn luyện nó từ một tập dữ liệu. Đôi khi nó cũng nói đến việc lựa chọn một trong số các mô hình đang có. [ĐÁP ÁN ĐÚNG] ***\nb. Các phát biểu khác đều sai.\nc. Lựa chọn mô hình chỉ quan tâm đến việc lựa chọn một mô hình tốt nhất từ một tập đang có.\n\nCâu 45: Hãy chọn các phát biểu đúng: (Select one or more)\n*** a. Đánh giá chéo có thể được dùng để đánh giá hiệu quả và lựa chọn tham số cho một mô hình học máy [ĐÁP ÁN ĐÚNG] ***\nb. Đánh giá chéo không tốn kém thời gian\n*** c. Đánh giá chéo có thể tốn thời gian [ĐÁP ÁN ĐÚNG] ***\nd. Đánh giá chéo không bị ảnh hưởng xấu từ sự ngẫu nhiên, nghĩa là việc chia tập dữ liệu một cách ngẫu nhiên không làm ảnh hưởng nhiều đến kết quả đánh giá\ne. Đánh giá chéo (Cross validation) chỉ được sử dụng để đánh giá hiệu quả của một mô hình học máy"
+        "extractedText": "Câu 2: Cho tập dữ liệu gồm các điểm dữ liệu sau: $A=(0;2)$, $B=(0;1)$ và $C=(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)\na. A và C\n*** b. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***\nc. C và trung điểm AB\nd. A và B\n\nCâu 3: Trong mạng nơ-ron, đâu là lợi ích của hàm kích hoạt ReLU so với hàm kích hoạt Sigmoid? (Select one)\n*** a. ReLUs chấp nhận tính toán lan truyền ngược gradient nhanh hơn [ĐÁP ÁN ĐÚNG] ***\nb. ReLUs có thể sử dụng cho tầng đầu ra, trong khi hàm sigmoid thì không thể\nc. ReLUs chấp nhận mô hình học một đường quyết định phi tuyến\n\nCâu 4: Cây quyết định: (Select one)\na. không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát\nb. là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát\n*** c. là một phương pháp học có giám sát [ĐÁP ÁN ĐÚNG] ***\nd. là một phương pháp học không giám sát\n\nCâu 5: Một biến quan sát được có thể biểu diễn: (Select one)\na. bất kể thứ gì\nb. một sự kiện mà không thể quan sát được\nc. một sự kiện mà có thể quan sát được hoặc không\n*** d. một sự kiện mà có thể quan sát được trong thực tế [ĐÁP ÁN ĐÚNG] ***\n\nCâu 6: Hàm đánh giá nào để chọn thuộc tính kiểm tra là phù hợp nhất đối với các biến (thuộc tính) kiểu định danh có nhiều giá trị? (Select one)\na. Entropy\n*** b. Gain Ratio [ĐÁP ÁN ĐÚNG] ***\nc. Information Gain\n\nCâu 7: Cho trước tập dữ liệu không có nhãn gồm $N$ điểm dữ liệu $\\{x_1, x_2, \\ldots, x_N\\}$. Chúng ta chạy K-means với 50 lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm $K$) và thu được 50 bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn 1 kết quả từ 50 kết quả trên để sử dụng? (Select one)\n*** a. Chọn kết quả mà $\\frac{1}{N}\\sum_{i=1}^N \\|x_i - m_{z_i}\\|^2$ đạt giá trị nhỏ nhất trong 50 lần, với $m_{z_i}$ là tâm cụm mà $x_i$ được gán vào. [ĐÁP ÁN ĐÚNG] ***\nb. Luôn chọn lần cuối cùng (thứ 50), vì lần này có khả năng đã hội tụ thành một giải pháp tốt.\nc. Chỉ có cách duy nhất để chọn là yêu cầu dữ liệu phải có nhãn.\n\nCâu 8: Hãy chọn phát biểu đúng về Quá khớp (Overfitting): (Select one)\na. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai\nb. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn\n*** c. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***\nd. Tất cả các lựa chọn khác là sai\n\nCâu 9: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 10: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước $m$? (Select one or more)\n*** a. Có thể không có vector hỗ trợ [ĐÁP ÁN ĐÚNG] ***\nb. Số lượng vector hỗ trợ phụ thuộc vào chọn hằng số phạt $C$\nc. Số lượng vector hỗ trợ phụ thuộc vào $m$\nd. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện\n*** e. Số lượng vector hỗ trợ độc lập với $m$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 11: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\alpha_i$ (hoặc $\\xi_i$) khác 0? (Select one or more)\na. Tất cả các mẫu nằm trên siêu phẳng lề\nb. Tất cả các mẫu nằm ngoài lề\n*** c. Tất cả các mẫu bị sai lớp [ĐÁP ÁN ĐÚNG] ***\n*** d. Tất cả các mẫu nằm bên trong lề [ĐÁP ÁN ĐÚNG] ***\n\nCâu 12: Trong hồi quy tuyến tính, ta thường muốn tìm một hàm $f(x;w) = w_0 + w_1x_1 + \\cdots + w_nx_n$ từ không gian hàm $F$, trong đó $w = (w_0, w_1, \\ldots, w_n)$ thuộc một không gian tham số $W$. Ta có thể nói gì về $F$ và $W$? (Select one)\na. Chúng có thể giao nhau\n*** b. Chúng không giao nhau [ĐÁP ÁN ĐÚNG] ***\nc. Chúng là một\nd. Ta không thể nói chúng giao nhau hay không giao nhau\n\nCâu 13: Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1x_1 + \\cdots + w_nx_n$ trong đó $w_0, w_1, \\ldots, w_n$ là các hệ số hồi quy: (Select one)\n*** a. Mô hình tuyến tính [ĐÁP ÁN ĐÚNG] ***\nb. Mô hình phi tuyến\nc. Mô hình phi tham số\n\nCâu 14: Định nghĩa \"mode\" là gì? (Select one)\n*** a. giá trị lặp lại nhiều nhất [ĐÁP ÁN ĐÚNG] ***\nb. giá trị trung bình\nc. giá trị nằm ở giữa\nd. độ phân tán dữ liệu\n\nCâu 15: Mình đang sử dụng một mạng nơ-ron nhiều tầng và nhận thấy rằng lỗi huấn luyện đang giảm và hội tụ tới một cực tiểu cục bộ. Sau đó, khi kiểm tra trên dữ liệu mới, lỗi cao bất thường. Có lẽ những điều gì đang xảy ra và chúng ta khuyên Mình nên làm gì? (Select one or more)\na. Sử dụng cùng dữ liệu huấn luyện nhưng thêm nhiều tầng ẩn hơn.\n*** b. Kích thước dữ liệu huấn luyện không đủ lớn. Thu thập một dữ liệu lớn hơn và huấn luyện lại nó. [ĐÁP ÁN ĐÚNG] ***\nc. Sử dụng cách khởi tạo khác và huấn luyện mạng nhiều lần. Sử dụng kết quả dự đoán trung bình của các mạng đã được huấn luyện để đưa ra dự đoán cho dữ liệu kiểm thử.\n*** d. Thử nghiệm với các tốc độ học khác nhau (learning rate) và bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 16: Hồi quy Ridge sẽ tìm $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \\cdots - w_nx_{in})^2 + \\lambda\\|w\\|_2^2$ khi cần học một hàm từ một tập học $\\{(x_1, y_1), \\ldots, (x_M, y_M)\\}$. Tham số $\\lambda$ gợi ý điều gì? (Select one or more)\n*** a. Khi $\\lambda \\to +\\infty$, hàm học được sẽ có xu hướng bị underfitting [ĐÁP ÁN ĐÚNG] ***\nb. Khi $\\lambda \\to +\\infty$, hàm học được sẽ có xu hướng bị overfitting\nc. Khi $\\lambda \\to 0$, hàm học được sẽ có xu hướng bị underfitting\nd. $\\lambda$ chẳng liên quan gì đến overfitting hay underfitting\n*** e. Khi $\\lambda \\to 0$, hàm học được sẽ có xu hướng bị overfitting [ĐÁP ÁN ĐÚNG] ***\n\nCâu 17: Cái gì là nhược điểm của Hold-out, nhưng lại có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)\n*** a. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp [ĐÁP ÁN ĐÚNG] ***\nb. Ảnh hưởng xấu của thời gian đánh giá\nc. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé\n\nCâu 18: Xét tập học sau đây, trong đó $x_1$ và $x_2$ là các biến (thuộc tính) đầu vào và $c_1, c_2$ là các nhãn lớp:\n\nx1 | x2 | Class\n-1 | 1 | $c_2$\n0 | 1 | $c_1$\n0 | 2 | $c_2$\n1 | -1 | $c_2$\n1 | 0 | $c_1$\n1 | 2 | $c_1$\n2 | 2 | $c_2$\n2 | 3 | $c_1$\n\nÁp dụng giải thuật học láng giềng gần nhất và hàm khoảng cách Euclid và sử dụng 7 láng giềng gần nhất, hãy xác định nhãn lớp cho ví dụ $(x_1 = 1, x_2 = 1)$? (Select one)\na. Không xác định\nb. $c_2$\n*** c. $c_1$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 19: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? (Select one)\na. Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\n*** b. Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị. [ĐÁP ÁN ĐÚNG] ***\nc. Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\n\nCâu 20: Phát biểu nào sau đây là SAI về Maximum A Posteriori estimation (MAP)? (Select one or more)\na. MAP cần biết vài tri thức về các (siêu) tham số của mô hình\nb. MAP có thể được dùng để học một mô hình từ dữ liệu\n*** c. MAP không cần biết bất kỳ tri thức nào về các (siêu) tham số của mô hình [ĐÁP ÁN ĐÚNG] ***\n*** d. MAP có thể ước lượng phân bố hậu nghiệm đầy đủ từ một tập dữ liệu [ĐÁP ÁN ĐÚNG] ***\ne. MAP có thể thực hiện suy diễn và phán đoán cho các ví dụ (quan sát) cụ thể\n\nCâu 21: Đánh giá mô hình là: (Select one)\na. việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu, chỉ bằng cách sử dụng các kịch bản thực tế\n*** b. việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu, bằng cách sử dụng một hoặc nhiều tập dữ liệu [ĐÁP ÁN ĐÚNG] ***\nc. việc khám phá của chúng ta về một mô hình đã được học để tìm ra tri thức mới\n\nCâu 22: Với một tập dữ liệu huấn luyện rất lớn, thuật toán nào có thời gian huấn luyện nhỏ nhất? (Select one)\na. Random forests\n*** b. K-NN [ĐÁP ÁN ĐÚNG] ***\nc. Linear SVM\nd. Neural nets\n\nCâu 23: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)\na. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai\n*** b. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn [ĐÁP ÁN ĐÚNG] ***\nc. Tất cả các lựa chọn khác là sai\nd. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai\n\nCâu 24: Thuật toán Apriori làm những gì? (Select one or more)\n*** a. Sinh ra những luật có confidence lớn hơn ngưỡng minconf [ĐÁP ÁN ĐÚNG] ***\nb. Sinh ra những luật có confidence nhỏ hơn ngưỡng minconf\nc. Cắt đi những luật có support lớn hơn ngưỡng minsup\n*** d. Cắt đi những luật có support nhỏ hơn ngưỡng minsup [ĐÁP ÁN ĐÚNG] ***\n\nCâu 25: Cực đại hoá khả năng (Maximum Likelihood estimation) có thể được sử dụng để: (Select one or more)\na. thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát)\nb. ước lượng khả năng cực đại của một mô hình\nc. suy diễn sự chính xác của một mô hình\n*** d. học một mô hình từ một tập huấn luyện [ĐÁP ÁN ĐÚNG] ***\ne. khám phá tri thức của một mô hình đã học\n\nCâu 26: Phát biểu nào sau đây là đúng về hàm khoảng cách Manhattan? (Select one)\na. Hàm khoảng cách Manhattan được dùng cho các biến kiểu định danh\n*** b. Hàm khoảng cách Manhattan được dùng cho các biến (thuộc tính) kiểu liên tục [ĐÁP ÁN ĐÚNG] ***\nc. Hàm khoảng cách Manhattan không dùng được cho các biến kiểu liên tục hoặc kiểu định danh\nd. Hàm khoảng cách Manhattan được dùng cho các biến kiểu liên tục hoặc kiểu định danh\n\nCâu 27: Một cụm là: (Select one)\na. phép toán làm việc trên cơ sở dữ liệu để biến đổi hoặc đơn giản hóa dữ liệu nhằm chuẩn bị cho thuật toán máy học hoặc khai phá dữ liệu\nb. nhóm các đối tượng giống và khác nhau\nc. biểu diễn tượng trưng về các sự kiện hoặc ý tưởng mà từ đó thông tin có thể được trích xuất\n*** d. là một nhóm các đối tượng giống nhau và chúng khác biệt lớn với các đối tượng của nhóm khác [ĐÁP ÁN ĐÚNG] ***\n\nCâu 28: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo): (Select one)\n*** a. một đường đi duy nhất trong cây [ĐÁP ÁN ĐÚNG] ***\nb. đường đi có độ sâu lớn nhất trong cây\nc. tất cả các đường đi trong cây\nd. đường đi có độ sâu nhỏ nhất trong cây\n\nCâu 29: Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 30: Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất? (Select one)\na. Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn.\n*** b. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác. [ĐÁP ÁN ĐÚNG] ***\nc. Lý do chính là thời gian tính toán lớn.\n\nCâu 31: Hàm đánh giá Information Gain có xu hướng: (Select one)\na. đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn các nút lá\n*** b. đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn nút gốc [ĐÁP ÁN ĐÚNG] ***\nc. đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn nút gốc\nd. đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn các nút lá\n\nCâu 32: Rời rạc hoá dữ liệu (Data discretization) là: (Select one)\n*** a. chuyển đổi từ liên tục thành rời rạc [ĐÁP ÁN ĐÚNG] ***\nb. tìm ngoại lai (outliers)\nc. chuyển đổi dữ liệu từ rời rạc thành liên tục\nd. mở rộng dữ liệu (scale up data)\n\nCâu 33: Cho trước các tập mục kích thước là 2 (2-itemsets) và tổng số hỗ trợ (support count) của chúng. Nếu ngưỡng của support count là 6, theo thuật toán Apriori, tập mục 3-itemset nào sau đây không phải là tập mục thường xuyên? (Select one)\na. $\\{i_2, i_3, i_4\\}$\nb. $\\{i_1, i_2, i_4\\}$\n*** c. Tất cả các tập mục kích thước 3 (3-itemsets) [ĐÁP ÁN ĐÚNG] ***\nd. $\\{i_1, i_2, i_3\\}$\n\nCâu 34: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1x_1 + \\cdots + w_nx_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \\ldots, w_n^*)$, trong đó: (Select one)\na. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \\cdots - w_nx_{in})^2 + \\lambda\\|w\\|_2^2$\nb. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \\cdots - w_nx_{in})$\n*** c. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \\cdots - w_nx_{in})^2$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 35: Đối với giải thuật học láng giềng gần nhất, điều gì xảy ra nếu sử dụng một số lượng rất lớn các láng giềng gần nhất để đưa ra dự đoán? (Select one or more)\na. Kết quả dự đoán sẽ có xu hướng trở nên chính xác hơn\n*** b. Kết quả dự đoán sẽ có xu hướng là hiển nhiên (trivial) [ĐÁP ÁN ĐÚNG] ***\nc. Giải thuật học láng giềng gần nhất sẽ có xu hướng học quá khớp (overfitting)\n*** d. Giải thuật học láng giềng gần nhất sẽ có xu hướng học chưa khớp (underfitting) [ĐÁP ÁN ĐÚNG] ***\n\nCâu 36: Một mạng nơ-ron nhân tạo có thể được coi là một hàm phi tuyến. Hàm phi tuyến đó theo gì? (Select one)\na. Cả tín hiệu vào $x$ và bộ trọng số $w$\nb. Bộ trọng số $w$\n*** c. Tín hiệu đầu vào $x$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 37: Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\\|w\\|^2 + C\\sum_i \\xi_i$. Giảm giá trị của $C$ có thể dẫn đến: (Select one)\na. tăng khả năng overfitting\n*** b. giảm khả năng overfitting [ĐÁP ÁN ĐÚNG] ***\nc. ít nhạy cảm với ngoại lai (outliers)\nd. lề nhỏ hơn\n\nCâu 38: Thuật toán K-means: (Select one or more)\n*** a. có thể hội tụ tới các cụm khác nhau, phụ thuộc vào cách khởi tạo tâm cụm [ĐÁP ÁN ĐÚNG] ***\nb. luôn hội tụ tới một cách phân cụm duy nhất\n*** c. nhạy cảm với dữ liệu ngoại lai (outliers) [ĐÁP ÁN ĐÚNG] ***\n\nCâu 39: Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó? (Select one)\na. True\n*** b. False [ĐÁP ÁN ĐÚNG] ***\n\nCâu 40: Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.? (Select one)\n*** a. True [ĐÁP ÁN ĐÚNG] ***\nb. False\n\nCâu 41: Những phát biểu nào sau đây là đúng về bài toán đối ngẫu và SVM? (Select one or more)\n*** a. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức tuyến tính [ĐÁP ÁN ĐÚNG] ***\n*** b. Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của $x_i$ và $x_j$ cho tất cả $i, j$, và không cần thông tin của $\\phi(x_i)$ [ĐÁP ÁN ĐÚNG] ***\nc. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức bậc 2\n\nCâu 42: Phân loại Bayes là: (Select one)\na. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện\n*** b. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm [ĐÁP ÁN ĐÚNG] ***\nc. Một lớp các thuật toán mà sử dụng information gain\n\nCâu 43: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\n*** a. Đúng [ĐÁP ÁN ĐÚNG] ***\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính\nc. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính\n\nCâu 44: Phát biểu nào sau đây là phù hợp nhất về lựa chọn mô hình (model selection)? (Select one)\n*** a. Lựa chọn mô hình quan tâm đến việc tìm thiết đặt tốt nhất về bộ (siêu) tham số trong một mô hình khi huấn luyện nó từ một tập dữ liệu. Đôi khi nó cũng nói đến việc lựa chọn một trong số các mô hình đang có. [ĐÁP ÁN ĐÚNG] ***\nb. Các phát biểu khác đều sai.\nc. Lựa chọn mô hình chỉ quan tâm đến việc lựa chọn một mô hình tốt nhất từ một tập đang có.\n\nCâu 45: Hãy chọn các phát biểu đúng: (Select one or more)\n*** a. Đánh giá chéo có thể được dùng để đánh giá hiệu quả và lựa chọn tham số cho một mô hình học máy [ĐÁP ÁN ĐÚNG] ***\nb. Đánh giá chéo không tốn kém thời gian\n*** c. Đánh giá chéo có thể tốn thời gian [ĐÁP ÁN ĐÚNG] ***\nd. Đánh giá chéo không bị ảnh hưởng xấu từ sự ngẫu nhiên, nghĩa là việc chia tập dữ liệu một cách ngẫu nhiên không làm ảnh hưởng nhiều đến kết quả đánh giá\ne. Đánh giá chéo (Cross validation) chỉ được sử dụng để đánh giá hiệu quả của một mô hình học máy"
       }
     ],
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_2",
@@ -149,12 +149,12 @@ export const GENERATED_EXAMS: Exam[] = [
         "examId": "exam_machine_learning_ml_cuoi_ky_2022_2",
         "fileName": "ML Cuoi ky 2022.2.txt",
         "mimeType": "text/plain",
-        "fileSize": 21559,
+        "fileSize": 21774,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Machine%20Learning/ML%20Cuoi%20ky%202022.2.txt",
-        "uploadedAt": "2026-12-18T16:21:39.616Z"
+        "uploadedAt": "2026-12-19T00:37:31.806Z"
       }
     ],
     "pages": [
@@ -162,11 +162,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_machine_learning_ml_cuoi_ky_2022_2_p1",
         "documentId": "doc_machine_learning_ml_cuoi_ky_2022_2",
         "pageNumber": 1,
-        "extractedText": "ĐỀ ÔN TẬP TRẮC NGHIỆM CUỐI KỲ – HỌC MÁY (2022)\r\nPrepared by sak\r\n(Đáp án đúng được đánh dấu nổi bật bằng *** và [ĐÁP ÁN ĐÚNG])\r\n\r\n------------------------------------------------------------\r\nCâu 1: Cho tập dữ liệu gồm các điểm dữ liệu sau: A(0;2), B(0;1) và C(1;0). Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)\r\na. A và C\r\n*** b. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***\r\nc. C và trung điểm AB\r\nd. A và B\r\n\r\nCâu 2: Trong mạng nơ-ron, ưu điểm của hàm kích hoạt ReLU so với Sigmoid là gì? (Select one)\r\n*** a. ReLU chấp nhận tính toán lan truyền ngược gradient nhanh hơn. [ĐÁP ÁN ĐÚNG] ***\r\nb. ReLU có thể sử dụng cho từng đầu ra, trong khi hàm Sigmoid thì không thể.\r\nc. ReLU chấp nhận mô hình học một đường quyết định phi tuyến.\r\nd. ... (lựa chọn bị khuất trong ảnh)\r\n\r\nCâu 3: Cây quyết định (Decision Tree): (Select one)\r\na. Không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát.\r\nb. Là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát.\r\n*** c. Là một phương pháp học có giám sát. [ĐÁP ÁN ĐÚNG] ***\r\nd. Là một phương pháp học không giám sát.\r\n\r\nCâu 4: Một biến quan sát được có thể biểu diễn: (Select one)\r\na. Bất kể thứ gì.\r\nb. Một sự kiện mà không thể quan sát được.\r\nc. Một sự kiện mà có thể quan sát được hoặc không.\r\n*** d. Một sự kiện mà có thể quan sát được trong thực tế. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 5: Hàm đánh giá nào để chọn thuộc tính kiểm tra là phù hợp nhất đối với các biến (thuộc tính) kiểu định danh có nhiều giá trị? (Select one)\r\na. Entropy\r\n*** b. Gain Ratio [ĐÁP ÁN ĐÚNG] ***\r\nc. Information Gain\r\nd. Gini Index (nếu có)\r\n\r\nCâu 6: Cho trước tập dữ liệu không có nhãn gồm N điểm dữ liệu {x1, x2, ..., xN}. Chúng ta chạy K-means với 50 lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm K) và thu được 50 bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn 1 kết quả từ 50 kết quả trên để sử dụng? (Select one)\r\na. Chỉ có cách duy nhất để chọn là yêu cầu dữ liệu phải có nhãn trước.\r\n*** b. Chọn kết quả mà (1/N) * sum_{i=1}^N ||x_i - m_{z_i}||^2 đạt giá trị nhỏ nhất trong 50 lần, với m_{z_i} là tâm cụm mà x_i được gán vào. [ĐÁP ÁN ĐÚNG] ***\r\nc. Luôn chọn lần cuối cùng thứ 50, vì lần này có khả năng đã hội tụ thành một giải pháp tốt.\r\n\r\nCâu 7: Hãy chọn phát biểu đúng về Quá khớp (Overfitting): (Select one)\r\na. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.\r\nb. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn.\r\n*** c. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai. [ĐÁP ÁN ĐÚNG] ***\r\nd. Tất cả các lựa chọn khác là sai.\r\n\r\nCâu 8: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 9: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước m? (Select one or more)\r\n*** a. Có thể không có vector hỗ trợ. [ĐÁP ÁN ĐÚNG] ***\r\nb. Số lượng vector hỗ trợ phụ thuộc vào việc chọn hằng số phạt C.\r\nc. Số lượng vector hỗ trợ phụ thuộc vào m.\r\n*** d. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***\r\n*** e. Số lượng vector hỗ trợ độc lập với m. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 10: Với soft-margin SVM, những mẫu nào sẽ có giá trị alpha_i khác 0? (Select one or more)\r\n*** a. Tất cả các mẫu nằm trên siêu phẳng lề. [ĐÁP ÁN ĐÚNG] ***\r\nb. Tất cả các mẫu nằm ngoài lề.\r\n*** c. Tất cả các mẫu bị phân sai lớp. [ĐÁP ÁN ĐÚNG] ***\r\n*** d. Tất cả các mẫu nằm bên trong lề. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 11: Trong hồi quy tuyến tính ta thường muốn tìm một hàm f(x;w) từ không gian hàm F, trong đó w thuộc một không gian tham số W. Ta có thể nói gì về F và W? (Select one)\r\na. Chúng có thể giao nhau.\r\n*** b. Chúng không giao nhau. [ĐÁP ÁN ĐÚNG] ***\r\nc. Chúng là một.\r\nd. Là không thể nói chúng giao nhau hay không giao nhau.\r\n\r\nCâu 12: Mô hình hồi quy sau đây thuộc lớp nào? f(x) = w_0 + w_1*x_1 + ... + w_n*x_n trong đó w_0, w_1, ..., w_n là các hệ số hồi quy: (Select one)\r\n*** a. Mô hình tuyến tính. [ĐÁP ÁN ĐÚNG] ***\r\nb. Mô hình phi tuyến.\r\nc. Mô hình phi tham số.\r\n\r\nCâu 13: Định nghĩa \"mode\": (Select one)\r\n*** a. Giá trị lặp lại nhiều nhất. [ĐÁP ÁN ĐÚNG] ***\r\nb. Giá trị trung bình.\r\nc. Giá trị nằm ở giữa.\r\nd. Độ phân tán dữ liệu.\r\n\r\nCâu 14: Mình đang sử dụng một mạng nơ-ron nhiều tầng và nhận thấy rằng lỗi huấn luyện đang giảm và hội tụ tới một cực tiểu cục bộ. Sau đó, khi kiểm tra trên dữ liệu mới, lỗi cao bất thường. Có lẽ những điều gì đang xảy ra và chúng ta khuyên nên làm gì? (Select one or more)\r\na. Sử dụng cùng dữ liệu huấn luyện nhưng thêm nhiều tầng ẩn hơn.\r\n*** b. Dữ liệu huấn luyện không đủ lớn. Thu thập một tập dữ liệu lớn hơn và huấn luyện lại nó. [ĐÁP ÁN ĐÚNG] ***\r\nc. Sử dụng cách khởi tạo khác và huấn luyện mạng nhiều lần, sử dụng kết quả dự đoán trung bình của các mạng đã được huấn luyện để đưa ra dự đoán cho dữ liệu kiểm thử.\r\n*** d. Thử nghiệm với các tốc độ học khác nhau (learning rate) và bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 15: Hồi quy Ridge sẽ tìm w = arg min_w [ sum_{k=1}^M (y_k - w_0 - w_1*x_{k1} - ...)^2 + lambda * ||w||^2 ] khi cần học một hàm từ một tập học {(x_1,y_1), ..., (x_M,y_M)}. Tham số lambda gợi ý điều gì? (Select one or more)\r\n*** a. Khi lambda -> vô cùng; hàm học được sẽ có xu hướng bị underfitting. [ĐÁP ÁN ĐÚNG] ***\r\nb. Khi lambda -> vô cùng, hàm học được sẽ có xu hướng bị overfitting.\r\nc. Khi lambda -> 0 hàm học được sẽ có xu hướng bị underfitting.\r\nd. lambda chẳng liên quan gì đến overfitting hay underfitting.\r\n*** e. Khi lambda -> 0 hàm học được sẽ có xu hướng bị overfitting. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 16: Điều gì có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)\r\n*** a. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp. [ĐÁP ÁN ĐÚNG] ***\r\nb. Ảnh hưởng xấu của thời gian đánh giá.\r\nc. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé.\r\n\r\nCâu 17: Xét tập học sau đây (x1, x2 là các thuộc tính đầu vào và C1, C2 là các nhãn lớp):\r\nx1 | x2 | Class\r\n-1 |  1 | C2\r\n 0 |  1 | C1\r\n 0 |  2 | C2\r\n 1 | -1 | C2\r\n 1 |  0 | C2\r\n 1 |  2 | C1\r\n 2 |  2 | C2\r\n 2 |  3 | C1\r\nÁp dụng giải thuật học láng giềng gần nhất và hàm khoảng cách Euclid, sử dụng 7 láng giềng gần nhất, hãy xác định nhãn lớp cho ví dụ (x1=1, x2=1)? (Select one)\r\na. Không xác định\r\nb. C1\r\n*** c. C2 [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 18: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất (k-NN)? (Select one)\r\na. Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\r\n*** b. Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị. [ĐÁP ÁN ĐÚNG] ***\r\nc. Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\r\n\r\nCâu 19: Maximum A Posteriori estimation (MAP): (Select one or more)\r\n*** a. MAP cần biết trước phân phối tiên nghiệm về các (siêu) tham số của mô hình. [ĐÁP ÁN ĐÚNG] ***\r\n*** b. MAP có thể được dùng để học một mô hình từ dữ liệu. [ĐÁP ÁN ĐÚNG] ***\r\nc. MAP không cần biết bất kỳ thông tin gì về các siêu tham số của mô hình.\r\nd. MAP có thể ước lượng phân bố hậu nghiệm đầy đủ từ một tập dữ liệu.\r\ne. MAP có thể thực hiện suy diễn và phán đoán cho các ví dụ (quan sát) cụ thể.\r\n\r\nCâu 20: Đánh giá mô hình là: (Select one)\r\na. Việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu chỉ bằng cách sử dụng các kịch bản thực tế.\r\n*** b. Việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu bằng cách sử dụng một hoặc nhiều tập dữ liệu. [ĐÁP ÁN ĐÚNG] ***\r\nc. Việc khám phá của chúng ta về một mô hình đã được học để tìm ra tri thức mới.\r\n\r\nCâu 21: Với một tập dữ liệu huấn luyện rất lớn, thuật toán nào có thời gian huấn luyện nhỏ nhất? (Select one)\r\na. Random forests\r\n*** b. k-NN [ĐÁP ÁN ĐÚNG] ***\r\nc. SVM\r\nd. Neural nets\r\n\r\nCâu 22: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)\r\na. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai.\r\n*** b. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn. [ĐÁP ÁN ĐÚNG] ***\r\nc. Tất cả các lựa chọn khác là sai.\r\nd. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.\r\n\r\nCâu 23: Thuật toán Apriori làm những gì? (Select one)\r\na. Sinh ra những luật có confidence lớn hơn ngưỡng minconf.\r\nb. Sinh ra những luật có confidence nhỏ hơn ngưỡng minconf.\r\nc. Cắt đi những luật (tập mục) có support lớn hơn ngưỡng minsup.\r\n*** d. Cắt đi những luật (tập mục) có support nhỏ hơn ngưỡng minsup. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 24: Cực đại hóa khả năng (Maximum Likelihood Estimation – MLE) có thể được sử dụng để: (Select one or more)\r\na. Thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát).\r\nb. Ước lượng khả năng cực đại của một mô hình.\r\n*** c. Học một mô hình từ một tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***\r\nd. Khám phá tri thức từ mô hình đã học.\r\n\r\nCâu 25: Phát biểu nào sau đây là đúng về hàm khoảng cách Manhattan? (Select one)\r\na. Hàm khoảng cách Manhattan được dùng cho các biến kiểu định danh.\r\n*** b. Hàm khoảng cách Manhattan được dùng cho các biến thuộc tính kiểu liên tục. [ĐÁP ÁN ĐÚNG] ***\r\nc. Hàm khoảng cách Manhattan không dùng được cho các biến kiểu liên tục hoặc kiểu định danh.\r\nd. Hàm khoảng cách Manhattan được dùng cho cả biến kiểu liên tục hoặc kiểu định danh.\r\n\r\nCâu 26: Một cụm (cluster) là: (Select one)\r\na. Một phép toán làm việc trên cơ sở dữ liệu để biến đổi hoặc đơn giản hóa dữ liệu nhằm chuẩn bị cho thuật toán máy học hoặc khai phá dữ liệu.\r\nb. Là nhóm các đối tượng giống và khác nhau.\r\nc. Dữ liệu điển tượng trưng về một thực thể hoặc ý tưởng mà từ đó thông tin có thể được trích xuất.\r\n*** d. Là một nhóm các đối tượng giống nhau và chúng khác biệt lớn với các đối tượng của nhóm khác. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 27: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo): (Select one)\r\n*** a. Một đường đi duy nhất trong cây. [ĐÁP ÁN ĐÚNG] ***\r\nb. Đường đi có độ sâu lớn nhất trong cây.\r\nc. Tất cả các đường đi trong cây.\r\nd. Đường đi có độ sâu nhỏ nhất trong cây.\r\n\r\nCâu 28: Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 29: Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất? (Select one)\r\na. Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn.\r\nb. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác.\r\n*** c. Lý do chính là thời gian tính toán lớn. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 30: Hàm đánh giá Information Gain có xu hướng: (Select one)\r\na. Đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn các nút lá.\r\n*** b. Đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn nút gốc. [ĐÁP ÁN ĐÚNG] ***\r\nc. Đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn nút gốc.\r\nd. Đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn các nút lá.\r\n\r\nCâu 31: Rời rạc hóa dữ liệu (Discretization) là: (Select one)\r\n*** a. Chuyển đổi từ liên tục thành rời rạc. [ĐÁP ÁN ĐÚNG] ***\r\nb. Loại bỏ nhiễu/ngoại lai (outliers).\r\nc. Chuyển đổi từ rời rạc thành liên tục.\r\nd. Mở rộng dữ liệu (scale up data).\r\n\r\nCâu 32: Cho trước các tập mục kích thước là 2 (2-itemsets) và tổng số hỗ trợ (support count) của chúng như trong bảng sau đây:\r\n2-itemset | Count\r\n{i1, i2}  | 6\r\n{i1, i3}  | 7\r\n{i1, i4}  | 4\r\n{i2, i3}  | 6\r\n{i2, i4}  | 9\r\n{i3, i4}  | 6\r\nNếu ngưỡng của support count là 6, theo thuật toán Apriori, tập mục 3-itemset nào sau đây không phải là tập mục thường xuyên? (Select one)\r\na. {i2, i3, i4}\r\n*** b. {i1, i2, i4} [ĐÁP ÁN ĐÚNG] ***\r\nc. Tất cả các tập mục kích thước 3 (3-itemsets)\r\nd. {i1, i2, i3}\r\n\r\nCâu 33: Phương pháp bình phương tối thiểu học một hàm f(x) = w_0 + w_1*x_1 + ... + w_n*x_n từ một tập học có cỡ M bằng cách tìm véctơ w* = (w_0*, w_1*, ..., w_n*), trong đó: (Select one)\r\na. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})^2 + lambda * ||w||_2^2\r\nb. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})\r\n*** c. w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})^2 [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 34: Đối với giải thuật học láng giềng gần nhất (k-NN), điều gì xảy ra nếu sử dụng một số lượng rất lớn các láng giềng gần nhất (k) để đưa ra dự đoán? (Select one or more)\r\na. Kết quả dự đoán sẽ có xu hướng trở nên chính xác hơn.\r\n*** b. Kết quả dự đoán sẽ có xu hướng là hiển nhiên (trivial). [ĐÁP ÁN ĐÚNG] ***\r\nc. Giải thuật học láng giềng gần nhất sẽ có xu hướng học quá khớp (overfitting).\r\n*** d. Giải thuật học láng giềng gần nhất sẽ có xu hướng học chưa khớp (underfitting). [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 35: Một mạng nơ-ron nhân tạo có thể được coi là một hàm phi tuyến. Hàm phi tuyến đó theo gì? (Select one)\r\n*** a. Tín hiệu vào x và bộ trọng số w. [ĐÁP ÁN ĐÚNG] ***\r\nb. Tín hiệu vào x.\r\nc. Bộ trọng số w.\r\n\r\nCâu 36: Tại hàm mục tiêu của soft-margin SVM có dạng (1/2)*||w||^2 + C * sum_i(xi_i). Giảm giá trị của C có thể dẫn đến: (Select one)\r\na. Tăng khả năng overfitting.\r\n*** b. Giảm khả năng overfitting. [ĐÁP ÁN ĐÚNG] ***\r\nc. Nhạy cảm với ngoại lai (outliers).\r\n\r\nCâu 37: Thuật toán K-means: (Select one or more)\r\n*** a. Có thể hội tụ tới các cụm khác nhau phụ thuộc vào cách khởi tạo tâm cụm. [ĐÁP ÁN ĐÚNG] ***\r\nb. Luôn hội tụ tới một cách phân cụm duy nhất.\r\n*** c. Nhạy cảm với dữ liệu ngoại lai (outliers). [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 38: Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 39: Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.? (Select one)\r\n*** a. True [ĐÁP ÁN ĐÚNG] ***\r\nb. False\r\n\r\nCâu 40: Những phát biểu nào sau đây là đúng về bài toán đối ngẫu và SVM? (Select one or more)\r\n*** a. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức tuyến tính. [ĐÁP ÁN ĐÚNG] ***\r\n*** b. Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của x_i và x_j cho tất cả i, j, và không cần thông tin cụ thể của phi(x_i). [ĐÁP ÁN ĐÚNG] ***\r\nc. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức bậc 2.\r\n\r\nCâu 41: Phân loại Bayes là: (Select one)\r\na. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện.\r\n*** b. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm. [ĐÁP ÁN ĐÚNG] ***\r\nc. Một lớp các thuật toán mà sử dụng Information Gain.\r\n\r\nCâu 42: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\r\n*** a. Đúng. [ĐÁP ÁN ĐÚNG] ***\r\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính.\r\nc. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính.\r\n\r\nCâu 43: Phát biểu nào sau đây là phù hợp nhất về lựa chọn mô hình (model selection)? (Select one)\r\n*** a. Lựa chọn mô hình quan tâm đến việc tìm thiết đặt tốt nhất về dữ liệu, tham số trong một mô hình khi huấn luyện nó từ một tập dữ liệu. Đôi khi nó cũng nói đến việc lựa chọn một trong số các mô hình đang có. [ĐÁP ÁN ĐÚNG] ***\r\nb. Các phát biểu khác đều sai.\r\nc. Chỉ quan tâm đến việc lựa chọn một mô hình tốt nhất từ một tập đang có.\r\n\r\nCâu 44: Hãy chọn phát biểu đúng về đánh giá chéo (Cross-validation): (Select one or more)\r\n*** a. Đánh giá chéo có thể được dùng để đánh giá hiệu quả và lựa chọn tham số cho một mô hình học máy. [ĐÁP ÁN ĐÚNG] ***\r\nb. Đánh giá chéo không tốn kém thời gian.\r\n*** c. Đánh giá chéo có thể tốn thời gian. [ĐÁP ÁN ĐÚNG] ***\r\nd. Đánh giá chéo không bị ảnh hưởng bởi sự ngẫu nhiên, nghĩa là việc chia tập dữ liệu một cách ngẫu nhiên không làm ảnh hưởng nhiều đến kết quả đánh giá.\r\ne. Đánh giá chéo (Cross-validation) chỉ được sử dụng để đánh giá hiệu quả của một mô hình học máy."
+        "extractedText": "ĐỀ ÔN TẬP TRẮC NGHIỆM CUỐI KỲ – HỌC MÁY (2022)\r\nPrepared by sak\r\n(Đáp án đúng được đánh dấu nổi bật bằng *** và [ĐÁP ÁN ĐÚNG])\r\n\r\n------------------------------------------------------------\r\nCâu 1: Cho tập dữ liệu gồm các điểm dữ liệu sau: $A(0;2)$, $B(0;1)$ và $C(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với $2$ cụm và tâm cụm được khởi tạo tại $A$ và $B$. Khi hội tụ, tâm cụm sẽ là: (Select one)\r\na. A và C\r\n*** b. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***\r\nc. C và trung điểm AB\r\nd. A và B\r\n\r\nCâu 2: Trong mạng nơ-ron, ưu điểm của hàm kích hoạt ReLU so với Sigmoid là gì? (Select one)\r\n*** a. ReLU chấp nhận tính toán lan truyền ngược gradient nhanh hơn. [ĐÁP ÁN ĐÚNG] ***\r\nb. ReLU có thể sử dụng cho từng đầu ra, trong khi hàm Sigmoid thì không thể.\r\nc. ReLU chấp nhận mô hình học một đường quyết định phi tuyến.\r\nd. ... (lựa chọn bị khuất trong ảnh)\r\n\r\nCâu 3: Cây quyết định (Decision Tree): (Select one)\r\na. Không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát.\r\nb. Là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát.\r\n*** c. Là một phương pháp học có giám sát. [ĐÁP ÁN ĐÚNG] ***\r\nd. Là một phương pháp học không giám sát.\r\n\r\nCâu 4: Một biến quan sát được có thể biểu diễn: (Select one)\r\na. Bất kể thứ gì.\r\nb. Một sự kiện mà không thể quan sát được.\r\nc. Một sự kiện mà có thể quan sát được hoặc không.\r\n*** d. Một sự kiện mà có thể quan sát được trong thực tế. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 5: Hàm đánh giá nào để chọn thuộc tính kiểm tra là phù hợp nhất đối với các biến (thuộc tính) kiểu định danh có nhiều giá trị? (Select one)\r\na. Entropy\r\n*** b. Gain Ratio [ĐÁP ÁN ĐÚNG] ***\r\nc. Information Gain\r\nd. Gini Index (nếu có)\r\n\r\nCâu 6: Cho trước tập dữ liệu không có nhãn gồm $N$ điểm dữ liệu $\\{x_1, x_2, \\dots, x_N\\}$. Chúng ta chạy K-means với $50$ lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm $K$) và thu được $50$ bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn $1$ kết quả từ $50$ kết quả trên để sử dụng? (Select one)\r\na. Chỉ có cách duy nhất để chọn là yêu cầu dữ liệu phải có nhãn trước.\r\n*** b. Chọn kết quả mà $\\frac{1}{N} \\sum_{i=1}^{N} \\|x_i - m_{z_i}\\|^2$ đạt giá trị nhỏ nhất trong $50$ lần, với $m_{z_i}$ là tâm cụm mà $x_i$ được gán vào. [ĐÁP ÁN ĐÚNG] ***\r\nc. Luôn chọn lần cuối cùng thứ $50$, vì lần này có khả năng đã hội tụ thành một giải pháp tốt.\r\n\r\nCâu 7: Hãy chọn phát biểu đúng về Quá khớp (Overfitting): (Select one)\r\na. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.\r\nb. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn.\r\n*** c. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai. [ĐÁP ÁN ĐÚNG] ***\r\nd. Tất cả các lựa chọn khác là sai.\r\n\r\nCâu 8: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 9: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước m? (Select one or more)\r\n*** a. Có thể không có vector hỗ trợ. [ĐÁP ÁN ĐÚNG] ***\r\nb. Số lượng vector hỗ trợ phụ thuộc vào việc chọn hằng số phạt C.\r\nc. Số lượng vector hỗ trợ phụ thuộc vào m.\r\n*** d. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***\r\n*** e. Số lượng vector hỗ trợ độc lập với m. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 10: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\alpha_i$ khác $0$? (Select one or more)\r\n*** a. Tất cả các mẫu nằm trên siêu phẳng lề. [ĐÁP ÁN ĐÚNG] ***\r\nb. Tất cả các mẫu nằm ngoài lề.\r\n*** c. Tất cả các mẫu bị phân sai lớp. [ĐÁP ÁN ĐÚNG] ***\r\n*** d. Tất cả các mẫu nằm bên trong lề. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 11: Trong hồi quy tuyến tính ta thường muốn tìm một hàm $f(x;w)$ từ không gian hàm $\\mathcal{F}$, trong đó $w$ thuộc một không gian tham số $\\mathcal{W}$. Ta có thể nói gì về $\\mathcal{F}$ và $\\mathcal{W}$? (Select one)\r\na. Chúng có thể giao nhau.\r\n*** b. Chúng không giao nhau. [ĐÁP ÁN ĐÚNG] ***\r\nc. Chúng là một.\r\nd. Là không thể nói chúng giao nhau hay không giao nhau.\r\n\r\nCâu 12: Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ trong đó $w_0, w_1, \\dots, w_n$ là các hệ số hồi quy: (Select one)\r\n*** a. Mô hình tuyến tính. [ĐÁP ÁN ĐÚNG] ***\r\nb. Mô hình phi tuyến.\r\nc. Mô hình phi tham số.\r\n\r\nCâu 13: Định nghĩa \"mode\": (Select one)\r\n*** a. Giá trị lặp lại nhiều nhất. [ĐÁP ÁN ĐÚNG] ***\r\nb. Giá trị trung bình.\r\nc. Giá trị nằm ở giữa.\r\nd. Độ phân tán dữ liệu.\r\n\r\nCâu 14: Mình đang sử dụng một mạng nơ-ron nhiều tầng và nhận thấy rằng lỗi huấn luyện đang giảm và hội tụ tới một cực tiểu cục bộ. Sau đó, khi kiểm tra trên dữ liệu mới, lỗi cao bất thường. Có lẽ những điều gì đang xảy ra và chúng ta khuyên nên làm gì? (Select one or more)\r\na. Sử dụng cùng dữ liệu huấn luyện nhưng thêm nhiều tầng ẩn hơn.\r\n*** b. Dữ liệu huấn luyện không đủ lớn. Thu thập một tập dữ liệu lớn hơn và huấn luyện lại nó. [ĐÁP ÁN ĐÚNG] ***\r\nc. Sử dụng cách khởi tạo khác và huấn luyện mạng nhiều lần, sử dụng kết quả dự đoán trung bình của các mạng đã được huấn luyện để đưa ra dự đoán cho dữ liệu kiểm thử.\r\n*** d. Thử nghiệm với các tốc độ học khác nhau (learning rate) và bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 15: Hồi quy Ridge sẽ tìm $w = \\arg\\min_w \\left[ \\sum_{k=1}^M (y_k - w_0 - w_1 x_{k1} - \\cdots)^2 + \\lambda \\|w\\|^2 \\right]$ khi cần học một hàm từ một tập học $\\{(x_1,y_1), \\dots, (x_M,y_M)\\}$. Tham số $\\lambda$ gợi ý điều gì? (Select one or more)\r\n*** a. Khi $\\lambda \\to \\infty$, hàm học được sẽ có xu hướng bị underfitting. [ĐÁP ÁN ĐÚNG] ***\r\nb. Khi $\\lambda \\to \\infty$, hàm học được sẽ có xu hướng bị overfitting.\r\nc. Khi $\\lambda \\to 0$, hàm học được sẽ có xu hướng bị underfitting.\r\nd. $\\lambda$ chẳng liên quan gì đến overfitting hay underfitting.\r\n*** e. Khi $\\lambda \\to 0$, hàm học được sẽ có xu hướng bị overfitting. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 16: Điều gì có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)\r\n*** a. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp. [ĐÁP ÁN ĐÚNG] ***\r\nb. Ảnh hưởng xấu của thời gian đánh giá.\r\nc. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé.\r\n\r\nCâu 17: Xét tập học sau đây (x1, x2 là các thuộc tính đầu vào và C1, C2 là các nhãn lớp):\r\nx1 | x2 | Class\r\n-1 |  1 | C2\r\n 0 |  1 | C1\r\n 0 |  2 | C2\r\n 1 | -1 | C2\r\n 1 |  0 | C2\r\n 1 |  2 | C1\r\n 2 |  2 | C2\r\n 2 |  3 | C1\r\nÁp dụng giải thuật học láng giềng gần nhất và hàm khoảng cách Euclid, sử dụng 7 láng giềng gần nhất, hãy xác định nhãn lớp cho ví dụ (x1=1, x2=1)? (Select one)\r\na. Không xác định\r\nb. C1\r\n*** c. C2 [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 18: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất (k-NN)? (Select one)\r\na. Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\r\n*** b. Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị. [ĐÁP ÁN ĐÚNG] ***\r\nc. Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.\r\n\r\nCâu 19: Maximum A Posteriori estimation (MAP): (Select one or more)\r\n*** a. MAP cần biết trước phân phối tiên nghiệm về các (siêu) tham số của mô hình. [ĐÁP ÁN ĐÚNG] ***\r\n*** b. MAP có thể được dùng để học một mô hình từ dữ liệu. [ĐÁP ÁN ĐÚNG] ***\r\nc. MAP không cần biết bất kỳ thông tin gì về các siêu tham số của mô hình.\r\nd. MAP có thể ước lượng phân bố hậu nghiệm đầy đủ từ một tập dữ liệu.\r\ne. MAP có thể thực hiện suy diễn và phán đoán cho các ví dụ (quan sát) cụ thể.\r\n\r\nCâu 20: Đánh giá mô hình là: (Select one)\r\na. Việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu chỉ bằng cách sử dụng các kịch bản thực tế.\r\n*** b. Việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu bằng cách sử dụng một hoặc nhiều tập dữ liệu. [ĐÁP ÁN ĐÚNG] ***\r\nc. Việc khám phá của chúng ta về một mô hình đã được học để tìm ra tri thức mới.\r\n\r\nCâu 21: Với một tập dữ liệu huấn luyện rất lớn, thuật toán nào có thời gian huấn luyện nhỏ nhất? (Select one)\r\na. Random forests\r\n*** b. k-NN [ĐÁP ÁN ĐÚNG] ***\r\nc. SVM\r\nd. Neural nets\r\n\r\nCâu 22: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)\r\na. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai.\r\n*** b. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn. [ĐÁP ÁN ĐÚNG] ***\r\nc. Tất cả các lựa chọn khác là sai.\r\nd. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.\r\n\r\nCâu 23: Thuật toán Apriori làm những gì? (Select one)\r\na. Sinh ra những luật có confidence lớn hơn ngưỡng minconf.\r\nb. Sinh ra những luật có confidence nhỏ hơn ngưỡng minconf.\r\nc. Cắt đi những luật (tập mục) có support lớn hơn ngưỡng minsup.\r\n*** d. Cắt đi những luật (tập mục) có support nhỏ hơn ngưỡng minsup. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 24: Cực đại hóa khả năng (Maximum Likelihood Estimation – MLE) có thể được sử dụng để: (Select one or more)\r\na. Thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát).\r\nb. Ước lượng khả năng cực đại của một mô hình.\r\n*** c. Học một mô hình từ một tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***\r\nd. Khám phá tri thức từ mô hình đã học.\r\n\r\nCâu 25: Phát biểu nào sau đây là đúng về hàm khoảng cách Manhattan? (Select one)\r\na. Hàm khoảng cách Manhattan được dùng cho các biến kiểu định danh.\r\n*** b. Hàm khoảng cách Manhattan được dùng cho các biến thuộc tính kiểu liên tục. [ĐÁP ÁN ĐÚNG] ***\r\nc. Hàm khoảng cách Manhattan không dùng được cho các biến kiểu liên tục hoặc kiểu định danh.\r\nd. Hàm khoảng cách Manhattan được dùng cho cả biến kiểu liên tục hoặc kiểu định danh.\r\n\r\nCâu 26: Một cụm (cluster) là: (Select one)\r\na. Một phép toán làm việc trên cơ sở dữ liệu để biến đổi hoặc đơn giản hóa dữ liệu nhằm chuẩn bị cho thuật toán máy học hoặc khai phá dữ liệu.\r\nb. Là nhóm các đối tượng giống và khác nhau.\r\nc. Dữ liệu điển tượng trưng về một thực thể hoặc ý tưởng mà từ đó thông tin có thể được trích xuất.\r\n*** d. Là một nhóm các đối tượng giống nhau và chúng khác biệt lớn với các đối tượng của nhóm khác. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 27: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo): (Select one)\r\n*** a. Một đường đi duy nhất trong cây. [ĐÁP ÁN ĐÚNG] ***\r\nb. Đường đi có độ sâu lớn nhất trong cây.\r\nc. Tất cả các đường đi trong cây.\r\nd. Đường đi có độ sâu nhỏ nhất trong cây.\r\n\r\nCâu 28: Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 29: Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất? (Select one)\r\na. Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn.\r\nb. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác.\r\n*** c. Lý do chính là thời gian tính toán lớn. [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 30: Hàm đánh giá Information Gain có xu hướng: (Select one)\r\na. Đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn các nút lá.\r\n*** b. Đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn nút gốc. [ĐÁP ÁN ĐÚNG] ***\r\nc. Đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn nút gốc.\r\nd. Đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn các nút lá.\r\n\r\nCâu 31: Rời rạc hóa dữ liệu (Discretization) là: (Select one)\r\n*** a. Chuyển đổi từ liên tục thành rời rạc. [ĐÁP ÁN ĐÚNG] ***\r\nb. Loại bỏ nhiễu/ngoại lai (outliers).\r\nc. Chuyển đổi từ rời rạc thành liên tục.\r\nd. Mở rộng dữ liệu (scale up data).\r\n\r\nCâu 32: Cho trước các tập mục kích thước là 2 (2-itemsets) và tổng số hỗ trợ (support count) của chúng như trong bảng sau đây:\r\n2-itemset | Count\r\n{i1, i2}  | 6\r\n{i1, i3}  | 7\r\n{i1, i4}  | 4\r\n{i2, i3}  | 6\r\n{i2, i4}  | 9\r\n{i3, i4}  | 6\r\nNếu ngưỡng của support count là 6, theo thuật toán Apriori, tập mục 3-itemset nào sau đây không phải là tập mục thường xuyên? (Select one)\r\na. {i2, i3, i4}\r\n*** b. {i1, i2, i4} [ĐÁP ÁN ĐÚNG] ***\r\nc. Tất cả các tập mục kích thước 3 (3-itemsets)\r\nd. {i1, i2, i3}\r\n\r\nCâu 33: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \\dots, w_n^*)$, trong đó: (Select one)\r\na. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2 + \\lambda \\|w\\|_2^2$\r\nb. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})$\r\n*** c. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2$ [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 34: Đối với giải thuật học láng giềng gần nhất (k-NN), điều gì xảy ra nếu sử dụng một số lượng rất lớn các láng giềng gần nhất (k) để đưa ra dự đoán? (Select one or more)\r\na. Kết quả dự đoán sẽ có xu hướng trở nên chính xác hơn.\r\n*** b. Kết quả dự đoán sẽ có xu hướng là hiển nhiên (trivial). [ĐÁP ÁN ĐÚNG] ***\r\nc. Giải thuật học láng giềng gần nhất sẽ có xu hướng học quá khớp (overfitting).\r\n*** d. Giải thuật học láng giềng gần nhất sẽ có xu hướng học chưa khớp (underfitting). [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 35: Một mạng nơ-ron nhân tạo có thể được coi là một hàm phi tuyến. Hàm phi tuyến đó theo gì? (Select one)\r\n*** a. Tín hiệu vào x và bộ trọng số w. [ĐÁP ÁN ĐÚNG] ***\r\nb. Tín hiệu vào x.\r\nc. Bộ trọng số w.\r\n\r\nCâu 36: Tại hàm mục tiêu của soft-margin SVM có dạng $\\frac{1}{2}\\|w\\|^2 + C \\sum_i \\xi_i$. Giảm giá trị của $C$ có thể dẫn đến: (Select one)\r\na. Tăng khả năng overfitting.\r\n*** b. Giảm khả năng overfitting. [ĐÁP ÁN ĐÚNG] ***\r\nc. Nhạy cảm với ngoại lai (outliers).\r\n\r\nCâu 37: Thuật toán K-means: (Select one or more)\r\n*** a. Có thể hội tụ tới các cụm khác nhau phụ thuộc vào cách khởi tạo tâm cụm. [ĐÁP ÁN ĐÚNG] ***\r\nb. Luôn hội tụ tới một cách phân cụm duy nhất.\r\n*** c. Nhạy cảm với dữ liệu ngoại lai (outliers). [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 38: Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó? (Select one)\r\na. True\r\n*** b. False [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 39: Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.? (Select one)\r\n*** a. True [ĐÁP ÁN ĐÚNG] ***\r\nb. False\r\n\r\nCâu 40: Những phát biểu nào sau đây là đúng về bài toán đối ngẫu và SVM? (Select one or more)\r\n*** a. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức tuyến tính. [ĐÁP ÁN ĐÚNG] ***\r\n*** b. Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của $x_i$ và $x_j$ cho tất cả $i, j$, và không cần thông tin cụ thể của $\\varphi(x_i)$. [ĐÁP ÁN ĐÚNG] ***\r\nc. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức bậc 2.\r\n\r\nCâu 41: Phân loại Bayes là: (Select one)\r\na. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện.\r\n*** b. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm. [ĐÁP ÁN ĐÚNG] ***\r\nc. Một lớp các thuật toán mà sử dụng Information Gain.\r\n\r\nCâu 42: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\r\n*** a. Đúng. [ĐÁP ÁN ĐÚNG] ***\r\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính.\r\nc. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính.\r\n\r\nCâu 43: Phát biểu nào sau đây là phù hợp nhất về lựa chọn mô hình (model selection)? (Select one)\r\n*** a. Lựa chọn mô hình quan tâm đến việc tìm thiết đặt tốt nhất về dữ liệu, tham số trong một mô hình khi huấn luyện nó từ một tập dữ liệu. Đôi khi nó cũng nói đến việc lựa chọn một trong số các mô hình đang có. [ĐÁP ÁN ĐÚNG] ***\r\nb. Các phát biểu khác đều sai.\r\nc. Chỉ quan tâm đến việc lựa chọn một mô hình tốt nhất từ một tập đang có.\r\n\r\nCâu 44: Hãy chọn phát biểu đúng về đánh giá chéo (Cross-validation): (Select one or more)\r\n*** a. Đánh giá chéo có thể được dùng để đánh giá hiệu quả và lựa chọn tham số cho một mô hình học máy. [ĐÁP ÁN ĐÚNG] ***\r\nb. Đánh giá chéo không tốn kém thời gian.\r\n*** c. Đánh giá chéo có thể tốn thời gian. [ĐÁP ÁN ĐÚNG] ***\r\nd. Đánh giá chéo không bị ảnh hưởng bởi sự ngẫu nhiên, nghĩa là việc chia tập dữ liệu một cách ngẫu nhiên không làm ảnh hưởng nhiều đến kết quả đánh giá.\r\ne. Đánh giá chéo (Cross-validation) chỉ được sử dụng để đánh giá hiệu quả của một mô hình học máy."
       }
     ],
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2",
@@ -189,12 +189,12 @@ export const GENERATED_EXAMS: Exam[] = [
         "examId": "exam_machine_learning_ml_cuoi_ky_2024_2",
         "fileName": "ML Cuoi ky 2024.2.txt",
         "mimeType": "text/plain",
-        "fileSize": 16940,
+        "fileSize": 16941,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Machine%20Learning/ML%20Cuoi%20ky%202024.2.txt",
-        "uploadedAt": "2026-12-18T15:34:08.718Z"
+        "uploadedAt": "2026-12-19T00:37:31.411Z"
       }
     ],
     "pages": [
@@ -202,11 +202,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_machine_learning_ml_cuoi_ky_2024_2_p1",
         "documentId": "doc_machine_learning_ml_cuoi_ky_2024_2",
         "pageNumber": 1,
-        "extractedText": "Câu 1: Xét một mô hình hồi quy tuyến tính. Sau khi cực tiểu hoá hàm lỗi thực nghiệm, ta sẽ thu được một hàm $f^*(x)$ mà có lỗi thực nghiệm là 0. Phát biểu nào sau đây là SAI? (Select one)\n*** a. $f^*(x)$ có khả năng tổng quát cao nhất trong lớp hàm dạng tuyến tính [ĐÁP ÁN ĐÚNG] ***\nb. $f^*(x)$ có thể bị overfitting\nc. $f^*(x)$ có thể bị underfitting\nd. $f^*(x)$ có thể có khả năng tổng quát hoá cao\ne. $f^*(x)$ có thể có khả năng tổng quát hoá tệ\n\nCâu 2: Độ chính xác phân loại (Classification accuracy) là: (Select one)\n*** a. Độ đo để đo đạc chất lượng của một mô hình phân loại đối với tập huấn luyện [ĐÁP ÁN ĐÚNG] ***\nb. Một nhiệm vụ gán nhãn lớp cho một tập dữ liệu\n\nCâu 3: Giả sử bạn huấn luyện một mô hình phân loại trên một tập huấn luyện gồm 10,000 điểm và thu được độ chính xác trên tập đó là 99%. Tuy nhiên, khi bạn gửi nó lên Kaggle thì thu được độ chính xác là 67%. Cách làm nào sau đây có khả năng giúp bạn tăng hiệu quả trên Kaggle? (Select one)\na. Đặt hệ số hiệu chỉnh (nếu có) bằng 0\nb. Huấn luyện trên nhiều dữ liệu hơn\n*** c. Dùng bước tối ưu/lựa chọn tham số [ĐÁP ÁN ĐÚNG] ***\nd. Bỏ bớt dữ liệu một cách ngẫu nhiên khi huấn luyện\n\nCâu 4: Những phát biểu nào sau đây SAI về thuật toán K-means: (Select one or more)\na. Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm\n*** b. K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện [ĐÁP ÁN ĐÚNG] ***\n*** c. K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm [ĐÁP ÁN ĐÚNG] ***\nd. Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm\ne. Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau\n\nCâu 5: Trong quá trình phát triển cây quyết định cho bài toán phân loại, độ phân biệt (discriminativeness) được dùng để lựa chọn thuộc tính kiểm tra cho 1 nút trung gian. Một thuộc tính có độ phân biệt cao: (Select one)\na. nhằm giảm độ phân biệt (discriminativeness) của tập học khi được phân chia vào các nhánh mới.\nb. nhằm tăng độ hỗn tạp của tập học khi được phân chia vào các nhánh mới.\n*** c. nhằm giảm độ hỗn tạp của tập học khi được phân chia vào các nhánh mới. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 6: Trong hard-margin SVM cho dữ liệu phân tách tuyến tính, các vector hỗ trợ nằm: (Select one)\na. trên đường phân tách dương\nb. trên đường phân tách âm\nc. nằm ở vùng giữa đường phân tách âm hoặc đường phân tách dương\n*** d. trên đường phân tách âm hoặc đường phân tách dương [ĐÁP ÁN ĐÚNG] ***\n\nCâu 7: Những công việc nào dưới đây mà sử dụng phân cụm có thể là cách tiếp cận phù hợp? (Select one or more)\na. Cho trước dữ liệu bán hàng từ một số lượng lớn sản phẩm trong siêu thị, hãy dự đoán doanh số bán hàng trong tương lai cho từng sản phẩm này.\n*** b. Cho trước cơ sở dữ liệu về người dùng, tự động nhóm họ thành các phân khúc thị trường khác nhau. [ĐÁP ÁN ĐÚNG] ***\n*** c. Từ các kiểu sử dụng của người dùng trên một trang web, hãy xác định các nhóm người dùng khác nhau. [ĐÁP ÁN ĐÚNG] ***\nd. Cho trước dữ liệu lịch sử thời tiết, hãy dự đoán xem thời tiết ngày mai là nắng hay mưa.\n\nCâu 8: Phát biểu nào sau đây là SAI? (Select one)\na. Lựa chọn mô hình là một bước bắt buộc khi muốn so sánh nhiều mô hình (hoặc phương pháp) học máy khác nhau\n*** b. Đánh giá mô hình và lựa chọn mô hình trong Học máy là hai thứ độc lập với nhau [ĐÁP ÁN ĐÚNG] ***\nc. Đánh giá mô hình thường yêu cầu thực hiện bước lựa chọn mô hình\n\nCâu 9: Chuẩn hóa dữ liệu (Normalization / Feature Scaling) là: (Select one)\n*** a. biến đổi dữ liệu để chuyển vào trong một khoảng phổ biến [ĐÁP ÁN ĐÚNG] ***\nb. thay thế giá trị khuyết (missing values)\nc. xóa ngoại lai (outliers)\n\nCâu 10: Những phát biểu nào sau đây là SAI? (Select one or more)\na. Rừng ngẫu nhiên (Random forest) kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học quá khớp\n*** b. Rừng ngẫu nhiên kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học chưa khớp (underfitting) [ĐÁP ÁN ĐÚNG] ***\n*** c. Để đạt độ chính xác cao hơn, rừng ngẫu nhiên cần thực hiện việc cắt tỉa (pruning) đối với các cây để giảm bớt vấn đề học quá khớp [ĐÁP ÁN ĐÚNG] ***\nd. Các cây quyết định riêng lẻ có thể không tốt trong dự đoán, nhưng sự kết hợp đơn giản của chúng có thể mạnh hơn nhiều\n\nCâu 11: Phân loại Bayes là: (Select one)\na. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện\nb. Một lớp các thuật toán mà sử dụng information gain\n*** c. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm [ĐÁP ÁN ĐÚNG] ***\n\nCâu 12: Một biến quan sát được có thể biểu diễn: (Select one)\n*** a. một sự kiện mà có thể quan sát được trong thực tế [ĐÁP ÁN ĐÚNG] ***\nb. một sự kiện mà không thể quan sát được\nc. bất kể thứ gì\n\nCâu 13: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo)... (Select one)\na. đường đi có độ sâu nhỏ nhất trong cây\n*** b. một đường đi duy nhất trong cây [ĐÁP ÁN ĐÚNG] ***\nc. đường đi có độ sâu lớn nhất trong cây\nd. tất cả các đường đi trong cây\n\nCâu 14: Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\\|w\\|^2 + C\\sum_i \\xi_i$. Giá trị nào của $C$ rất có thể dẫn đến quá khớp (overfitting)? (Select one)\na. $C = 0.001$\n*** b. $C = 100$ [ĐÁP ÁN ĐÚNG] ***\nc. $C = 0.01$\nd. $C = 1$\n\nCâu 15: Giá trị trả về của hàm khoảng cách Euclidean giữa 2 điểm dữ liệu $X(1,7)$ và $Y(4,3)$ là bao nhiêu? (Select one)\na. 9\nb. 7\nc. 3\n*** d. 5 [ĐÁP ÁN ĐÚNG] ***\n\nCâu 16: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\alpha_i$ (hoặc $\\xi_i$) khác 0? (Select one)\na. Tất cả các mẫu bị sai lớp\n*** b. Tất cả các mẫu nằm bên trong lề [ĐÁP ÁN ĐÚNG] ***\nc. Tất cả các mẫu nằm trên siêu phẳng lề\nd. Tất cả các mẫu nằm ngoài lề\n\nCâu 17: Công việc của bạn yêu cầu xây dựng một bộ phân loại mà có thể phán đoán một email cho trước là thường hay rác. Tuy nhiên bạn chỉ có thể thu thập được một tập dữ liệu rất mất cân đối, trong đó có 99.9% là email rác. Độ đo nào sau đây bạn nên dùng để đánh giá hiệu quả của bộ phân loại? (Select one or more)\na. Accuracy\n*** b. Precision cho từng lớp [ĐÁP ÁN ĐÚNG] ***\n*** c. Recall cho từng lớp [ĐÁP ÁN ĐÚNG] ***\nd. Trung bình bình phương lỗi (Mean squared error)\n\nCâu 18: Những cách nào sau đây được xem là giải pháp cho khuyết dữ liệu (missing value)? (Select one or more)\n*** a. Điền thủ công những ô thiếu dữ liệu [ĐÁP ÁN ĐÚNG] ***\n*** b. Sử dụng giá trị trung bình (mean) và trung vị (median) cho các điểm thuộc cùng lớp [ĐÁP ÁN ĐÚNG] ***\nc. Chuẩn hóa dữ liệu (Normalization)\n\nCâu 19: Lựa chọn các phương án phù hợp: (Select one)\na. 2\nb. 3\n*** c. 2 and 3 [ĐÁP ÁN ĐÚNG] ***\nd. 1\ne. 1 and 3\nf. 1, 2 and 3\ng. 1 and 2\n\nCâu 20: Cực đại hoá khả năng (Maximum Likelihood estimation) có thể được sử dụng để: (Select one)\na. thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát)\nb. khám phá tri thức của một mô hình đã học\nc. ước lượng khả năng cực đại của một mô hình\n*** d. học một mô hình từ một tập huấn luyện [ĐÁP ÁN ĐÚNG] ***\ne. suy diễn sự chính xác của một mô hình\n\nCâu 21: Những phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất?\n1. Nếu số lượng các láng giềng gần nhất là rất lớn, giải thuật học láng giềng gần nhất rất dễ đưa các ví dụ có nhãn lớp khác nhau vào trong tập láng giềng gần nhất.\n2. Nếu số lượng các láng giềng gần nhất là rất nhỏ, giải thuật học láng giềng gần nhất rất dễ mắc lỗi dự đoán vì các ví dụ nhiễu (lỗi). (Select one)\na. 2\n*** b. 1 và 2 [ĐÁP ÁN ĐÚNG] ***\nc. Không phải 1, cũng không phải 2\n\nCâu 22: Quá khớp (Overfitting) có thể do: (Select one or more)\n*** a. Nhiễu trong dữ liệu [ĐÁP ÁN ĐÚNG] ***\n*** b. Mô hình đang dùng quá phức tạp [ĐÁP ÁN ĐÚNG] ***\nc. Lựa chọn mô hình không phù hợp\nd. Một lỗi nào đó trong quá trình huấn luyện\ne. Độ phức tạp của bài toán học\n\nCâu 23: K-means là: (Select one)\na. một thuật toán giám sát làm việc trên dữ liệu không có nhãn\nb. một thuật toán giám sát làm việc trên dữ liệu có nhãn\nc. một thuật toán không giám sát làm việc trên dữ liệu có nhãn\n*** d. một thuật toán không giám sát làm việc trên dữ liệu không có nhãn [ĐÁP ÁN ĐÚNG] ***\n\nCâu 24: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \\ldots, w_n^*)$, trong đó: (Select one)\na. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})$\n*** b. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2 [ĐÁP ÁN ĐÚNG] ***\nc. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2 + \\lambda \\|w\\|_2^2$\n\nCâu 25: Mô hình nào sau đây thuộc nhóm mô hình phi tham số / dựa trên mẫu (Instance-based / Non-parametric model)? (Select one)\na. Neural nets\nb. linear SVM\n*** c. K-NN [ĐÁP ÁN ĐÚNG] ***\n\nCâu 26: Phát biểu nào sau đây sai? (Select one)\n*** a. Tiền xử lý giữ toàn bộ thông tin từ tập dữ liệu gốc [ĐÁP ÁN ĐÚNG] ***\nb. Tiền xử lý thường dẫn đến một số mất mát thông tin trên một tập dữ liệu cho trước\nc. Tiền xử lý thường được yêu cầu trước bất kỳ một bước phân tích sâu hơn trên một tập dữ liệu cho trước\n\nCâu 27: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? (Select one)\na. Giải thuật học láng giềng gần nhất học một mô hình để đưa ra dự đoán cho các ví dụ mới.\nb. Giải thuật học láng giềng gần nhất học nhiều mô hình để đưa ra dự đoán cho các ví dụ mới.\nc. Độ phức tạp tính toán của giải thuật học láng giềng gần nhất không phụ thuộc vào số lượng các ví dụ học.\n*** d. Độ phức tạp tính toán của giải thuật học láng giềng gần nhất phụ thuộc vào số lượng các ví dụ học. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 28: Cho tập dữ liệu sau (Buy a computer: khách hàng mua hay không mua máy tính):\nAge | Income | Buy a computer\nYoung | Low | No\nYoung | High | Yes\nMedium | Low | Yes\nOld | Low | No\nOld | High | Yes\nOld | High | Yes\nMedium | High | Yes\nYoung | Low | No\nYoung | High | Yes\nOld | Low | No\nÁp dụng giải thuật học cây quyết định ID3, hãy xác định thuộc tính kiểm tra cho nút gốc của cây quyết định học được? (Select one)\n*** a. Income [ĐÁP ÁN ĐÚNG] ***\nb. Age\n\nCâu 29: Cái gì là nhược điểm của Hold-out, nhưng lại có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)\na. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé\nb. Ảnh hưởng xấu của thời gian đánh giá\n*** c. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp [ĐÁP ÁN ĐÚNG] ***\n\nCâu 30: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)\n*** a. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn [ĐÁP ÁN ĐÚNG] ***\nb. Tất cả các lựa chọn khác là sai\nc. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai\n\nCâu 31: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\na. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính\n*** c. Đúng [ĐÁP ÁN ĐÚNG] ***\n\nCâu 32: Một máy học có thể: (Select one or more)\n*** a. Học từ một tập dữ liệu cho trước và sau đó tạo ra các phán đoán cho dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***\n*** b. Học một hàm mà có thể ánh xạ từ một đầu vào tới một đầu ra [ĐÁP ÁN ĐÚNG] ***\nc. Học mà không cần dữ liệu\nd. Phán đoán mà không cần học từ dữ liệu\n\nCâu 33: Giải thuật học cây quyết định ID3... (Select one)\n*** a. có thể dùng cho bài toán phân loại [ĐÁP ÁN ĐÚNG] ***\nb. có thể dùng cho cả bài toán phân loại và bài toán hồi quy\nc. không thể dùng cho bài toán phân loại cũng như bài toán hồi quy\nd. có thể dùng cho bài toán hồi quy\n\nCâu 34: K-means điều chỉnh số lượng cụm một cách tự động? (Select one)\na. Đúng\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\n\nCâu 35: Trong hồi quy tuyến tính, ta thường muốn tìm một hàm $f(x;w) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ không gian hàm $F$, trong đó $w = (w_0, w_1, \\ldots, w_n)$ thuộc một không gian tham số $W$. Ta có thể nói gì về $F$ và $W$? (Select one)\na. Chúng có thể giao nhau\n*** b. Chúng không giao nhau [ĐÁP ÁN ĐÚNG] ***\nc. Ta không thể nói chúng giao nhau hay không giao nhau\nd. Chúng là một\n\nCâu 36: Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ trong đó $w_0, w_1, \\ldots, w_n$ là các hệ số hồi quy: (Select one)\na. Mô hình phi tham số\n*** b. Mô hình tuyến tính [ĐÁP ÁN ĐÚNG] ***\nc. Mô hình phi tuyến\n\nCâu 37: Định nghĩa nào sau đây đúng về Quá khớp (Overfitting)? (Select one)\n*** a. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***\nb. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn\nc. Tất cả các lựa chọn khác là sai\n\nCâu 38: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)\na. Đúng\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\n\nCâu 39: Cho tập dữ liệu gồm các điểm dữ liệu sau: $A=(0;2)$, $B=(0;1)$ và $C=(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)\na. A và C\nb. A và B\n*** c. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***\nd. C và trung điểm AB"
+        "extractedText": "Câu 1: Xét một mô hình hồi quy tuyến tính. Sau khi cực tiểu hoá hàm lỗi thực nghiệm, ta sẽ thu được một hàm $f^*(x)$ mà có lỗi thực nghiệm là 0. Phát biểu nào sau đây là SAI? (Select one)\n*** a. $f^*(x)$ có khả năng tổng quát cao nhất trong lớp hàm dạng tuyến tính [ĐÁP ÁN ĐÚNG] ***\nb. $f^*(x)$ có thể bị overfitting\nc. $f^*(x)$ có thể bị underfitting\nd. $f^*(x)$ có thể có khả năng tổng quát hoá cao\ne. $f^*(x)$ có thể có khả năng tổng quát hoá tệ\n\nCâu 2: Độ chính xác phân loại (Classification accuracy) là: (Select one)\n*** a. Độ đo để đo đạc chất lượng của một mô hình phân loại đối với tập huấn luyện [ĐÁP ÁN ĐÚNG] ***\nb. Một nhiệm vụ gán nhãn lớp cho một tập dữ liệu\n\nCâu 3: Giả sử bạn huấn luyện một mô hình phân loại trên một tập huấn luyện gồm 10,000 điểm và thu được độ chính xác trên tập đó là 99%. Tuy nhiên, khi bạn gửi nó lên Kaggle thì thu được độ chính xác là 67%. Cách làm nào sau đây có khả năng giúp bạn tăng hiệu quả trên Kaggle? (Select one)\na. Đặt hệ số hiệu chỉnh (nếu có) bằng 0\nb. Huấn luyện trên nhiều dữ liệu hơn\n*** c. Dùng bước tối ưu/lựa chọn tham số [ĐÁP ÁN ĐÚNG] ***\nd. Bỏ bớt dữ liệu một cách ngẫu nhiên khi huấn luyện\n\nCâu 4: Những phát biểu nào sau đây SAI về thuật toán K-means: (Select one or more)\na. Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm\n*** b. K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện [ĐÁP ÁN ĐÚNG] ***\n*** c. K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm [ĐÁP ÁN ĐÚNG] ***\nd. Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm\ne. Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau\n\nCâu 5: Trong quá trình phát triển cây quyết định cho bài toán phân loại, độ phân biệt (discriminativeness) được dùng để lựa chọn thuộc tính kiểm tra cho 1 nút trung gian. Một thuộc tính có độ phân biệt cao: (Select one)\na. nhằm giảm độ phân biệt (discriminativeness) của tập học khi được phân chia vào các nhánh mới.\nb. nhằm tăng độ hỗn tạp của tập học khi được phân chia vào các nhánh mới.\n*** c. nhằm giảm độ hỗn tạp của tập học khi được phân chia vào các nhánh mới. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 6: Trong hard-margin SVM cho dữ liệu phân tách tuyến tính, các vector hỗ trợ nằm: (Select one)\na. trên đường phân tách dương\nb. trên đường phân tách âm\nc. nằm ở vùng giữa đường phân tách âm hoặc đường phân tách dương\n*** d. trên đường phân tách âm hoặc đường phân tách dương [ĐÁP ÁN ĐÚNG] ***\n\nCâu 7: Những công việc nào dưới đây mà sử dụng phân cụm có thể là cách tiếp cận phù hợp? (Select one or more)\na. Cho trước dữ liệu bán hàng từ một số lượng lớn sản phẩm trong siêu thị, hãy dự đoán doanh số bán hàng trong tương lai cho từng sản phẩm này.\n*** b. Cho trước cơ sở dữ liệu về người dùng, tự động nhóm họ thành các phân khúc thị trường khác nhau. [ĐÁP ÁN ĐÚNG] ***\n*** c. Từ các kiểu sử dụng của người dùng trên một trang web, hãy xác định các nhóm người dùng khác nhau. [ĐÁP ÁN ĐÚNG] ***\nd. Cho trước dữ liệu lịch sử thời tiết, hãy dự đoán xem thời tiết ngày mai là nắng hay mưa.\n\nCâu 8: Phát biểu nào sau đây là SAI? (Select one)\na. Lựa chọn mô hình là một bước bắt buộc khi muốn so sánh nhiều mô hình (hoặc phương pháp) học máy khác nhau\n*** b. Đánh giá mô hình và lựa chọn mô hình trong Học máy là hai thứ độc lập với nhau [ĐÁP ÁN ĐÚNG] ***\nc. Đánh giá mô hình thường yêu cầu thực hiện bước lựa chọn mô hình\n\nCâu 9: Chuẩn hóa dữ liệu (Normalization / Feature Scaling) là: (Select one)\n*** a. biến đổi dữ liệu để chuyển vào trong một khoảng phổ biến [ĐÁP ÁN ĐÚNG] ***\nb. thay thế giá trị khuyết (missing values)\nc. xóa ngoại lai (outliers)\n\nCâu 10: Những phát biểu nào sau đây là SAI? (Select one or more)\na. Rừng ngẫu nhiên (Random forest) kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học quá khớp\n*** b. Rừng ngẫu nhiên kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học chưa khớp (underfitting) [ĐÁP ÁN ĐÚNG] ***\n*** c. Để đạt độ chính xác cao hơn, rừng ngẫu nhiên cần thực hiện việc cắt tỉa (pruning) đối với các cây để giảm bớt vấn đề học quá khớp [ĐÁP ÁN ĐÚNG] ***\nd. Các cây quyết định riêng lẻ có thể không tốt trong dự đoán, nhưng sự kết hợp đơn giản của chúng có thể mạnh hơn nhiều\n\nCâu 11: Phân loại Bayes là: (Select one)\na. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện\nb. Một lớp các thuật toán mà sử dụng information gain\n*** c. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm [ĐÁP ÁN ĐÚNG] ***\n\nCâu 12: Một biến quan sát được có thể biểu diễn: (Select one)\n*** a. một sự kiện mà có thể quan sát được trong thực tế [ĐÁP ÁN ĐÚNG] ***\nb. một sự kiện mà không thể quan sát được\nc. bất kể thứ gì\n\nCâu 13: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo)... (Select one)\na. đường đi có độ sâu nhỏ nhất trong cây\n*** b. một đường đi duy nhất trong cây [ĐÁP ÁN ĐÚNG] ***\nc. đường đi có độ sâu lớn nhất trong cây\nd. tất cả các đường đi trong cây\n\nCâu 14: Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\\|w\\|^2 + C\\sum_i \\xi_i$. Giá trị nào của $C$ rất có thể dẫn đến quá khớp (overfitting)? (Select one)\na. $C = 0.001$\n*** b. $C = 100$ [ĐÁP ÁN ĐÚNG] ***\nc. $C = 0.01$\nd. $C = 1$\n\nCâu 15: Giá trị trả về của hàm khoảng cách Euclidean giữa 2 điểm dữ liệu $X(1,7)$ và $Y(4,3)$ là bao nhiêu? (Select one)\na. 9\nb. 7\nc. 3\n*** d. 5 [ĐÁP ÁN ĐÚNG] ***\n\nCâu 16: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\alpha_i$ (hoặc $\\xi_i$) khác 0? (Select one)\na. Tất cả các mẫu bị sai lớp\n*** b. Tất cả các mẫu nằm bên trong lề [ĐÁP ÁN ĐÚNG] ***\nc. Tất cả các mẫu nằm trên siêu phẳng lề\nd. Tất cả các mẫu nằm ngoài lề\n\nCâu 17: Công việc của bạn yêu cầu xây dựng một bộ phân loại mà có thể phán đoán một email cho trước là thường hay rác. Tuy nhiên bạn chỉ có thể thu thập được một tập dữ liệu rất mất cân đối, trong đó có 99.9% là email rác. Độ đo nào sau đây bạn nên dùng để đánh giá hiệu quả của bộ phân loại? (Select one or more)\na. Accuracy\n*** b. Precision cho từng lớp [ĐÁP ÁN ĐÚNG] ***\n*** c. Recall cho từng lớp [ĐÁP ÁN ĐÚNG] ***\nd. Trung bình bình phương lỗi (Mean squared error)\n\nCâu 18: Những cách nào sau đây được xem là giải pháp cho khuyết dữ liệu (missing value)? (Select one or more)\n*** a. Điền thủ công những ô thiếu dữ liệu [ĐÁP ÁN ĐÚNG] ***\n*** b. Sử dụng giá trị trung bình (mean) và trung vị (median) cho các điểm thuộc cùng lớp [ĐÁP ÁN ĐÚNG] ***\nc. Chuẩn hóa dữ liệu (Normalization)\n\nCâu 19: Lựa chọn các phương án phù hợp: (Select one)\na. 2\nb. 3\n*** c. 2 and 3 [ĐÁP ÁN ĐÚNG] ***\nd. 1\ne. 1 and 3\nf. 1, 2 and 3\ng. 1 and 2\n\nCâu 20: Cực đại hoá khả năng (Maximum Likelihood estimation) có thể được sử dụng để: (Select one)\na. thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát)\nb. khám phá tri thức của một mô hình đã học\nc. ước lượng khả năng cực đại của một mô hình\n*** d. học một mô hình từ một tập huấn luyện [ĐÁP ÁN ĐÚNG] ***\ne. suy diễn sự chính xác của một mô hình\n\nCâu 21: Những phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất?\n1. Nếu số lượng các láng giềng gần nhất là rất lớn, giải thuật học láng giềng gần nhất rất dễ đưa các ví dụ có nhãn lớp khác nhau vào trong tập láng giềng gần nhất.\n2. Nếu số lượng các láng giềng gần nhất là rất nhỏ, giải thuật học láng giềng gần nhất rất dễ mắc lỗi dự đoán vì các ví dụ nhiễu (lỗi). (Select one)\na. 2\n*** b. 1 và 2 [ĐÁP ÁN ĐÚNG] ***\nc. Không phải 1, cũng không phải 2\n\nCâu 22: Quá khớp (Overfitting) có thể do: (Select one or more)\n*** a. Nhiễu trong dữ liệu [ĐÁP ÁN ĐÚNG] ***\n*** b. Mô hình đang dùng quá phức tạp [ĐÁP ÁN ĐÚNG] ***\nc. Lựa chọn mô hình không phù hợp\nd. Một lỗi nào đó trong quá trình huấn luyện\ne. Độ phức tạp của bài toán học\n\nCâu 23: K-means là: (Select one)\na. một thuật toán giám sát làm việc trên dữ liệu không có nhãn\nb. một thuật toán giám sát làm việc trên dữ liệu có nhãn\nc. một thuật toán không giám sát làm việc trên dữ liệu có nhãn\n*** d. một thuật toán không giám sát làm việc trên dữ liệu không có nhãn [ĐÁP ÁN ĐÚNG] ***\n\nCâu 24: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \\ldots, w_n^*)$, trong đó: (Select one)\na. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})$\n*** b. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2$ [ĐÁP ÁN ĐÚNG] ***\nc. $w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2 + \\lambda \\|w\\|_2^2$\n\nCâu 25: Mô hình nào sau đây thuộc nhóm mô hình phi tham số / dựa trên mẫu (Instance-based / Non-parametric model)? (Select one)\na. Neural nets\nb. linear SVM\n*** c. K-NN [ĐÁP ÁN ĐÚNG] ***\n\nCâu 26: Phát biểu nào sau đây sai? (Select one)\n*** a. Tiền xử lý giữ toàn bộ thông tin từ tập dữ liệu gốc [ĐÁP ÁN ĐÚNG] ***\nb. Tiền xử lý thường dẫn đến một số mất mát thông tin trên một tập dữ liệu cho trước\nc. Tiền xử lý thường được yêu cầu trước bất kỳ một bước phân tích sâu hơn trên một tập dữ liệu cho trước\n\nCâu 27: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? (Select one)\na. Giải thuật học láng giềng gần nhất học một mô hình để đưa ra dự đoán cho các ví dụ mới.\nb. Giải thuật học láng giềng gần nhất học nhiều mô hình để đưa ra dự đoán cho các ví dụ mới.\nc. Độ phức tạp tính toán của giải thuật học láng giềng gần nhất không phụ thuộc vào số lượng các ví dụ học.\n*** d. Độ phức tạp tính toán của giải thuật học láng giềng gần nhất phụ thuộc vào số lượng các ví dụ học. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 28: Cho tập dữ liệu sau (Buy a computer: khách hàng mua hay không mua máy tính):\nAge | Income | Buy a computer\nYoung | Low | No\nYoung | High | Yes\nMedium | Low | Yes\nOld | Low | No\nOld | High | Yes\nOld | High | Yes\nMedium | High | Yes\nYoung | Low | No\nYoung | High | Yes\nOld | Low | No\nÁp dụng giải thuật học cây quyết định ID3, hãy xác định thuộc tính kiểm tra cho nút gốc của cây quyết định học được? (Select one)\n*** a. Income [ĐÁP ÁN ĐÚNG] ***\nb. Age\n\nCâu 29: Cái gì là nhược điểm của Hold-out, nhưng lại có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)\na. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé\nb. Ảnh hưởng xấu của thời gian đánh giá\n*** c. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp [ĐÁP ÁN ĐÚNG] ***\n\nCâu 30: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)\n*** a. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn [ĐÁP ÁN ĐÚNG] ***\nb. Tất cả các lựa chọn khác là sai\nc. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai\n\nCâu 31: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)\na. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính\nb. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính\n*** c. Đúng [ĐÁP ÁN ĐÚNG] ***\n\nCâu 32: Một máy học có thể: (Select one or more)\n*** a. Học từ một tập dữ liệu cho trước và sau đó tạo ra các phán đoán cho dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***\n*** b. Học một hàm mà có thể ánh xạ từ một đầu vào tới một đầu ra [ĐÁP ÁN ĐÚNG] ***\nc. Học mà không cần dữ liệu\nd. Phán đoán mà không cần học từ dữ liệu\n\nCâu 33: Giải thuật học cây quyết định ID3... (Select one)\n*** a. có thể dùng cho bài toán phân loại [ĐÁP ÁN ĐÚNG] ***\nb. có thể dùng cho cả bài toán phân loại và bài toán hồi quy\nc. không thể dùng cho bài toán phân loại cũng như bài toán hồi quy\nd. có thể dùng cho bài toán hồi quy\n\nCâu 34: K-means điều chỉnh số lượng cụm một cách tự động? (Select one)\na. Đúng\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\n\nCâu 35: Trong hồi quy tuyến tính, ta thường muốn tìm một hàm $f(x;w) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ không gian hàm $F$, trong đó $w = (w_0, w_1, \\ldots, w_n)$ thuộc một không gian tham số $W$. Ta có thể nói gì về $F$ và $W$? (Select one)\na. Chúng có thể giao nhau\n*** b. Chúng không giao nhau [ĐÁP ÁN ĐÚNG] ***\nc. Ta không thể nói chúng giao nhau hay không giao nhau\nd. Chúng là một\n\nCâu 36: Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ trong đó $w_0, w_1, \\ldots, w_n$ là các hệ số hồi quy: (Select one)\na. Mô hình phi tham số\n*** b. Mô hình tuyến tính [ĐÁP ÁN ĐÚNG] ***\nc. Mô hình phi tuyến\n\nCâu 37: Định nghĩa nào sau đây đúng về Quá khớp (Overfitting)? (Select one)\n*** a. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***\nb. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn\nc. Tất cả các lựa chọn khác là sai\n\nCâu 38: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)\na. Đúng\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\n\nCâu 39: Cho tập dữ liệu gồm các điểm dữ liệu sau: $A=(0;2)$, $B=(0;1)$ và $C=(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)\na. A và C\nb. A và B\n*** c. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***\nd. C và trung điểm AB"
       }
     ],
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_software_engineering_se_final_20222",
@@ -292,8 +292,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q3",
@@ -329,8 +329,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q4",
@@ -373,8 +373,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q5",
@@ -417,8 +417,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q6",
@@ -454,8 +454,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q7",
@@ -491,8 +491,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q8",
@@ -535,8 +535,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q9",
@@ -565,8 +565,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q10",
@@ -616,8 +616,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q11",
@@ -660,8 +660,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q12",
@@ -704,8 +704,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q13",
@@ -741,8 +741,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q14",
@@ -785,8 +785,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q15",
@@ -829,8 +829,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q16",
@@ -880,8 +880,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q17",
@@ -917,8 +917,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q18",
@@ -954,8 +954,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q19",
@@ -991,8 +991,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q20",
@@ -1042,8 +1042,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q21",
@@ -1079,8 +1079,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q22",
@@ -1123,8 +1123,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q23",
@@ -1167,8 +1167,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q24",
@@ -1211,8 +1211,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q25",
@@ -1262,8 +1262,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q26",
@@ -1306,8 +1306,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q27",
@@ -1350,8 +1350,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q28",
@@ -1394,8 +1394,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q29",
@@ -1424,8 +1424,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q30",
@@ -1461,8 +1461,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q31",
@@ -1505,8 +1505,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q32",
@@ -1549,8 +1549,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q33",
@@ -1593,8 +1593,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q34",
@@ -1622,7 +1622,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q34_opt_c",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2021_1_q34",
         "label": "C",
-        "text": "$w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \\cdots - w_nx_{in})^2",
+        "text": "$w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1x_{i1} - \\cdots - w_nx_{in})^2$",
         "orderIndex": 2
       }
     ],
@@ -1630,8 +1630,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q35",
@@ -1674,8 +1674,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q36",
@@ -1711,8 +1711,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q37",
@@ -1755,8 +1755,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q38",
@@ -1792,8 +1792,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q39",
@@ -1822,8 +1822,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q40",
@@ -1852,8 +1852,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q41",
@@ -1889,8 +1889,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q42",
@@ -1926,8 +1926,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q43",
@@ -1963,8 +1963,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q44",
@@ -2000,8 +2000,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q45",
@@ -2051,8 +2051,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:27:43.657Z",
-    "updatedAt": "2026-12-18T16:27:43.657Z"
+    "createdAt": "2026-12-19T00:37:31.017Z",
+    "updatedAt": "2026-12-19T00:37:31.017Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_2_q1",
@@ -4906,7 +4906,7 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_machine_learning_ml_cuoi_ky_2022_2",
     "documentId": "doc_machine_learning_ml_cuoi_ky_2022_2",
     "questionNumber": 1,
-    "text": "Cho tập dữ liệu gồm các điểm dữ liệu sau: A(0;2), B(0;1) và C(1;0). Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)",
+    "text": "Cho tập dữ liệu gồm các điểm dữ liệu sau: $A(0;2)$, $B(0;1)$ và $C(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với $2$ cụm và tâm cụm được khởi tạo tại $A$ và $B$. Khi hội tụ, tâm cụm sẽ là: (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -4942,8 +4942,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q2",
@@ -4986,8 +4986,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q3",
@@ -5030,8 +5030,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q4",
@@ -5074,8 +5074,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q5",
@@ -5118,15 +5118,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q6",
     "examId": "exam_machine_learning_ml_cuoi_ky_2022_2",
     "documentId": "doc_machine_learning_ml_cuoi_ky_2022_2",
     "questionNumber": 6,
-    "text": "Cho trước tập dữ liệu không có nhãn gồm N điểm dữ liệu {x1, x2, ..., xN}. Chúng ta chạy K-means với 50 lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm K) và thu được 50 bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn 1 kết quả từ 50 kết quả trên để sử dụng? (Select one)",
+    "text": "Cho trước tập dữ liệu không có nhãn gồm $N$ điểm dữ liệu $\\{x_1, x_2, \\dots, x_N\\}$. Chúng ta chạy K-means với $50$ lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm $K$) và thu được $50$ bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn $1$ kết quả từ $50$ kết quả trên để sử dụng? (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -5140,14 +5140,14 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q6_opt_b",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q6",
         "label": "B",
-        "text": "Chọn kết quả mà (1/N) * sum_{i=1}^N ||x_i - m_{z_i}||^2 đạt giá trị nhỏ nhất trong 50 lần, với m_{z_i} là tâm cụm mà x_i được gán vào.",
+        "text": "Chọn kết quả mà $\\frac{1}{N} \\sum_{i=1}^{N} \\|x_i - m_{z_i}\\|^2$ đạt giá trị nhỏ nhất trong $50$ lần, với $m_{z_i}$ là tâm cụm mà $x_i$ được gán vào.",
         "orderIndex": 1
       },
       {
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q6_opt_c",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q6",
         "label": "C",
-        "text": "Luôn chọn lần cuối cùng thứ 50, vì lần này có khả năng đã hội tụ thành một giải pháp tốt.",
+        "text": "Luôn chọn lần cuối cùng thứ $50$, vì lần này có khả năng đã hội tụ thành một giải pháp tốt.",
         "orderIndex": 2
       }
     ],
@@ -5155,8 +5155,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q7",
@@ -5199,8 +5199,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q8",
@@ -5229,8 +5229,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q9",
@@ -5280,15 +5280,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q10",
     "examId": "exam_machine_learning_ml_cuoi_ky_2022_2",
     "documentId": "doc_machine_learning_ml_cuoi_ky_2022_2",
     "questionNumber": 10,
-    "text": "Với soft-margin SVM, những mẫu nào sẽ có giá trị alpha_i khác 0? (Select one or more)",
+    "text": "Với soft-margin SVM, những mẫu nào sẽ có giá trị $\\alpha_i$ khác $0$? (Select one or more)",
     "type": "multiple_select",
     "options": [
       {
@@ -5324,15 +5324,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q11",
     "examId": "exam_machine_learning_ml_cuoi_ky_2022_2",
     "documentId": "doc_machine_learning_ml_cuoi_ky_2022_2",
     "questionNumber": 11,
-    "text": "Trong hồi quy tuyến tính ta thường muốn tìm một hàm f(x;w) từ không gian hàm F, trong đó w thuộc một không gian tham số W. Ta có thể nói gì về F và W? (Select one)",
+    "text": "Trong hồi quy tuyến tính ta thường muốn tìm một hàm $f(x;w)$ từ không gian hàm $\\mathcal{F}$, trong đó $w$ thuộc một không gian tham số $\\mathcal{W}$. Ta có thể nói gì về $\\mathcal{F}$ và $\\mathcal{W}$? (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -5368,15 +5368,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q12",
     "examId": "exam_machine_learning_ml_cuoi_ky_2022_2",
     "documentId": "doc_machine_learning_ml_cuoi_ky_2022_2",
     "questionNumber": 12,
-    "text": "Mô hình hồi quy sau đây thuộc lớp nào? f(x) = w_0 + w_1*x_1 + ... + w_n*x_n trong đó w_0, w_1, ..., w_n là các hệ số hồi quy: (Select one)",
+    "text": "Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ trong đó $w_0, w_1, \\dots, w_n$ là các hệ số hồi quy: (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -5405,8 +5405,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q13",
@@ -5449,8 +5449,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q14",
@@ -5493,50 +5493,50 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q15",
     "examId": "exam_machine_learning_ml_cuoi_ky_2022_2",
     "documentId": "doc_machine_learning_ml_cuoi_ky_2022_2",
     "questionNumber": 15,
-    "text": "Hồi quy Ridge sẽ tìm w = arg min_w [ sum_{k=1}^M (y_k - w_0 - w_1*x_{k1} - ...)^2 + lambda * | | w | | ^2 ] khi cần học một hàm từ một tập học {(x_1,y_1), ..., (x_M,y_M)}. Tham số lambda gợi ý điều gì? (Select one or more)",
+    "text": "Hồi quy Ridge sẽ tìm $w = \\arg\\min_w \\left[ \\sum_{k=1}^M (y_k - w_0 - w_1 x_{k1} - \\cdots)^2 + \\lambda \\ | w\\ | ^2 \\right]$ khi cần học một hàm từ một tập học $\\{(x_1,y_1), \\dots, (x_M,y_M)\\}$. Tham số $\\lambda$ gợi ý điều gì? (Select one or more)",
     "type": "multiple_select",
     "options": [
       {
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q15_opt_a",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q15",
         "label": "A",
-        "text": "Khi lambda -> vô cùng; hàm học được sẽ có xu hướng bị underfitting.",
+        "text": "Khi $\\lambda \\to \\infty$, hàm học được sẽ có xu hướng bị underfitting.",
         "orderIndex": 0
       },
       {
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q15_opt_b",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q15",
         "label": "B",
-        "text": "Khi lambda -> vô cùng, hàm học được sẽ có xu hướng bị overfitting.",
+        "text": "Khi $\\lambda \\to \\infty$, hàm học được sẽ có xu hướng bị overfitting.",
         "orderIndex": 1
       },
       {
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q15_opt_c",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q15",
         "label": "C",
-        "text": "Khi lambda -> 0 hàm học được sẽ có xu hướng bị underfitting.",
+        "text": "Khi $\\lambda \\to 0$, hàm học được sẽ có xu hướng bị underfitting.",
         "orderIndex": 2
       },
       {
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q15_opt_d",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q15",
         "label": "D",
-        "text": "lambda chẳng liên quan gì đến overfitting hay underfitting.",
+        "text": "$\\lambda$ chẳng liên quan gì đến overfitting hay underfitting.",
         "orderIndex": 3
       },
       {
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q15_opt_e",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q15",
         "label": "E",
-        "text": "Khi lambda -> 0 hàm học được sẽ có xu hướng bị overfitting.",
+        "text": "Khi $\\lambda \\to 0$, hàm học được sẽ có xu hướng bị overfitting.",
         "orderIndex": 4
       }
     ],
@@ -5544,8 +5544,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q16",
@@ -5581,8 +5581,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q17",
@@ -5618,8 +5618,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q18",
@@ -5655,8 +5655,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q19",
@@ -5706,8 +5706,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q20",
@@ -5743,8 +5743,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q21",
@@ -5787,8 +5787,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q22",
@@ -5831,8 +5831,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q23",
@@ -5875,8 +5875,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q24",
@@ -5919,8 +5919,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q25",
@@ -5963,8 +5963,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q26",
@@ -6007,8 +6007,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q27",
@@ -6051,8 +6051,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q28",
@@ -6081,8 +6081,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q29",
@@ -6118,8 +6118,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q30",
@@ -6162,8 +6162,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q31",
@@ -6206,8 +6206,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q32",
@@ -6250,36 +6250,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q33",
     "examId": "exam_machine_learning_ml_cuoi_ky_2022_2",
     "documentId": "doc_machine_learning_ml_cuoi_ky_2022_2",
     "questionNumber": 33,
-    "text": "Phương pháp bình phương tối thiểu học một hàm f(x) = w_0 + w_1*x_1 + ... + w_n*x_n từ một tập học có cỡ M bằng cách tìm véctơ w* = (w_0*, w_1*, ..., w_n*), trong đó: (Select one)",
+    "text": "Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1 x_1 + \\cdots + w_n x_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \\dots, w_n^*)$, trong đó: (Select one)",
     "type": "multiple_choice",
     "options": [
       {
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q33_opt_a",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q33",
         "label": "A",
-        "text": "w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})^2 + lambda * ||w||_2^2",
+        "text": "$w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2 + \\lambda \\|w\\|_2^2$",
         "orderIndex": 0
       },
       {
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q33_opt_b",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q33",
         "label": "B",
-        "text": "w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})",
+        "text": "$w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})$",
         "orderIndex": 1
       },
       {
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q33_opt_c",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q33",
         "label": "C",
-        "text": "w* = arg min_w sum_{i=1}^M (y_i - w_0 - w_1*x_{i1} - ... - w_n*x_{in})^2",
+        "text": "$w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2$",
         "orderIndex": 2
       }
     ],
@@ -6287,8 +6287,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q34",
@@ -6331,8 +6331,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q35",
@@ -6368,15 +6368,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q36",
     "examId": "exam_machine_learning_ml_cuoi_ky_2022_2",
     "documentId": "doc_machine_learning_ml_cuoi_ky_2022_2",
     "questionNumber": 36,
-    "text": "Tại hàm mục tiêu của soft-margin SVM có dạng (1/2)* | | w | | ^2 + C * sum_i(xi_i). Giảm giá trị của C có thể dẫn đến: (Select one)",
+    "text": "Tại hàm mục tiêu của soft-margin SVM có dạng $\\frac{1}{2}\\ | w\\ | ^2 + C \\sum_i \\xi_i$. Giảm giá trị của $C$ có thể dẫn đến: (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -6405,8 +6405,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q37",
@@ -6442,8 +6442,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q38",
@@ -6472,8 +6472,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q39",
@@ -6502,8 +6502,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q40",
@@ -6524,7 +6524,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q40_opt_b",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2022_2_q40",
         "label": "B",
-        "text": "Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của x_i và x_j cho tất cả i, j, và không cần thông tin cụ thể của phi(x_i).",
+        "text": "Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của $x_i$ và $x_j$ cho tất cả $i, j$, và không cần thông tin cụ thể của $\\varphi(x_i)$.",
         "orderIndex": 1
       },
       {
@@ -6539,8 +6539,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q41",
@@ -6576,8 +6576,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q42",
@@ -6613,8 +6613,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q43",
@@ -6650,8 +6650,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2022_2_q44",
@@ -6701,8 +6701,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T16:21:39.616Z",
-    "updatedAt": "2026-12-18T16:21:39.616Z"
+    "createdAt": "2026-12-19T00:37:31.806Z",
+    "updatedAt": "2026-12-19T00:37:31.806Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q1",
@@ -6752,8 +6752,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q2",
@@ -6782,8 +6782,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q3",
@@ -6826,8 +6826,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q4",
@@ -6877,8 +6877,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q5",
@@ -6914,8 +6914,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q6",
@@ -6958,8 +6958,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q7",
@@ -7002,8 +7002,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q8",
@@ -7039,8 +7039,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q9",
@@ -7076,8 +7076,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q10",
@@ -7120,8 +7120,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q11",
@@ -7157,8 +7157,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q12",
@@ -7194,8 +7194,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q13",
@@ -7238,8 +7238,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q14",
@@ -7282,8 +7282,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q15",
@@ -7326,8 +7326,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q16",
@@ -7370,8 +7370,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q17",
@@ -7414,8 +7414,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q18",
@@ -7451,8 +7451,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q19",
@@ -7516,8 +7516,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q20",
@@ -7567,8 +7567,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q21",
@@ -7604,8 +7604,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q22",
@@ -7655,8 +7655,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q23",
@@ -7699,8 +7699,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q24",
@@ -7721,7 +7721,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q24_opt_b",
         "questionId": "exam_machine_learning_ml_cuoi_ky_2024_2_q24",
         "label": "B",
-        "text": "$w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2",
+        "text": "$w^* = \\arg\\min_w \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\cdots - w_n x_{in})^2$",
         "orderIndex": 1
       },
       {
@@ -7736,8 +7736,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q25",
@@ -7773,8 +7773,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q26",
@@ -7810,8 +7810,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q27",
@@ -7854,8 +7854,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q28",
@@ -7884,8 +7884,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q29",
@@ -7921,8 +7921,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q30",
@@ -7958,8 +7958,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q31",
@@ -7995,8 +7995,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q32",
@@ -8039,8 +8039,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q33",
@@ -8083,8 +8083,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q34",
@@ -8113,8 +8113,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q35",
@@ -8157,8 +8157,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q36",
@@ -8194,8 +8194,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q37",
@@ -8231,8 +8231,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q38",
@@ -8261,8 +8261,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2024_2_q39",
@@ -8305,8 +8305,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-18T15:34:08.718Z",
-    "updatedAt": "2026-12-18T15:34:08.718Z"
+    "createdAt": "2026-12-19T00:37:31.411Z",
+    "updatedAt": "2026-12-19T00:37:31.411Z"
   },
   {
     "id": "exam_software_engineering_se_final_20222_q1",
@@ -10299,7 +10299,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q3": {
@@ -10310,7 +10310,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q4": {
@@ -10321,7 +10321,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q5": {
@@ -10332,7 +10332,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q6": {
@@ -10343,7 +10343,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q7": {
@@ -10354,7 +10354,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q8": {
@@ -10365,7 +10365,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q9": {
@@ -10376,7 +10376,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q10": {
@@ -10388,7 +10388,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q11": {
@@ -10400,7 +10400,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q12": {
@@ -10411,7 +10411,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q13": {
@@ -10422,7 +10422,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q14": {
@@ -10433,7 +10433,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q15": {
@@ -10445,7 +10445,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q16": {
@@ -10457,7 +10457,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q17": {
@@ -10468,7 +10468,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q18": {
@@ -10479,7 +10479,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q19": {
@@ -10490,7 +10490,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q20": {
@@ -10502,7 +10502,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q21": {
@@ -10513,7 +10513,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q22": {
@@ -10524,7 +10524,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q23": {
@@ -10535,7 +10535,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q24": {
@@ -10547,7 +10547,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q25": {
@@ -10558,7 +10558,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q26": {
@@ -10569,7 +10569,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q27": {
@@ -10580,7 +10580,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q28": {
@@ -10591,7 +10591,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q29": {
@@ -10602,7 +10602,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q30": {
@@ -10613,7 +10613,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q31": {
@@ -10624,7 +10624,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q32": {
@@ -10635,7 +10635,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q33": {
@@ -10646,7 +10646,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q34": {
@@ -10657,7 +10657,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q35": {
@@ -10669,7 +10669,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q36": {
@@ -10680,7 +10680,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q37": {
@@ -10691,7 +10691,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q38": {
@@ -10703,7 +10703,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q39": {
@@ -10714,7 +10714,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q40": {
@@ -10725,7 +10725,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q41": {
@@ -10737,7 +10737,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q42": {
@@ -10748,7 +10748,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q43": {
@@ -10759,7 +10759,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q44": {
@@ -10770,7 +10770,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q45": {
@@ -10782,7 +10782,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:27:43.657Z",
+    "verifiedAt": "2026-12-19T00:37:31.017Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_2_q1": {
@@ -11567,7 +11567,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q2": {
@@ -11578,7 +11578,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q3": {
@@ -11589,7 +11589,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q4": {
@@ -11600,7 +11600,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q5": {
@@ -11611,7 +11611,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q6": {
@@ -11622,7 +11622,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q7": {
@@ -11633,7 +11633,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q8": {
@@ -11644,7 +11644,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q9": {
@@ -11657,7 +11657,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q10": {
@@ -11670,7 +11670,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q11": {
@@ -11681,7 +11681,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q12": {
@@ -11692,7 +11692,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q13": {
@@ -11703,7 +11703,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q14": {
@@ -11715,7 +11715,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q15": {
@@ -11727,7 +11727,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q16": {
@@ -11738,7 +11738,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q17": {
@@ -11749,7 +11749,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q18": {
@@ -11760,7 +11760,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q19": {
@@ -11772,7 +11772,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q20": {
@@ -11783,7 +11783,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q21": {
@@ -11794,7 +11794,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q22": {
@@ -11805,7 +11805,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q23": {
@@ -11816,7 +11816,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q24": {
@@ -11827,7 +11827,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q25": {
@@ -11838,7 +11838,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q26": {
@@ -11849,7 +11849,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q27": {
@@ -11860,7 +11860,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q28": {
@@ -11871,7 +11871,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q29": {
@@ -11882,7 +11882,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q30": {
@@ -11893,7 +11893,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q31": {
@@ -11904,7 +11904,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q32": {
@@ -11915,7 +11915,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q33": {
@@ -11926,7 +11926,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q34": {
@@ -11938,7 +11938,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q35": {
@@ -11949,7 +11949,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q36": {
@@ -11960,7 +11960,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q37": {
@@ -11972,7 +11972,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q38": {
@@ -11983,7 +11983,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q39": {
@@ -11994,7 +11994,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q40": {
@@ -12006,7 +12006,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q41": {
@@ -12017,7 +12017,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q42": {
@@ -12028,7 +12028,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q43": {
@@ -12039,7 +12039,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2022_2_q44": {
@@ -12051,7 +12051,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T16:21:39.616Z",
+    "verifiedAt": "2026-12-19T00:37:31.806Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q1": {
@@ -12062,7 +12062,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q2": {
@@ -12073,7 +12073,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q3": {
@@ -12084,7 +12084,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q4": {
@@ -12096,7 +12096,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q5": {
@@ -12107,7 +12107,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q6": {
@@ -12118,7 +12118,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q7": {
@@ -12130,7 +12130,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q8": {
@@ -12141,7 +12141,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q9": {
@@ -12152,7 +12152,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q10": {
@@ -12164,7 +12164,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q11": {
@@ -12175,7 +12175,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q12": {
@@ -12186,7 +12186,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q13": {
@@ -12197,7 +12197,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q14": {
@@ -12208,7 +12208,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q15": {
@@ -12219,7 +12219,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q16": {
@@ -12230,7 +12230,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q17": {
@@ -12242,7 +12242,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q18": {
@@ -12254,7 +12254,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q19": {
@@ -12265,7 +12265,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q20": {
@@ -12276,7 +12276,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q21": {
@@ -12287,7 +12287,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q22": {
@@ -12299,7 +12299,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q23": {
@@ -12310,7 +12310,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q24": {
@@ -12321,7 +12321,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q25": {
@@ -12332,7 +12332,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q26": {
@@ -12343,7 +12343,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q27": {
@@ -12354,7 +12354,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q28": {
@@ -12365,7 +12365,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q29": {
@@ -12376,7 +12376,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q30": {
@@ -12387,7 +12387,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q31": {
@@ -12398,7 +12398,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q32": {
@@ -12410,7 +12410,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q33": {
@@ -12421,7 +12421,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q34": {
@@ -12432,7 +12432,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q35": {
@@ -12443,7 +12443,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q36": {
@@ -12454,7 +12454,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q37": {
@@ -12465,7 +12465,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q38": {
@@ -12476,7 +12476,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2024_2_q39": {
@@ -12487,7 +12487,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-18T15:34:08.718Z",
+    "verifiedAt": "2026-12-19T00:37:31.411Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_20222_q1": {

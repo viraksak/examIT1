@@ -98,16 +98,25 @@
   border-radius: 14px;
 }
 
-/* KaTeX readability adjustments */
+/* KaTeX readability & mobile-safe overflow */
 .katex {
-  font-size: 1.04em;
+  font-size: 1.03em;
+  max-width: 100%;
 }
 
 .katex-display {
   margin: 0.75em 0;
+  max-width: 100%;
   overflow-x: auto;
   overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
   padding-bottom: 0.25rem;
+}
+
+@media (max-width: 640px) {
+  .katex {
+    font-size: 0.92em;
+  }
 }
 
 /* Subtle custom scrollbars */
