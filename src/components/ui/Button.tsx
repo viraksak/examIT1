@@ -3,31 +3,31 @@ import type { ButtonHTMLAttributes } from 'react'
 import { cn } from '@/lib/utils'
 
 const buttonVariants = cva(
-  'inline-flex items-center justify-center gap-2 font-medium transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg)] disabled:pointer-events-none disabled:opacity-50 cursor-pointer select-none',
+  'inline-flex items-center justify-center gap-2 font-semibold rounded-full transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--bg)] disabled:pointer-events-none disabled:opacity-50 cursor-pointer select-none active:scale-95',
   {
     variants: {
       variant: {
         primary:
-          'bg-[var(--primary)] text-white hover:bg-[var(--primary-strong)] shadow-[0_4px_14px_rgba(37,99,235,0.28)] active:scale-[0.985]',
+          'bg-[var(--accent)] text-[var(--accent-fg)] hover:brightness-95',
         secondary:
-          'bg-[var(--secondary-soft)] text-[var(--text)] border border-[color-mix(in_srgb,var(--secondary)_45%,var(--border))] hover:bg-[color-mix(in_srgb,var(--secondary)_28%,var(--surface))]',
+          'bg-[var(--secondary-soft)] text-[var(--fg)] border border-[var(--border)] hover:border-[var(--accent)]',
         soft:
-          'bg-[var(--primary-soft)] text-[var(--primary-strong)] hover:bg-[color-mix(in_srgb,var(--primary)_24%,transparent)]',
+          'bg-[var(--primary-soft)] text-[var(--primary-strong)] hover:brightness-95',
         outline:
-          'bg-[var(--surface)] text-[var(--text)] border border-[var(--border)] hover:border-[var(--primary)] hover:bg-[var(--surface-subtle)]',
+          'bg-[var(--panel)] text-[var(--fg)] border border-[var(--border)] hover:border-[var(--accent)]',
         ghost:
-          'bg-transparent text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--surface-subtle)]',
+          'bg-transparent text-[var(--muted)] hover:text-[var(--fg)] hover:bg-[var(--primary-soft)]',
         success:
-          'bg-[var(--success)] text-[#1A3F32] hover:brightness-95 font-semibold',
+          'bg-[var(--success)] text-[#0C0A14] hover:brightness-95 font-bold',
         danger:
-          'bg-[var(--danger-soft)] text-[var(--danger-strong)] border border-[color-mix(in_srgb,var(--danger)_50%,transparent)] hover:bg-[color-mix(in_srgb,var(--danger)_28%,transparent)]',
+          'bg-[var(--danger-soft)] text-[var(--danger-strong)] border border-[color-mix(in_srgb,var(--danger)_45%,transparent)] hover:brightness-95',
       },
       size: {
-        xs: 'h-7 px-2.5 text-xs rounded-lg',
-        sm: 'h-9 px-3.5 text-sm rounded-xl',
-        md: 'h-10 px-4 text-sm rounded-xl',
-        lg: 'h-12 px-6 text-base rounded-2xl',
-        icon: 'h-9 w-9 rounded-xl',
+        xs: 'h-8 px-3 text-xs',
+        sm: 'h-9 px-4 text-xs sm:text-sm',
+        md: 'h-10 px-5 text-sm',
+        lg: 'h-12 px-6 text-sm sm:text-base',
+        icon: 'h-10 w-10',
       },
     },
     defaultVariants: {

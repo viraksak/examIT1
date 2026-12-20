@@ -244,17 +244,17 @@ export function QuestionExplorerPage() {
         </div>
 
         <div
-          className="inline-flex p-1 rounded-2xl bg-[var(--surface)] border border-[var(--border)] self-start"
+          className="inline-flex p-1 rounded-full bg-[var(--panel)] border border-[var(--border)] self-start"
           role="group"
           aria-label="Answer visibility mode"
         >
           <button
             type="button"
             onClick={() => setViewMode('review')}
-            className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
+            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold transition-colors cursor-pointer ${
               viewMode === 'review'
-                ? 'bg-[var(--primary)] text-white shadow-sm'
-                : 'text-[var(--muted)] hover:text-[var(--text)]'
+                ? 'bg-[var(--accent)] text-[var(--accent-fg)]'
+                : 'text-[var(--muted)] hover:text-[var(--fg)]'
             }`}
           >
             <Eye className="h-3.5 w-3.5" /> Review Mode
@@ -262,10 +262,10 @@ export function QuestionExplorerPage() {
           <button
             type="button"
             onClick={() => setViewMode('question_only')}
-            className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
+            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold transition-colors cursor-pointer ${
               viewMode === 'question_only'
-                ? 'bg-[var(--primary)] text-white shadow-sm'
-                : 'text-[var(--muted)] hover:text-[var(--text)]'
+                ? 'bg-[var(--accent)] text-[var(--accent-fg)]'
+                : 'text-[var(--muted)] hover:text-[var(--fg)]'
             }`}
           >
             <EyeOff className="h-3.5 w-3.5" /> Question-Only Mode

@@ -338,7 +338,7 @@ export function PracticeSessionPage() {
                         currentQuestion.type === 'multiple_select' ? 'rounded-[5px]' : 'rounded-full'
                       } ${
                         isSelected
-                          ? 'border-[var(--primary)] bg-[var(--primary)] text-white'
+                          ? 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-fg)]'
                           : 'border-[var(--muted)]/55 bg-[var(--surface)]'
                       }`}
                     >
@@ -346,7 +346,7 @@ export function PracticeSessionPage() {
                         currentQuestion.type === 'multiple_select' ? (
                           <Check className="h-3 w-3 stroke-[3]" />
                         ) : (
-                          <span className="h-1.5 w-1.5 rounded-full bg-white" />
+                          <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent-fg)]" />
                         )
                       ) : null}
                     </span>
@@ -454,12 +454,12 @@ export function PracticeSessionPage() {
                   key={qId}
                   type="button"
                   onClick={() => setCurrentIndex(idx)}
-                  className={`relative h-9 rounded-xl text-xs font-semibold border transition-all cursor-pointer ${
+                  className={`relative h-9 rounded-full text-xs font-bold border transition-all cursor-pointer ${
                     active
-                      ? 'bg-[var(--primary)] text-white border-[var(--primary)]'
+                      ? 'bg-[var(--accent)] text-[var(--accent-fg)] border-[var(--accent)]'
                       : isAnswered
                         ? 'bg-[var(--primary-soft)] text-[var(--primary-strong)] border-transparent'
-                        : 'bg-[var(--surface-subtle)] text-[var(--muted)] border-[var(--border)] hover:border-[var(--primary)]'
+                        : 'bg-[var(--surface-subtle)] text-[var(--muted)] border-[var(--border)] hover:border-[var(--accent)]'
                   }`}
                 >
                   {idx + 1}

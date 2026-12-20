@@ -78,18 +78,21 @@ export function ExamLibraryPage() {
   return (
     <div className="space-y-6">
       {latestInProgress ? (
-        <Card
-          padding="sm"
-          className="border-[var(--primary)]/40 bg-[var(--primary-soft)]/55 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
-        >
-          <div className="space-y-0.5 min-w-0">
-            <div className="flex items-center gap-2 flex-wrap">
-              <Badge tone="primary">Resume Practice</Badge>
-              <span className="font-display font-bold text-sm truncate">
-                {latestInProgress.title}
-              </span>
-            </div>
-            <p className="text-xs text-[var(--muted)] flex items-center gap-2">
+        <div className="violet-hero p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="space-y-1.5 min-w-0">
+            <span
+              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold"
+              style={{
+                backgroundColor: 'var(--hero-pill-bg)',
+                color: 'var(--hero-pill-fg)',
+              }}
+            >
+              Resume Practice
+            </span>
+            <p className="font-display font-bold text-base truncate">
+              {latestInProgress.title}
+            </p>
+            <p className="text-xs opacity-85 flex items-center gap-2">
               <span>
                 {
                   Object.values(latestInProgress.answers).filter(
@@ -106,14 +109,18 @@ export function ExamLibraryPage() {
               </span>
             </p>
           </div>
-          <Button
-            size="sm"
-            className="rounded-full px-4 shrink-0"
+          <button
+            type="button"
             onClick={() => navigate(`/practice/session/${latestInProgress.id}`)}
+            className="h-10 px-5 rounded-full font-semibold text-sm inline-flex items-center justify-center gap-2 shrink-0 cursor-pointer transition-transform active:scale-95"
+            style={{
+              backgroundColor: 'var(--hero-pill-bg)',
+              color: 'var(--hero-pill-fg)',
+            }}
           >
             <RotateCcw className="h-3.5 w-3.5" /> Resume
-          </Button>
-        </Card>
+          </button>
+        </div>
       ) : null}
 
       <div>
@@ -128,14 +135,14 @@ export function ExamLibraryPage() {
 
       {/* Subject Filter Pills */}
       {subjects.length > 0 ? (
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="inline-flex flex-wrap items-center gap-1.5 p-1.5 rounded-full bg-[var(--panel)] border border-[var(--border)]">
           <button
             type="button"
             onClick={() => handleSubjectChange('all')}
-            className={`px-3.5 py-2 rounded-xl text-xs font-semibold border transition-colors cursor-pointer ${
+            className={`px-4 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer ${
               subjectFilter === 'all'
-                ? 'bg-[var(--primary)] text-white border-[var(--primary)]'
-                : 'bg-[var(--surface)] text-[var(--muted)] border-[var(--border)] hover:border-[var(--primary)] hover:text-[var(--text)]'
+                ? 'bg-[var(--accent)] text-[var(--accent-fg)]'
+                : 'text-[var(--muted)] hover:text-[var(--fg)]'
             }`}
           >
             All Subjects ({publishedExams.length})
@@ -148,10 +155,10 @@ export function ExamLibraryPage() {
                 key={sub}
                 type="button"
                 onClick={() => handleSubjectChange(sub)}
-                className={`px-3.5 py-2 rounded-xl text-xs font-semibold border transition-colors cursor-pointer ${
+                className={`px-4 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer ${
                   active
-                    ? 'bg-[var(--primary)] text-white border-[var(--primary)]'
-                    : 'bg-[var(--surface)] text-[var(--muted)] border-[var(--border)] hover:border-[var(--primary)] hover:text-[var(--text)]'
+                    ? 'bg-[var(--accent)] text-[var(--accent-fg)]'
+                    : 'text-[var(--muted)] hover:text-[var(--fg)]'
                 }`}
               >
                 {sub} ({count})
@@ -219,67 +226,77 @@ export function ExamLibraryPage() {
           }
         />
       ) : (
-        <div className="space-y-3">
+        /* High-Contrast Violet Noir Content Sheet for Dense Exam Rows */
+        <div className="violet-sheet overflow-hidden divide-y divide-[var(--sheet-border)]">
           {filteredExams.map((exam) => (
-            <Card
+            <div
               key={exam.id}
-              hoverable
-              className="flex flex-col lg:flex-row lg:items-center justify-between gap-4"
+              className="p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4 hover:bg-black/[0.02] transition-colors"
             >
-              <div className="space-y-2 min-w-0 flex-1">
-                <div className="flex flex-wrap items-center gap-2.5">
-                  <h2 className="font-display font-bold text-base leading-snug">{exam.title}</h2>
-                  {exam.isSample ? <Badge tone="secondary">Sample</Badge> : null}
-                  <ProcessingStatusBadge status={exam.processingStatus} />
+              <div className="flex items-start gap-3.5 min-w-0 flex-1">
+                <div
+                  className="h-11 w-11 rounded-full flex items-center justify-center shrink-0 mt-0.5"
+                  style={{
+                    backgroundColor: 'var(--sheet-icon-bg)',
+                    color: 'var(--sheet-icon-fg)',
+                  }}
+                >
+                  <FileText className="h-5 w-5" />
                 </div>
 
-                <div className="flex flex-wrap items-center gap-2 text-xs">
-                  <Badge tone="primary">{exam.subject}</Badge>
-                  <Badge tone="neutral">{exam.examType}</Badge>
-                  <Badge tone="neutral">{exam.academicYear}</Badge>
-                  <Badge tone="neutral">
-                    {exam.questionCount} Qs ({exam.verifiedCount} verified)
-                  </Badge>
-                  <span className="text-[11px] text-[var(--muted)] ml-1">
-                    • {formatRelativeDate(exam.createdAt)}
-                  </span>
-                </div>
+                <div className="space-y-1.5 min-w-0 flex-1">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h2 className="font-display font-bold text-base leading-snug text-[var(--sheet-fg)]">
+                      {exam.title}
+                    </h2>
+                    {exam.isSample ? <Badge tone="secondary">Sample</Badge> : null}
+                    <ProcessingStatusBadge status={exam.processingStatus} />
+                  </div>
 
-                {exam.description ? (
-                  <p className="text-xs text-[var(--muted)] line-clamp-1 leading-relaxed">
-                    {exam.description}
-                  </p>
-                ) : null}
+                  <div className="flex flex-wrap items-center gap-2 text-xs text-[var(--sheet-muted)]">
+                    <span className="font-semibold text-[var(--sheet-fg)]">{exam.subject}</span>
+                    <span>•</span>
+                    <span>{exam.examType}</span>
+                    <span>•</span>
+                    <span>{exam.academicYear}</span>
+                    <span>•</span>
+                    <span>
+                      {exam.questionCount} Qs ({exam.verifiedCount} verified)
+                    </span>
+                    <span>•</span>
+                    <span>{formatRelativeDate(exam.createdAt)}</span>
+                  </div>
+                </div>
               </div>
 
-              <div className="flex flex-wrap items-center gap-2 shrink-0 pt-2 lg:pt-0 border-t lg:border-t-0 border-[var(--border)]">
-                <Button
-                  size="sm"
-                  variant="outline"
+              <div className="flex flex-wrap items-center gap-2 shrink-0 pl-14 lg:pl-0">
+                <button
+                  type="button"
                   onClick={() => setPreviewExam({ exam, page: 1 })}
+                  className="h-9 px-3.5 rounded-full text-xs font-semibold border border-[var(--sheet-border)] bg-white text-[var(--sheet-fg)] hover:border-[#7C3AED] inline-flex items-center gap-1.5 cursor-pointer transition-all active:scale-95"
                 >
                   <FileText className="h-3.5 w-3.5" /> View PDF
-                </Button>
-                <Button
-                  size="sm"
-                  variant="soft"
+                </button>
+                <button
+                  type="button"
                   onClick={() => navigate(`/explorer?examId=${exam.id}`)}
+                  className="h-9 px-3.5 rounded-full text-xs font-semibold bg-[#E9E1FD] text-[#2E1065] hover:brightness-95 inline-flex items-center gap-1.5 cursor-pointer transition-all active:scale-95"
                 >
                   <Compass className="h-3.5 w-3.5" /> All Questions
-                </Button>
+                </button>
                 {inProgressByExam.has(exam.id) ? (
-                  <Button
-                    size="sm"
-                    variant="secondary"
+                  <button
+                    type="button"
                     onClick={() =>
                       navigate(`/practice/session/${inProgressByExam.get(exam.id)!.id}`)
                     }
+                    className="h-9 px-3.5 rounded-full text-xs font-semibold bg-[#1A1033] text-[#B79CFF] hover:brightness-110 inline-flex items-center gap-1.5 cursor-pointer transition-all active:scale-95"
                   >
                     <RotateCcw className="h-3.5 w-3.5" /> Resume
-                  </Button>
+                  </button>
                 ) : null}
-                <Button
-                  size="sm"
+                <button
+                  type="button"
                   disabled={exam.questionCount === 0}
                   onClick={() => {
                     const examQuestionIds = questions
@@ -300,11 +317,12 @@ export function ExamLibraryPage() {
                       navigate(`/practice/session/${session.id}`)
                     })
                   }}
+                  className="h-9 px-4 rounded-full text-xs font-bold bg-[#7C3AED] text-white hover:bg-[#6D28D9] disabled:opacity-50 inline-flex items-center gap-1.5 cursor-pointer transition-all active:scale-95"
                 >
                   <PlayCircle className="h-3.5 w-3.5" /> Practice
-                </Button>
+                </button>
               </div>
-            </Card>
+            </div>
           ))}
         </div>
       )}

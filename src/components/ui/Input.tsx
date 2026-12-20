@@ -2,14 +2,19 @@ import type { InputHTMLAttributes, SelectHTMLAttributes, TextareaHTMLAttributes 
 import { cn } from '@/lib/utils'
 
 const baseFieldClass =
-  'w-full rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2.5 text-sm text-[var(--text)] placeholder:text-[var(--muted)]/80 transition-colors focus:border-[var(--primary)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]/20 disabled:opacity-50'
+  'w-full h-11 rounded-[20px] border border-[var(--border)] bg-[var(--panel)] px-4 text-sm text-[var(--fg)] placeholder:text-[var(--muted)]/80 transition-colors duration-200 focus:border-[var(--accent)] focus:outline-none focus:ring-2 focus:ring-[var(--accent)]/20 disabled:opacity-50'
 
 export function Input({ className, ...props }: InputHTMLAttributes<HTMLInputElement>) {
   return <input className={cn(baseFieldClass, className)} {...props} />
 }
 
 export function Textarea({ className, ...props }: TextareaHTMLAttributes<HTMLTextAreaElement>) {
-  return <textarea className={cn(baseFieldClass, 'min-h-[88px] resize-y', className)} {...props} />
+  return (
+    <textarea
+      className={cn(baseFieldClass, 'h-auto min-h-[92px] py-3 resize-y', className)}
+      {...props}
+    />
+  )
 }
 
 export function Select({ className, ...props }: SelectHTMLAttributes<HTMLSelectElement>) {

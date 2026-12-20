@@ -3,99 +3,169 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Light Mode — Fitted Violet Light */
 :root {
-  --bg: #F3F7FD;
+  --bg: #F5F2FF;
+  --fg: #1A1033;
+  --text: #1A1033;
+  --panel: #FFFFFF;
   --surface: #FFFFFF;
-  --surface-subtle: #F7FAFF;
-  --primary: #2563EB;
-  --primary-strong: #1D4ED8;
-  --primary-soft: #EBF2FF;
-  --secondary: #38BDF8;
-  --secondary-soft: #E8F6FE;
-  --success: #16A34A;
-  --success-strong: #15803D;
-  --success-soft: #ECFDF3;
-  --warning: #D97706;
-  --warning-strong: #B45309;
-  --warning-soft: #FFFBEB;
-  --danger: #DC2626;
-  --danger-strong: #B91C1C;
-  --danger-soft: #FEF2F2;
-  --text: #0F172A;
-  --muted: #64748B;
-  --border: #DCE6F7;
-  --shadow-soft: 0 1px 3px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(37, 99, 235, 0.055);
-  --shadow-card-hover: 0 10px 28px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.04);
-  --shadow-float: 0 16px 36px rgba(15, 23, 42, 0.14), 0 4px 12px rgba(37, 99, 235, 0.18);
+  --surface-subtle: #F7F4FF;
+  --border: #E2D9FA;
+  --muted: #5F5585;
+
+  --accent: #7C3AED;
+  --accent-fg: #FFFFFF;
+  --primary: #7C3AED;
+  --primary-strong: #6D28D9;
+  --primary-soft: #EFE9FE;
+  --secondary: #8B7BFF;
+  --secondary-soft: #F1EDFF;
+
+  --hero-bg: radial-gradient(circle at 90% 10%, #FFFFFF38, transparent 42%),
+    linear-gradient(135deg, #7C3AED, #5B21B6);
+  --hero-fg: #F6F2FF;
+  --hero-pill-bg: #FFFFFF;
+  --hero-pill-fg: #2E1065;
+
+  --sheet: #FFFFFF;
+  --sheet-fg: #1A1033;
+  --sheet-muted: #5F5585;
+  --sheet-border: #E8E1FA;
+  --sheet-icon-bg: #1A1033;
+  --sheet-icon-fg: #C4B5FD;
+
+  --nav-bg: #1A1033;
+  --nav-muted: #B7AED8;
+  --nav-border: #2C1F54;
+
+  --success: #0F766E;
+  --success-strong: #0F766E;
+  --success-soft: #E6F7F5;
+  --warning: #B45309;
+  --warning-strong: #92400E;
+  --warning-soft: #FEF3C7;
+  --danger: #BE123C;
+  --danger-strong: #BE123C;
+  --danger-soft: #FFE4E9;
+
+  --shadow-soft: 0 2px 10px rgba(26, 16, 51, 0.04);
+  --shadow-card-hover: 0 8px 22px rgba(124, 58, 237, 0.10);
+  --shadow-float: 0 12px 30px rgba(26, 16, 51, 0.16);
 }
 
+/* Dark Mode (Default) — Violet Noir */
 .dark {
-  --bg: #0B1120;
-  --surface: #131C31;
-  --surface-subtle: #0F172A;
-  --primary: #3B82F6;
-  --primary-strong: #60A5FA;
-  --primary-soft: rgba(59, 130, 246, 0.16);
-  --secondary: #38BDF8;
-  --secondary-soft: rgba(56, 189, 248, 0.14);
-  --success: #22C55E;
-  --success-strong: #4ADE80;
-  --success-soft: rgba(34, 197, 94, 0.15);
-  --warning: #F59E0B;
-  --warning-strong: #FBBF24;
-  --warning-soft: rgba(245, 158, 11, 0.15);
-  --danger: #EF4444;
-  --danger-strong: #F87171;
-  --danger-soft: rgba(239, 68, 68, 0.16);
-  --text: #F8FAFC;
-  --muted: #94A3B8;
-  --border: #1E2D4A;
-  --shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.3), 0 10px 28px rgba(0, 0, 0, 0.24);
-  --shadow-card-hover: 0 10px 28px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(59, 130, 246, 0.35);
-  --shadow-float: 0 18px 40px rgba(0, 0, 0, 0.55);
+  --bg: #0C0A14;
+  --fg: #F6F2FF;
+  --text: #F6F2FF;
+  --panel: #17132A;
+  --surface: #17132A;
+  --surface-subtle: #120E22;
+  --border: #2B2347;
+  --muted: #A79EC8;
+
+  --accent: #B79CFF;
+  --accent-fg: #12072E;
+  --primary: #B79CFF;
+  --primary-strong: #C9B5FF;
+  --primary-soft: rgba(183, 156, 255, 0.14);
+  --secondary: #8B7BFF;
+  --secondary-soft: rgba(139, 123, 255, 0.16);
+
+  --hero-bg: radial-gradient(circle at 90% 10%, #FFFFFF44, transparent 40%),
+    linear-gradient(135deg, #B79CFF, #8B7BFF);
+  --hero-fg: #12072E;
+  --hero-pill-bg: #12072E;
+  --hero-pill-fg: #B79CFF;
+
+  --sheet: #F6F2FF;
+  --sheet-fg: #1A1033;
+  --sheet-muted: #5E5483;
+  --sheet-border: #E4DCFA;
+  --sheet-icon-bg: #0C0A14;
+  --sheet-icon-fg: #B79CFF;
+
+  --nav-bg: #17132A;
+  --nav-muted: #A79EC8;
+  --nav-border: #2B2347;
+
+  --success: #34D399;
+  --success-strong: #34D399;
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --warning: #FBBF24;
+  --warning-strong: #FCD34D;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --danger: #FB7185;
+  --danger-strong: #FB7185;
+  --danger-soft: rgba(251, 113, 133, 0.15);
+
+  --shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.36);
+  --shadow-float: 0 14px 34px rgba(0, 0, 0, 0.55);
 }
 
 @layer base {
   html {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: 'Urbanist', 'Inter', 'Siemreap', system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
     background-color: var(--bg);
-    color: var(--text);
+    color: var(--fg);
     scroll-behavior: smooth;
   }
 
   h1, h2, h3, h4, .font-display {
-    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-    letter-spacing: -0.025em;
+    font-family: 'Urbanist', 'Inter', 'Siemreap', system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
   }
 
   body {
     background-color: var(--bg);
-    color: var(--text);
+    color: var(--fg);
     overflow-x: hidden;
+    transition: background-color 200ms ease, color 200ms ease;
   }
 }
 
 .soft-card {
-  background-color: var(--surface);
+  background-color: var(--panel);
   border: 1px solid var(--border);
-  border-radius: 20px;
+  border-radius: 28px;
   box-shadow: var(--shadow-soft);
+  transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
 }
 
 .soft-card-hover {
-  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
 }
 
 .soft-card-hover:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-card-hover);
-  border-color: color-mix(in srgb, var(--primary) 50%, var(--border));
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
 }
 
 .soft-inset {
   background-color: var(--surface-subtle);
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 20px;
+}
+
+/* Featured Violet Noir Hero Card */
+.violet-hero {
+  background: var(--hero-bg);
+  color: var(--hero-fg);
+  border-radius: 28px;
+}
+
+/* High-Contrast Content Sheet for dense reading & exam lists */
+.violet-sheet {
+  background-color: var(--sheet);
+  color: var(--sheet-fg);
+  border: 1px solid var(--sheet-border);
+  border-radius: 32px;
+  box-shadow: var(--shadow-soft);
 }
 
 /* KaTeX readability & mobile-safe overflow */
