@@ -41,7 +41,7 @@ export function AppLayout() {
         >
           {/* Top Brand Emblem */}
           <Link
-            to="/subjects"
+            to="/"
             title="examIT1"
             className="h-11 w-11 rounded-full bg-[#0C0A14] border-2 border-white/25 p-1 flex items-center justify-center overflow-hidden shadow-sm hover:scale-105 transition-transform duration-200 shrink-0"
           >
@@ -60,6 +60,7 @@ export function AppLayout() {
                 <NavLink
                   key={item.to}
                   to={item.to}
+                  end={item.to === '/'}
                   title={item.label}
                   aria-label={item.label}
                   className={({ isActive }) =>
@@ -136,7 +137,7 @@ export function AppLayout() {
 
       {/* Mobile Header */}
       <header className="lg:hidden sticky top-0 z-30 h-15 bg-[var(--nav-bg)] text-white px-4 flex items-center justify-between shadow-[0_6px_20px_rgba(122,59,255,0.22)]">
-        <Link to="/subjects" className="flex items-center gap-2.5">
+        <Link to="/" className="flex items-center gap-2.5">
           <div className="h-9 w-9 rounded-full bg-[#0C0A14] border border-white/25 p-1 flex items-center justify-center overflow-hidden">
             <img
               src="/logo.jpg?v=2"
@@ -213,6 +214,7 @@ export function AppLayout() {
                   <NavLink
                     key={item.to}
                     to={item.to}
+                    end={item.to === '/'}
                     onClick={() => setMobileMenuOpen(false)}
                     className={({ isActive }) =>
                       cn(
@@ -264,7 +266,7 @@ export function AppLayout() {
         <header className="hidden lg:flex items-center justify-between gap-4 h-[74px] px-8 bg-[var(--bg)]/90 backdrop-blur border-b border-[var(--border)] sticky top-0 z-20">
           <div className="flex items-center gap-5 flex-1 min-w-0">
             <Link
-              to="/subjects"
+              to="/"
               className="font-display font-bold text-xl tracking-tight text-[var(--fg)] shrink-0"
             >
               exam<span className="text-[var(--accent)]">IT1</span>
@@ -354,6 +356,7 @@ export function AppLayout() {
             <NavLink
               key={item.to}
               to={item.to}
+              end={item.to === '/'}
               className={({ isActive }) =>
                 cn(
                   'flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-full text-[11px] font-semibold min-w-[56px] transition-all duration-200',

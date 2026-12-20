@@ -14,9 +14,9 @@ export function AppRouter() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Navigate to="/subjects" replace />} />
         <Route element={<AppLayout />}>
-          <Route path="/subjects" element={<SubjectsPage />} />
+          <Route path="/" element={<SubjectsPage />} />
+          <Route path="/subjects" element={<Navigate to="/" replace />} />
           <Route path="/exams" element={<ExamLibraryPage />} />
           <Route path="/explorer" element={<QuestionExplorerPage />} />
           <Route path="/practice" element={<PracticeSetupPage />} />
@@ -26,7 +26,7 @@ export function AppRouter() {
           <Route path="/history" element={<HistoryAnalyticsPage />} />
           <Route path="/settings" element={<SettingsPage />} />
         </Route>
-        <Route path="*" element={<Navigate to="/subjects" replace />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
   )
