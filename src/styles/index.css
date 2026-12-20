@@ -3,41 +3,43 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Light Mode — Fitted Violet Light */
+/* Light Mode — Vibrant Violet Soft UI */
 :root {
-  --bg: #F5F2FF;
+  --bg: #F8F7FC;
   --fg: #1A1033;
   --text: #1A1033;
   --panel: #FFFFFF;
   --surface: #FFFFFF;
-  --surface-subtle: #F7F4FF;
-  --border: #E2D9FA;
-  --muted: #5F5585;
+  --surface-subtle: #F4F1FE;
+  --border: #E6E0FA;
+  --muted: #655C8A;
 
-  --accent: #7C3AED;
+  --accent: #7A3BFF;
   --accent-fg: #FFFFFF;
-  --primary: #7C3AED;
-  --primary-strong: #6D28D9;
-  --primary-soft: #EFE9FE;
-  --secondary: #8B7BFF;
-  --secondary-soft: #F1EDFF;
+  --primary: #7A3BFF;
+  --primary-strong: #6727F5;
+  --primary-soft: #F0E8FF;
+  --secondary: #9B6BFF;
+  --secondary-soft: #F3EEFF;
 
   --hero-bg: radial-gradient(circle at 90% 10%, #FFFFFF38, transparent 42%),
-    linear-gradient(135deg, #7C3AED, #5B21B6);
-  --hero-fg: #F6F2FF;
+    linear-gradient(135deg, #7A3BFF, #5B21E8);
+  --hero-fg: #FFFFFF;
   --hero-pill-bg: #FFFFFF;
-  --hero-pill-fg: #2E1065;
+  --hero-pill-fg: #4C1D95;
 
   --sheet: #FFFFFF;
   --sheet-fg: #1A1033;
-  --sheet-muted: #5F5585;
-  --sheet-border: #E8E1FA;
-  --sheet-icon-bg: #1A1033;
-  --sheet-icon-fg: #C4B5FD;
+  --sheet-muted: #655C8A;
+  --sheet-border: #EAE4FA;
+  --sheet-icon-bg: #7A3BFF;
+  --sheet-icon-fg: #FFFFFF;
 
-  --nav-bg: #1A1033;
-  --nav-muted: #B7AED8;
-  --nav-border: #2C1F54;
+  --nav-bg: #7A3BFF;
+  --nav-fg: #FFFFFF;
+  --nav-muted: rgba(255, 255, 255, 0.78);
+  --nav-border: rgba(255, 255, 255, 0.16);
+  --nav-active-fg: #7A3BFF;
 
   --success: #0F766E;
   --success-strong: #0F766E;
@@ -50,11 +52,11 @@
   --danger-soft: #FFE4E9;
 
   --shadow-soft: 0 2px 10px rgba(26, 16, 51, 0.04);
-  --shadow-card-hover: 0 8px 22px rgba(124, 58, 237, 0.10);
-  --shadow-float: 0 12px 30px rgba(26, 16, 51, 0.16);
+  --shadow-card-hover: 0 8px 24px rgba(122, 59, 255, 0.14);
+  --shadow-float: 0 12px 32px rgba(122, 59, 255, 0.24);
 }
 
-/* Dark Mode (Default) — Violet Noir */
+/* Dark Mode (Default) — Violet Noir with Vibrant Purple Rail */
 .dark {
   --bg: #0C0A14;
   --fg: #F6F2FF;
@@ -65,30 +67,32 @@
   --border: #2B2347;
   --muted: #A79EC8;
 
-  --accent: #B79CFF;
-  --accent-fg: #12072E;
-  --primary: #B79CFF;
-  --primary-strong: #C9B5FF;
-  --primary-soft: rgba(183, 156, 255, 0.14);
-  --secondary: #8B7BFF;
-  --secondary-soft: rgba(139, 123, 255, 0.16);
+  --accent: #9B6BFF;
+  --accent-fg: #FFFFFF;
+  --primary: #9B6BFF;
+  --primary-strong: #7A3BFF;
+  --primary-soft: rgba(122, 59, 255, 0.18);
+  --secondary: #B79CFF;
+  --secondary-soft: rgba(155, 107, 255, 0.16);
 
-  --hero-bg: radial-gradient(circle at 90% 10%, #FFFFFF44, transparent 40%),
-    linear-gradient(135deg, #B79CFF, #8B7BFF);
-  --hero-fg: #12072E;
+  --hero-bg: radial-gradient(circle at 90% 10%, #FFFFFF36, transparent 40%),
+    linear-gradient(135deg, #7A3BFF, #5B21E8);
+  --hero-fg: #FFFFFF;
   --hero-pill-bg: #12072E;
-  --hero-pill-fg: #B79CFF;
+  --hero-pill-fg: #D8C7FF;
 
   --sheet: #F6F2FF;
   --sheet-fg: #1A1033;
   --sheet-muted: #5E5483;
   --sheet-border: #E4DCFA;
-  --sheet-icon-bg: #0C0A14;
-  --sheet-icon-fg: #B79CFF;
+  --sheet-icon-bg: #7A3BFF;
+  --sheet-icon-fg: #FFFFFF;
 
-  --nav-bg: #17132A;
-  --nav-muted: #A79EC8;
-  --nav-border: #2B2347;
+  --nav-bg: #7A3BFF;
+  --nav-fg: #FFFFFF;
+  --nav-muted: rgba(255, 255, 255, 0.78);
+  --nav-border: rgba(255, 255, 255, 0.16);
+  --nav-active-fg: #B79CFF;
 
   --success: #34D399;
   --success-strong: #34D399;
@@ -101,7 +105,7 @@
   --danger-soft: rgba(251, 113, 133, 0.15);
 
   --shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.28);
-  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.36);
+  --shadow-card-hover: 0 8px 24px rgba(122, 59, 255, 0.22);
   --shadow-float: 0 14px 34px rgba(0, 0, 0, 0.55);
 }
 
@@ -166,6 +170,35 @@
   border: 1px solid var(--sheet-border);
   border-radius: 32px;
   box-shadow: var(--shadow-soft);
+}
+
+/* Floating Vibrant Purple Rail — Concave Cutout Active Tab */
+.sidebar-cutout-active {
+  position: relative;
+  background-color: var(--bg);
+  color: var(--nav-active-fg);
+  border-top-left-radius: 9999px;
+  border-bottom-left-radius: 9999px;
+}
+
+.sidebar-cutout-active::before,
+.sidebar-cutout-active::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  width: 22px;
+  height: 22px;
+  pointer-events: none;
+}
+
+.sidebar-cutout-active::before {
+  top: -22px;
+  background: radial-gradient(circle 22px at 0 0, transparent 21.5px, var(--bg) 22px);
+}
+
+.sidebar-cutout-active::after {
+  bottom: -22px;
+  background: radial-gradient(circle 22px at 0 100%, transparent 21.5px, var(--bg) 22px);
 }
 
 /* KaTeX readability & mobile-safe overflow */

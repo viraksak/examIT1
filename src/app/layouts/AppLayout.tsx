@@ -1,9 +1,8 @@
 import {
   LogIn,
+  LogOut,
   Menu,
   Moon,
-  PanelLeftClose,
-  PanelLeftOpen,
   Search,
   Sun,
   X,
@@ -13,16 +12,14 @@ import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { useExamStore } from '@/app/providers/ExamStoreProvider'
 import { useTheme } from '@/app/providers/ThemeProvider'
 import { MAIN_NAV_ITEMS } from '@/components/navigation/navItems'
-import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { AuthModal } from '@/features/auth/AuthModal'
 import { cn } from '@/lib/utils'
 
 export function AppLayout() {
-  const { user, mistakes, authModalOpen, openAuthModal, closeAuthModal } = useExamStore()
+  const { user, signOut, mistakes, authModalOpen, openAuthModal, closeAuthModal } = useExamStore()
   const { theme, setTheme } = useTheme()
   const navigate = useNavigate()
-  const [collapsed, setCollapsed] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const [headerSearch, setHeaderSearch] = useState('')
 
@@ -36,136 +33,131 @@ export function AppLayout() {
 
   return (
     <div className="min-h-screen bg-[var(--bg)] text-[var(--fg)] flex flex-col lg:flex-row transition-colors duration-200">
-      {/* Desktop Sidebar — Violet Noir (--nav-bg) */}
-      <aside
-        className={cn(
-          'hidden lg:flex flex-col shrink-0 sticky top-0 h-screen bg-[var(--nav-bg)] border-r border-[var(--nav-border)] transition-all duration-200 z-30',
-          collapsed ? 'w-[84px]' : 'w-[258px]',
-        )}
-      >
-        {/* Brand Header */}
-        <div className="flex items-center justify-between px-4 h-[74px] border-b border-[var(--nav-border)]">
-          <Link to="/subjects" className="flex items-center gap-3 min-w-0">
-            <div className="h-10 w-10 shrink-0 rounded-full bg-[#0C0A14] border border-[var(--nav-border)] p-1 flex items-center justify-center overflow-hidden">
-              <img
-                src="/logo.jpg?v=2"
-                alt="examIT1 logo"
-                className="h-full w-full object-contain rounded-full"
-              />
-            </div>
-            {!collapsed ? (
-              <div className="truncate">
-                <span className="font-display font-bold text-lg tracking-tight text-[#F6F2FF] block leading-tight">
-                  exam<span className="text-[#B79CFF]">IT1</span>
-                </span>
-                <span className="text-[11px] text-[var(--nav-muted)] block truncate">
-                  University QCM LMS
-                </span>
-              </div>
-            ) : null}
-          </Link>
-          <button
-            type="button"
-            onClick={() => setCollapsed((c) => !c)}
-            aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
-            className="h-8 w-8 rounded-full flex items-center justify-center text-[var(--nav-muted)] hover:text-[#F6F2FF] hover:bg-white/10 cursor-pointer transition-colors"
+      {/* Desktop Floating Vibrant Purple Pill Sidebar with Concave Cutout Active Tab */}
+      <div className="hidden lg:block shrink-0 pl-4 py-4">
+        <aside
+          aria-label="Main navigation"
+          className="sticky top-4 h-[calc(100vh-2rem)] w-[76px] rounded-[34px] bg-[var(--nav-bg)] text-white flex flex-col items-center py-5 shadow-[0_14px_34px_rgba(122,59,255,0.28)] z-30"
+        >
+          {/* Top Brand Emblem */}
+          <Link
+            to="/subjects"
+            title="examIT1"
+            className="h-11 w-11 rounded-full bg-[#0C0A14] border-2 border-white/25 p-1 flex items-center justify-center overflow-hidden shadow-sm hover:scale-105 transition-transform duration-200 shrink-0"
           >
-            {collapsed ? (
-              <PanelLeftOpen className="h-4 w-4" />
-            ) : (
-              <PanelLeftClose className="h-4 w-4" />
-            )}
-          </button>
-        </div>
+            <img
+              src="/logo.jpg?v=2"
+              alt="examIT1 logo"
+              className="h-full w-full object-contain rounded-full"
+            />
+          </Link>
 
-        {/* Navigation Links */}
-        <nav className="flex-1 overflow-y-auto px-3 py-5 space-y-1.5" aria-label="Main navigation">
-          {MAIN_NAV_ITEMS.map((item) => {
-            const Icon = item.icon
-            return (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                title={collapsed ? item.label : undefined}
-                className={({ isActive }) =>
-                  cn(
-                    'flex items-center gap-3 px-4 py-2.5 rounded-full text-sm font-semibold transition-all duration-200',
-                    isActive
-                      ? 'bg-[#B79CFF] text-[#12072E]'
-                      : 'text-[var(--nav-muted)] hover:text-[#F6F2FF] hover:bg-white/8',
-                    collapsed && 'justify-center px-0',
-                  )
-                }
+          {/* Vertical Icon Navigation */}
+          <nav className="flex-1 w-full flex flex-col justify-center gap-2.5 my-4">
+            {MAIN_NAV_ITEMS.map((item) => {
+              const Icon = item.icon
+              return (
+                <NavLink
+                  key={item.to}
+                  to={item.to}
+                  title={item.label}
+                  aria-label={item.label}
+                  className={({ isActive }) =>
+                    cn(
+                      'group relative flex items-center justify-center h-13 transition-all duration-200',
+                      isActive
+                        ? 'sidebar-cutout-active ml-3.5 pr-3.5'
+                        : 'mx-3 rounded-full text-white/80 hover:text-white hover:bg-white/15',
+                    )
+                  }
+                >
+                  {({ isActive }) => (
+                    <>
+                      <Icon
+                        className={cn(
+                          'h-5.5 w-5.5 shrink-0 transition-transform duration-200',
+                          isActive ? 'scale-105' : 'group-hover:scale-105',
+                        )}
+                      />
+                      {item.to === '/mistakes' && activeMistakeCount > 0 ? (
+                        <span
+                          className={cn(
+                            'absolute top-2.5 right-3 h-2 w-2 rounded-full',
+                            isActive ? 'bg-[var(--danger)]' : 'bg-white',
+                          )}
+                        />
+                      ) : null}
+                      {/* Hover tooltip pill */}
+                      <span className="pointer-events-none opacity-0 group-hover:opacity-100 translate-x-1 group-hover:translate-x-0 transition-all duration-150 absolute left-[calc(100%+14px)] top-1/2 -translate-y-1/2 whitespace-nowrap rounded-full bg-[var(--panel)] text-[var(--fg)] border border-[var(--border)] px-3 py-1.5 text-xs font-semibold shadow-md z-50">
+                        {item.label}
+                        {item.to === '/mistakes' && activeMistakeCount > 0
+                          ? ` (${activeMistakeCount})`
+                          : ''}
+                      </span>
+                    </>
+                  )}
+                </NavLink>
+              )
+            })}
+          </nav>
+
+          {/* Bottom Auth / Exit Action */}
+          <div className="shrink-0 pt-2">
+            {user ? (
+              <button
+                type="button"
+                onClick={signOut}
+                title={`Sign out (${user.fullName})`}
+                aria-label="Sign out"
+                className="group relative h-11 w-11 rounded-full flex items-center justify-center text-white/85 hover:text-white hover:bg-white/15 transition-colors cursor-pointer"
               >
-                <Icon className="h-4.5 w-4.5 shrink-0" />
-                {!collapsed ? <span className="truncate flex-1">{item.label}</span> : null}
-                {!collapsed && item.to === '/mistakes' && activeMistakeCount > 0 ? (
-                  <Badge tone="danger" size="sm">
-                    {activeMistakeCount}
-                  </Badge>
-                ) : null}
-              </NavLink>
-            )
-          })}
-        </nav>
-
-        {/* Bottom Profile / Auth Footer */}
-        <div className="p-3 border-t border-[var(--nav-border)]">
-          {user ? (
-            <Link
-              to="/settings"
-              className={cn(
-                'flex items-center gap-2.5 p-2 rounded-full bg-white/6 border border-[var(--nav-border)] hover:border-[#B79CFF]/60 transition-colors',
-                collapsed && 'justify-center p-1.5',
-              )}
-            >
-              <div className="h-8 w-8 rounded-full bg-[#B79CFF] text-[#12072E] font-bold text-xs flex items-center justify-center shrink-0">
-                {user.avatarInitials}
-              </div>
-              {!collapsed ? (
-                <div className="min-w-0 flex-1 pr-2">
-                  <p className="text-xs font-bold text-[#F6F2FF] truncate">{user.fullName}</p>
-                  <p className="text-[11px] text-[var(--nav-muted)] truncate">{user.email}</p>
-                </div>
-              ) : null}
-            </Link>
-          ) : (
-            <Button
-              size="sm"
-              className={cn('w-full bg-[#B79CFF] text-[#12072E]', collapsed && 'px-0')}
-              onClick={() => openAuthModal()}
-            >
-              <LogIn className="h-4 w-4 shrink-0" />
-              {!collapsed ? <span>Sign In</span> : null}
-            </Button>
-          )}
-        </div>
-      </aside>
+                <LogOut className="h-5 w-5" />
+                <span className="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-150 absolute left-[calc(100%+14px)] top-1/2 -translate-y-1/2 whitespace-nowrap rounded-full bg-[var(--panel)] text-[var(--fg)] border border-[var(--border)] px-3 py-1.5 text-xs font-semibold shadow-md z-50">
+                  Sign Out
+                </span>
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => openAuthModal()}
+                title="Sign In"
+                aria-label="Sign In"
+                className="group relative h-11 w-11 rounded-full flex items-center justify-center text-white/85 hover:text-white hover:bg-white/15 transition-colors cursor-pointer"
+              >
+                <LogIn className="h-5 w-5" />
+                <span className="pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-150 absolute left-[calc(100%+14px)] top-1/2 -translate-y-1/2 whitespace-nowrap rounded-full bg-[var(--panel)] text-[var(--fg)] border border-[var(--border)] px-3 py-1.5 text-xs font-semibold shadow-md z-50">
+                  Sign In
+                </span>
+              </button>
+            )}
+          </div>
+        </aside>
+      </div>
 
       {/* Mobile Header */}
-      <header className="lg:hidden sticky top-0 z-30 h-15 bg-[var(--nav-bg)] text-[#F6F2FF] border-b border-[var(--nav-border)] px-4 flex items-center justify-between">
+      <header className="lg:hidden sticky top-0 z-30 h-15 bg-[var(--nav-bg)] text-white px-4 flex items-center justify-between shadow-[0_6px_20px_rgba(122,59,255,0.22)]">
         <Link to="/subjects" className="flex items-center gap-2.5">
-          <div className="h-9 w-9 rounded-full bg-[#0C0A14] border border-[var(--nav-border)] p-1 flex items-center justify-center overflow-hidden">
+          <div className="h-9 w-9 rounded-full bg-[#0C0A14] border border-white/25 p-1 flex items-center justify-center overflow-hidden">
             <img
-              src="/logo.jpg"
+              src="/logo.jpg?v=2"
               alt="examIT1 logo"
               className="h-full w-full object-contain rounded-full"
             />
           </div>
-          <span className="font-display font-bold text-base">
-            exam<span className="text-[#B79CFF]">IT1</span>
+          <span className="font-display font-bold text-base tracking-tight text-white">
+            examIT1
           </span>
         </Link>
         <div className="flex items-center gap-2">
           {/* Segmented Sun/Moon Pill Toggle */}
-          <div className="inline-flex items-center p-0.5 rounded-full bg-[#0C0A14]/60 border border-[var(--nav-border)]">
+          <div className="inline-flex items-center p-0.5 rounded-full bg-black/20 border border-white/15">
             <button
               type="button"
               onClick={() => setTheme('dark')}
               aria-label="Dark mode"
               className={cn(
                 'h-7 w-7 rounded-full flex items-center justify-center transition-colors cursor-pointer',
-                theme === 'dark' ? 'bg-[#B79CFF] text-[#12072E]' : 'text-[var(--nav-muted)]',
+                theme === 'dark' ? 'bg-white text-[#7A3BFF]' : 'text-white/80',
               )}
             >
               <Moon className="h-3.5 w-3.5" />
@@ -176,7 +168,7 @@ export function AppLayout() {
               aria-label="Light mode"
               className={cn(
                 'h-7 w-7 rounded-full flex items-center justify-center transition-colors cursor-pointer',
-                theme === 'light' ? 'bg-[#B79CFF] text-[#12072E]' : 'text-[var(--nav-muted)]',
+                theme === 'light' ? 'bg-white text-[#7A3BFF]' : 'text-white/80',
               )}
             >
               <Sun className="h-3.5 w-3.5" />
@@ -187,7 +179,7 @@ export function AppLayout() {
             type="button"
             onClick={() => setMobileMenuOpen((v) => !v)}
             aria-label="Open navigation menu"
-            className="h-8 w-8 rounded-full flex items-center justify-center text-[var(--nav-muted)] hover:text-[#F6F2FF] hover:bg-white/10 cursor-pointer"
+            className="h-8 w-8 rounded-full flex items-center justify-center text-white/85 hover:text-white hover:bg-white/15 cursor-pointer"
           >
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -201,17 +193,15 @@ export function AppLayout() {
           onClick={() => setMobileMenuOpen(false)}
         >
           <div
-            className="w-72 max-w-[85vw] h-full bg-[var(--nav-bg)] text-[#F6F2FF] p-4 flex flex-col border-r border-[var(--nav-border)]"
+            className="w-72 max-w-[85vw] h-full bg-[var(--nav-bg)] text-white p-4 flex flex-col"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center justify-between pb-3 mb-3 border-b border-[var(--nav-border)]">
-              <span className="font-display font-bold text-base">
-                exam<span className="text-[#B79CFF]">IT1</span>
-              </span>
+            <div className="flex items-center justify-between pb-3 mb-3 border-b border-white/15">
+              <span className="font-display font-bold text-base text-white">examIT1</span>
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}
-                className="h-8 w-8 rounded-full flex items-center justify-center text-[var(--nav-muted)]"
+                className="h-8 w-8 rounded-full flex items-center justify-center text-white/80 hover:text-white"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -228,8 +218,8 @@ export function AppLayout() {
                       cn(
                         'flex items-center gap-3 px-4 py-2.5 rounded-full text-sm font-semibold',
                         isActive
-                          ? 'bg-[#B79CFF] text-[#12072E]'
-                          : 'text-[var(--nav-muted)] hover:bg-white/10',
+                          ? 'bg-white text-[#7A3BFF]'
+                          : 'text-white/85 hover:bg-white/15',
                       )
                     }
                   >
@@ -239,19 +229,31 @@ export function AppLayout() {
                 )
               })}
             </nav>
-            {!user ? (
-              <div className="pt-3 border-t border-[var(--nav-border)]">
-                <Button
-                  className="w-full bg-[#B79CFF] text-[#12072E]"
+            <div className="pt-3 border-t border-white/15">
+              {user ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMobileMenuOpen(false)
+                    signOut()
+                  }}
+                  className="w-full h-10 rounded-full bg-white/15 hover:bg-white/25 text-white text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer"
+                >
+                  <LogOut className="h-4 w-4" /> Sign Out
+                </button>
+              ) : (
+                <button
+                  type="button"
                   onClick={() => {
                     setMobileMenuOpen(false)
                     openAuthModal()
                   }}
+                  className="w-full h-10 rounded-full bg-white text-[#7A3BFF] text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <LogIn className="h-4 w-4" /> Sign In
-                </Button>
-              </div>
-            ) : null}
+                </button>
+              )}
+            </div>
           </div>
         </div>
       ) : null}
@@ -260,16 +262,24 @@ export function AppLayout() {
       <div className="flex-1 min-w-0 flex flex-col">
         {/* Desktop Top Utility Bar */}
         <header className="hidden lg:flex items-center justify-between gap-4 h-[74px] px-8 bg-[var(--bg)]/90 backdrop-blur border-b border-[var(--border)] sticky top-0 z-20">
-          <form onSubmit={handleHeaderSearch} className="relative w-full max-w-md">
-            <Search className="h-4 w-4 text-[var(--muted)] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" />
-            <input
-              type="text"
-              value={headerSearch}
-              onChange={(e) => setHeaderSearch(e.target.value)}
-              placeholder="Search exams or subjects..."
-              className="w-full h-11 rounded-[20px] bg-[var(--panel)] border border-[var(--border)] pl-11 pr-4 text-sm text-[var(--fg)] placeholder:text-[var(--muted)] focus:outline-none focus:border-[var(--accent)] transition-colors duration-200"
-            />
-          </form>
+          <div className="flex items-center gap-5 flex-1 min-w-0">
+            <Link
+              to="/subjects"
+              className="font-display font-bold text-xl tracking-tight text-[var(--fg)] shrink-0"
+            >
+              exam<span className="text-[var(--accent)]">IT1</span>
+            </Link>
+            <form onSubmit={handleHeaderSearch} className="relative w-full max-w-md">
+              <Search className="h-4 w-4 text-[var(--muted)] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" />
+              <input
+                type="text"
+                value={headerSearch}
+                onChange={(e) => setHeaderSearch(e.target.value)}
+                placeholder="Search exams or subjects..."
+                className="w-full h-11 rounded-[20px] bg-[var(--panel)] border border-[var(--border)] pl-11 pr-4 text-sm text-[var(--fg)] placeholder:text-[var(--muted)] focus:outline-none focus:border-[var(--accent)] transition-colors duration-200"
+              />
+            </form>
+          </div>
 
           <div className="flex items-center gap-3 shrink-0">
             {/* Compact Sun/Moon Segmented Pill Toggle */}
@@ -281,7 +291,7 @@ export function AppLayout() {
               <button
                 type="button"
                 onClick={() => setTheme('dark')}
-                aria-label="Violet Noir dark mode"
+                aria-label="Dark mode"
                 className={cn(
                   'h-8 px-3 rounded-full inline-flex items-center gap-1.5 text-xs font-semibold transition-all duration-200 cursor-pointer',
                   theme === 'dark'
@@ -294,7 +304,7 @@ export function AppLayout() {
               <button
                 type="button"
                 onClick={() => setTheme('light')}
-                aria-label="Fitted Violet light mode"
+                aria-label="Light mode"
                 className={cn(
                   'h-8 px-3 rounded-full inline-flex items-center gap-1.5 text-xs font-semibold transition-all duration-200 cursor-pointer',
                   theme === 'light'
@@ -335,7 +345,7 @@ export function AppLayout() {
 
       {/* Mobile Floating Bottom Navigation Pill */}
       <nav
-        className="lg:hidden fixed bottom-3 inset-x-3 z-30 h-15 rounded-full bg-[var(--nav-bg)] border border-[var(--nav-border)] px-2 flex items-center justify-around shadow-[0_12px_30px_rgba(0,0,0,0.45)]"
+        className="lg:hidden fixed bottom-3 inset-x-3 z-30 h-15 rounded-full bg-[var(--nav-bg)] px-2 flex items-center justify-around shadow-[0_12px_30px_rgba(122,59,255,0.35)]"
         aria-label="Mobile navigation"
       >
         {MAIN_NAV_ITEMS.slice(0, 5).map((item) => {
@@ -348,8 +358,8 @@ export function AppLayout() {
                 cn(
                   'flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-full text-[11px] font-semibold min-w-[56px] transition-all duration-200',
                   isActive
-                    ? 'bg-[#B79CFF] text-[#12072E]'
-                    : 'text-[var(--nav-muted)] hover:text-[#F6F2FF]',
+                    ? 'bg-white text-[#7A3BFF]'
+                    : 'text-white/80 hover:text-white',
                 )
               }
             >
