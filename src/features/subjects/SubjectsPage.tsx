@@ -1,4 +1,4 @@
-import { ArrowRight, BookOpen, Clock, PlayCircle, Search } from 'lucide-react'
+import { ArrowRight, BookOpen, Clock, Compass, PlayCircle, RotateCcw, Search } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useExamStore } from '@/app/providers/ExamStoreProvider'
@@ -6,7 +6,7 @@ import { EmptyState } from '@/components/shared/EmptyState'
 import { Button } from '@/components/ui/Button'
 import { Card } from '@/components/ui/Card'
 import { Input } from '@/components/ui/Input'
-import { formatDuration } from '@/lib/utils'
+import { cn, formatDuration } from '@/lib/utils'
 
 interface SubjectSummary {
   name: string
@@ -14,14 +14,31 @@ interface SubjectSummary {
 }
 
 export function SubjectsPage() {
-  const { subjects: managedSubjects, exams, sessions } = useExamStore()
+  const {
+    subjects: managedSubjects,
+    exams,
+    questions,
+    sessions,
+    startPracticeSession,
+    requireAuth,
+  } = useExamStore()
   const navigate = useNavigate()
   const [query, setQuery] = useState('')
+  const [selectedMobileSubject, setSelectedMobileSubject] = useState<string | null>(null)
 
   const inProgressSession = useMemo(
     () => sessions.find((s) => s.status === 'in_progress'),
     [sessions],
   )
+  const inProgressByExam = useMemo(() => {
+    const map = new Map<string, (typeof sessions)[number]>()
+    for (const s of sessions) {
+      if (s.status === 'in_progress' && s.examId && !map.has(s.examId)) {
+        map.set(s.examId, s)
+      }
+    }
+    return map
+  }, [sessions])
   const inProgressAnswered = useMemo(() => {
     if (!inProgressSession) return 0
     return Object.values(inProgressSession.answers).filter(
@@ -61,6 +78,21 @@ export function SubjectsPage() {
     if (!q) return subjects
     return subjects.filter((s) => s.name.toLowerCase().includes(q))
   }, [subjects, query])
+
+  const activeMobileSubject = useMemo(() => {
+    if (filteredSubjects.length === 0) return null
+    if (selectedMobileSubject && filteredSubjects.some((s) => s.name === selectedMobileSubject)) {
+      return filteredSubjects.find((s) => s.name === selectedMobileSubject) ?? filteredSubjects[0]
+    }
+    return filteredSubjects[0]
+  }, [filteredSubjects, selectedMobileSubject])
+
+  const activeMobileExams = useMemo(() => {
+    if (!activeMobileSubject) return []
+    return publishedExams
+      .filter((e) => (e.subject.trim() || 'General') === activeMobileSubject.name)
+      .sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime())
+  }, [publishedExams, activeMobileSubject])
 
   return (
     <div className="space-y-6">
@@ -155,44 +187,175 @@ export function SubjectsPage() {
           }
         />
       ) : (
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {filteredSubjects.map((subject) => (
-            <Card
-              key={subject.name}
-              hoverable
-              className="flex flex-col justify-between gap-5 cursor-pointer group"
-              onClick={() => navigate(`/exams?subject=${encodeURIComponent(subject.name)}`)}
+        <>
+          {/* Mobile Segmented Tabs for Subjects */}
+          <div className="sm:hidden space-y-4">
+            <div
+              role="tablist"
+              aria-label="Subjects"
+              className="flex items-center gap-1 p-1 rounded-full bg-[var(--panel)] border border-[var(--border)] overflow-x-auto no-scrollbar"
             >
-              <div className="space-y-3.5">
-                <div className="h-12 w-12 rounded-full bg-[var(--primary-soft)] text-[var(--accent)] flex items-center justify-center shrink-0">
-                  <BookOpen className="h-5 w-5" />
-                </div>
-
-                <div>
-                  <h2 className="font-display text-lg font-bold text-[var(--fg)] leading-snug group-hover:text-[var(--accent)] transition-colors">
+              {filteredSubjects.map((subject) => {
+                const isSelected = activeMobileSubject?.name === subject.name
+                return (
+                  <button
+                    key={subject.name}
+                    type="button"
+                    role="tab"
+                    aria-selected={isSelected}
+                    onClick={() => setSelectedMobileSubject(subject.name)}
+                    className={cn(
+                      'flex-1 shrink-0 whitespace-nowrap px-3.5 py-2 rounded-full text-xs font-semibold transition-all duration-200 cursor-pointer active:scale-95',
+                      isSelected
+                        ? 'bg-[var(--accent)] text-[var(--accent-fg)] shadow-sm'
+                        : 'text-[var(--muted)] hover:text-[var(--fg)]',
+                    )}
+                  >
                     {subject.name}
-                  </h2>
-                  <p className="text-xs font-medium text-[var(--muted)] mt-1">
-                    {subject.examCount} {subject.examCount === 1 ? 'exam' : 'exams'}
-                  </p>
-                </div>
-              </div>
+                  </button>
+                )
+              })}
+            </div>
 
-              <div
-                className="pt-3.5 border-t border-[var(--border)] flex justify-end"
-                onClick={(e) => e.stopPropagation()}
-              >
-                <Button
-                  size="sm"
-                  disabled={subject.examCount === 0}
-                  onClick={() => navigate(`/exams?subject=${encodeURIComponent(subject.name)}`)}
-                >
-                  View <ArrowRight className="h-4 w-4" />
-                </Button>
+            {activeMobileSubject ? (
+              <div className="space-y-3">
+                <Card className="flex items-center justify-between gap-3 p-4">
+                  <div className="flex items-center gap-3 min-w-0">
+                    <div className="h-10 w-10 rounded-full bg-[var(--primary-soft)] text-[var(--accent)] flex items-center justify-center shrink-0">
+                      <BookOpen className="h-4.5 w-4.5" />
+                    </div>
+                    <div className="min-w-0">
+                      <h2 className="font-display text-base font-bold text-[var(--fg)] truncate">
+                        {activeMobileSubject.name}
+                      </h2>
+                      <p className="text-xs font-medium text-[var(--muted)]">
+                        {activeMobileSubject.examCount}{' '}
+                        {activeMobileSubject.examCount === 1 ? 'exam' : 'exams'}
+                      </p>
+                    </div>
+                  </div>
+                  <Button
+                    size="sm"
+                    disabled={activeMobileSubject.examCount === 0}
+                    onClick={() =>
+                      navigate(`/exams?subject=${encodeURIComponent(activeMobileSubject.name)}`)
+                    }
+                  >
+                    View <ArrowRight className="h-3.5 w-3.5" />
+                  </Button>
+                </Card>
+
+                {activeMobileExams.length > 0 ? (
+                  <div className="violet-sheet overflow-hidden divide-y divide-[var(--sheet-border)]">
+                    {activeMobileExams.map((exam) => {
+                      const examQuestions = questions.filter((q) => q.examId === exam.id)
+                      const existingSession = inProgressByExam.get(exam.id)
+                      return (
+                        <div key={exam.id} className="p-4 space-y-3">
+                          <div className="min-w-0">
+                            <h3 className="font-display text-sm font-bold text-[var(--sheet-fg)] leading-snug">
+                              {exam.title}
+                            </h3>
+                            <p className="text-xs text-[var(--sheet-muted)] mt-0.5">
+                              {exam.examType} · {exam.academicYear} · {examQuestions.length} Qs
+                            </p>
+                          </div>
+
+                          <div className="flex items-center gap-2">
+                            <Button
+                              size="sm"
+                              variant="outline"
+                              className="flex-1 bg-white text-[#1A1033] border-[#E4DCFA] hover:bg-[#F5F2FF]"
+                              onClick={() => navigate(`/explorer?examId=${exam.id}`)}
+                            >
+                              <Compass className="h-3.5 w-3.5" /> Questions
+                            </Button>
+
+                            {existingSession ? (
+                              <Button
+                                size="sm"
+                                className="flex-1"
+                                onClick={() =>
+                                  requireAuth(() =>
+                                    navigate(`/practice/session/${existingSession.id}`),
+                                  )
+                                }
+                              >
+                                <RotateCcw className="h-3.5 w-3.5" /> Resume
+                              </Button>
+                            ) : (
+                              <Button
+                                size="sm"
+                                className="flex-1"
+                                disabled={examQuestions.length === 0}
+                                onClick={() =>
+                                  requireAuth(() => {
+                                    const session = startPracticeSession({
+                                      examId: exam.id,
+                                      title: exam.title,
+                                      questionIds: examQuestions.map((q) => q.id),
+                                      mode: 'practice',
+                                      questionOrder: 'original',
+                                      answerOrder: 'original',
+                                      timeLimitMinutes: null,
+                                    })
+                                    navigate(`/practice/session/${session.id}`)
+                                  })
+                                }
+                              >
+                                <PlayCircle className="h-3.5 w-3.5" /> Practice
+                              </Button>
+                            )}
+                          </div>
+                        </div>
+                      )
+                    })}
+                  </div>
+                ) : null}
               </div>
-            </Card>
-          ))}
-        </div>
+            ) : null}
+          </div>
+
+          {/* Tablet & Desktop Subject Grid */}
+          <div className="hidden sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {filteredSubjects.map((subject) => (
+              <Card
+                key={subject.name}
+                hoverable
+                className="flex flex-col justify-between gap-5 cursor-pointer group"
+                onClick={() => navigate(`/exams?subject=${encodeURIComponent(subject.name)}`)}
+              >
+                <div className="space-y-3.5">
+                  <div className="h-12 w-12 rounded-full bg-[var(--primary-soft)] text-[var(--accent)] flex items-center justify-center shrink-0">
+                    <BookOpen className="h-5 w-5" />
+                  </div>
+
+                  <div>
+                    <h2 className="font-display text-lg font-bold text-[var(--fg)] leading-snug group-hover:text-[var(--accent)] transition-colors">
+                      {subject.name}
+                    </h2>
+                    <p className="text-xs font-medium text-[var(--muted)] mt-1">
+                      {subject.examCount} {subject.examCount === 1 ? 'exam' : 'exams'}
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  className="pt-3.5 border-t border-[var(--border)] flex justify-end"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <Button
+                    size="sm"
+                    disabled={subject.examCount === 0}
+                    onClick={() => navigate(`/exams?subject=${encodeURIComponent(subject.name)}`)}
+                  >
+                    View <ArrowRight className="h-4 w-4" />
+                  </Button>
+                </div>
+              </Card>
+            ))}
+          </div>
+        </>
       )}
     </div>
   )
