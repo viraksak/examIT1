@@ -288,6 +288,46 @@ export const GENERATED_EXAMS: Exam[] = [
     ],
     "createdAt": "2026-12-18T16:21:39.457Z",
     "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221",
+    "ownerId": "project",
+    "title": "SE Final Mock Test 20221",
+    "university": "examIT1",
+    "subject": "Software Engineering",
+    "academicYear": "2026",
+    "semester": "Main",
+    "examType": "Final",
+    "description": "",
+    "processingStatus": "verified",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 60,
+    "verifiedCount": 60,
+    "documents": [
+      {
+        "id": "doc_software_engineering_se_final_mock_test_20221",
+        "examId": "exam_software_engineering_se_final_mock_test_20221",
+        "fileName": "SE_Final_Mock_Test_20221.txt",
+        "mimeType": "text/plain",
+        "fileSize": 20071,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Software%20Engineering/SE_Final_Mock_Test_20221.txt",
+        "uploadedAt": "2026-12-20T04:07:00.233Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_software_engineering_se_final_mock_test_20221_p1",
+        "documentId": "doc_software_engineering_se_final_mock_test_20221",
+        "pageNumber": 1,
+        "extractedText": "Câu 1: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)\r\na. Quản lý các phiển bản của hệ thống (versions)\r\n*** b. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***\r\nc. Quản lý tất cả các yếu tố trên\r\nd. Là quản lý con người\r\n\r\nCâu 2: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)\r\na. Mũi tên\r\nb. Hình chữ nhật\r\nc. Tam giác\r\n*** d. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 3: Git Pull là sự kết hợp của: (Select one)\r\na. commit và merge\r\nb. branch và checkout\r\nc. add và commit\r\n*** d. fetch và merge [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 4: Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)\r\na. Windows, Office, Unikey\r\nb. MySQL, Access, Python\r\nc. Tất cả các lựa chọn trên đều đúng\r\n*** d. Windows, Partition Magic, Antivirus, File Management [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 5: Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả? (Select one)\r\na. Kiểm thử đơn vị\r\nb. Tái cấu trúc mã nguồn\r\nc. Gỡ lỗi mã nguồn\r\n*** d. Rà soát mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 6: Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one)\r\n[img: images/thithu20221_q6.png]\r\na. Kiến trúc lấy dữ liệu làm trung tâm\r\n*** b. Kiến trúc luồng dữ liệu (đường ống và bộ lọc) [ĐÁP ÁN ĐÚNG] ***\r\nc. Kiến trúc gọi và trả về\r\nd. Kiến trúc phân lớp\r\n\r\nCâu 7: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)\r\na. Là người quản lý dự án (PM)\r\nb. Là QA Leader\r\n*** c. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***\r\nd. Là đại diện từ phía khách hàng\r\n\r\nCâu 8: Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)\r\na. Waterfall\r\n*** b. Spiral [ĐÁP ÁN ĐÚNG] ***\r\nc. Prototype\r\nd. RAD\r\n\r\nCâu 9: Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one)\r\n[img: images/thithu20221_q9.png]\r\na. A và B cùng thực hiện Y cùng nhau\r\nb. A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z\r\n*** c. A và B có thể thực hiện Z một cách riêng biệt [ĐÁP ÁN ĐÚNG] ***\r\nd. A và B thực hiện Z đồng thời\r\n\r\nCâu 10: Rủi ro của quá trình phát triển phần mềm đến từ việc (Select one)\r\n*** a. Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu [ĐÁP ÁN ĐÚNG] ***\r\nb. Giao diện của phần mềm gây khó hiểu cho người dùng\r\nc. Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng\r\nd. Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm\r\n\r\nCâu 11: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)\r\n*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***\r\nb. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác\r\nc. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm\r\nd. Phần mềm thường xuyên phải đối mặt với sự thay đổi\r\n\r\nCâu 12: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)\r\na. Waterfall & RAD\r\nb. Waterfall & Spiral\r\nc. Incremental & Prototype\r\n*** d. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 13: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)\r\na. Đúng\r\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 14: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)\r\n*** a. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***\r\nb. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại\r\nc. Một tài liệu kiến trúc giải pháp\r\nd. Các wireframes thiết kế giao diện người dùng\r\n\r\nCâu 15: Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? (Select one)\r\na. Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc\r\nb. Chỉ cần ước lượng về thời gian hoàn thành các công việc\r\nc. Đồ thị mạng và ma trận trách nhiệm của các thành viên\r\n*** d. Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram) [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 16: Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)\r\na. Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả\r\n*** b. Chú thích cho từng dòng lệnh trong mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\nc. Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết\r\nd. Mỗi function/method phải có một nhiệm vụ rõ ràng\r\n\r\nCâu 17: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)\r\n*** a. -b [ĐÁP ÁN ĐÚNG] ***\r\nb. -new\r\nc. -n\r\nd. -new-branch\r\n\r\nCâu 18: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)\r\n*** a. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***\r\nb. Đảm bảo chất lượng\r\nc. Quản lý chất lượng\r\nd. Verification - Xác minh\r\n\r\nCâu 19: Lựa chọn đáp án không phải là ràng buộc của một dự án. (Select one)\r\n*** a. Đội nhóm phát triển [ĐÁP ÁN ĐÚNG] ***\r\nb. Phạm vi dự án\r\nc. Ngân sách dự án\r\nd. Tài nguyên dự án\r\n\r\nCâu 20: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)\r\na. EFT\r\nb. LST\r\nc. EST\r\n*** d. LFT [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 21: Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là: (Select one)\r\na. Kiểm tra độ chính xác của chương trình so với yêu cầu\r\nb. Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình\r\n*** c. Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì [ĐÁP ÁN ĐÚNG] ***\r\nd. Trực quan hóa các module chương trình\r\n\r\nCâu 22: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)\r\na. Waterfall & RAD\r\n*** b. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***\r\nc. Waterfall & Spiral\r\nd. Incremental & Prototype\r\n\r\nCâu 23: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)\r\na. Đúng\r\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 24: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)\r\n*** a. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***\r\nb. Verification - Xác minh\r\nc. Quản lý chất lượng\r\nd. Đảm bảo chất lượng\r\n\r\nCâu 25: Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one)\r\n[img: images/thithu20221_q25.png]\r\n*** a. A và B có thể thực hiện Z một cách riêng biệt [ĐÁP ÁN ĐÚNG] ***\r\nb. A và B cùng thực hiện Y cùng nhau\r\nc. A và B thực hiện Z đồng thời\r\nd. A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z\r\n\r\nCâu 26: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)\r\na. EFT\r\nb. EST\r\nc. LST\r\n*** d. LFT [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 27: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)\r\na. Quản lý tất cả các yếu tố trên\r\nb. Quản lý các phiển bản của hệ thống (versions)\r\n*** c. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***\r\nd. Là quản lý con ngừoi\r\n\r\nCâu 28: Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one)\r\n[img: images/thithu20221_q28.png]\r\na. Kiến trúc lấy dữ liệu làm trung tâm\r\nb. Kiến trúc phân lớp\r\n*** c. Kiến trúc luồng dữ liệu (đường ống và bộ lọc) [ĐÁP ÁN ĐÚNG] ***\r\nd. Kiến trúc gọi và trả về\r\n\r\nCâu 29: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)\r\n*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***\r\nb. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác\r\nc. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm\r\nd. Phần mềm thường xuyên phải đối mặt với sự thay đổi\r\n\r\nCâu 30: Git Pull là sự kết hợp của: (Select one)\r\n*** a. fetch và merge [ĐÁP ÁN ĐÚNG] ***\r\nb. branch và checkout\r\nc. commit và merge\r\nd. add và commit\r\n\r\nCâu 31: Kiểm thử chấp nhận được thực hiện ở phía khách hàng, tại môi trường làm việc của khách hàng được gọi là (Select one)\r\n*** a. Kiểm thử beta [ĐÁP ÁN ĐÚNG] ***\r\nb. Kiểm thử hộp xám\r\nc. Kiểm thử hồi quy\r\nd. Kiểm thử hộp trắng\r\n\r\nCâu 32: Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: (Select one)\r\na. Giao diện\r\nb. Kiến trúc\r\n*** c. Tất cả các đáp án [ĐÁP ÁN ĐÚNG] ***\r\nd. Dữ liệu\r\n\r\nCâu 33: Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả? (Select one)\r\n*** a. Rà soát mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\nb. Kiểm thử đơn vị\r\nc. Tái cấu trúc mã nguồn\r\nd. Gỡ lỗi mã nguồn\r\n\r\nCâu 34: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)\r\na. -new-branch\r\nb. -n\r\nc. -new\r\n*** d. -b [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 35: Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)\r\n*** a. Chú thích cho từng dòng lệnh trong mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\nb. Mỗi function/method phải có một nhiệm vụ rõ ràng\r\nc. Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả\r\nd. Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết\r\n\r\nCâu 36: Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)\r\na. Tuần tự và lặp kiểu tăng trưởng\r\n*** b. Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng [ĐÁP ÁN ĐÚNG] ***\r\nc. Đánh giá tuần tự\r\nd. Giao diện người dùng được đánh giá lặp qua nhiều vòng\r\n\r\nCâu 37: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)\r\na. Hình chữ nhật\r\nb. Mũi tên\r\n*** c. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***\r\nd. Tam giác\r\n\r\nCâu 38: Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)\r\na. Tăng dần - Incremental\r\nb. Tuyến tính - Linear\r\n*** c. Incremental & Iterative [ĐÁP ÁN ĐÚNG] ***\r\nd. Lặp - Iterative\r\n\r\nCâu 39: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)\r\na. Một tài liệu kiến trúc giải pháp\r\nb. Các wireframes thiết kế giao diện người dùng\r\n*** c. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***\r\nd. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại\r\n\r\nCâu 40: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)\r\na. Là đại diện từ phía khách hàng\r\nb. Là người quản lý dự án (PM)\r\n*** c. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***\r\nd. Là QA Leader\r\n\r\nCâu 41: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)\r\n*** a. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***\r\nb. Tam giác\r\nc. Mũi tên\r\nd. Hình chữ nhật\r\n\r\nCâu 42: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)\r\n*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***\r\nb. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác\r\nc. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm\r\nd. Phần mềm thường xuyên phải đối mặt với sự thay đổi\r\n\r\nCâu 43: Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: (Select one)\r\na. Kiến trúc\r\nb. Giao diện\r\n*** c. Tất cả các đáp án [ĐÁP ÁN ĐÚNG] ***\r\nd. Dữ liệu\r\n\r\nCâu 44: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)\r\n*** a. LFT [ĐÁP ÁN ĐÚNG] ***\r\nb. EST\r\nc. EFT\r\nd. LST\r\n\r\nCâu 45: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)\r\na. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại\r\n*** b. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***\r\nc. Các wireframes thiết kế giao diện người dùng\r\nd. Một tài liệu kiến trúc giải pháp\r\n\r\nCâu 46: Đâu là bước đầu tiên trong quá trình phân tích yêu cầu phần mềm? (Select one)\r\na. Thu thập các yêu cầu\r\nb. Tất cả các lựa chọn trên đều đúng\r\nc. Liệt kê các yêu cầu\r\n*** d. Xác định các bên liên quan trong hệ thống [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 47: Git Pull là sự kết hợp của: (Select one)\r\na. branch và checkout\r\n*** b. fetch và merge [ĐÁP ÁN ĐÚNG] ***\r\nc. add và commit\r\nd. commit và merge\r\n\r\nCâu 48: Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? (Select one)\r\na. Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc\r\nb. Đồ thị mạng và ma trận trách nhiệm của các thành viên\r\nc. Chỉ cần ước lượng về thời gian hoàn thành các công việc\r\n*** d. Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram) [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 49: Lựa chọn đáp án không phải là ràng buộc của một dự án. (Select one)\r\na. Phạm vi dự án\r\nb. Tài nguyên dự án\r\nc. Ngân sách dự án\r\n*** d. Đội nhóm phát triển [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 50: Rủi ro của quá trình phát triển phần mềm đến từ việc ....... (Select one)\r\na. Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm\r\nb. Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng\r\nc. Giao diện của phần mềm gây khó hiểu cho người dùng\r\n*** d. Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 51: Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)\r\na. Tăng dần - Incremental\r\nb. Lặp - Iterative\r\n*** c. Incremental & Iterative [ĐÁP ÁN ĐÚNG] ***\r\nd. Tuyến tính - Linear\r\n\r\nCâu 52: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)\r\na. Đúng\r\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 53: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)\r\na. Là quản lý con ngừoi\r\n*** b. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***\r\nc. Quản lý tất cả các yếu tố trên\r\nd. Quản lý các phiển bản của hệ thống (versions)\r\n\r\nCâu 54: Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)\r\na. Đánh giá tuần tự\r\nb. Tuần tự và lặp kiểu tăng trưởng\r\n*** c. Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng [ĐÁP ÁN ĐÚNG] ***\r\nd. Giao diện người dùng được đánh giá lặp qua nhiều vòng\r\n\r\nCâu 55: Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)\r\na. MySQL, Access, Python\r\nb. Tất cả các lựa chọn trên đều đúng\r\n*** c. Windows, Partition Magic, Antivirus, File Management [ĐÁP ÁN ĐÚNG] ***\r\nd. Windows, Office, Unikey\r\n\r\nCâu 56: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)\r\n*** a. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***\r\nb. Waterfall & RAD\r\nc. Incremental & Prototype\r\nd. Waterfall & Spiral\r\n\r\nCâu 57: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)\r\na. Đảm bảo chất lượng\r\nb. Verification - Xác minh\r\n*** c. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***\r\nd. Quản lý chất lượng\r\n\r\nCâu 58: Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)\r\n*** a. Spiral [ĐÁP ÁN ĐÚNG] ***\r\nb. Prototype\r\nc. RAD\r\nd. Waterfall\r\n\r\nCâu 59: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)\r\na. Là QA Leader\r\n*** b. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***\r\nc. Là người quản lý dự án (PM)\r\nd. Là đại diện từ phía khách hàng\r\n\r\nCâu 60: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)\r\n*** a. -b [ĐÁP ÁN ĐÚNG] ***\r\nb. -new\r\nc. -n\r\nd. -new-branch"
+      }
+    ],
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
   }
 ]
 
@@ -11979,6 +12019,2604 @@ export const GENERATED_QUESTIONS: Question[] = [
     "hasAnswerKey": true,
     "createdAt": "2026-12-18T16:21:39.457Z",
     "updatedAt": "2026-12-18T16:21:39.457Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q1",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 1,
+    "text": "Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q1_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q1",
+        "label": "A",
+        "text": "Quản lý các phiển bản của hệ thống (versions)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q1_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q1",
+        "label": "B",
+        "text": "Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q1_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q1",
+        "label": "C",
+        "text": "Quản lý tất cả các yếu tố trên",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q1_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q1",
+        "label": "D",
+        "text": "Là quản lý con người",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q2",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 2,
+    "text": "Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q2_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q2",
+        "label": "A",
+        "text": "Mũi tên",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q2_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q2",
+        "label": "B",
+        "text": "Hình chữ nhật",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q2_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q2",
+        "label": "C",
+        "text": "Tam giác",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q2_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q2",
+        "label": "D",
+        "text": "Khoanh tròn",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q3",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 3,
+    "text": "Git Pull là sự kết hợp của: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q3_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q3",
+        "label": "A",
+        "text": "commit và merge",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q3_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q3",
+        "label": "B",
+        "text": "branch và checkout",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q3_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q3",
+        "label": "C",
+        "text": "add và commit",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q3_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q3",
+        "label": "D",
+        "text": "fetch và merge",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q4",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 4,
+    "text": "Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q4_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q4",
+        "label": "A",
+        "text": "Windows, Office, Unikey",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q4_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q4",
+        "label": "B",
+        "text": "MySQL, Access, Python",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q4_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q4",
+        "label": "C",
+        "text": "Tất cả các lựa chọn trên đều đúng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q4_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q4",
+        "label": "D",
+        "text": "Windows, Partition Magic, Antivirus, File Management",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q5",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 5,
+    "text": "Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q5_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q5",
+        "label": "A",
+        "text": "Kiểm thử đơn vị",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q5_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q5",
+        "label": "B",
+        "text": "Tái cấu trúc mã nguồn",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q5_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q5",
+        "label": "C",
+        "text": "Gỡ lỗi mã nguồn",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q5_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q5",
+        "label": "D",
+        "text": "Rà soát mã nguồn",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q6",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 6,
+    "text": "Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/thithu20221_q6.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q6_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q6",
+        "label": "A",
+        "text": "Kiến trúc lấy dữ liệu làm trung tâm",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q6_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q6",
+        "label": "B",
+        "text": "Kiến trúc luồng dữ liệu (đường ống và bộ lọc)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q6_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q6",
+        "label": "C",
+        "text": "Kiến trúc gọi và trả về",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q6_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q6",
+        "label": "D",
+        "text": "Kiến trúc phân lớp",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q7",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 7,
+    "text": "Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q7_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q7",
+        "label": "A",
+        "text": "Là người quản lý dự án (PM)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q7_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q7",
+        "label": "B",
+        "text": "Là QA Leader",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q7_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q7",
+        "label": "C",
+        "text": "Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q7_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q7",
+        "label": "D",
+        "text": "Là đại diện từ phía khách hàng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q8",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 8,
+    "text": "Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q8_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q8",
+        "label": "A",
+        "text": "Waterfall",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q8_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q8",
+        "label": "B",
+        "text": "Spiral",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q8_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q8",
+        "label": "C",
+        "text": "Prototype",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q8_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q8",
+        "label": "D",
+        "text": "RAD",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q9",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 9,
+    "text": "Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one) ![Exam diagram](/exams/Software%20Engineering/images/thithu20221_q9.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q9_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q9",
+        "label": "A",
+        "text": "A và B cùng thực hiện Y cùng nhau",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q9_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q9",
+        "label": "B",
+        "text": "A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q9_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q9",
+        "label": "C",
+        "text": "A và B có thể thực hiện Z một cách riêng biệt",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q9_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q9",
+        "label": "D",
+        "text": "A và B thực hiện Z đồng thời",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q10",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 10,
+    "text": "Rủi ro của quá trình phát triển phần mềm đến từ việc (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q10_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q10",
+        "label": "A",
+        "text": "Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q10_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q10",
+        "label": "B",
+        "text": "Giao diện của phần mềm gây khó hiểu cho người dùng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q10_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q10",
+        "label": "C",
+        "text": "Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q10_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q10",
+        "label": "D",
+        "text": "Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q11",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 11,
+    "text": "Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q11_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q11",
+        "label": "A",
+        "text": "Phần mềm có chi phí phát triển rất cao",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q11_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q11",
+        "label": "B",
+        "text": "Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q11_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q11",
+        "label": "C",
+        "text": "Phần mềm là hàng hoá vô hình, được phát triển theo nhóm",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q11_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q11",
+        "label": "D",
+        "text": "Phần mềm thường xuyên phải đối mặt với sự thay đổi",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q12",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 12,
+    "text": "Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q12_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q12",
+        "label": "A",
+        "text": "Waterfall & RAD",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q12_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q12",
+        "label": "B",
+        "text": "Waterfall & Spiral",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q12_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q12",
+        "label": "C",
+        "text": "Incremental & Prototype",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q12_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q12",
+        "label": "D",
+        "text": "Spiral & Prototype",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q13",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 13,
+    "text": "Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)",
+    "type": "true_false",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q13_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q13",
+        "label": "A",
+        "text": "Đúng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q13_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q13",
+        "label": "B",
+        "text": "Sai",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q14",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 14,
+    "text": "Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q14_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q14",
+        "label": "A",
+        "text": "Một thành phần gia tăng của phần mềm đang phát triển",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q14_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q14",
+        "label": "B",
+        "text": "Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q14_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q14",
+        "label": "C",
+        "text": "Một tài liệu kiến trúc giải pháp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q14_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q14",
+        "label": "D",
+        "text": "Các wireframes thiết kế giao diện người dùng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q15",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 15,
+    "text": "Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q15_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q15",
+        "label": "A",
+        "text": "Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q15_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q15",
+        "label": "B",
+        "text": "Chỉ cần ước lượng về thời gian hoàn thành các công việc",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q15_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q15",
+        "label": "C",
+        "text": "Đồ thị mạng và ma trận trách nhiệm của các thành viên",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q15_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q15",
+        "label": "D",
+        "text": "Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q16",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 16,
+    "text": "Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q16_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q16",
+        "label": "A",
+        "text": "Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q16_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q16",
+        "label": "B",
+        "text": "Chú thích cho từng dòng lệnh trong mã nguồn",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q16_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q16",
+        "label": "C",
+        "text": "Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q16_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q16",
+        "label": "D",
+        "text": "Mỗi function/method phải có một nhiệm vụ rõ ràng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q17",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 17,
+    "text": "Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q17_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q17",
+        "label": "A",
+        "text": "-b",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q17_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q17",
+        "label": "B",
+        "text": "-new",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q17_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q17",
+        "label": "C",
+        "text": "-n",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q17_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q17",
+        "label": "D",
+        "text": "-new-branch",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q18",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 18,
+    "text": "Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q18_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q18",
+        "label": "A",
+        "text": "Validation - Kiểm chứng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q18_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q18",
+        "label": "B",
+        "text": "Đảm bảo chất lượng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q18_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q18",
+        "label": "C",
+        "text": "Quản lý chất lượng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q18_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q18",
+        "label": "D",
+        "text": "Verification - Xác minh",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q19",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 19,
+    "text": "Lựa chọn đáp án không phải là ràng buộc của một dự án. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q19_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q19",
+        "label": "A",
+        "text": "Đội nhóm phát triển",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q19_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q19",
+        "label": "B",
+        "text": "Phạm vi dự án",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q19_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q19",
+        "label": "C",
+        "text": "Ngân sách dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q19_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q19",
+        "label": "D",
+        "text": "Tài nguyên dự án",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q20",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 20,
+    "text": "Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q20_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q20",
+        "label": "A",
+        "text": "EFT",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q20_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q20",
+        "label": "B",
+        "text": "LST",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q20_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q20",
+        "label": "C",
+        "text": "EST",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q20_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q20",
+        "label": "D",
+        "text": "LFT",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q21",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 21,
+    "text": "Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q21_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q21",
+        "label": "A",
+        "text": "Kiểm tra độ chính xác của chương trình so với yêu cầu",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q21_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q21",
+        "label": "B",
+        "text": "Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q21_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q21",
+        "label": "C",
+        "text": "Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q21_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q21",
+        "label": "D",
+        "text": "Trực quan hóa các module chương trình",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q22",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 22,
+    "text": "Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q22_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q22",
+        "label": "A",
+        "text": "Waterfall & RAD",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q22_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q22",
+        "label": "B",
+        "text": "Spiral & Prototype",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q22_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q22",
+        "label": "C",
+        "text": "Waterfall & Spiral",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q22_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q22",
+        "label": "D",
+        "text": "Incremental & Prototype",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q23",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 23,
+    "text": "Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)",
+    "type": "true_false",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q23_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q23",
+        "label": "A",
+        "text": "Đúng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q23_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q23",
+        "label": "B",
+        "text": "Sai",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q24",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 24,
+    "text": "Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q24_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q24",
+        "label": "A",
+        "text": "Validation - Kiểm chứng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q24_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q24",
+        "label": "B",
+        "text": "Verification - Xác minh",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q24_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q24",
+        "label": "C",
+        "text": "Quản lý chất lượng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q24_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q24",
+        "label": "D",
+        "text": "Đảm bảo chất lượng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q25",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 25,
+    "text": "Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one) ![Exam diagram](/exams/Software%20Engineering/images/thithu20221_q25.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q25_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q25",
+        "label": "A",
+        "text": "A và B có thể thực hiện Z một cách riêng biệt",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q25_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q25",
+        "label": "B",
+        "text": "A và B cùng thực hiện Y cùng nhau",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q25_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q25",
+        "label": "C",
+        "text": "A và B thực hiện Z đồng thời",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q25_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q25",
+        "label": "D",
+        "text": "A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q26",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 26,
+    "text": "Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q26_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q26",
+        "label": "A",
+        "text": "EFT",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q26_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q26",
+        "label": "B",
+        "text": "EST",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q26_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q26",
+        "label": "C",
+        "text": "LST",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q26_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q26",
+        "label": "D",
+        "text": "LFT",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q27",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 27,
+    "text": "Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q27_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q27",
+        "label": "A",
+        "text": "Quản lý tất cả các yếu tố trên",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q27_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q27",
+        "label": "B",
+        "text": "Quản lý các phiển bản của hệ thống (versions)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q27_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q27",
+        "label": "C",
+        "text": "Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q27_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q27",
+        "label": "D",
+        "text": "Là quản lý con ngừoi",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q28",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 28,
+    "text": "Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/thithu20221_q28.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q28_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q28",
+        "label": "A",
+        "text": "Kiến trúc lấy dữ liệu làm trung tâm",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q28_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q28",
+        "label": "B",
+        "text": "Kiến trúc phân lớp",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q28_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q28",
+        "label": "C",
+        "text": "Kiến trúc luồng dữ liệu (đường ống và bộ lọc)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q28_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q28",
+        "label": "D",
+        "text": "Kiến trúc gọi và trả về",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q29",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 29,
+    "text": "Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q29_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q29",
+        "label": "A",
+        "text": "Phần mềm có chi phí phát triển rất cao",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q29_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q29",
+        "label": "B",
+        "text": "Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q29_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q29",
+        "label": "C",
+        "text": "Phần mềm là hàng hoá vô hình, được phát triển theo nhóm",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q29_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q29",
+        "label": "D",
+        "text": "Phần mềm thường xuyên phải đối mặt với sự thay đổi",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q30",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 30,
+    "text": "Git Pull là sự kết hợp của: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q30_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q30",
+        "label": "A",
+        "text": "fetch và merge",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q30_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q30",
+        "label": "B",
+        "text": "branch và checkout",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q30_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q30",
+        "label": "C",
+        "text": "commit và merge",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q30_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q30",
+        "label": "D",
+        "text": "add và commit",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q31",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 31,
+    "text": "Kiểm thử chấp nhận được thực hiện ở phía khách hàng, tại môi trường làm việc của khách hàng được gọi là (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q31_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q31",
+        "label": "A",
+        "text": "Kiểm thử beta",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q31_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q31",
+        "label": "B",
+        "text": "Kiểm thử hộp xám",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q31_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q31",
+        "label": "C",
+        "text": "Kiểm thử hồi quy",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q31_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q31",
+        "label": "D",
+        "text": "Kiểm thử hộp trắng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q32",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 32,
+    "text": "Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q32_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q32",
+        "label": "A",
+        "text": "Giao diện",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q32_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q32",
+        "label": "B",
+        "text": "Kiến trúc",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q32_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q32",
+        "label": "C",
+        "text": "Tất cả các đáp án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q32_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q32",
+        "label": "D",
+        "text": "Dữ liệu",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q33",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 33,
+    "text": "Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q33_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q33",
+        "label": "A",
+        "text": "Rà soát mã nguồn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q33_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q33",
+        "label": "B",
+        "text": "Kiểm thử đơn vị",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q33_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q33",
+        "label": "C",
+        "text": "Tái cấu trúc mã nguồn",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q33_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q33",
+        "label": "D",
+        "text": "Gỡ lỗi mã nguồn",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q34",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 34,
+    "text": "Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q34_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q34",
+        "label": "A",
+        "text": "-new-branch",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q34_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q34",
+        "label": "B",
+        "text": "-n",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q34_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q34",
+        "label": "C",
+        "text": "-new",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q34_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q34",
+        "label": "D",
+        "text": "-b",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q35",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 35,
+    "text": "Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q35_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q35",
+        "label": "A",
+        "text": "Chú thích cho từng dòng lệnh trong mã nguồn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q35_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q35",
+        "label": "B",
+        "text": "Mỗi function/method phải có một nhiệm vụ rõ ràng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q35_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q35",
+        "label": "C",
+        "text": "Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q35_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q35",
+        "label": "D",
+        "text": "Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q36",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 36,
+    "text": "Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q36_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q36",
+        "label": "A",
+        "text": "Tuần tự và lặp kiểu tăng trưởng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q36_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q36",
+        "label": "B",
+        "text": "Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q36_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q36",
+        "label": "C",
+        "text": "Đánh giá tuần tự",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q36_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q36",
+        "label": "D",
+        "text": "Giao diện người dùng được đánh giá lặp qua nhiều vòng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q37",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 37,
+    "text": "Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q37_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q37",
+        "label": "A",
+        "text": "Hình chữ nhật",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q37_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q37",
+        "label": "B",
+        "text": "Mũi tên",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q37_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q37",
+        "label": "C",
+        "text": "Khoanh tròn",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q37_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q37",
+        "label": "D",
+        "text": "Tam giác",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q38",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 38,
+    "text": "Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q38_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q38",
+        "label": "A",
+        "text": "Tăng dần - Incremental",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q38_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q38",
+        "label": "B",
+        "text": "Tuyến tính - Linear",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q38_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q38",
+        "label": "C",
+        "text": "Incremental & Iterative",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q38_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q38",
+        "label": "D",
+        "text": "Lặp - Iterative",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q39",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 39,
+    "text": "Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q39_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q39",
+        "label": "A",
+        "text": "Một tài liệu kiến trúc giải pháp",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q39_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q39",
+        "label": "B",
+        "text": "Các wireframes thiết kế giao diện người dùng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q39_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q39",
+        "label": "C",
+        "text": "Một thành phần gia tăng của phần mềm đang phát triển",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q39_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q39",
+        "label": "D",
+        "text": "Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q40",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 40,
+    "text": "Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q40_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q40",
+        "label": "A",
+        "text": "Là đại diện từ phía khách hàng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q40_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q40",
+        "label": "B",
+        "text": "Là người quản lý dự án (PM)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q40_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q40",
+        "label": "C",
+        "text": "Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q40_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q40",
+        "label": "D",
+        "text": "Là QA Leader",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q41",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 41,
+    "text": "Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q41_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q41",
+        "label": "A",
+        "text": "Khoanh tròn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q41_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q41",
+        "label": "B",
+        "text": "Tam giác",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q41_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q41",
+        "label": "C",
+        "text": "Mũi tên",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q41_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q41",
+        "label": "D",
+        "text": "Hình chữ nhật",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q42",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 42,
+    "text": "Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q42_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q42",
+        "label": "A",
+        "text": "Phần mềm có chi phí phát triển rất cao",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q42_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q42",
+        "label": "B",
+        "text": "Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q42_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q42",
+        "label": "C",
+        "text": "Phần mềm là hàng hoá vô hình, được phát triển theo nhóm",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q42_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q42",
+        "label": "D",
+        "text": "Phần mềm thường xuyên phải đối mặt với sự thay đổi",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q43",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 43,
+    "text": "Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q43_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q43",
+        "label": "A",
+        "text": "Kiến trúc",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q43_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q43",
+        "label": "B",
+        "text": "Giao diện",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q43_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q43",
+        "label": "C",
+        "text": "Tất cả các đáp án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q43_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q43",
+        "label": "D",
+        "text": "Dữ liệu",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q44",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 44,
+    "text": "Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q44_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q44",
+        "label": "A",
+        "text": "LFT",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q44_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q44",
+        "label": "B",
+        "text": "EST",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q44_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q44",
+        "label": "C",
+        "text": "EFT",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q44_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q44",
+        "label": "D",
+        "text": "LST",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q45",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 45,
+    "text": "Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q45_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q45",
+        "label": "A",
+        "text": "Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q45_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q45",
+        "label": "B",
+        "text": "Một thành phần gia tăng của phần mềm đang phát triển",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q45_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q45",
+        "label": "C",
+        "text": "Các wireframes thiết kế giao diện người dùng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q45_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q45",
+        "label": "D",
+        "text": "Một tài liệu kiến trúc giải pháp",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q46",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 46,
+    "text": "Đâu là bước đầu tiên trong quá trình phân tích yêu cầu phần mềm? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q46_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q46",
+        "label": "A",
+        "text": "Thu thập các yêu cầu",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q46_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q46",
+        "label": "B",
+        "text": "Tất cả các lựa chọn trên đều đúng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q46_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q46",
+        "label": "C",
+        "text": "Liệt kê các yêu cầu",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q46_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q46",
+        "label": "D",
+        "text": "Xác định các bên liên quan trong hệ thống",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q47",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 47,
+    "text": "Git Pull là sự kết hợp của: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q47_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q47",
+        "label": "A",
+        "text": "branch và checkout",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q47_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q47",
+        "label": "B",
+        "text": "fetch và merge",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q47_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q47",
+        "label": "C",
+        "text": "add và commit",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q47_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q47",
+        "label": "D",
+        "text": "commit và merge",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q48",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 48,
+    "text": "Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q48_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q48",
+        "label": "A",
+        "text": "Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q48_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q48",
+        "label": "B",
+        "text": "Đồ thị mạng và ma trận trách nhiệm của các thành viên",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q48_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q48",
+        "label": "C",
+        "text": "Chỉ cần ước lượng về thời gian hoàn thành các công việc",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q48_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q48",
+        "label": "D",
+        "text": "Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q49",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 49,
+    "text": "Lựa chọn đáp án không phải là ràng buộc của một dự án. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q49_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q49",
+        "label": "A",
+        "text": "Phạm vi dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q49_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q49",
+        "label": "B",
+        "text": "Tài nguyên dự án",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q49_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q49",
+        "label": "C",
+        "text": "Ngân sách dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q49_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q49",
+        "label": "D",
+        "text": "Đội nhóm phát triển",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q50",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 50,
+    "text": "Rủi ro của quá trình phát triển phần mềm đến từ việc ....... (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q50_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q50",
+        "label": "A",
+        "text": "Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q50_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q50",
+        "label": "B",
+        "text": "Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q50_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q50",
+        "label": "C",
+        "text": "Giao diện của phần mềm gây khó hiểu cho người dùng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q50_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q50",
+        "label": "D",
+        "text": "Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q51",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 51,
+    "text": "Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q51_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q51",
+        "label": "A",
+        "text": "Tăng dần - Incremental",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q51_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q51",
+        "label": "B",
+        "text": "Lặp - Iterative",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q51_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q51",
+        "label": "C",
+        "text": "Incremental & Iterative",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q51_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q51",
+        "label": "D",
+        "text": "Tuyến tính - Linear",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q52",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 52,
+    "text": "Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)",
+    "type": "true_false",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q52_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q52",
+        "label": "A",
+        "text": "Đúng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q52_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q52",
+        "label": "B",
+        "text": "Sai",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q53",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 53,
+    "text": "Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q53_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q53",
+        "label": "A",
+        "text": "Là quản lý con ngừoi",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q53_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q53",
+        "label": "B",
+        "text": "Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q53_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q53",
+        "label": "C",
+        "text": "Quản lý tất cả các yếu tố trên",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q53_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q53",
+        "label": "D",
+        "text": "Quản lý các phiển bản của hệ thống (versions)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q54",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 54,
+    "text": "Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q54_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q54",
+        "label": "A",
+        "text": "Đánh giá tuần tự",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q54_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q54",
+        "label": "B",
+        "text": "Tuần tự và lặp kiểu tăng trưởng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q54_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q54",
+        "label": "C",
+        "text": "Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q54_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q54",
+        "label": "D",
+        "text": "Giao diện người dùng được đánh giá lặp qua nhiều vòng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q55",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 55,
+    "text": "Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q55_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q55",
+        "label": "A",
+        "text": "MySQL, Access, Python",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q55_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q55",
+        "label": "B",
+        "text": "Tất cả các lựa chọn trên đều đúng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q55_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q55",
+        "label": "C",
+        "text": "Windows, Partition Magic, Antivirus, File Management",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q55_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q55",
+        "label": "D",
+        "text": "Windows, Office, Unikey",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q56",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 56,
+    "text": "Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q56_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q56",
+        "label": "A",
+        "text": "Spiral & Prototype",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q56_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q56",
+        "label": "B",
+        "text": "Waterfall & RAD",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q56_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q56",
+        "label": "C",
+        "text": "Incremental & Prototype",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q56_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q56",
+        "label": "D",
+        "text": "Waterfall & Spiral",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q57",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 57,
+    "text": "Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q57_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q57",
+        "label": "A",
+        "text": "Đảm bảo chất lượng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q57_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q57",
+        "label": "B",
+        "text": "Verification - Xác minh",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q57_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q57",
+        "label": "C",
+        "text": "Validation - Kiểm chứng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q57_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q57",
+        "label": "D",
+        "text": "Quản lý chất lượng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q58",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 58,
+    "text": "Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q58_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q58",
+        "label": "A",
+        "text": "Spiral",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q58_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q58",
+        "label": "B",
+        "text": "Prototype",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q58_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q58",
+        "label": "C",
+        "text": "RAD",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q58_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q58",
+        "label": "D",
+        "text": "Waterfall",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q59",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 59,
+    "text": "Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q59_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q59",
+        "label": "A",
+        "text": "Là QA Leader",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q59_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q59",
+        "label": "B",
+        "text": "Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q59_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q59",
+        "label": "C",
+        "text": "Là người quản lý dự án (PM)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q59_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q59",
+        "label": "D",
+        "text": "Là đại diện từ phía khách hàng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
+  },
+  {
+    "id": "exam_software_engineering_se_final_mock_test_20221_q60",
+    "examId": "exam_software_engineering_se_final_mock_test_20221",
+    "documentId": "doc_software_engineering_se_final_mock_test_20221",
+    "questionNumber": 60,
+    "text": "Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q60_opt_a",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q60",
+        "label": "A",
+        "text": "-b",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q60_opt_b",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q60",
+        "label": "B",
+        "text": "-new",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q60_opt_c",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q60",
+        "label": "C",
+        "text": "-n",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_se_final_mock_test_20221_q60_opt_d",
+        "questionId": "exam_software_engineering_se_final_mock_test_20221_q60",
+        "label": "D",
+        "text": "-new-branch",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-20T04:07:00.233Z",
+    "updatedAt": "2026-12-20T04:07:00.233Z"
   }
 ]
 
@@ -15049,6 +17687,666 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-18T16:21:39.457Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q1": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q1",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q1",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q1_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q2": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q2",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q2",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q2_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q3": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q3",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q3",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q3_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q4": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q4",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q4",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q4_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q5": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q5",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q5",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q5_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q6": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q6",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q6",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q6_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q7": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q7",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q7",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q7_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q8": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q8",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q8",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q8_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q9": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q9",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q9",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q9_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q10": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q10",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q10",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q10_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q11": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q11",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q11",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q11_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q12": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q12",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q12",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q12_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q13": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q13",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q13",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q13_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q14": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q14",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q14",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q14_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q15": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q15",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q15",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q15_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q16": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q16",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q16",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q16_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q17": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q17",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q17",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q17_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q18": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q18",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q18",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q18_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q19": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q19",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q19",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q19_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q20": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q20",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q20",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q20_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q21": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q21",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q21",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q21_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q22": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q22",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q22",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q22_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q23": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q23",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q23",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q23_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q24": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q24",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q24",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q24_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q25": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q25",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q25",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q25_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q26": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q26",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q26",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q26_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q27": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q27",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q27",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q27_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q28": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q28",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q28",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q28_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q29": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q29",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q29",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q29_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q30": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q30",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q30",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q30_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q31": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q31",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q31",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q31_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q32": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q32",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q32",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q32_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q33": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q33",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q33",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q33_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q34": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q34",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q34",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q34_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q35": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q35",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q35",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q35_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q36": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q36",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q36",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q36_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q37": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q37",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q37",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q37_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q38": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q38",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q38",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q38_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q39": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q39",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q39",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q39_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q40": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q40",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q40",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q40_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q41": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q41",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q41",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q41_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q42": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q42",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q42",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q42_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q43": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q43",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q43",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q43_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q44": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q44",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q44",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q44_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q45": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q45",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q45",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q45_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q46": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q46",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q46",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q46_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q47": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q47",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q47",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q47_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q48": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q48",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q48",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q48_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q49": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q49",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q49",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q49_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q50": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q50",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q50",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q50_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q51": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q51",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q51",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q51_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q52": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q52",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q52",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q52_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q53": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q53",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q53",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q53_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q54": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q54",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q54",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q54_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q55": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q55",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q55",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q55_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q56": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q56",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q56",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q56_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q57": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q57",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q57",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q57_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q58": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q58",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q58",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q58_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q59": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q59",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q59",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q59_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_se_final_mock_test_20221_q60": {
+    "id": "sol_exam_software_engineering_se_final_mock_test_20221_q60",
+    "questionId": "exam_software_engineering_se_final_mock_test_20221_q60",
+    "correctOptionIds": [
+      "exam_software_engineering_se_final_mock_test_20221_q60_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-20T04:07:00.233Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   }
 }
