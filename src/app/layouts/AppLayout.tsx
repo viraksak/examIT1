@@ -48,7 +48,7 @@ export function AppLayout() {
           <Link to="/subjects" className="flex items-center gap-3 min-w-0">
             <div className="h-10 w-10 shrink-0 rounded-full bg-[#0C0A14] border border-[var(--nav-border)] p-1 flex items-center justify-center overflow-hidden">
               <img
-                src="/logo.jpg"
+                src="/logo.jpg?v=2"
                 alt="examIT1 logo"
                 className="h-full w-full object-contain rounded-full"
               />
