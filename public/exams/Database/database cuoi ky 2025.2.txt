@@ -124,14 +124,14 @@ c. Mỗi lớp chỉ có 1 sinh viên đăng ký
 d. Không biểu diễn được đăng ký học
 
 Câu 22: Cho sơ đồ ER sau. Nhận xét nào sau đây hợp lý nhất? (Select one)
-[img: images/erd_q22.png]
+[img: images/erd_q22.svg]
 a. Không cần liên kết "Lập" vì Hóa đơn không liên quan đến Khách hàng
 b. Hóa đơn nên là thuộc tính đa trị của Khách hàng
 c. Sơ đồ đúng chuẩn, không có lỗi
 *** d. Thuộc tính MãKH gắn vào thực thể Hóa đơn là dư thừa [ĐÁP ÁN ĐÚNG] ***
 
 Câu 23: Cho sơ đồ ER sau. Khi chuyển sang mô hình quan hệ, cách nào sau đây là hợp lý nhất? (Select one)
-[img: images/erd_q23.png]
+[img: images/erd_q23.svg]
 *** a. SinhVien(MaSV, HoTen), MonHoc(MaMH, TenMH), DangKy(MaSV, MaMH, Diem) [ĐÁP ÁN ĐÚNG] ***
 b. SinhVien(MaSV, HoTen, MaMH), MonHoc(MaMH, TenMH)
 c. SinhVien(MaSV, HoTen), MonHoc(MaMH, TenMH, MaSV), DangKy(Diem)
@@ -156,15 +156,18 @@ b. $V2, V3, V4, V1$
 d. $V4, V1, V3, V2$
 
 Câu 27: Cho 3 quan hệ $r(ABC)$, $s(DEC)$, $t(DE)$ như sau:
+Quan hệ $r$:
 r.A | r.B | r.C
 1 | 5 | 8
 9 | 9 | 9
 6 | 5 | 7
 2 | 6 | 7
+Quan hệ $s$:
 s.D | s.E | s.C
 2 | 3 | 8
 4 | 6 | 8
 6 | 7 | 5
+Quan hệ $t$:
 t.D | t.E
 2 | 3
 4 | 6
@@ -211,7 +214,7 @@ b. Consistency
 d. Durability
 
 Câu 34: Cho cây toán tử sau. Biểu thức đúng với cây trên là: (Select one)
-[img: images/query_tree_q34.png]
+[img: images/query_tree_q34.svg]
 a. $\sigma_{\text{Price} \ge 200}(\Pi_{\text{ProductName, Price}}(\text{Product} \bowtie_{\text{SupplierID}} \text{Supplier}))$
 *** b. $\Pi_{\text{ProductName, Price}}(\sigma_{\text{Price} \ge 200}(\text{Product} \bowtie_{\text{SupplierID}} \text{Supplier}))$ [ĐÁP ÁN ĐÚNG] ***
 c. $\Pi_{\text{ProductName, Price}}(\text{Product}) \bowtie_{\text{SupplierID}} \sigma_{\text{Price} \ge 200}(\text{Supplier})$
@@ -223,19 +226,43 @@ b. DENY SELECT ON KhachHang TO u1;
 *** c. REVOKE SELECT ON KhachHang FROM u1 CASCADE; [ĐÁP ÁN ĐÚNG] ***
 d. REMOVE SELECT ON KhachHang FROM u1;
 
-Câu 36: Bảng R(A1, A2, A3) rất lớn. Truy vấn thường xuyên: SELECT * FROM R WHERE A3 BETWEEN 100 AND 200; Chọn giải pháp hợp lý nhất: (Select one)
+Câu 36: Bảng R(A1, A2, A3) rất lớn. Truy vấn thường xuyên:
+```sql
+SELECT *
+FROM R
+WHERE A3 BETWEEN 100 AND 200;
+```
+Chọn giải pháp hợp lý nhất: (Select one)
 *** a. Đánh Index B-tree trên A3 [ĐÁP ÁN ĐÚNG] ***
 b. Đánh Index hash trên A3
 c. Không đánh index, dùng heap file
 d. Chỉ đánh index khóa chính (A1, A2)
 
-Câu 37: Trong câu lệnh tạo bảng sau, lỗi cú pháp nằm ở đâu? CREATE TABLE DonHang(MaDH INT PRIMARY KEY, NgayDat DATE NOT NULL; MaKH CHAR(8)); (Select one)
+Câu 37: Trong câu lệnh tạo bảng sau, lỗi cú pháp nằm ở đâu?
+```sql
+CREATE TABLE DonHang (
+  MaDH INT PRIMARY KEY,
+  NgayDat DATE NOT NULL;
+  MaKH CHAR(8)
+);
+```
+(Select one)
 a. Thiếu dấu phẩy giữa các khai báo cột
 b. Thiếu NOT NULL cho MaKH
 c. Không có lỗi
 *** d. Dấu chấm phẩy sau khai báo cột NgayDat [ĐÁP ÁN ĐÚNG] ***
 
-Câu 38: Cho bảng: SinhVien (MaSV, HoTen, Lop, DiemTB). Người quản trị thực hiện lệnh: GRANT SELECT, UPDATE(DiemTB) ON SinhVien TO GiangVien WITH GRANT OPTION; Sau đó người dùng GiangVien thực hiện: GRANT SELECT ON SinhVien TO TroGiang; Phát biểu nào sau đây là đúng nhất? (Select one)
+Câu 38: Cho bảng: SinhVien (MaSV, HoTen, Lop, DiemTB). Người quản trị thực hiện lệnh:
+```sql
+GRANT SELECT, UPDATE(DiemTB)
+ON SinhVien TO GiangVien
+WITH GRANT OPTION;
+```
+Sau đó người dùng GiangVien thực hiện:
+```sql
+GRANT SELECT ON SinhVien TO TroGiang;
+```
+Phát biểu nào sau đây là đúng nhất? (Select one)
 a. Lệnh thứ hai sai vì GiangVien chỉ được quyền sử dụng bảng, không được cấp quyền cho người khác.
 *** b. Lệnh thứ hai đúng vì GiangVien được cấp quyền SELECT kèm theo WITH GRANT OPTION. [ĐÁP ÁN ĐÚNG] ***
 c. Lệnh thứ hai sai vì muốn cấp quyền cho người khác thì bắt buộc phải có quyền UPDATE trên tất cả các cột.
@@ -245,7 +272,7 @@ Câu 39: Cho quan hệ $R$ có bậc $m$, lực lượng $k$, quan hệ $S$ có 
 a. $R \times S$ có bậc $\min(m, n)$ và lực lượng $k + h$
 b. $R \times S$ có bậc $\max(m, n)$ và lực lượng $k \cdot h$
 c. $R \times S$ có bậc $m + n$ và lực lượng $k + h$
-*** d. $R \times S$ có bậc $m + n$ và lực lượng $k * h$ [ĐÁP ÁN ĐÚNG] ***
+*** d. $R \times S$ có bậc $m + n$ và lực lượng $k \cdot h$ [ĐÁP ÁN ĐÚNG] ***
 
 Câu 40: Cho hai quan hệ $R$ và $S$ khả hợp, biểu thức đại số quan hệ nào không tương đương với $R \cap S$? (Select one)
 a. $R \setminus (R \setminus S)$

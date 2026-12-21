@@ -16,10 +16,10 @@ interface Segment {
 const RICH_TOKEN_REGEX =
   /(```([a-zA-Z0-9_-]*)\s*\n?([\s\S]*?)```|!\[([^\]]*)\]\(([^)\s]+)\)|\[(?:img|image)\s*:\s*([^\]]+)\]|(?:\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$(?!\s)([^$\n]+?)(?<!\s)\$)|`([^`\n]+)`)/gi
 
-const SQL_START_RE = /^\s*(?:SELECT|DELETE|UPDATE|INSERT|CREATE|ALTER|DROP|WITH)\b/i
+const SQL_START_RE = /^\s*(?:\(?\s*SELECT|DELETE|UPDATE|INSERT|CREATE|ALTER|DROP|WITH|GRANT|REVOKE|DENY|REMOVE)\b/i
 
 const SQL_KEYWORD_RE =
-  /\b(SELECT|DISTINCT|FROM|WHERE|NATURAL\s+JOIN|INNER\s+JOIN|LEFT\s+JOIN|RIGHT\s+JOIN|FULL\s+JOIN|CROSS\s+JOIN|JOIN|ON|GROUP\s+BY|HAVING|ORDER\s+BY|UNION|INTERSECT|EXCEPT|DELETE|UPDATE|SET|INSERT|INTO|VALUES|AND|OR|NOT|IN|EXISTS|ALL|ANY|AS|IS|NULL|LIKE|BETWEEN|ASC|DESC|LIMIT|CREATE|TABLE|ALTER|DROP|COUNT|SUM|AVG|MIN|MAX)\b/gi
+  /\b(SELECT|DISTINCT|FROM|WHERE|NATURAL\s+JOIN|INNER\s+JOIN|LEFT\s+JOIN|RIGHT\s+JOIN|FULL\s+JOIN|CROSS\s+JOIN|JOIN|ON|GROUP\s+BY|HAVING|ORDER\s+BY|UNION|INTERSECT|EXCEPT|MINUS|DELETE|UPDATE|SET|INSERT|INTO|VALUES|AND|OR|NOT|IN|EXISTS|ALL|ANY|AS|IS|NULL|LIKE|BETWEEN|ASC|DESC|LIMIT|CREATE|TABLE|ALTER|DROP|PRIMARY\s+KEY|GRANT|REVOKE|DENY|REMOVE|WITH\s+GRANT\s+OPTION|CASCADE|PUBLIC|TO|VIEW|COUNT|SUM|AVG|MIN|MAX|YEAR|GETDATE)\b/gi
 
 function formatSqlReadable(raw: string): string {
   const trimmed = raw.trim()
@@ -224,7 +224,7 @@ export function MathText({
     segments.length === 1 &&
     segments[0].type === 'text' &&
     SQL_START_RE.test(segments[0].content) &&
-    /\b(?:FROM|SET|INTO|TABLE)\b/i.test(segments[0].content)
+    /\b(?:FROM|SET|INTO|TABLE|TO|ON)\b/i.test(segments[0].content)
 
   if (isStandaloneSql) {
     return (

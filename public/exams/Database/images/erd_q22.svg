@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 340" width="1560" height="680">
+  <rect width="780" height="340" fill="#FFFFFF" />
+  <style>
+    .line { stroke: #1A1033; stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .entity { fill: #FFFFFF; stroke: #1A1033; stroke-width: 2.6; }
+    .oval { fill: #FFFFFF; stroke: #1A1033; stroke-width: 2.4; }
+    .diamond { fill: #F8F5FF; stroke: #1A1033; stroke-width: 2.4; }
+    .label { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #1A1033; text-anchor: middle; dominant-baseline: middle; }
+    .pk { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 700; fill: #1A1033; text-anchor: middle; dominant-baseline: middle; text-decoration: underline; }
+    .attr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #1A1033; text-anchor: middle; dominant-baseline: middle; }
+    .rel { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 600; fill: #1A1033; text-anchor: middle; dominant-baseline: middle; }
+    .card { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 800; fill: #7A3BFF; text-anchor: middle; dominant-baseline: middle; }
+  </style>
+
+  <!-- Lines for Khách hàng -->
+  <line x1="120" y1="146" x2="96" y2="86" class="line" />
+  <line x1="185" y1="146" x2="245" y2="88" class="line" />
+  <line x1="150" y1="202" x2="150" y2="256" class="line" />
+
+  <!-- Lines for Hóa đơn -->
+  <line x1="560" y1="146" x2="495" y2="90" class="line" />
+  <line x1="630" y1="146" x2="670" y2="90" class="line" />
+  <line x1="600" y1="202" x2="600" y2="256" class="line" />
+
+  <!-- Relationship lines -->
+  <line x1="220" y1="174" x2="296" y2="174" class="line" />
+  <line x1="454" y1="174" x2="530" y2="174" class="line" />
+
+  <!-- Ovals for Khách hàng -->
+  <ellipse cx="95" cy="58" rx="68" ry="28" class="oval" />
+  <text x="95" y="58" class="pk">MãKH</text>
+
+  <ellipse cx="260" cy="62" rx="70" ry="28" class="oval" />
+  <text x="260" y="62" class="attr">TênKH</text>
+
+  <ellipse cx="150" cy="284" rx="74" ry="28" class="oval" />
+  <text x="150" y="284" class="attr">Địa chỉ</text>
+
+  <!-- Ovals for Hóa đơn -->
+  <ellipse cx="475" cy="64" rx="70" ry="28" class="oval" />
+  <text x="475" y="64" class="pk">MãHĐ</text>
+
+  <ellipse cx="675" cy="64" rx="74" ry="28" class="oval" />
+  <text x="675" y="64" class="attr">Ngày lập</text>
+
+  <ellipse cx="600" cy="284" rx="70" ry="28" class="oval" />
+  <text x="600" y="284" class="attr">MãKH</text>
+
+  <!-- Entities -->
+  <rect x="80" y="146" width="140" height="56" rx="4" class="entity" />
+  <text x="150" y="174" class="label">Khách hàng</text>
+
+  <rect x="530" y="146" width="140" height="56" rx="4" class="entity" />
+  <text x="600" y="174" class="label">Hóa đơn</text>
+
+  <!-- Relationship Diamond -->
+  <polygon points="375,134 454,174 375,214 296,174" class="diamond" />
+  <text x="375" y="174" class="rel">Lập</text>
+
+  <!-- Cardinalities -->
+  <text x="248" y="156" class="card">1</text>
+  <text x="502" y="156" class="card">N</text>
+</svg>
