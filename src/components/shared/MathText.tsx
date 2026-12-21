@@ -1,17 +1,157 @@
 import katex from 'katex'
-import { X, ZoomIn } from 'lucide-react'
-import { useMemo, useState } from 'react'
+import { ImageOff, X, ZoomIn } from 'lucide-react'
+import { useMemo, useState, type ReactNode } from 'react'
+import { ErdDiagram } from '@/components/shared/ErdDiagram'
 import { cn } from '@/lib/utils'
 
 interface Segment {
-  type: 'text' | 'inline-math' | 'block-math' | 'image'
+  type: 'text' | 'inline-math' | 'block-math' | 'image' | 'code-block' | 'inline-code' | 'erd'
   content: string
   alt?: string
+  lang?: string
 }
 
-// Matches Markdown images ![alt](url), shorthand [img: url], and KaTeX math delimiters
+// Matches fenced code blocks (```sql, ```erd, ```), Markdown images ![alt](url),
+// shorthand [img: url], KaTeX math delimiters, and inline code `...`
 const RICH_TOKEN_REGEX =
-  /(!\[([^\]]*)\]\(([^)\s]+)\)|\[(?:img|image)\s*:\s*([^\]]+)\]|(?:\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$(?!\s)([^$\n]+?)(?<!\s)\$))/gi
+  /(```([a-zA-Z0-9_-]*)\s*\n?([\s\S]*?)```|!\[([^\]]*)\]\(([^)\s]+)\)|\[(?:img|image)\s*:\s*([^\]]+)\]|(?:\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$(?!\s)([^$\n]+?)(?<!\s)\$)|`([^`\n]+)`)/gi
+
+const SQL_START_RE = /^\s*(?:SELECT|DELETE|UPDATE|INSERT|CREATE|ALTER|DROP|WITH)\b/i
+
+const SQL_KEYWORD_RE =
+  /\b(SELECT|DISTINCT|FROM|WHERE|NATURAL\s+JOIN|INNER\s+JOIN|LEFT\s+JOIN|RIGHT\s+JOIN|FULL\s+JOIN|CROSS\s+JOIN|JOIN|ON|GROUP\s+BY|HAVING|ORDER\s+BY|UNION|INTERSECT|EXCEPT|DELETE|UPDATE|SET|INSERT|INTO|VALUES|AND|OR|NOT|IN|EXISTS|ALL|ANY|AS|IS|NULL|LIKE|BETWEEN|ASC|DESC|LIMIT|CREATE|TABLE|ALTER|DROP|COUNT|SUM|AVG|MIN|MAX)\b/gi
+
+function formatSqlReadable(raw: string): string {
+  const trimmed = raw.trim()
+  if (trimmed.includes('\n')) {
+    return trimmed
+  }
+
+  // Split multiple SQL statements separated by ';' onto separate lines
+  let formatted = trimmed.replace(/;\s+(?=(?:SELECT|DELETE|UPDATE|INSERT|CREATE|ALTER|DROP)\b)/gi, ';\n\n')
+
+  // Break top-level SQL clauses onto clean lines (avoiding breaking inside parentheses)
+  let depth = 0
+  let result = ''
+  let i = 0
+  const clauses = [
+    'FROM ',
+    'WHERE ',
+    'GROUP BY ',
+    'HAVING ',
+    'ORDER BY ',
+    'NATURAL JOIN ',
+    'INNER JOIN ',
+    'LEFT JOIN ',
+    'RIGHT JOIN ',
+    'JOIN ',
+    'SET ',
+    'VALUES ',
+  ]
+
+  while (i < formatted.length) {
+    const ch = formatted[i]
+    if (ch === '(') depth += 1
+    else if (ch === ')' && depth > 0) depth -= 1
+
+    if (depth === 0 && i > 0 && formatted[i - 1] === ' ') {
+      const rest = formatted.slice(i)
+      const upperRest = rest.toUpperCase()
+      const matchedClause = clauses.find((c) => upperRest.startsWith(c))
+      if (matchedClause) {
+        result = result.trimEnd() + '\n' + rest.slice(0, matchedClause.length)
+        i += matchedClause.length
+        continue
+      }
+    }
+
+    result += ch
+    i += 1
+  }
+
+  return result
+}
+
+function renderHighlightedSql(code: string): ReactNode {
+  const parts: ReactNode[] = []
+  let lastIndex = 0
+  let key = 0
+
+  for (const match of code.matchAll(SQL_KEYWORD_RE)) {
+    const start = match.index ?? 0
+    if (start > lastIndex) {
+      parts.push(<span key={key++}>{code.slice(lastIndex, start)}</span>)
+    }
+    parts.push(
+      <span key={key++} className="font-bold text-[var(--accent)]">
+        {match[0]}
+      </span>,
+    )
+    lastIndex = start + match[0].length
+  }
+
+  if (lastIndex < code.length) {
+    parts.push(<span key={key++}>{code.slice(lastIndex)}</span>)
+  }
+
+  return parts
+}
+
+function SqlCodeBlock({ code, isSql }: { code: string; isSql: boolean }) {
+  const formatted = isSql ? formatSqlReadable(code) : code.trim()
+  return (
+    <pre className="block my-2 rounded-2xl bg-[var(--surface-subtle)] border border-[var(--border)] px-3.5 py-2.5 text-xs sm:text-[13px] font-mono leading-relaxed overflow-x-auto text-[var(--fg)] whitespace-pre text-left">
+      <code>{isSql ? renderHighlightedSql(formatted) : formatted}</code>
+    </pre>
+  )
+}
+
+function ExamImage({
+  src,
+  alt,
+  onZoom,
+}: {
+  src: string
+  alt: string
+  onZoom: () => void
+}) {
+  const [failed, setFailed] = useState(false)
+
+  if (failed) {
+    return (
+      <span className="inline-flex items-center gap-2 my-2 px-3 py-2 rounded-xl bg-[var(--surface-subtle)] border border-dashed border-[var(--border)] text-xs text-[var(--muted)]">
+        <ImageOff className="h-3.5 w-3.5 shrink-0" />
+        <span>Diagram image missing: {src}</span>
+      </span>
+    )
+  }
+
+  return (
+    <span className="block my-3">
+      <span className="relative inline-block max-w-full rounded-2xl border border-[var(--border)] bg-white p-2 shadow-sm group">
+        <img
+          src={src}
+          alt={alt}
+          loading="lazy"
+          onError={() => setFailed(true)}
+          className="max-h-[260px] sm:max-h-[320px] max-w-full h-auto rounded-xl object-contain mx-auto"
+        />
+        <button
+          type="button"
+          aria-label="Zoom diagram"
+          title="View full size"
+          onClick={(e) => {
+            e.stopPropagation()
+            onZoom()
+          }}
+          className="absolute top-3 right-3 h-8 w-8 rounded-xl bg-black/60 text-white flex items-center justify-center opacity-80 hover:opacity-100 transition-opacity cursor-pointer"
+        >
+          <ZoomIn className="h-4 w-4" />
+        </button>
+      </span>
+    </span>
+  )
+}
 
 function parseRichSegments(input: string): Segment[] {
   const segments: Segment[] = []
@@ -24,20 +164,30 @@ function parseRichSegments(input: string): Segment[] {
     }
 
     const token = match[0]
-    if (match[3]) {
+    if (token.startsWith('```')) {
+      const lang = (match[2] || '').trim().toLowerCase()
+      const body = (match[3] || '').trim()
+      if (lang === 'erd') {
+        segments.push({ type: 'erd', content: body })
+      } else {
+        segments.push({ type: 'code-block', lang, content: body })
+      }
+    } else if (match[5]) {
       // Markdown image: ![alt](url)
       segments.push({
         type: 'image',
-        content: match[3].trim(),
-        alt: (match[2] || 'Exam diagram').trim(),
+        content: match[5].trim(),
+        alt: (match[4] || 'Exam diagram').trim(),
       })
-    } else if (match[4]) {
+    } else if (match[6]) {
       // Shorthand: [img: url] or [image: url]
       segments.push({
         type: 'image',
-        content: match[4].trim(),
+        content: match[6].trim(),
         alt: 'Exam diagram',
       })
+    } else if (match[8] !== undefined) {
+      segments.push({ type: 'inline-code', content: match[8] })
     } else if (token.startsWith('$$') && token.endsWith('$$')) {
       segments.push({ type: 'block-math', content: token.slice(2, -2).trim() })
     } else if (token.startsWith('\\[') && token.endsWith('\\]')) {
@@ -68,39 +218,61 @@ export function MathText({
   const segments = useMemo(() => parseRichSegments(text || ''), [text])
   const [zoomedImg, setZoomedImg] = useState<{ src: string; alt: string } | null>(null)
 
+  // If the entire text is a standalone SQL query (e.g. an answer option like SELECT ... FROM ...),
+  // render it directly as a formatted SQL code block.
+  const isStandaloneSql =
+    segments.length === 1 &&
+    segments[0].type === 'text' &&
+    SQL_START_RE.test(segments[0].content) &&
+    /\b(?:FROM|SET|INTO|TABLE)\b/i.test(segments[0].content)
+
+  if (isStandaloneSql) {
+    return (
+      <span className={cn('block w-full', className)}>
+        <SqlCodeBlock code={segments[0].content} isSql />
+      </span>
+    )
+  }
+
   return (
     <>
-      <span className={cn('leading-relaxed break-words', className)}>
+      <span className={cn('leading-relaxed break-words whitespace-pre-line', className)}>
         {segments.map((segment, index) => {
           if (segment.type === 'text') {
             return <span key={index}>{segment.content}</span>
           }
 
+          if (segment.type === 'erd') {
+            return <ErdDiagram key={index} spec={segment.content} />
+          }
+
+          if (segment.type === 'code-block') {
+            const isSql =
+              segment.lang === 'sql' ||
+              (!segment.lang && SQL_START_RE.test(segment.content))
+            return <SqlCodeBlock key={index} code={segment.content} isSql={isSql} />
+          }
+
+          if (segment.type === 'inline-code') {
+            return (
+              <code
+                key={index}
+                className="px-1.5 py-0.5 rounded-md bg-[var(--surface-subtle)] border border-[var(--border)] text-[0.88em] font-mono text-[var(--fg)]"
+              >
+                {segment.content}
+              </code>
+            )
+          }
+
           if (segment.type === 'image') {
             const alt = segment.alt || 'Exam diagram'
             return (
-              <span key={index} className="block my-3">
-                <span className="relative inline-block max-w-full rounded-2xl border border-[var(--border)] bg-white p-2 shadow-sm group">
-                  <img
-                    src={segment.content}
-                    alt={alt}
-                    loading="lazy"
-                    className="max-h-[260px] sm:max-h-[320px] max-w-full h-auto rounded-xl object-contain mx-auto"
-                  />
-                  <button
-                    type="button"
-                    aria-label="Zoom diagram"
-                    title="View full size"
-                    onClick={(e) => {
-                      e.stopPropagation()
-                      setZoomedImg({ src: segment.content, alt })
-                    }}
-                    className="absolute top-3 right-3 h-8 w-8 rounded-xl bg-black/60 text-white flex items-center justify-center opacity-80 hover:opacity-100 transition-opacity cursor-pointer"
-                  >
-                    <ZoomIn className="h-4 w-4" />
-                  </button>
-                </span>
-              </span>
+              <ExamImage
+                key={index}
+                src={segment.content}
+                alt={alt}
+                onZoom={() => setZoomedImg({ src: segment.content, alt })}
+              />
             )
           }
 

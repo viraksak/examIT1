@@ -30,12 +30,12 @@ export const GENERATED_EXAMS: Exam[] = [
         "examId": "exam_database_database_cuoi_ky_2024_1",
         "fileName": "database cuoi ky 2024.1.txt",
         "mimeType": "text/plain",
-        "fileSize": 18487,
+        "fileSize": 18485,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Database/database%20cuoi%20ky%202024.1.txt",
-        "uploadedAt": "2026-12-19T08:51:24.090Z"
+        "uploadedAt": "2026-12-21T07:13:31.245Z"
       }
     ],
     "pages": [
@@ -43,11 +43,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_database_database_cuoi_ky_2024_1_p1",
         "documentId": "doc_database_database_cuoi_ky_2024_1",
         "pageNumber": 1,
-        "extractedText": "Câu 1: Cho các sơ đồ quan hệ SV (mãSV, họtên, email, mãlớp); LỚP (mãlớp, tênlớp, khoa), phát biểu nào dưới đây không đúng? (Select one)\na. mãlớp là khóa chính của quan hệ LỚP\nb. mãlớp là khóa ngoài của quan hệ SV\nc. mãSV là khóa chính của quan hệ SV\n*** d. mãlớp là khóa ngoài của quan hệ LỚP [ĐÁP ÁN ĐÚNG] ***\n\nCâu 2: Cho sơ đồ quan hệ $R(U)$ với $U = \\{A, B, C, D, E\\}$ và $F = \\{A \\rightarrow BC, B \\rightarrow C, CD \\rightarrow E\\}$. Bao đóng của $BDE$ với sơ đồ này là? (Select one)\na. $BCD$\nb. $BD$\nc. $BDE$\n*** d. $BCDE$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 3: Khẳng định nào sau đây là đúng? (Select one)\na. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khoá phụ thuộc vào tập con thực sự của khoá chính.\nb. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khoá không phụ thuộc bắc cầu vào khoá chính.\nc. Trong quan hệ ở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khoá chính.\n*** d. Trong quan hệ ở dạng chuẩn 2, tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khoá chính. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 4: Cho sơ đồ quan hệ $S(U)$ với $U = \\{A, B, C, D, E, F\\}$ và $F = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow EF\\}$. Phủ tối thiểu của $F$ là: (Select one)\na. $F_C = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow E, CD \\rightarrow F\\}$\nb. $F_C = \\{A \\rightarrow B, C \\rightarrow E, C \\rightarrow F\\}$\nc. $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow EF\\}$\n*** d. $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow E, C \\rightarrow F\\}$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 5: Cho một cơ sở dữ liệu gồm các quan hệ: Nhân Viên (MãNV, TênNV, Địa Chỉ, Năm Sinh, MãPh, MãCV); Phòng (MãPh, TênPh, Địa Chỉ, Tel); Công Việc (MãCV, TênCV, Cấp, KinhPhí). Trong đó, khóa chính được in đậm và gạch dưới, khóa ngoài được in nghiêng. Chọn biểu diễn SQL của yêu cầu: Đưa ra tên của các công việc có ít nhất 2 nhân viên có địa chỉ ở Hà Nội thực hiện. (Select one)\na. SELECT TênCV FROM Công Việc WHERE MãCV IN (SELECT MãCV FROM Nhân Viên WHERE Địa Chỉ = 'Hà Nội' GROUP BY MãCV HAVING COUNT(MãNV) > 2)\nb. SELECT TênCV FROM Công Việc, Nhân Viên WHERE Nhân Viên.MãCV = Công Việc.MãCV AND COUNT(MãNV) > 1\n*** c. SELECT TênCV FROM Công Việc WHERE MãCV IN (SELECT MãCV FROM Nhân Viên WHERE Địa Chỉ = 'Hà Nội' GROUP BY MãCV HAVING COUNT(MãNV) > 1) [ĐÁP ÁN ĐÚNG] ***\n\nCâu 6: Một nhà máy sản xuất ô-tô sản xuất nhiều mẫu xe khác nhau. Mỗi mẫu xe được lắp ráp từ nhiều linh kiện khác nhau và một linh kiện có thể sử dụng được trong nhiều mẫu xe khác nhau. Mỗi mẫu xe được sản xuất tại một phân xưởng được đặt tại 1 thành phố, mỗi thành phố chỉ có 1 phân xưởng. Mỗi linh kiện chỉ được sản xuất tại một phân xưởng. Trong các sơ đồ ER sau, sơ đồ nào phù hợp nhất với mô tả trên? (Select one)\n[img: images/erd_q6_opt1.png]\n*** a. Sơ đồ 1: FACTORY (FactoryCity) - 1 makes m - MODEL (Model#) - m Is-made-of m - PARTS (Part#), và FACTORY - 1 produces m - PARTS. [ĐÁP ÁN ĐÚNG] ***\n[img: images/erd_q6_opt2.png]\nb. Sơ đồ 2: FACTORY (FactoryCity) - 1 makes m - MODEL (Model#) - m Is-made-of m - PARTS (Part#) (không có liên kết produces).\n[img: images/erd_q6_opt3.png]\nc. Sơ đồ 3: FACTORY (FactoryCity), MODEL (Model#), PARTS (Part#) nối chung qua 1 liên kết 3 ngôi Is-made-of (1 - m - m).\n[img: images/erd_q6_opt4.png]\nd. Sơ đồ 4: CAR MANUFACTURER (Manufacturer#) - 1 makes m - MODEL (Model#) - m Is-made-of m - PARTS (Part#), và FACTORY (FactoryCity) - 1 makes m - PARTS.\n\nCâu 7: Cho các quan hệ $R_1(ABCD), R_2(CDE), R_3(BC)$, hãy cho biết biểu thức nào khả hợp với biểu thức $\\sigma_{A/11}((R_1 * R_2) \\div R_3)$? (Select one)\na. $\\sigma_{A/11}(\\Pi_{ACDE}((R_1 \\div R_3) * R_2))$\nb. $\\sigma_{A/11}((R_1 \\div R_3) * R_2)$\n*** c. $(\\sigma_{A/11}(R_1) * R_2) \\div R_3$ [ĐÁP ÁN ĐÚNG] ***\nd. $(\\sigma_{A/11}(R_1) \\div R_3) * R_2$\n\nCâu 8: Cho $U = \\{A, B, C, D, E, G, H\\}$ và tập phụ thuộc hàm $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, E \\rightarrow H, D \\rightarrow E\\}$. Hãy cho biết phụ thuộc hàm nào không thuộc vào phủ tối thiểu $F_c$ của $F$? (Select one)\na. $A \\rightarrow D$\n*** b. $D \\rightarrow G$ [ĐÁP ÁN ĐÚNG] ***\nc. $D \\rightarrow E$\nd. $E \\rightarrow H$\n\nCâu 9: Phát biểu nào dưới đây là ĐÚNG về khóa ngoài? (Select one)\na. Khóa ngoài luôn tham gia vào khóa chính.\nb. Một bảng luôn có ít nhất 1 khóa ngoài.\nc. Một bảng chỉ có nhiều nhất 1 khóa ngoài.\n*** d. Khóa ngoài của một bảng có thể tham chiếu đến khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 10: Cho cơ sở dữ liệu gồm các bảng: Acc(AccID, Password, AccID_parent); Object(ObjectID, name, type, AccID); Permission(AccID, ObjectID, type, expired_date). Trong đó: Acc lưu thông tin tài khoản, AccID_parent là khóa ngoài tham chiếu đến AccID của bảng Acc; Object lưu thông tin về các đối tượng với $DOM(type) = \\{'table', 'view'\\}$; Permission lưu thông tin về quyền hạn của các tài khoản trên các đối tượng với $DOM(type) = \\{'r', 'w'\\}$. Cho biết kết quả của câu lệnh sau: DELETE FROM Acc WHERE NOT EXISTS (SELECT * FROM Permission p WHERE Acc.AccID = p.AccID); (Select one)\n*** a. Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào. [ĐÁP ÁN ĐÚNG] ***\nb. Không bao giờ có bản ghi nào được xóa.\nc. Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.\nd. Lỗi cú pháp\n\nCâu 11: Cho quan hệ $R$ xác định trên $(A, B, C, D)$, $S$ xác định trên $(B, D, E, G)$, $T$ xác định trên $(A, C, H, K)$, hãy cho biết sơ đồ quan hệ của phép toán $(S \\times T) \\div R$? (Select one)\na. $\\{B, D, H, K\\}$\n*** b. $\\{E, G, H, K\\}$ [ĐÁP ÁN ĐÚNG] ***\nc. $\\{A, B, C, D\\}$\nd. $\\{A, C, E, G\\}$\n\nCâu 12: Cho bảng Student(Id, Name, Address). Sinh viên có Id là '20155041' chuyển đến sống tại địa chỉ 'Hawai'. Chọn câu lệnh cập nhật dữ liệu đúng. (Select one)\na. UPDATE SET Address = 'Hawai' WHERE Id = '20155041'\nb. UPDATE Student.Address SET Address = 'Hawai' WHERE Id = '20155041'\nc. UPDATE Student.* SET Address = 'Hawai' WHERE Id = '20155041'\n*** d. UPDATE Student SET Address = 'Hawai' WHERE Id = '20155041' [ĐÁP ÁN ĐÚNG] ***\n\nCâu 13: Cho $U = \\{A, B, C, D, E, G, H\\}$ và tập phụ thuộc hàm $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, E \\rightarrow H\\}$. Hãy cho biết phụ thuộc hàm nào không được dẫn xuất từ $F$? (Select one)\na. $AB \\rightarrow E$\nb. $AB \\rightarrow H$\nc. $AB \\rightarrow D$\n*** d. $AB \\rightarrow G$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 14: Cho cơ sở dữ liệu sau: Sinhvien(MaSV, HotenSV, Gioitinh, QueQuan, Malop) — Thông tin sinh viên, khóa chính MaSV, khóa ngoài Malop; Lop(Malop, Tenlop, Khoa); Dangky(MaSV, MaMH, Hocky, Diem) — khóa chính (MaSV, MaMH, Hocky), khóa ngoài MaSV, MaMH; Monhoc(MaMH, TenMH, SoTinChi). Câu lệnh nào cho phép đưa ra danh sách sinh viên có điểm môn học cao nhất trong học kỳ '20152'? (Select one)\n*** a. SELECT MaSV, HotenSV FROM Sinhvien WHERE MaSV IN (SELECT MaSV FROM Dangky WHERE Hocky = '20152' AND Diem >= ALL (SELECT Diem FROM Dangky WHERE Hocky = '20152')); [ĐÁP ÁN ĐÚNG] ***\nb. Cả 2 phương án đều đúng\nc. SELECT MaSV, HotenSV FROM Sinhvien WHERE MaSV IN (SELECT MaSV FROM Dangky WHERE Hocky = '20152' AND Diem >= ALL (SELECT Diem FROM Dangky));\n\nCâu 15: Cho các lược đồ quan hệ: HoaDon(IDHoaDon, so_mathang, tong_soluong); DongHoaDon(IDSanpham, IDHoaDon, soluong, dongia, tongtien). Hãy cho biết câu lệnh nào cho phép cập nhật đúng số mặt hàng (so_mathang) có trong từng hóa đơn (HoaDon)? (Select one)\na. UPDATE HoaDon SET so_mathang = (SELECT SUM(IDSanPham) FROM DongHoaDon WHERE IDHoaDon = HoaDon.IDHoaDon);\nb. UPDATE HoaDon SET so_mathang = (SELECT COUNT(IDSanPham) FROM DongHoaDon);\nc. UPDATE HoaDon SET so_mathang = (SELECT COUNT(IDSanPham) FROM DongHoaDon) WHERE DongHoaDon.IDHoaDon = HoaDon.IDHoaDon;\n*** d. UPDATE HoaDon SET so_mathang = (SELECT COUNT(IDSanPham) FROM DongHoaDon WHERE IDHoaDon = HoaDon.IDHoaDon); [ĐÁP ÁN ĐÚNG] ***\n\nCâu 16: Cho các cơ sở dữ liệu: KhánGiả(MãKG, HọTên, Tuổi, ĐịaChỉ); Phim(MãPh, TênPhim, ThểLoại, NămSảnXuất); XemPhim(MãXem, MãKG, MãPh, ĐiểmĐánhGiá). Loại liên kết giữa Phim và XemPhim là: (Select one)\na. Liên kết nhiều – 1\n*** b. Liên kết 1 – nhiều [ĐÁP ÁN ĐÚNG] ***\nc. Liên kết nhiều – nhiều\nd. Liên kết 1 – 1\n\nCâu 17: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E, B \\rightarrow C, ABC \\rightarrow D, A \\rightarrow C\\}$. Một khóa tối thiểu của $R$ là: (Select one)\n*** a. $AB$ [ĐÁP ÁN ĐÚNG] ***\nb. $BC$\nc. $A$\nd. $ABC$\n\nCâu 18: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E, B \\rightarrow C, ABC \\rightarrow D, A \\rightarrow C\\}$. Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố? (Select one)\na. Không đạt chuẩn 1\n*** b. 1NF [ĐÁP ÁN ĐÚNG] ***\nc. 3NF\nd. 2NF\n\nCâu 19: Cho lược đồ quan hệ $R(U, F)$ với $U = \\{A, B, C, D, E, G, H, I\\}$ và tập phụ thuộc hàm $F = \\{BG \\rightarrow E; I \\rightarrow H; BC \\rightarrow IH; A \\rightarrow CD\\}$. Bao đóng của $ABGE$ với sơ đồ này là? (Select one)\na. $ABGE$\nb. $ABGEIH$\n*** c. $BGACDEIH$ [ĐÁP ÁN ĐÚNG] ***\nd. $BGA$\n\nCâu 20: Cho sơ đồ quan hệ $S(U)$ với $U = \\{A, B, C, D, E\\}$ và $F = \\{A \\rightarrow BC; CD \\rightarrow E\\}$. Phép tách về dạng chuẩn 3 không làm mất mát thông tin và bảo toàn tập phụ thuộc hàm là: (Select one)\na. $r_1(ABC), r_2(CDE)$\nb. $r_1(ABC), r_2(CDE), r_3(ADE)$\n*** c. $r_1(ABC), r_2(CDE), r_3(AD)$ [ĐÁP ÁN ĐÚNG] ***\nd. $r_1(AB), r_2(AC), r_3(CDE), r_4(AD)$\n\nCâu 21: Cho hai quan hệ $R$ và $S$ khả hợp, biểu thức nào dưới đây cho kết quả đúng bằng kết quả của phép toán $R \\cap S$? (Select one)\na. $(R \\cup S) \\setminus (R \\setminus S)$\nb. $R \\setminus (S \\setminus R)$\nc. $S \\setminus (R \\setminus S)$\n*** d. $R \\setminus (R \\setminus S)$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 22: Cho 2 quan hệ $R(ABC)$ và $S(DEC)$ như sau:\nR.A | R.B | R.C\n1 | 5 | 8\n9 | 9 | 9\n6 | 5 | 7\n2 | 8 | 7\nS.D | S.E | S.C\n2 | 10 | 8\n4 | 5 | 8\n6 | 8 | 7\nKết quả khi thực hiện biểu thức Đại số quan hệ $\\Pi_{AE}(R \\bowtie_{R.B > S.E} S)$ là gì? (Select one)\na. (A, E): (1, 5), (8, 5), (8, 5), (5, 8)\n*** b. (A, E): (9, 5), (9, 8), (2, 5) [ĐÁP ÁN ĐÚNG] ***\nc. (A, E): (1, 6), (2, 1), (9, 9), (2, 2)\n\nCâu 23: Cho 3 quan hệ $R_1(ABE)$, $R_2(BED)$, $R_3(AE)$ như sau:\nR1.A | R1.B | R1.E\n1 | b2 | 4\n9 | b4 | 5\n7 | b7 | 6\nR2.B | R2.E | R2.D\nb2 | 4 | 7\nb7 | 6 | 1\nb4 | 5 | 6\nb4 | 8 | 6\nR3.A | R3.E\n1 | 4\n3 | 6\n7 | 5\n7 | 6\nCho biết kết quả của biểu thức đại số quan hệ $\\Pi_{AE}(\\sigma_{A \\ge D}(R_1 * R_2)) \\setminus R_3$? (Select one)\na. (A, E): (1, 4), (3, 6), (7, 5), (7, 6), (9, 5)\n*** b. (A, E): (9, 5) [ĐÁP ÁN ĐÚNG] ***\nc. (A, E): (1, 4), (3, 6), (7, 5)\nd. (A, E): (9, 5), (7, 6)\n\nCâu 24: Trong mô hình cơ sở dữ liệu 3 tầng (khi trừu tượng hóa dữ liệu), gồm có ba mức: mức trong (lưu trữ), mức khái niệm (logic) và mức ngoài (các khung nhìn). Điều khẳng định nào sau đây là đúng? (Select one)\na. Người dùng cuối thông thường, không phải là chuyên gia CNTT thường chỉ xử lý ở mức khái niệm\n*** b. Hầu hết người dùng cơ sở dữ liệu không bao giờ xem sơ đồ trong (không cần) [ĐÁP ÁN ĐÚNG] ***\nc. Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong\nd. Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài\n\nCâu 25: Một CSDL gồm các quan hệ: NhanVien(NV, HoTen, NamSinh); DuAn(DA, TenDA, KinhPhi); ThamGia(NV, DA, MucLuong). Cho câu lệnh SQL sau: SELECT NV, HoTen FROM NhanVien WHERE (SELECT count(DA) FROM DuAn) = (SELECT count(DA) FROM ThamGia WHERE NhanVien.NV = ThamGia.NV); Nhận định nào dưới đây là đúng? (Select one)\n*** a. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia tất cả các dự án. [ĐÁP ÁN ĐÚNG] ***\nb. Câu truy vấn luôn cho kết quả rỗng.\nc. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia nhiều dự án nhất.\nd. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia ít nhất 1 dự án.\n\nCâu 26: Cho sơ đồ quan hệ $R(U)$ với $U = \\{A, B, C, D, E, F\\}$ và hai tập phụ thuộc hàm $F = \\{AB \\rightarrow CE, D \\rightarrow EF, C \\rightarrow D, E \\rightarrow F\\}$ và $G = \\{AB \\rightarrow CD, D \\rightarrow EF, C \\rightarrow DF\\}$. Phát biểu nào đúng? (Select one)\n*** a. Bổ sung phụ thuộc hàm $AB \\rightarrow E$ vào tập $G$ thì $F$ tương đương $G$ [ĐÁP ÁN ĐÚNG] ***\nb. Hai tập $F$ và $G$ tương đương nhau.\nc. Bổ sung phụ thuộc hàm $C \\rightarrow F$ vào tập $F$ thì $F$ tương đương $G$\nd. Bổ sung phụ thuộc hàm $E \\rightarrow F$ vào tập $G$ thì $F$ tương đương $G$\n\nCâu 27: Chỉ những dữ liệu hợp lệ được lưu trữ là tính chất nào của một giao dịch? (Select one)\na. Tính cô lập\nb. Tính nguyên tố\n*** c. Tính nhất quán [ĐÁP ÁN ĐÚNG] ***\nd. Tính bền vững\n\nCâu 28: Cho 2 quan hệ $R$ ($n$ bản ghi), $S$ ($m$ bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên $R * S$ là: (Select one)\na. Nhỏ hơn hoặc bằng $\\min(n, m)$\nb. Nhỏ hơn $\\min(n, m)$\nc. $n + m$\n*** d. Đáp án khác [ĐÁP ÁN ĐÚNG] ***\n\nCâu 29: Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Khi cấp quyền READ, người sử dụng chỉ được quyền....... (Select one)\na. đọc và ghi.\nb. sửa đổi, bổ sung và cập nhật dữ liệu.\nc. sử dụng các câu truy vấn và cập nhật, lưu trữ dữ liệu.\n*** d. truy vấn, không được phép sửa đổi, bổ sung. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 30: Kiến trúc của một Hệ quản trị cơ sở dữ liệu bao gồm: (Select one)\na. Bộ xử lý câu hỏi, các truy vấn, bộ quản lý lưu trữ\nb. Bộ xử lý câu hỏi, ngôn ngữ dữ liệu, bộ quản lý lưu trữ\nc. Bộ xử lý câu hỏi, sơ đồ dữ liệu, bộ quản lý lưu trữ\n*** d. Bộ xử lý câu hỏi, bộ quản trị giao dịch, bộ quản lý lưu trữ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 31: Cho sơ đồ thực thể liên kết sau. Khi chuyển đổi sơ đồ này sang sơ đồ CSDL quan hệ, số bảng tạo ra từ sơ đồ này là: (Select one)\n[img: images/erd_q31.png]\n*** a. 4 [ĐÁP ÁN ĐÚNG] ***\nb. 1\nc. 3\nd. 2\n\nCâu 32: Cho quan hệ ThueBao(MaTB, TenTB, SoTB, DiaChi). Biểu thức đại số quan hệ biểu diễn yêu cầu \"Liệt kê thông tin thuê bao có mã thuê bao là 3590\" là: (Select one)\na. $\\Pi_{COUNT(*)}(\\sigma_{MaTB = 3590}(ThueBao))$\nb. $\\Pi_{SoTB}(\\sigma_{MaTB = 3590}(ThueBao))$\nc. $\\Pi_{TenTB}(\\sigma_{MaTB = 3590}(ThueBao))$\n*** d. $\\sigma_{MaTB = 3590}(ThueBao)$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 33: Cho 1 bảng R(A1, A2, A3). Giả sử câu truy vấn SELECT * FROM R WHERE A3 >= 5 AND A3 <= 15 được thực hiện thường xuyên trên R có số lượng bản ghi lớn. Lựa chọn nào dưới đây có thể giúp cải tiến thời gian thực thi câu truy vấn? (Select one)\na. Dùng tệp đống.\nb. Đánh chỉ mục trên A3 dùng hàm băm\n*** c. Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***\nd. Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)\n\nCâu 34: Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F = \\{A \\rightarrow BC; BD \\rightarrow E; B \\rightarrow C\\}$. Phép tách lược đồ $R$ thành các lược đồ con $R_1(ABD), R_2(BC), R_3(ADE)$ sẽ: (Select one)\na. Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm.\nb. Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\nc. Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\n*** d. Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 35: Sử dụng khung nhìn (view) có ưu điểm nào? Chọn 1 phương án phù hợp nhất: (Select one)\n*** a. Bảo mật, đơn giản, nhất quán [ĐÁP ÁN ĐÚNG] ***\nb. Bảo mật, đơn giản\nc. Đơn giản, nhất quán\nd. Bảo mật, đơn giản, nhất quán, tăng hiệu năng\n\nCâu 36: Cho bảng Customers(ID, name, phone). Câu lệnh nào sau đây chắc chắn sai? (Select one)\na. DELETE FROM Customers WHERE ID = 14168;\nb. UPDATE Customers SET phone = '033 456789' WHERE ID = '14168';\n*** c. SELECT name FROM Customers AS TenKH; [ĐÁP ÁN ĐÚNG] ***\nd. INSERT Customers (ID, name, phone) VALUES ('14288', 'Nguyen Van A', '0393456789');\n\nCâu 37: Đảm bảo tính không thể chia cắt là tính chất nào của một giao dịch? (Select one)\na. Tính nhất quán\nb. Tính cách ly\nc. Tính bền vững\n*** d. Tính nguyên tố [ĐÁP ÁN ĐÚNG] ***\n\nCâu 38: Cho lược đồ quan hệ $R(U, F)$ với $U = \\{A, B, C, D, E, G, H, I\\}$ và tập phụ thuộc hàm $F = \\{BG \\rightarrow E; I \\rightarrow H; BC \\rightarrow IH; A \\rightarrow CD\\}$. Hãy xác định một khóa tối thiểu của lược đồ quan hệ $R$. (Select one)\na. $ABC$\n*** b. $BGA$ [ĐÁP ÁN ĐÚNG] ***\nc. $BGIA$\nd. $BGICA$"
+        "extractedText": "Câu 1: Cho các sơ đồ quan hệ SV (mãSV, họtên, email, mãlớp); LỚP (mãlớp, tênlớp, khoa), phát biểu nào dưới đây không đúng? (Select one)\na. mãlớp là khóa chính của quan hệ LỚP\nb. mãlớp là khóa ngoài của quan hệ SV\nc. mãSV là khóa chính của quan hệ SV\n*** d. mãlớp là khóa ngoài của quan hệ LỚP [ĐÁP ÁN ĐÚNG] ***\n\nCâu 2: Cho sơ đồ quan hệ $R(U)$ với $U = \\{A, B, C, D, E\\}$ và $F = \\{A \\rightarrow BC, B \\rightarrow C, CD \\rightarrow E\\}$. Bao đóng của $BDE$ với sơ đồ này là? (Select one)\na. $BCD$\nb. $BD$\nc. $BDE$\n*** d. $BCDE$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 3: Khẳng định nào sau đây là đúng? (Select one)\na. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khoá phụ thuộc vào tập con thực sự của khoá chính.\nb. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khoá không phụ thuộc bắc cầu vào khoá chính.\nc. Trong quan hệ ở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khoá chính.\n*** d. Trong quan hệ ở dạng chuẩn 2, tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khoá chính. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 4: Cho sơ đồ quan hệ $S(U)$ với $U = \\{A, B, C, D, E, F\\}$ và $F = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow EF\\}$. Phủ tối thiểu của $F$ là: (Select one)\na. $F_C = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow E, CD \\rightarrow F\\}$\nb. $F_C = \\{A \\rightarrow B, C \\rightarrow E, C \\rightarrow F\\}$\nc. $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow EF\\}$\n*** d. $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow E, C \\rightarrow F\\}$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 5: Cho một cơ sở dữ liệu gồm các quan hệ: Nhân Viên (MãNV, TênNV, Địa Chỉ, Năm Sinh, MãPh, MãCV); Phòng (MãPh, TênPh, Địa Chỉ, Tel); Công Việc (MãCV, TênCV, Cấp, KinhPhí). Trong đó, khóa chính được in đậm và gạch dưới, khóa ngoài được in nghiêng. Chọn biểu diễn SQL của yêu cầu: Đưa ra tên của các công việc có ít nhất 2 nhân viên có địa chỉ ở Hà Nội thực hiện. (Select one)\na. SELECT TênCV FROM Công Việc WHERE MãCV IN (SELECT MãCV FROM Nhân Viên WHERE Địa Chỉ = 'Hà Nội' GROUP BY MãCV HAVING COUNT(MãNV) > 2)\nb. SELECT TênCV FROM Công Việc, Nhân Viên WHERE Nhân Viên.MãCV = Công Việc.MãCV AND COUNT(MãNV) > 1\n*** c. SELECT TênCV FROM Công Việc WHERE MãCV IN (SELECT MãCV FROM Nhân Viên WHERE Địa Chỉ = 'Hà Nội' GROUP BY MãCV HAVING COUNT(MãNV) > 1) [ĐÁP ÁN ĐÚNG] ***\n\nCâu 6: Một nhà máy sản xuất ô-tô sản xuất nhiều mẫu xe khác nhau. Mỗi mẫu xe được lắp ráp từ nhiều linh kiện khác nhau và một linh kiện có thể sử dụng được trong nhiều mẫu xe khác nhau. Mỗi mẫu xe được sản xuất tại một phân xưởng được đặt tại 1 thành phố, mỗi thành phố chỉ có 1 phân xưởng. Mỗi linh kiện chỉ được sản xuất tại một phân xưởng. Trong các sơ đồ ER sau, sơ đồ nào phù hợp nhất với mô tả trên? (Select one)\n*** a. Sơ đồ 1: [ĐÁP ÁN ĐÚNG] ***\n```erd\nFACTORY (FactoryCity) -- 1 [makes] m -- MODEL (Model#)\nMODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)\nFACTORY (FactoryCity) -- 1 [produces] m -- PARTS (Part#)\n```\nb. Sơ đồ 2:\n```erd\nFACTORY (FactoryCity) -- 1 [makes] m -- MODEL (Model#)\nMODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)\n```\nc. Sơ đồ 3:\n```erd\n[Is-made-of]: FACTORY (FactoryCity) (1), MODEL (Model#) (m), PARTS (Part#) (m)\n```\nd. Sơ đồ 4:\n```erd\nCAR MANUFACTURER (Manufacturer#) -- 1 [makes] m -- MODEL (Model#)\nMODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)\nFACTORY (FactoryCity) -- 1 [makes] m -- PARTS (Part#)\n```\n\nCâu 7: Cho các quan hệ $R_1(ABCD), R_2(CDE), R_3(BC)$, hãy cho biết biểu thức nào khả hợp với biểu thức $\\sigma_{A/11}((R_1 * R_2) \\div R_3)$? (Select one)\na. $\\sigma_{A/11}(\\Pi_{ACDE}((R_1 \\div R_3) * R_2))$\nb. $\\sigma_{A/11}((R_1 \\div R_3) * R_2)$\n*** c. $(\\sigma_{A/11}(R_1) * R_2) \\div R_3$ [ĐÁP ÁN ĐÚNG] ***\nd. $(\\sigma_{A/11}(R_1) \\div R_3) * R_2$\n\nCâu 8: Cho $U = \\{A, B, C, D, E, G, H\\}$ và tập phụ thuộc hàm $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, E \\rightarrow H, D \\rightarrow E\\}$. Hãy cho biết phụ thuộc hàm nào không thuộc vào phủ tối thiểu $F_c$ của $F$? (Select one)\na. $A \\rightarrow D$\n*** b. $D \\rightarrow G$ [ĐÁP ÁN ĐÚNG] ***\nc. $D \\rightarrow E$\nd. $E \\rightarrow H$\n\nCâu 9: Phát biểu nào dưới đây là ĐÚNG về khóa ngoài? (Select one)\na. Khóa ngoài luôn tham gia vào khóa chính.\nb. Một bảng luôn có ít nhất 1 khóa ngoài.\nc. Một bảng chỉ có nhiều nhất 1 khóa ngoài.\n*** d. Khóa ngoài của một bảng có thể tham chiếu đến khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 10: Cho cơ sở dữ liệu gồm các bảng: Acc(AccID, Password, AccID_parent); Object(ObjectID, name, type, AccID); Permission(AccID, ObjectID, type, expired_date). Trong đó: Acc lưu thông tin tài khoản, AccID_parent là khóa ngoài tham chiếu đến AccID của bảng Acc; Object lưu thông tin về các đối tượng với $DOM(type) = \\{'table', 'view'\\}$; Permission lưu thông tin về quyền hạn của các tài khoản trên các đối tượng với $DOM(type) = \\{'r', 'w'\\}$. Cho biết kết quả của câu lệnh sau: (Select one)\n```sql\nDELETE FROM Acc\nWHERE NOT EXISTS (\n  SELECT * FROM Permission p\n  WHERE Acc.AccID = p.AccID\n);\n```\n*** a. Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào. [ĐÁP ÁN ĐÚNG] ***\nb. Không bao giờ có bản ghi nào được xóa.\nc. Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.\nd. Lỗi cú pháp\n\nCâu 11: Cho quan hệ $R$ xác định trên $(A, B, C, D)$, $S$ xác định trên $(B, D, E, G)$, $T$ xác định trên $(A, C, H, K)$, hãy cho biết sơ đồ quan hệ của phép toán $(S \\times T) \\div R$? (Select one)\na. $\\{B, D, H, K\\}$\n*** b. $\\{E, G, H, K\\}$ [ĐÁP ÁN ĐÚNG] ***\nc. $\\{A, B, C, D\\}$\nd. $\\{A, C, E, G\\}$\n\nCâu 12: Cho bảng Student(Id, Name, Address). Sinh viên có Id là '20155041' chuyển đến sống tại địa chỉ 'Hawai'. Chọn câu lệnh cập nhật dữ liệu đúng. (Select one)\na. UPDATE SET Address = 'Hawai' WHERE Id = '20155041'\nb. UPDATE Student.Address SET Address = 'Hawai' WHERE Id = '20155041'\nc. UPDATE Student.* SET Address = 'Hawai' WHERE Id = '20155041'\n*** d. UPDATE Student SET Address = 'Hawai' WHERE Id = '20155041' [ĐÁP ÁN ĐÚNG] ***\n\nCâu 13: Cho $U = \\{A, B, C, D, E, G, H\\}$ và tập phụ thuộc hàm $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, E \\rightarrow H\\}$. Hãy cho biết phụ thuộc hàm nào không được dẫn xuất từ $F$? (Select one)\na. $AB \\rightarrow E$\nb. $AB \\rightarrow H$\nc. $AB \\rightarrow D$\n*** d. $AB \\rightarrow G$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 14: Cho cơ sở dữ liệu sau: Sinhvien(MaSV, HotenSV, Gioitinh, QueQuan, Malop) — Thông tin sinh viên, khóa chính MaSV, khóa ngoài Malop; Lop(Malop, Tenlop, Khoa); Dangky(MaSV, MaMH, Hocky, Diem) — khóa chính (MaSV, MaMH, Hocky), khóa ngoài MaSV, MaMH; Monhoc(MaMH, TenMH, SoTinChi). Câu lệnh nào cho phép đưa ra danh sách sinh viên có điểm môn học cao nhất trong học kỳ '20152'? (Select one)\n*** a. SELECT MaSV, HotenSV FROM Sinhvien WHERE MaSV IN (SELECT MaSV FROM Dangky WHERE Hocky = '20152' AND Diem >= ALL (SELECT Diem FROM Dangky WHERE Hocky = '20152')); [ĐÁP ÁN ĐÚNG] ***\nb. Cả 2 phương án đều đúng\nc. SELECT MaSV, HotenSV FROM Sinhvien WHERE MaSV IN (SELECT MaSV FROM Dangky WHERE Hocky = '20152' AND Diem >= ALL (SELECT Diem FROM Dangky));\n\nCâu 15: Cho các lược đồ quan hệ: HoaDon(IDHoaDon, so_mathang, tong_soluong); DongHoaDon(IDSanpham, IDHoaDon, soluong, dongia, tongtien). Hãy cho biết câu lệnh nào cho phép cập nhật đúng số mặt hàng (so_mathang) có trong từng hóa đơn (HoaDon)? (Select one)\na. UPDATE HoaDon SET so_mathang = (SELECT SUM(IDSanPham) FROM DongHoaDon WHERE IDHoaDon = HoaDon.IDHoaDon);\nb. UPDATE HoaDon SET so_mathang = (SELECT COUNT(IDSanPham) FROM DongHoaDon);\nc. UPDATE HoaDon SET so_mathang = (SELECT COUNT(IDSanPham) FROM DongHoaDon) WHERE DongHoaDon.IDHoaDon = HoaDon.IDHoaDon;\n*** d. UPDATE HoaDon SET so_mathang = (SELECT COUNT(IDSanPham) FROM DongHoaDon WHERE IDHoaDon = HoaDon.IDHoaDon); [ĐÁP ÁN ĐÚNG] ***\n\nCâu 16: Cho các cơ sở dữ liệu: KhánGiả(MãKG, HọTên, Tuổi, ĐịaChỉ); Phim(MãPh, TênPhim, ThểLoại, NămSảnXuất); XemPhim(MãXem, MãKG, MãPh, ĐiểmĐánhGiá). Loại liên kết giữa Phim và XemPhim là: (Select one)\na. Liên kết nhiều – 1\n*** b. Liên kết 1 – nhiều [ĐÁP ÁN ĐÚNG] ***\nc. Liên kết nhiều – nhiều\nd. Liên kết 1 – 1\n\nCâu 17: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E, B \\rightarrow C, ABC \\rightarrow D, A \\rightarrow C\\}$. Một khóa tối thiểu của $R$ là: (Select one)\n*** a. $AB$ [ĐÁP ÁN ĐÚNG] ***\nb. $BC$\nc. $A$\nd. $ABC$\n\nCâu 18: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E, B \\rightarrow C, ABC \\rightarrow D, A \\rightarrow C\\}$. Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố? (Select one)\na. Không đạt chuẩn 1\n*** b. 1NF [ĐÁP ÁN ĐÚNG] ***\nc. 3NF\nd. 2NF\n\nCâu 19: Cho lược đồ quan hệ $R(U, F)$ với $U = \\{A, B, C, D, E, G, H, I\\}$ và tập phụ thuộc hàm $F = \\{BG \\rightarrow E; I \\rightarrow H; BC \\rightarrow IH; A \\rightarrow CD\\}$. Bao đóng của $ABGE$ với sơ đồ này là? (Select one)\na. $ABGE$\nb. $ABGEIH$\n*** c. $BGACDEIH$ [ĐÁP ÁN ĐÚNG] ***\nd. $BGA$\n\nCâu 20: Cho sơ đồ quan hệ $S(U)$ với $U = \\{A, B, C, D, E\\}$ và $F = \\{A \\rightarrow BC; CD \\rightarrow E\\}$. Phép tách về dạng chuẩn 3 không làm mất mát thông tin và bảo toàn tập phụ thuộc hàm là: (Select one)\na. $r_1(ABC), r_2(CDE)$\nb. $r_1(ABC), r_2(CDE), r_3(ADE)$\n*** c. $r_1(ABC), r_2(CDE), r_3(AD)$ [ĐÁP ÁN ĐÚNG] ***\nd. $r_1(AB), r_2(AC), r_3(CDE), r_4(AD)$\n\nCâu 21: Cho hai quan hệ $R$ và $S$ khả hợp, biểu thức nào dưới đây cho kết quả đúng bằng kết quả của phép toán $R \\cap S$? (Select one)\na. $(R \\cup S) \\setminus (R \\setminus S)$\nb. $R \\setminus (S \\setminus R)$\nc. $S \\setminus (R \\setminus S)$\n*** d. $R \\setminus (R \\setminus S)$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 22: Cho 2 quan hệ $R(ABC)$ và $S(DEC)$ như sau:\nR.A | R.B | R.C\n1 | 5 | 8\n9 | 9 | 9\n6 | 5 | 7\n2 | 8 | 7\nS.D | S.E | S.C\n2 | 10 | 8\n4 | 5 | 8\n6 | 8 | 7\nKết quả khi thực hiện biểu thức Đại số quan hệ $\\Pi_{AE}(R \\bowtie_{R.B > S.E} S)$ là gì? (Select one)\na. (A, E): (1, 5), (8, 5), (8, 5), (5, 8)\n*** b. (A, E): (9, 5), (9, 8), (2, 5) [ĐÁP ÁN ĐÚNG] ***\nc. (A, E): (1, 6), (2, 1), (9, 9), (2, 2)\n\nCâu 23: Cho 3 quan hệ $R_1(ABE)$, $R_2(BED)$, $R_3(AE)$ như sau:\nR1.A | R1.B | R1.E\n1 | b2 | 4\n9 | b4 | 5\n7 | b7 | 6\nR2.B | R2.E | R2.D\nb2 | 4 | 7\nb7 | 6 | 1\nb4 | 5 | 6\nb4 | 8 | 6\nR3.A | R3.E\n1 | 4\n3 | 6\n7 | 5\n7 | 6\nCho biết kết quả của biểu thức đại số quan hệ $\\Pi_{AE}(\\sigma_{A \\ge D}(R_1 * R_2)) \\setminus R_3$? (Select one)\na. (A, E): (1, 4), (3, 6), (7, 5), (7, 6), (9, 5)\n*** b. (A, E): (9, 5) [ĐÁP ÁN ĐÚNG] ***\nc. (A, E): (1, 4), (3, 6), (7, 5)\nd. (A, E): (9, 5), (7, 6)\n\nCâu 24: Trong mô hình cơ sở dữ liệu 3 tầng (khi trừu tượng hóa dữ liệu), gồm có ba mức: mức trong (lưu trữ), mức khái niệm (logic) và mức ngoài (các khung nhìn). Điều khẳng định nào sau đây là đúng? (Select one)\na. Người dùng cuối thông thường, không phải là chuyên gia CNTT thường chỉ xử lý ở mức khái niệm\n*** b. Hầu hết người dùng cơ sở dữ liệu không bao giờ xem sơ đồ trong (không cần) [ĐÁP ÁN ĐÚNG] ***\nc. Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong\nd. Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài\n\nCâu 25: Một CSDL gồm các quan hệ: NhanVien(NV, HoTen, NamSinh); DuAn(DA, TenDA, KinhPhi); ThamGia(NV, DA, MucLuong). Cho câu lệnh SQL sau:\n```sql\nSELECT NV, HoTen\nFROM NhanVien\nWHERE (SELECT count(DA) FROM DuAn) = (\n  SELECT count(DA) FROM ThamGia\n  WHERE NhanVien.NV = ThamGia.NV\n);\n```\nNhận định nào dưới đây là đúng? (Select one)\n*** a. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia tất cả các dự án. [ĐÁP ÁN ĐÚNG] ***\nb. Câu truy vấn luôn cho kết quả rỗng.\nc. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia nhiều dự án nhất.\nd. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia ít nhất 1 dự án.\n\nCâu 26: Cho sơ đồ quan hệ $R(U)$ với $U = \\{A, B, C, D, E, F\\}$ và hai tập phụ thuộc hàm $F = \\{AB \\rightarrow CE, D \\rightarrow EF, C \\rightarrow D, E \\rightarrow F\\}$ và $G = \\{AB \\rightarrow CD, D \\rightarrow EF, C \\rightarrow DF\\}$. Phát biểu nào đúng? (Select one)\n*** a. Bổ sung phụ thuộc hàm $AB \\rightarrow E$ vào tập $G$ thì $F$ tương đương $G$ [ĐÁP ÁN ĐÚNG] ***\nb. Hai tập $F$ và $G$ tương đương nhau.\nc. Bổ sung phụ thuộc hàm $C \\rightarrow F$ vào tập $F$ thì $F$ tương đương $G$\nd. Bổ sung phụ thuộc hàm $E \\rightarrow F$ vào tập $G$ thì $F$ tương đương $G$\n\nCâu 27: Chỉ những dữ liệu hợp lệ được lưu trữ là tính chất nào của một giao dịch? (Select one)\na. Tính cô lập\nb. Tính nguyên tố\n*** c. Tính nhất quán [ĐÁP ÁN ĐÚNG] ***\nd. Tính bền vững\n\nCâu 28: Cho 2 quan hệ $R$ ($n$ bản ghi), $S$ ($m$ bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên $R * S$ là: (Select one)\na. Nhỏ hơn hoặc bằng $\\min(n, m)$\nb. Nhỏ hơn $\\min(n, m)$\nc. $n + m$\n*** d. Đáp án khác [ĐÁP ÁN ĐÚNG] ***\n\nCâu 29: Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Khi cấp quyền READ, người sử dụng chỉ được quyền....... (Select one)\na. đọc và ghi.\nb. sửa đổi, bổ sung và cập nhật dữ liệu.\nc. sử dụng các câu truy vấn và cập nhật, lưu trữ dữ liệu.\n*** d. truy vấn, không được phép sửa đổi, bổ sung. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 30: Kiến trúc của một Hệ quản trị cơ sở dữ liệu bao gồm: (Select one)\na. Bộ xử lý câu hỏi, các truy vấn, bộ quản lý lưu trữ\nb. Bộ xử lý câu hỏi, ngôn ngữ dữ liệu, bộ quản lý lưu trữ\nc. Bộ xử lý câu hỏi, sơ đồ dữ liệu, bộ quản lý lưu trữ\n*** d. Bộ xử lý câu hỏi, bộ quản trị giao dịch, bộ quản lý lưu trữ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 31: Cho sơ đồ thực thể liên kết sau. Khi chuyển đổi sơ đồ này sang sơ đồ CSDL quan hệ, số bảng tạo ra từ sơ đồ này là: (Select one)\n[img: images/erd_q31.png]\n*** a. 4 [ĐÁP ÁN ĐÚNG] ***\nb. 1\nc. 3\nd. 2\n\nCâu 32: Cho quan hệ ThueBao(MaTB, TenTB, SoTB, DiaChi). Biểu thức đại số quan hệ biểu diễn yêu cầu \"Liệt kê thông tin thuê bao có mã thuê bao là 3590\" là: (Select one)\na. $\\Pi_{COUNT(*)}(\\sigma_{MaTB = 3590}(ThueBao))$\nb. $\\Pi_{SoTB}(\\sigma_{MaTB = 3590}(ThueBao))$\nc. $\\Pi_{TenTB}(\\sigma_{MaTB = 3590}(ThueBao))$\n*** d. $\\sigma_{MaTB = 3590}(ThueBao)$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 33: Cho 1 bảng R(A1, A2, A3). Giả sử câu truy vấn sau được thực hiện thường xuyên trên R có số lượng bản ghi lớn:\n```sql\nSELECT *\nFROM R\nWHERE A3 >= 5 AND A3 <= 15;\n```\nLựa chọn nào dưới đây có thể giúp cải tiến thời gian thực thi câu truy vấn? (Select one)\na. Dùng tệp đống.\nb. Đánh chỉ mục trên A3 dùng hàm băm\n*** c. Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***\nd. Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)\n\nCâu 34: Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F = \\{A \\rightarrow BC; BD \\rightarrow E; B \\rightarrow C\\}$. Phép tách lược đồ $R$ thành các lược đồ con $R_1(ABD), R_2(BC), R_3(ADE)$ sẽ: (Select one)\na. Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm.\nb. Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\nc. Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\n*** d. Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 35: Sử dụng khung nhìn (view) có ưu điểm nào? Chọn 1 phương án phù hợp nhất: (Select one)\n*** a. Bảo mật, đơn giản, nhất quán [ĐÁP ÁN ĐÚNG] ***\nb. Bảo mật, đơn giản\nc. Đơn giản, nhất quán\nd. Bảo mật, đơn giản, nhất quán, tăng hiệu năng\n\nCâu 36: Cho bảng Customers(ID, name, phone). Câu lệnh nào sau đây chắc chắn sai? (Select one)\na. DELETE FROM Customers WHERE ID = 14168;\nb. UPDATE Customers SET phone = '033 456789' WHERE ID = '14168';\n*** c. SELECT name FROM Customers AS TenKH; [ĐÁP ÁN ĐÚNG] ***\nd. INSERT Customers (ID, name, phone) VALUES ('14288', 'Nguyen Van A', '0393456789');\n\nCâu 37: Đảm bảo tính không thể chia cắt là tính chất nào của một giao dịch? (Select one)\na. Tính nhất quán\nb. Tính cách ly\nc. Tính bền vững\n*** d. Tính nguyên tố [ĐÁP ÁN ĐÚNG] ***\n\nCâu 38: Cho lược đồ quan hệ $R(U, F)$ với $U = \\{A, B, C, D, E, G, H, I\\}$ và tập phụ thuộc hàm $F = \\{BG \\rightarrow E; I \\rightarrow H; BC \\rightarrow IH; A \\rightarrow CD\\}$. Hãy xác định một khóa tối thiểu của lược đồ quan hệ $R$. (Select one)\na. $ABC$\n*** b. $BGA$ [ĐÁP ÁN ĐÚNG] ***\nc. $BGIA$\nd. $BGICA$"
       }
     ],
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1",
@@ -373,8 +373,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q2",
@@ -417,8 +417,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q3",
@@ -461,8 +461,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q4",
@@ -505,8 +505,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q5",
@@ -542,43 +542,43 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q6",
     "examId": "exam_database_database_cuoi_ky_2024_1",
     "documentId": "doc_database_database_cuoi_ky_2024_1",
     "questionNumber": 6,
-    "text": "Một nhà máy sản xuất ô-tô sản xuất nhiều mẫu xe khác nhau. Mỗi mẫu xe được lắp ráp từ nhiều linh kiện khác nhau và một linh kiện có thể sử dụng được trong nhiều mẫu xe khác nhau. Mỗi mẫu xe được sản xuất tại một phân xưởng được đặt tại 1 thành phố, mỗi thành phố chỉ có 1 phân xưởng. Mỗi linh kiện chỉ được sản xuất tại một phân xưởng. Trong các sơ đồ ER sau, sơ đồ nào phù hợp nhất với mô tả trên? (Select one) ![Exam diagram](/exams/Database/images/erd_q6_opt1.png)",
+    "text": "Một nhà máy sản xuất ô-tô sản xuất nhiều mẫu xe khác nhau. Mỗi mẫu xe được lắp ráp từ nhiều linh kiện khác nhau và một linh kiện có thể sử dụng được trong nhiều mẫu xe khác nhau. Mỗi mẫu xe được sản xuất tại một phân xưởng được đặt tại 1 thành phố, mỗi thành phố chỉ có 1 phân xưởng. Mỗi linh kiện chỉ được sản xuất tại một phân xưởng. Trong các sơ đồ ER sau, sơ đồ nào phù hợp nhất với mô tả trên? (Select one)",
     "type": "multiple_choice",
     "options": [
       {
         "id": "exam_database_database_cuoi_ky_2024_1_q6_opt_a",
         "questionId": "exam_database_database_cuoi_ky_2024_1_q6",
         "label": "A",
-        "text": "Sơ đồ 1: FACTORY (FactoryCity) - 1 makes m - MODEL (Model#) - m Is-made-of m - PARTS (Part#), và FACTORY - 1 produces m - PARTS. ![Exam diagram](/exams/Database/images/erd_q6_opt2.png)",
+        "text": "Sơ đồ 1:\n```erd\nFACTORY (FactoryCity) -- 1 [makes] m -- MODEL (Model#)\nMODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)\nFACTORY (FactoryCity) -- 1 [produces] m -- PARTS (Part#)\n```",
         "orderIndex": 0
       },
       {
         "id": "exam_database_database_cuoi_ky_2024_1_q6_opt_b",
         "questionId": "exam_database_database_cuoi_ky_2024_1_q6",
         "label": "B",
-        "text": "Sơ đồ 2: FACTORY (FactoryCity) - 1 makes m - MODEL (Model#) - m Is-made-of m - PARTS (Part#) (không có liên kết produces). ![Exam diagram](/exams/Database/images/erd_q6_opt3.png)",
+        "text": "Sơ đồ 2:\n```erd\nFACTORY (FactoryCity) -- 1 [makes] m -- MODEL (Model#)\nMODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)\n```",
         "orderIndex": 1
       },
       {
         "id": "exam_database_database_cuoi_ky_2024_1_q6_opt_c",
         "questionId": "exam_database_database_cuoi_ky_2024_1_q6",
         "label": "C",
-        "text": "Sơ đồ 3: FACTORY (FactoryCity), MODEL (Model#), PARTS (Part#) nối chung qua 1 liên kết 3 ngôi Is-made-of (1 - m - m). ![Exam diagram](/exams/Database/images/erd_q6_opt4.png)",
+        "text": "Sơ đồ 3:\n```erd\n[Is-made-of]: FACTORY (FactoryCity) (1), MODEL (Model#) (m), PARTS (Part#) (m)\n```",
         "orderIndex": 2
       },
       {
         "id": "exam_database_database_cuoi_ky_2024_1_q6_opt_d",
         "questionId": "exam_database_database_cuoi_ky_2024_1_q6",
         "label": "D",
-        "text": "Sơ đồ 4: CAR MANUFACTURER (Manufacturer#) - 1 makes m - MODEL (Model#) - m Is-made-of m - PARTS (Part#), và FACTORY (FactoryCity) - 1 makes m - PARTS.",
+        "text": "Sơ đồ 4:\n```erd\nCAR MANUFACTURER (Manufacturer#) -- 1 [makes] m -- MODEL (Model#)\nMODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)\nFACTORY (FactoryCity) -- 1 [makes] m -- PARTS (Part#)\n```",
         "orderIndex": 3
       }
     ],
@@ -586,8 +586,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q7",
@@ -630,8 +630,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q8",
@@ -674,8 +674,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q9",
@@ -718,15 +718,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q10",
     "examId": "exam_database_database_cuoi_ky_2024_1",
     "documentId": "doc_database_database_cuoi_ky_2024_1",
     "questionNumber": 10,
-    "text": "Cho cơ sở dữ liệu gồm các bảng: Acc(AccID, Password, AccID_parent); Object(ObjectID, name, type, AccID); Permission(AccID, ObjectID, type, expired_date). Trong đó: Acc lưu thông tin tài khoản, AccID_parent là khóa ngoài tham chiếu đến AccID của bảng Acc; Object lưu thông tin về các đối tượng với $DOM(type) = \\{'table', 'view'\\}$; Permission lưu thông tin về quyền hạn của các tài khoản trên các đối tượng với $DOM(type) = \\{'r', 'w'\\}$. Cho biết kết quả của câu lệnh sau: DELETE FROM Acc WHERE NOT EXISTS (SELECT * FROM Permission p WHERE Acc.AccID = p.AccID); (Select one)",
+    "text": "Cho cơ sở dữ liệu gồm các bảng: Acc(AccID, Password, AccID_parent); Object(ObjectID, name, type, AccID); Permission(AccID, ObjectID, type, expired_date). Trong đó: Acc lưu thông tin tài khoản, AccID_parent là khóa ngoài tham chiếu đến AccID của bảng Acc; Object lưu thông tin về các đối tượng với $DOM(type) = \\{'table', 'view'\\}$; Permission lưu thông tin về quyền hạn của các tài khoản trên các đối tượng với $DOM(type) = \\{'r', 'w'\\}$. Cho biết kết quả của câu lệnh sau: (Select one)\n```sql\nDELETE FROM Acc\nWHERE NOT EXISTS (\nSELECT * FROM Permission p\nWHERE Acc.AccID = p.AccID\n);\n```",
     "type": "multiple_choice",
     "options": [
       {
@@ -762,8 +762,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q11",
@@ -806,8 +806,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q12",
@@ -850,8 +850,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q13",
@@ -894,8 +894,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q14",
@@ -931,8 +931,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q15",
@@ -975,8 +975,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q16",
@@ -1019,8 +1019,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q17",
@@ -1063,8 +1063,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q18",
@@ -1107,8 +1107,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q19",
@@ -1151,8 +1151,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q20",
@@ -1195,8 +1195,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q21",
@@ -1239,8 +1239,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q22",
@@ -1276,8 +1276,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q23",
@@ -1320,8 +1320,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q24",
@@ -1364,15 +1364,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q25",
     "examId": "exam_database_database_cuoi_ky_2024_1",
     "documentId": "doc_database_database_cuoi_ky_2024_1",
     "questionNumber": 25,
-    "text": "Một CSDL gồm các quan hệ: NhanVien(NV, HoTen, NamSinh); DuAn(DA, TenDA, KinhPhi); ThamGia(NV, DA, MucLuong). Cho câu lệnh SQL sau: SELECT NV, HoTen FROM NhanVien WHERE (SELECT count(DA) FROM DuAn) = (SELECT count(DA) FROM ThamGia WHERE NhanVien.NV = ThamGia.NV); Nhận định nào dưới đây là đúng? (Select one)",
+    "text": "Một CSDL gồm các quan hệ: NhanVien(NV, HoTen, NamSinh); DuAn(DA, TenDA, KinhPhi); ThamGia(NV, DA, MucLuong). Cho câu lệnh SQL sau:\n```sql\nSELECT NV, HoTen\nFROM NhanVien\nWHERE (SELECT count(DA) FROM DuAn) = (\nSELECT count(DA) FROM ThamGia\nWHERE NhanVien.NV = ThamGia.NV\n);\n```\nNhận định nào dưới đây là đúng? (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -1408,8 +1408,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q26",
@@ -1452,8 +1452,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q27",
@@ -1496,8 +1496,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q28",
@@ -1540,8 +1540,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q29",
@@ -1584,8 +1584,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q30",
@@ -1628,8 +1628,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q31",
@@ -1672,8 +1672,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q32",
@@ -1716,15 +1716,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q33",
     "examId": "exam_database_database_cuoi_ky_2024_1",
     "documentId": "doc_database_database_cuoi_ky_2024_1",
     "questionNumber": 33,
-    "text": "Cho 1 bảng R(A1, A2, A3). Giả sử câu truy vấn SELECT * FROM R WHERE A3 >= 5 AND A3 <= 15 được thực hiện thường xuyên trên R có số lượng bản ghi lớn. Lựa chọn nào dưới đây có thể giúp cải tiến thời gian thực thi câu truy vấn? (Select one)",
+    "text": "Cho 1 bảng R(A1, A2, A3). Giả sử câu truy vấn sau được thực hiện thường xuyên trên R có số lượng bản ghi lớn:\n```sql\nSELECT *\nFROM R\nWHERE A3 >= 5 AND A3 <= 15;\n```\nLựa chọn nào dưới đây có thể giúp cải tiến thời gian thực thi câu truy vấn? (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -1760,8 +1760,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q34",
@@ -1804,8 +1804,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q35",
@@ -1848,8 +1848,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q36",
@@ -1892,8 +1892,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q37",
@@ -1936,8 +1936,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q38",
@@ -1980,8 +1980,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-19T08:51:24.090Z",
-    "updatedAt": "2026-12-19T08:51:24.090Z"
+    "createdAt": "2026-12-21T07:13:31.245Z",
+    "updatedAt": "2026-12-21T07:13:31.245Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q2",
@@ -14629,7 +14629,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q2": {
@@ -14640,7 +14640,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q3": {
@@ -14651,7 +14651,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q4": {
@@ -14662,7 +14662,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q5": {
@@ -14673,7 +14673,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q6": {
@@ -14684,7 +14684,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q7": {
@@ -14695,7 +14695,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q8": {
@@ -14706,7 +14706,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q9": {
@@ -14717,7 +14717,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q10": {
@@ -14728,7 +14728,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q11": {
@@ -14739,7 +14739,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q12": {
@@ -14750,7 +14750,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q13": {
@@ -14761,7 +14761,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q14": {
@@ -14772,7 +14772,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q15": {
@@ -14783,7 +14783,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q16": {
@@ -14794,7 +14794,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q17": {
@@ -14805,7 +14805,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q18": {
@@ -14816,7 +14816,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q19": {
@@ -14827,7 +14827,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q20": {
@@ -14838,7 +14838,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q21": {
@@ -14849,7 +14849,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q22": {
@@ -14860,7 +14860,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q23": {
@@ -14871,7 +14871,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q24": {
@@ -14882,7 +14882,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q25": {
@@ -14893,7 +14893,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q26": {
@@ -14904,7 +14904,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q27": {
@@ -14915,7 +14915,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q28": {
@@ -14926,7 +14926,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q29": {
@@ -14937,7 +14937,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q30": {
@@ -14948,7 +14948,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q31": {
@@ -14959,7 +14959,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q32": {
@@ -14970,7 +14970,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q33": {
@@ -14981,7 +14981,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q34": {
@@ -14992,7 +14992,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q35": {
@@ -15003,7 +15003,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q36": {
@@ -15014,7 +15014,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q37": {
@@ -15025,7 +15025,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q38": {
@@ -15036,7 +15036,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-19T08:51:24.090Z",
+    "verifiedAt": "2026-12-21T07:13:31.245Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q2": {

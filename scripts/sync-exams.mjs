@@ -49,11 +49,16 @@ const ANSWER_KEY_HEADER_RE = /^(?:answer\s+key|solutions?|corrig[eé]|đáp\s+á
 const DIVIDER_LINE_RE = /^[-=_*]{4,}$/
 const MARKED_CORRECT_RE = /(?:^\*{2,3}\s*|\[\s*(?:ĐÁP\s*ÁN\s*ĐÚNG|CORRECT|ANSWER)\s*\]|\*{2,3}\s*$)/i
 
+const SQL_CONTINUATION_RE =
+  /^(?:SELECT|FROM|WHERE|JOIN|INNER\s+JOIN|LEFT\s+JOIN|RIGHT\s+JOIN|FULL\s+JOIN|NATURAL\s+JOIN|CROSS\s+JOIN|ON|GROUP\s+BY|HAVING|ORDER\s+BY|UNION|INTERSECT|EXCEPT|DELETE|UPDATE|SET|INSERT|INTO|VALUES|AND|OR|LIMIT|\(SELECT)\b/i
+
 function cleanMarkedOptionText(raw) {
   return raw
     .replace(/\[\s*(?:ĐÁP\s*ÁN\s*ĐÚNG|CORRECT|ANSWER)\s*\]/gi, '')
-    .replace(/\*{2,3}\s*$/g, '')
-    .replace(/\s+/g, ' ')
+    .replace(/\*{2,3}\s*$/gm, '')
+    .split('\n')
+    .map((line) => line.replace(/[ \t]+/g, ' ').trimEnd())
+    .join('\n')
     .trim()
 }
 
@@ -79,9 +84,24 @@ function formatQuestionLinesWithTables(lines) {
   const output = []
   let i = 0
   while (i < lines.length) {
+    if (lines[i].trim().startsWith('```')) {
+      const fenceLines = [lines[i].trimEnd()]
+      i += 1
+      while (i < lines.length && !lines[i].trim().startsWith('```')) {
+        fenceLines.push(lines[i])
+        i += 1
+      }
+      if (i < lines.length) {
+        fenceLines.push(lines[i].trim())
+        i += 1
+      }
+      output.push(`\n${fenceLines.join('\n')}\n`)
+      continue
+    }
+
     if (lines[i].includes('|')) {
       const tableRows = []
-      while (i < lines.length && lines[i].includes('|')) {
+      while (i < lines.length && lines[i].includes('|') && !lines[i].trim().startsWith('```')) {
         const cells = lines[i]
           .split('|')
           .map((c) => c.trim())
@@ -108,7 +128,11 @@ function formatQuestionLinesWithTables(lines) {
       i += 1
     }
   }
-  return output.join(' ').replace(/\s+/g, ' ').trim()
+  return output
+    .join(' ')
+    .replace(/ *\n */g, '\n')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim()
 }
 
 function parseQcmFromPages(pages) {
@@ -207,13 +231,45 @@ function parseQcmFromPages(pages) {
   )
   const activeQuestionRe = hasExplicitPrefixes ? PREFIXED_QUESTION_START_RE : QUESTION_START_RE
 
+  let inCodeFence = false
+
   for (const page of pages) {
     const rawLines = page.text
       .split(/\r?\n/)
-      .map((l) => l.trim())
-      .filter((l) => Boolean(l) && l !== String(page.pageNumber) && !DIVIDER_LINE_RE.test(l))
+      .filter((raw) => {
+        const trimmed = raw.trim()
+        if (!trimmed) return inCodeFence
+        return trimmed !== String(page.pageNumber) && !DIVIDER_LINE_RE.test(trimmed)
+      })
 
-    for (const line of rawLines) {
+    for (const rawLine of rawLines) {
+      const line = rawLine.trim()
+
+      if (line.startsWith('```')) {
+        inCodeFence = !inCodeFence
+        if (current) {
+          if (current.options.length > 0) {
+            const lastOpt = current.options[current.options.length - 1]
+            lastOpt.text = `${lastOpt.text}\n${line}`
+          } else {
+            current.lines.push(line)
+          }
+        }
+        continue
+      }
+
+      if (inCodeFence) {
+        if (current) {
+          if (current.options.length > 0) {
+            const lastOpt = current.options[current.options.length - 1]
+            lastOpt.text = `${lastOpt.text}\n${rawLine.trimEnd()}`
+          } else {
+            current.lines.push(rawLine.trimEnd())
+          }
+        }
+        continue
+      }
+
       if (ANSWER_KEY_HEADER_RE.test(line)) {
         flushCurrent()
         inAnswerKeySection = true
@@ -278,7 +334,13 @@ function parseQcmFromPages(pages) {
           if (MARKED_CORRECT_RE.test(line) && !current.markedAnswers.includes(lastOpt.label)) {
             current.markedAnswers.push(lastOpt.label)
           }
-          lastOpt.text = cleanMarkedOptionText(`${lastOpt.text} ${line}`)
+          const shouldBreakLine =
+            SQL_CONTINUATION_RE.test(line) ||
+            lastOpt.text.trimEnd().endsWith(';') ||
+            lastOpt.text.includes('\n')
+          lastOpt.text = cleanMarkedOptionText(
+            `${lastOpt.text}${shouldBreakLine ? '\n' : ' '}${line}`,
+          )
         } else {
           current.lines.push(line)
         }

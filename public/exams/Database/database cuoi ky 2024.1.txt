@@ -28,14 +28,27 @@ b. SELECT TênCV FROM Công Việc, Nhân Viên WHERE Nhân Viên.MãCV = Công 
 *** c. SELECT TênCV FROM Công Việc WHERE MãCV IN (SELECT MãCV FROM Nhân Viên WHERE Địa Chỉ = 'Hà Nội' GROUP BY MãCV HAVING COUNT(MãNV) > 1) [ĐÁP ÁN ĐÚNG] ***
 
 Câu 6: Một nhà máy sản xuất ô-tô sản xuất nhiều mẫu xe khác nhau. Mỗi mẫu xe được lắp ráp từ nhiều linh kiện khác nhau và một linh kiện có thể sử dụng được trong nhiều mẫu xe khác nhau. Mỗi mẫu xe được sản xuất tại một phân xưởng được đặt tại 1 thành phố, mỗi thành phố chỉ có 1 phân xưởng. Mỗi linh kiện chỉ được sản xuất tại một phân xưởng. Trong các sơ đồ ER sau, sơ đồ nào phù hợp nhất với mô tả trên? (Select one)
-[img: images/erd_q6_opt1.png]
-*** a. Sơ đồ 1: FACTORY (FactoryCity) - 1 makes m - MODEL (Model#) - m Is-made-of m - PARTS (Part#), và FACTORY - 1 produces m - PARTS. [ĐÁP ÁN ĐÚNG] ***
-[img: images/erd_q6_opt2.png]
-b. Sơ đồ 2: FACTORY (FactoryCity) - 1 makes m - MODEL (Model#) - m Is-made-of m - PARTS (Part#) (không có liên kết produces).
-[img: images/erd_q6_opt3.png]
-c. Sơ đồ 3: FACTORY (FactoryCity), MODEL (Model#), PARTS (Part#) nối chung qua 1 liên kết 3 ngôi Is-made-of (1 - m - m).
-[img: images/erd_q6_opt4.png]
-d. Sơ đồ 4: CAR MANUFACTURER (Manufacturer#) - 1 makes m - MODEL (Model#) - m Is-made-of m - PARTS (Part#), và FACTORY (FactoryCity) - 1 makes m - PARTS.
+*** a. Sơ đồ 1: [ĐÁP ÁN ĐÚNG] ***
+```erd
+FACTORY (FactoryCity) -- 1 [makes] m -- MODEL (Model#)
+MODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)
+FACTORY (FactoryCity) -- 1 [produces] m -- PARTS (Part#)
+```
+b. Sơ đồ 2:
+```erd
+FACTORY (FactoryCity) -- 1 [makes] m -- MODEL (Model#)
+MODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)
+```
+c. Sơ đồ 3:
+```erd
+[Is-made-of]: FACTORY (FactoryCity) (1), MODEL (Model#) (m), PARTS (Part#) (m)
+```
+d. Sơ đồ 4:
+```erd
+CAR MANUFACTURER (Manufacturer#) -- 1 [makes] m -- MODEL (Model#)
+MODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)
+FACTORY (FactoryCity) -- 1 [makes] m -- PARTS (Part#)
+```
 
 Câu 7: Cho các quan hệ $R_1(ABCD), R_2(CDE), R_3(BC)$, hãy cho biết biểu thức nào khả hợp với biểu thức $\sigma_{A/11}((R_1 * R_2) \div R_3)$? (Select one)
 a. $\sigma_{A/11}(\Pi_{ACDE}((R_1 \div R_3) * R_2))$
@@ -55,7 +68,14 @@ b. Một bảng luôn có ít nhất 1 khóa ngoài.
 c. Một bảng chỉ có nhiều nhất 1 khóa ngoài.
 *** d. Khóa ngoài của một bảng có thể tham chiếu đến khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***
 
-Câu 10: Cho cơ sở dữ liệu gồm các bảng: Acc(AccID, Password, AccID_parent); Object(ObjectID, name, type, AccID); Permission(AccID, ObjectID, type, expired_date). Trong đó: Acc lưu thông tin tài khoản, AccID_parent là khóa ngoài tham chiếu đến AccID của bảng Acc; Object lưu thông tin về các đối tượng với $DOM(type) = \{'table', 'view'\}$; Permission lưu thông tin về quyền hạn của các tài khoản trên các đối tượng với $DOM(type) = \{'r', 'w'\}$. Cho biết kết quả của câu lệnh sau: DELETE FROM Acc WHERE NOT EXISTS (SELECT * FROM Permission p WHERE Acc.AccID = p.AccID); (Select one)
+Câu 10: Cho cơ sở dữ liệu gồm các bảng: Acc(AccID, Password, AccID_parent); Object(ObjectID, name, type, AccID); Permission(AccID, ObjectID, type, expired_date). Trong đó: Acc lưu thông tin tài khoản, AccID_parent là khóa ngoài tham chiếu đến AccID của bảng Acc; Object lưu thông tin về các đối tượng với $DOM(type) = \{'table', 'view'\}$; Permission lưu thông tin về quyền hạn của các tài khoản trên các đối tượng với $DOM(type) = \{'r', 'w'\}$. Cho biết kết quả của câu lệnh sau: (Select one)
+```sql
+DELETE FROM Acc
+WHERE NOT EXISTS (
+  SELECT * FROM Permission p
+  WHERE Acc.AccID = p.AccID
+);
+```
 *** a. Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào. [ĐÁP ÁN ĐÚNG] ***
 b. Không bao giờ có bản ghi nào được xóa.
 c. Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.
@@ -168,7 +188,16 @@ a. Người dùng cuối thông thường, không phải là chuyên gia CNTT th
 c. Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong
 d. Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài
 
-Câu 25: Một CSDL gồm các quan hệ: NhanVien(NV, HoTen, NamSinh); DuAn(DA, TenDA, KinhPhi); ThamGia(NV, DA, MucLuong). Cho câu lệnh SQL sau: SELECT NV, HoTen FROM NhanVien WHERE (SELECT count(DA) FROM DuAn) = (SELECT count(DA) FROM ThamGia WHERE NhanVien.NV = ThamGia.NV); Nhận định nào dưới đây là đúng? (Select one)
+Câu 25: Một CSDL gồm các quan hệ: NhanVien(NV, HoTen, NamSinh); DuAn(DA, TenDA, KinhPhi); ThamGia(NV, DA, MucLuong). Cho câu lệnh SQL sau:
+```sql
+SELECT NV, HoTen
+FROM NhanVien
+WHERE (SELECT count(DA) FROM DuAn) = (
+  SELECT count(DA) FROM ThamGia
+  WHERE NhanVien.NV = ThamGia.NV
+);
+```
+Nhận định nào dưới đây là đúng? (Select one)
 *** a. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia tất cả các dự án. [ĐÁP ÁN ĐÚNG] ***
 b. Câu truy vấn luôn cho kết quả rỗng.
 c. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia nhiều dự án nhất.
@@ -217,7 +246,13 @@ b. $\Pi_{SoTB}(\sigma_{MaTB = 3590}(ThueBao))$
 c. $\Pi_{TenTB}(\sigma_{MaTB = 3590}(ThueBao))$
 *** d. $\sigma_{MaTB = 3590}(ThueBao)$ [ĐÁP ÁN ĐÚNG] ***
 
-Câu 33: Cho 1 bảng R(A1, A2, A3). Giả sử câu truy vấn SELECT * FROM R WHERE A3 >= 5 AND A3 <= 15 được thực hiện thường xuyên trên R có số lượng bản ghi lớn. Lựa chọn nào dưới đây có thể giúp cải tiến thời gian thực thi câu truy vấn? (Select one)
+Câu 33: Cho 1 bảng R(A1, A2, A3). Giả sử câu truy vấn sau được thực hiện thường xuyên trên R có số lượng bản ghi lớn:
+```sql
+SELECT *
+FROM R
+WHERE A3 >= 5 AND A3 <= 15;
+```
+Lựa chọn nào dưới đây có thể giúp cải tiến thời gian thực thi câu truy vấn? (Select one)
 a. Dùng tệp đống.
 b. Đánh chỉ mục trên A3 dùng hàm băm
 *** c. Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***
