@@ -28,27 +28,10 @@ b. SELECT TênCV FROM Công Việc, Nhân Viên WHERE Nhân Viên.MãCV = Công 
 *** c. SELECT TênCV FROM Công Việc WHERE MãCV IN (SELECT MãCV FROM Nhân Viên WHERE Địa Chỉ = 'Hà Nội' GROUP BY MãCV HAVING COUNT(MãNV) > 1) [ĐÁP ÁN ĐÚNG] ***
 
 Câu 6: Một nhà máy sản xuất ô-tô sản xuất nhiều mẫu xe khác nhau. Mỗi mẫu xe được lắp ráp từ nhiều linh kiện khác nhau và một linh kiện có thể sử dụng được trong nhiều mẫu xe khác nhau. Mỗi mẫu xe được sản xuất tại một phân xưởng được đặt tại 1 thành phố, mỗi thành phố chỉ có 1 phân xưởng. Mỗi linh kiện chỉ được sản xuất tại một phân xưởng. Trong các sơ đồ ER sau, sơ đồ nào phù hợp nhất với mô tả trên? (Select one)
-*** a. Sơ đồ 1: [ĐÁP ÁN ĐÚNG] ***
-```erd
-FACTORY (FactoryCity) -- 1 [makes] m -- MODEL (Model#)
-MODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)
-FACTORY (FactoryCity) -- 1 [produces] m -- PARTS (Part#)
-```
-b. Sơ đồ 2:
-```erd
-FACTORY (FactoryCity) -- 1 [makes] m -- MODEL (Model#)
-MODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)
-```
-c. Sơ đồ 3:
-```erd
-[Is-made-of]: FACTORY (FactoryCity) (1), MODEL (Model#) (m), PARTS (Part#) (m)
-```
-d. Sơ đồ 4:
-```erd
-CAR MANUFACTURER (Manufacturer#) -- 1 [makes] m -- MODEL (Model#)
-MODEL (Model#) -- m [Is-made-of] m -- PARTS (Part#)
-FACTORY (FactoryCity) -- 1 [makes] m -- PARTS (Part#)
-```
+*** a. Sơ đồ 1: [img: images/erd_q6_opt1.jpg] [ĐÁP ÁN ĐÚNG] ***
+b. Sơ đồ 2: [img: images/erd_q6_opt2.jpg]
+c. Sơ đồ 3: [img: images/erd_q6_opt3.png]
+d. Sơ đồ 4: [img: images/erd_q6_opt4.png]
 
 Câu 7: Cho các quan hệ $R_1(ABCD), R_2(CDE), R_3(BC)$, hãy cho biết biểu thức nào khả hợp với biểu thức $\sigma_{A/11}((R_1 * R_2) \div R_3)$? (Select one)
 a. $\sigma_{A/11}(\Pi_{ACDE}((R_1 \div R_3) * R_2))$
