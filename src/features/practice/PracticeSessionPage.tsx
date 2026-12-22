@@ -44,6 +44,7 @@ export function PracticeSessionPage() {
   )
   const [confirmSubmitOpen, setConfirmSubmitOpen] = useState(false)
   const submittedRef = useRef(false)
+  const feedbackRef = useRef<HTMLDivElement | null>(null)
 
   // Redirect if already completed
   useEffect(() => {
@@ -154,6 +155,9 @@ export function PracticeSessionPage() {
   const handleCheckPracticeAnswer = () => {
     if (!currentQuestion || session.mode !== 'practice') return
     updateSessionAnswer(session.id, currentQuestion.id, selectedIds, true, typedAnswer)
+    window.setTimeout(() => {
+      feedbackRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
+    }, 60)
   }
 
   const handleRetryPracticeQuestion = () => {
@@ -371,7 +375,7 @@ export function PracticeSessionPage() {
 
           {/* Practice Mode Immediate Feedback Panel (never shown in Exam Mode) */}
           {session.mode === 'practice' && isCheckedInPractice ? (
-            <div className="soft-inset p-4 space-y-2">
+            <div ref={feedbackRef} className="soft-inset p-4 space-y-2.5">
               {currentRecord?.isCorrect === true ? (
                 <p className="text-sm font-semibold text-[var(--success-strong)] flex items-center gap-1.5">
                   <CheckCircle2 className="h-4 w-4" /> Correct!
@@ -386,15 +390,34 @@ export function PracticeSessionPage() {
                 </p>
               )}
 
-              {practiceSolution?.explanation ? (
+              {practiceSolution ? (
                 <div className="mt-2 rounded-2xl bg-[var(--panel)] border border-[var(--border)] p-3.5 space-y-1.5">
                   <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[var(--accent)]">
                     <Lightbulb className="h-3.5 w-3.5" />
                     <span>How to Solve</span>
                   </div>
-                  <div className="text-xs sm:text-sm text-[var(--text)] leading-relaxed">
-                    <MathText text={practiceSolution.explanation} />
-                  </div>
+                  {practiceSolution.explanation ? (
+                    <div className="text-xs sm:text-sm text-[var(--text)] leading-relaxed">
+                      <MathText text={practiceSolution.explanation} />
+                    </div>
+                  ) : (
+                    <p className="text-xs sm:text-sm text-[var(--muted)] leading-relaxed">
+                      {practiceSolution.correctOptionIds.length > 0 ? (
+                        <>
+                          Correct answer:{' '}
+                          <strong className="text-[var(--fg)]">
+                            {currentQuestion.options
+                              .filter((o) => practiceSolution.correctOptionIds.includes(o.id))
+                              .map((o) => o.label)
+                              .join(', ')}
+                          </strong>
+                          . Step-by-step explanation has not been added for this exam file yet.
+                        </>
+                      ) : (
+                        'Step-by-step explanation has not been added for this question yet.'
+                      )}
+                    </p>
+                  )}
                 </div>
               ) : null}
 
@@ -418,15 +441,7 @@ export function PracticeSessionPage() {
 
             <div className="flex items-center gap-2">
               {session.mode === 'practice' && !isCheckedInPractice ? (
-                <Button
-                  variant="soft"
-                  disabled={
-                    currentQuestion.type === 'fill_blank'
-                      ? typedAnswer.trim().length === 0
-                      : selectedIds.length === 0
-                  }
-                  onClick={handleCheckPracticeAnswer}
-                >
+                <Button variant="soft" onClick={handleCheckPracticeAnswer}>
                   Check Answer
                 </Button>
               ) : null}
