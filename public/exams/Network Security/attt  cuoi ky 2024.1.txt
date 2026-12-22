@@ -1,0 +1,183 @@
+Câu 1: Những tiêu chí nào sau đây là cần thiết cho hệ mật mã đối xứng an toàn? (Chọn 2 đáp án) (Select one or more)
+a. Hàm mã hoá và giải mã phải giữ bí mật
+*** b. Giữ bí mật khoá [ĐÁP ÁN ĐÚNG] ***
+c. Phải giữ bí mật thông điệp cần mã hoá
+d. Đường truyền phải ổn định
+
+Câu 2: Với trình độ CNTT hiện tại, chưa có sự ra đời của máy tính lượng tử, sự an toàn của thuật toán mã hóa khóa công khai RSA dựa vào các yếu tố nào? (Chọn 2 đáp án) (Select one or more)
+*** a. Bài toán phân tích thừa số nguyên tố là bất khả thi tính toán khi đầu vào có kích thước đủ lớn [ĐÁP ÁN ĐÚNG] ***
+*** b. Hai thừa số nguyên tố sử dụng để sinh modulo $n$ phải đủ lớn và có kích thước tương đương [ĐÁP ÁN ĐÚNG] ***
+c. Tính nghịch đảo đồng dư có thể thực hiện trên cơ sở ứng dụng thuật toán GCD mở rộng
+
+Câu 3: Phát biểu nào sau đây là SAI về mật mã khóa công khai? (Select one)
+a. Nếu kích thước khóa đủ lớn, rất khó để tính được khóa bí mật (khóa riêng) từ khóa công khai
+b. Mã hóa bản tin bằng khóa công khai để đảm bảo tính bí mật
+c. Khi dùng một khóa để mã hóa thì khóa còn lại được dùng để giải mã
+*** d. Trong hệ thống truyền tin, khóa công khai được công bố cho tất cả; còn khóa bí mật (khóa riêng) chỉ chia sẻ giữa hai bên [ĐÁP ÁN ĐÚNG] ***
+
+Câu 4: Tại sao việc thêm một bước xác thực bằng mật khẩu OTP, sau khi xác thực bằng mật khẩu thông thường, khiến cho hệ thống kiểm soát truy cập trở nên an toàn hơn? (Chọn 2 đáp án) (Select one or more)
+*** a. Để giành được quyền truy cập, kẻ tấn công phải chiếm đoạt được cả mật khẩu OTP và mật khẩu thông thường [ĐÁP ÁN ĐÚNG] ***
+b. Mật khẩu OTP thường khó đoán ra hơn mật khẩu thông thường bất kể mật khẩu thông thường có độ dài là bao nhiêu
+*** c. Cho dù đã biết mật khẩu thông thường và OTP, kẻ tấn công chỉ chiếm phiên truy cập được tối đa 1 lần [ĐÁP ÁN ĐÚNG] ***
+d. Có nhiều cách thức an toàn hơn để lưu trữ giá trị dùng để đối chứng mật khẩu OTP
+
+Câu 5: Khi nhận được một email thông báo từ ngân hàng và yêu cầu đăng nhập vào một Website bằng tài khoản giao dịch trực tuyến, chúng ta nên làm gì? (Select one)
+a. Liên hệ với ngân hàng qua số điện thoại đã công bố trên website của ngân hàng để kiểm chứng
+b. Kiểm tra địa chỉ gửi email
+c. Kiểm tra đường dẫn (link) tới Website
+*** d. Tất cả các hành động trên [ĐÁP ÁN ĐÚNG] ***
+
+Câu 6: Nếu khóa và IV được giữ nguyên trong tất cả các lần mã hóa, chế độ mã nào sau đây tạo ra các bản mã khác nhau nếu các bản rõ là giống nhau? (Select one)
+a. ECB
+b. CBC
+c. CTR
+*** d. Không chế độ nào đã liệt kê [ĐÁP ÁN ĐÚNG] ***
+
+Câu 7: Trong một hệ thống sử dụng mật mã khóa đối xứng, để xác suất tấn công vét cạn thành công giảm đi 1000 lần trong khi thời gian tấn công không đổi, cần phải tăng kích thước khóa lên tối thiểu bao nhiêu bit? (Chỉ điền đáp án là số, không kèm đơn vị) (Fill in the blank)
+Đáp án: 10
+
+Câu 8: Giả sử $H$ và $H'$ là các hàm băm kháng xung đột (phi đụng độ). Hàm băm $H''$ nào dưới đây KHÔNG có khả năng kháng xung đột (phi đụng độ)? (Select one)
+a. $H''(x) = H(x) \| H'(x)$
+b. $H''(x) = H(x) \| 0 \dots 0$
+*** c. $H''(x) = H(x) \oplus H'(x)$ [ĐÁP ÁN ĐÚNG] ***
+d. $H''(x) = H(H'(x))$
+
+Câu 9: Mã hóa thông điệp bằng phương pháp nào có thể đạt được cả yêu cầu về tính toàn vẹn? (Select one)
+a. One-time-pad
+b. Mã hóa AES với chế độ ECB
+c. Mã hóa AES với chế độ CBC
+d. Mã hóa AES với chế độ CTR
+*** e. Không phải các phương pháp đã liệt kê [ĐÁP ÁN ĐÚNG] ***
+
+Câu 10: Với các khái niệm Vai trò và Phiên trong mô hình điều khiển truy nhập RBAC, những mệnh đề nào dưới đây là SAI? (Select one)
+*** a. Hai khái niệm có thể thay thế cho nhau [ĐÁP ÁN ĐÚNG] ***
+b. Tập quyền truy nhập (permission) ứng với một mã phiên cho trước được xác định thông qua các vai trò liên kết
+c. Một vai trò có thể dùng trong nhiều phiên
+d. Một phiên có thể có nhiều vai trò
+
+Câu 11: Những phương pháp nào sau đây khiến cho kẻ tấn công mất nhiều thời gian hơn để đoán thử mật khẩu của người dùng? (Select one)
+a. Tăng độ dài của mật khẩu
+b. Khóa tài khoản nếu đăng nhập sai nhiều lần
+c. Sử dụng nhiều loại ký tự khác nhau
+*** d. Tất cả các đáp án trên đều đúng [ĐÁP ÁN ĐÚNG] ***
+
+Câu 12: Ngài chủ tịch và phó chủ tịch của một công ty muốn trao đổi thông tin với nhau theo cách đảm bảo tính toàn vẹn thông tin. Phương pháp mật mã nào dưới đây hiệu quả nhất để giải quyết vấn đề này? (Select one)
+*** a. Dùng mã xác thực thông điệp, với khoá chia sẻ giữa hai người, và sinh tag cho mỗi thông điệp họ gửi. [ĐÁP ÁN ĐÚNG] ***
+b. Dùng mã xác thực thông điệp, với khoá dùng chung cho mọi người trong công ty, và sinh tag cho mỗi thông điệp họ gửi.
+c. Dùng một sơ đồ mã hoá khoá đối xứng, với khoá chia sẻ giữa họ, và mã hoá mỗi thông điệp họ gửi.
+d. Dùng sơ đồ chữ ký số, với khoá công khai mọi người trong công ty đều biết, và ký mỗi thông điệp họ gửi.
+
+Câu 13: Trong mô hình Bell-La Padula, nhãn bảo mật cho người dùng là (Top Secret, {Bob}), (Secret, {David}), (Confidential, {Alice, Charlie}), nhãn bảo mật cho dữ liệu là (Secret, {X}). Những người dùng nào có quyền đọc file X? (Chọn 2 đáp án) (Select one or more)
+a. Alice
+*** b. Bob [ĐÁP ÁN ĐÚNG] ***
+c. Charlie
+*** d. David [ĐÁP ÁN ĐÚNG] ***
+
+Câu 14: Hãy dùng thuật toán Euclid mở rộng để tính $30^{-1} \bmod 113$. Giá trị là bao nhiêu? (Fill in the blank)
+Đáp án: 49
+
+Câu 15: Giả sử chúng ta muốn sử dụng một hàm băm với kích thước đầu ra càng nhỏ càng tốt, và có khả năng kháng xung đột trước kiểu tấn công dùng nghịch lý ngày sinh nhật với thời gian chạy trong khoảng $2^{192}$ bước. Hàm băm nào sẽ là lựa chọn tốt nhất? (Select one)
+a. MD5
+b. SHA-1
+c. SHA-2, với đầu ra được cắt đi còn 192 bits đầu tiên
+*** d. SHA-3 với kích thước đầu ra 384-bit [ĐÁP ÁN ĐÚNG] ***
+
+Câu 16: Khi sử dụng mật mã khóa công khai, nếu Alice mã hóa bản tin bằng khóa công khai của Bob thì khóa nào có thể sử dụng để giải mã? (Select one)
+a. Khóa công khai của Alice
+*** b. Khóa bí mật (khóa riêng) của Bob [ĐÁP ÁN ĐÚNG] ***
+c. Khóa công khai của Bob
+d. Khóa bí mật (khóa riêng) của Alice
+
+Câu 17: Phát biểu nào sau đây là đúng về chứng chỉ số X.509 trong hệ thống PKI? (Chọn 3 đáp án) (Select one or more)
+*** a. Dùng để chứng thực khóa công khai của một thực thể [ĐÁP ÁN ĐÚNG] ***
+b. Có chữ ký số của thực thể sở hữu khóa công khai
+*** c. Có chữ ký số của CA phát hành chứng chỉ số [ĐÁP ÁN ĐÚNG] ***
+*** d. Có thời hạn sử dụng [ĐÁP ÁN ĐÚNG] ***
+e. Thực thể sở hữu khóa công khai có thể tự mình thay đổi thông tin trên chứng chỉ số khi cần
+
+Câu 18: Những số nào dưới đây KHÔNG thể dùng để làm số $p$ hoặc $q$ trong quá trình sinh khoá trong hệ mật mã RSA? (Chọn 2 đáp án) (Select one or more)
+*** a. 21 [ĐÁP ÁN ĐÚNG] ***
+b. 11
+c. 19
+*** d. 39 [ĐÁP ÁN ĐÚNG] ***
+
+Câu 19: Sử dụng chữ ký số giúp đảm bảo sự an toàn nào cho dữ liệu? (Select one)
+a. Tính bí mật
+b. Tính sẵn sàng
+*** c. Tính toàn vẹn [ĐÁP ÁN ĐÚNG] ***
+d. Tất cả đáp án trên đều sai
+
+Câu 20: Xét sơ đồ mã hoá RSA với các số nguyên tố $p = 13$ và $q = 19$. Khoá công khai có thành phần $e = 17$. Ta cần giải mã bản mã $y = 12$. Kết quả giải mã là bao nhiêu? (Fill in the blank)
+Đáp án: 103
+
+Câu 21: Phương pháp mật mã nào sau đây là an toàn nhất? (Select one)
+a. 3DES
+*** b. AES [ĐÁP ÁN ĐÚNG] ***
+c. DES
+d. Các phương pháp trên có độ an toàn giống nhau
+
+Câu 22: Khi sử dụng hàm băm $H$, rất khó tìm thấy hai bản tin $m$ và $m'$ có $H(m) = H(m')$. Đây là tính chất nào của hàm băm? (Select one)
+*** a. Tính kháng xung đột (phi đụng độ) [ĐÁP ÁN ĐÚNG] ***
+b. Tính tất định
+c. Tính một chiều
+d. Tính ngẫu nhiên
+
+Câu 23: Phương pháp mật mã nào sau đây không nằm cùng nhóm với các phương pháp mật mã còn lại? (Select one)
+a. AES
+b. 3DES
+*** c. RSA [ĐÁP ÁN ĐÚNG] ***
+d. DES
+
+Câu 24: Hãy chỉ ra phát biểu đúng dưới đây ($\Phi$ là hàm số Euler dùng trong hệ mật mã công khai RSA): (Select one)
+*** a. $\Phi(21) = 12$ và $\Phi(12) = 4$ [ĐÁP ÁN ĐÚNG] ***
+b. $\Phi(105) = 48$ và $\Phi(21) = 16$
+c. $\Phi(12) = 6$ và $\Phi(36) = 12$
+d. $\Phi(p^2 \cdot q^2) = (p-1)^2 \cdot (q-1)^2$ nếu $p, q$ là số nguyên tố
+
+Câu 25: Giám thị sử dụng danh sách thi để gọi sinh viên vào phòng thi và kiểm tra thẻ của sinh viên đó. Danh sách thi là ví dụ của: (Select one)
+a. Ma trận điều khiển truy cập (Access Control Matrix)
+b. Danh sách năng lực (Capability List)
+*** c. Danh sách điều khiển truy cập (Access Control List) [ĐÁP ÁN ĐÚNG] ***
+
+Câu 26: Phát biểu nào sau đây là đúng về giao thức trao đổi khóa Diffie-Hellman? (Select one)
+a. Yêu cầu hai bên phải chia sẻ khóa nhóm một cách bí mật
+b. Được sử dụng để trao chuyển khóa công khai của hệ mật mã khóa bất đối xứng
+*** c. Được sử dụng để trao chuyển khóa bí mật của hệ mật mã khóa đối xứng [ĐÁP ÁN ĐÚNG] ***
+d. Sử dụng hệ mật mã RSA
+
+Câu 27: Những thành phần mật mã nào dưới đây nhằm đảm bảo tính bí mật cho thông điệp? (Chọn 2 đáp án) (Select one or more)
+a. Sơ đồ chữ ký số
+b. Hàm băm
+c. Mã xác thực thông điệp
+*** d. Hệ mật mã khoá công khai [ĐÁP ÁN ĐÚNG] ***
+*** e. Hệ mật mã khoá đối xứng [ĐÁP ÁN ĐÚNG] ***
+
+Câu 28: Phát biểu nào sau đây là đúng về mật mã DES? (Select one)
+a. Là phương pháp mã dòng (stream cipher)
+b. Khóa mã hóa và khóa giải mã khác nhau
+c. Rất khó để phá mã với hệ thống tính toán hiện đại ngày nay
+*** d. Tất cả đáp án trên đều sai [ĐÁP ÁN ĐÚNG] ***
+
+Câu 29: Trong các hệ thống học trực tuyến như Microsoft Teams, tại sao không sử dụng hệ mật mã khóa công khai để mã hóa các luồng video được truyền đi? (Select one)
+*** a. Hệ mật mã khóa công khai có tốc độ tính toán chậm nên không phù hợp với yêu cầu truyền dữ liệu thời gian thực [ĐÁP ÁN ĐÚNG] ***
+b. Các giao thức trao chuyển khóa công khai rất phức tạp
+c. Hệ mật mã khóa công khai kém an toàn hơn so với hệ mật mã khóa đối xứng
+d. Hệ mật mã khóa công khai chỉ sử dụng cho sơ đồ chữ ký số nhằm xác thực thông điệp
+
+Câu 30: Trong giao thức thách thức - phản hồi dựa trên MAC (Message Authentication Code), vai trò chính của khóa bí mật $k$ là gì? (Select one)
+*** a. Để tạo một thẻ (tag) xác minh tính xác thực của thông điệp và danh tính của người dùng. [ĐÁP ÁN ĐÚNG] ***
+b. Để được sử dụng như một mật khẩu dùng một lần (One Time Password).
+c. Để đóng vai trò như một khóa xác minh công khai.
+d. Để mã hóa thông điệp được gửi.
+
+Câu 31: Kết quả mã hóa bằng mật mã one-time-pad cho chuỗi bit $m = 0011\ 0110\ 1100\ 0111$ với giá trị khóa $k = 0000\ 1111\ 0011\ 1100$ là bao nhiêu? (Select one)
+a. $1100\ 1001\ 0011\ 1000$
+*** b. $0011\ 1001\ 1111\ 1011$ [ĐÁP ÁN ĐÚNG] ***
+c. $0000\ 0110\ 0000\ 0100$
+d. $0011\ 1111\ 1111\ 1111$
+
+Câu 32: Cách lưu trữ mật khẩu nào an toàn nhất (biết salt không giữ bí mật, còn secret được giữ bí mật, kích thước 128 bit)? (Select one)
+a. SHA-256(password || salt)
+b. SHA-1(password)
+*** c. SHA-256(password || salt || secret) [ĐÁP ÁN ĐÚNG] ***
+d. SHA-256(password)
