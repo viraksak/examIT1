@@ -34,19 +34,23 @@ Bước 2 rút gọn vế trái: vì $E \rightarrow B$, nên $BE \rightarrow C$ 
 Bước 3 loại bỏ phụ thuộc thừa: có $E \rightarrow C \rightarrow A \rightarrow D$ nên $E \rightarrow D$ bị suy ra, loại bỏ. Còn lại $\{A \rightarrow D, E \rightarrow B, E \rightarrow C, C \rightarrow A\}$.
 
 Câu 5: Cho sơ đồ quan hệ $R(ABCD)$ và tập phụ thuộc hàm $F = \{AB \rightarrow C, AC \rightarrow B, BC \rightarrow D\}$, hãy cho biết $R$ ở dạng chuẩn cao nhất nào? (Select one)
-*** a. dạng chuẩn 1 [ĐÁP ÁN ĐÚNG] ***
-b. dạng chuẩn 2
+a. dạng chuẩn 1
+*** b. dạng chuẩn 2 [ĐÁP ÁN ĐÚNG] ***
 c. dạng chuẩn 3
-Giải thích: $A$ không có ở vế phải nên mọi khóa phải chứa $A$. Các khóa tối thiểu là $AB$ và $AC$ (vì $(AB)^+ = ABCD, (AC)^+ = ABCD$). Thuộc tính không khóa là $D$. Ta thấy $BC \rightarrow D$ không vi phạm 2NF theo $BC$? Lưu ý: nếu xét khóa $AB, AC$, các thuộc tính khóa là $\{A, B, C\}$, không có tập con thực sự nào của khóa xác định $D$... nhưng theo đáp án đề thi: $D$ phụ thuộc bắc cầu qua $BC$ (hoặc đề xếp 1NF/2NF — theo đáp án chính thức của đề là dạng chuẩn 1).
+Giải thích: $A$ không xuất hiện ở vế phải nên mọi khóa đều chứa $A$. Các khóa tối thiểu là $AB$ và $AC$ (vì $(AB)^+ = ABCD$ và $(AC)^+ = ABCD$). Các thuộc tính khóa là $\{A, B, C\}$, thuộc tính không khóa duy nhất là $D$. Không có tập con thực sự nào của khóa xác định $D$ (vì $(A)^+ = A, (B)^+ = B, (C)^+ = C$) nên $R$ đạt **2NF**. Tuy nhiên $BC \rightarrow D$ vi phạm 3NF vì $BC$ không là siêu khóa và $D$ không là thuộc tính khóa. Vậy dạng chuẩn cao nhất là **dạng chuẩn 2 (2NF)**.
 
 Câu 6: Cho sơ đồ quan hệ $R(ABCDEGH)$, tập phụ thuộc hàm $F = \{A \rightarrow D, AB \rightarrow DE, CE \rightarrow G, AE \rightarrow H, AD \rightarrow E\}$, phép tách $\rho = \{R1(ADEH), R2(ABC), R3(CEG)\}$. Khi thực hiện kiểm tra tính bảo toàn dữ liệu (kẻ bảng và đổi giá trị theo thuật toán) thì có hàng số mấy toàn giá trị $a_j$ ($j=1..7$)? (Select one)
 a. Hàng tương ứng với $R1(ADEH)$
-b. Hàng tương ứng với $R2(ABC)$
+*** b. Hàng tương ứng với $R2(ABC)$ [ĐÁP ÁN ĐÚNG] ***
 c. Hàng tương ứng với $R3(CEG)$
-*** d. Không có hàng nào có toàn giá trị $a_j$ ($j=1..7$) [ĐÁP ÁN ĐÚNG] ***
-Giải thích: Áp dụng thuật toán Chase:
-- Hàng $R1$ có $a_A, a_D, a_E, a_H$.
-- Hàng $R2$ có $a_A, a_B, a_C$. Dùng $A \rightarrow D$ (với $R1$) → $R2$ có thêm $a_D$; dùng $AD \rightarrow E$ → $R2$ có thêm $a_E$; dùng $AE \rightarrow H$ → $R2$ có thêm $a_H$; dùng $CE \rightarrow G$ (với $R3$, vì cả $R2$ và $R3$ đều có $a_C, a_E$? Chú ý $R3$ có $a_C, a_E, a_G$ nên $R2$ nhận $a_G$). Tuy nhiên nếu không có hàng nào gom đủ cả 7 cột $a_j$ theo bảng đề, đáp án là không có hàng nào toàn $a_j$.
+d. Không có hàng nào có toàn giá trị $a_j$ ($j=1..7$)
+Giải thích: Áp dụng thuật toán Chase trên bảng $R1(A,D,E,H)$, $R2(A,B,C)$, $R3(C,E,G)$:
+- Hàng $R2$ ban đầu có $a_A, a_B, a_C$.
+- Dùng $A \rightarrow D$ (so hàng $R1$ và $R2$ cùng có $a_A$) ⇒ hàng $R2$ nhận thêm $a_D$.
+- Dùng $AD \rightarrow E$ (so $R1, R2$ cùng có $a_A, a_D$) ⇒ hàng $R2$ nhận thêm $a_E$.
+- Dùng $AE \rightarrow H$ (so $R1, R2$ cùng có $a_A, a_E$) ⇒ hàng $R2$ nhận thêm $a_H$.
+- Dùng $CE \rightarrow G$ (so $R2, R3$ cùng có $a_C, a_E$) ⇒ hàng $R2$ nhận thêm $a_G$.
+Kết quả: hàng tương ứng với **$R2(ABC)$** chứa toàn bộ $a_A, a_B, a_C, a_D, a_E, a_G, a_H$ (toàn giá trị $a_j$).
 
 Câu 7: Cho sơ đồ quan hệ $R(ABCDEGH)$, tập phụ thuộc hàm $F = \{A \rightarrow D, AB \rightarrow DE, CE \rightarrow G, AE \rightarrow H, AD \rightarrow E\}$, tập phụ thuộc hàm nào dưới đây không thuộc tập hình chiếu của $F$ vào sơ đồ quan hệ con $S(ABE)$? (Select one)
 a. $\{A \rightarrow E, AB \rightarrow E\}$
@@ -58,11 +62,11 @@ Giải thích: Tính bao đóng của $B$ theo $F$: $(B)^+ = B$ (không chứa $
 Câu 8: Cho sơ đồ quan hệ $R(ABC)$, tập phụ thuộc hàm $F = \{A \rightarrow B, B \rightarrow C, C \rightarrow A\}$, tách $R(ABC)$ thành hai sơ đồ quan hệ $R1(AB)$ và $R2(BC)$. Phép tách này là: (Select one)
 a. Mất mát thông tin và không bảo toàn tập phụ thuộc hàm
 b. Mất mát thông tin và bảo toàn tập phụ thuộc hàm
-*** c. Không mất mát thông tin và không bảo toàn tập phụ thuộc hàm [ĐÁP ÁN ĐÚNG] ***
-d. Không mất mát thông tin và bảo toàn tập phụ thuộc hàm
+c. Không mất mát thông tin và không bảo toàn tập phụ thuộc hàm
+*** d. Không mất mát thông tin và bảo toàn tập phụ thuộc hàm [ĐÁP ÁN ĐÚNG] ***
 Giải thích:
-- Bảo toàn thông tin: $R1 \cap R2 = \{B\}$. Vì $B \rightarrow C$ nên $B \rightarrow R2$, thỏa điều kiện tách không mất mát thông tin.
-- Bảo toàn phụ thuộc hàm: hình chiếu lên $R1(AB)$ là $\{A \rightarrow B, B \rightarrow A\}$? Không, từ $F$: $(B)^+ = ABC$ nên $B \rightarrow A$ thuộc $F^+$! Tuy nhiên nếu chỉ xét $F_1 = \{A \rightarrow B\}$ và $F_2 = \{B \rightarrow C\}$ thì mất $C \rightarrow A$. Vì vậy đáp án là không mất mát thông tin và không bảo toàn tập phụ thuộc hàm.
+- **Không mất mát thông tin**: $R1 \cap R2 = \{B\}$. Vì $B \rightarrow C$ nên $B \rightarrow R2$, thỏa điều kiện tách bảo toàn thông tin.
+- **Bảo toàn tập phụ thuộc hàm**: hình chiếu của $F^+$ lên $R1(AB)$ có $\{A \rightarrow B, B \rightarrow A\}$ (do $B \rightarrow C \rightarrow A$), hình chiếu lên $R2(BC)$ có $\{B \rightarrow C, C \rightarrow B\}$ (do $C \rightarrow A \rightarrow B$). Hợp hai hình chiếu suy ra lại được $C \rightarrow B \rightarrow A$, tức $C \rightarrow A$. Vậy phép tách **không mất mát thông tin và bảo toàn tập phụ thuộc hàm**.
 
 Câu 9: Cho sơ đồ quan hệ $R(ABCDE)$, tập phụ thuộc hàm $F = \{AB \rightarrow E, E \rightarrow C, ABC \rightarrow D, D \rightarrow B\}$, lựa chọn nào dưới đây chứa các khóa tối thiểu của $R(ABCDE)$? (Select one)
 *** a. $AB, AD$ [ĐÁP ÁN ĐÚNG] ***
@@ -82,10 +86,13 @@ Giải thích: Từ phủ tối thiểu $\{A \rightarrow B, A \rightarrow C, CD 
 
 Câu 11: Cho sơ đồ quan hệ $R(ABCDEF)$ và hai tập phụ thuộc hàm $G = \{AB \rightarrow CE, D \rightarrow EF, C \rightarrow D, E \rightarrow F\}$ và $H = \{AB \rightarrow CD, D \rightarrow EF, C \rightarrow DF\}$. Phát biểu nào đúng? (Select one)
 a. Bổ sung phụ thuộc hàm $C \rightarrow F$ vào tập $G$ thì $G$ tương đương $H$
-b. Bổ sung phụ thuộc hàm $E \rightarrow F$ vào tập $H$ thì $G$ tương đương $H$
-*** c. Bổ sung phụ thuộc hàm $AB \rightarrow E$ vào tập $H$ thì $G$ tương đương $H$ [ĐÁP ÁN ĐÚNG] ***
+*** b. Bổ sung phụ thuộc hàm $E \rightarrow F$ vào tập $H$ thì $G$ tương đương $H$ [ĐÁP ÁN ĐÚNG] ***
+c. Bổ sung phụ thuộc hàm $AB \rightarrow E$ vào tập $H$ thì $G$ tương đương $H$
 d. Hai tập $G$ và $H$ tương đương nhau.
-Giải thích: Trong $H$: $(AB)^+_H = ABCDEF$ (vì $AB \rightarrow CD, D \rightarrow EF$), và trong $G$: $(AB)^+_G = ABCDEF$, nhưng kiểm tra $E \rightarrow F$ trong $H$: $(E)^+_H = E$ (không suy ra $F$). Theo đáp án đề thi, chọn bổ sung $AB \rightarrow E$ vào $H$.
+Giải thích:
+- Mọi phụ thuộc hàm của $H$ đều suy ra được từ $G$: $(AB)^+_G = ABCDEF \supseteq CD$, $(D)^+_G = DEF \supseteq EF$, $(C)^+_G = CDEF \supseteq DF$ ⇒ $H \subseteq G^+$.
+- Kiểm tra ngược lại các phụ thuộc của $G$ trên $H$: $(AB)^+_H = ABCDEF \supseteq CE$, $(D)^+_H = DEF \supseteq EF$, $(C)^+_H = CDEF \supseteq D$, nhưng **$(E)^+_H = E$ không chứa $F$** (thiếu $E \rightarrow F$).
+- Do đó, chỉ cần bổ sung **$E \rightarrow F$** vào $H$ thì $G \equiv H$.
 
 Câu 12: Cho cơ sở dữ liệu: NgườiDùng (MãND, HọTên, NămSinh, Email, ĐiệnThoại); NhómZalo (MãNZ, TênNhóm, NgàyTạo); ThamGia (MãTG, MãND, MãNZ, NgàyBắtĐầu); BàiĐăng (MãBD, TiêuĐề, NgàyĐăng, MãND). Hãy tìm biểu thức đại số quan hệ tương đương và tối ưu hơn so với biểu thức sau: $\Pi_{\text{HọTên, TênNhóm}}(\sigma_{\text{NămSinh}=2007 \land \text{NgàyTạo}='30/06/2026'}(\text{NgườiDùng} * \text{ThamGia} * \text{NhómZalo}))$ (Select one)
 *** a. $\Pi_{\text{HọTên, TênNhóm}}(\sigma_{\text{NămSinh}=2007}(\text{NgườiDùng}) * \text{ThamGia} * \sigma_{\text{NgàyTạo}='30/06/2026'}(\text{NhómZalo}))$ [ĐÁP ÁN ĐÚNG] ***
