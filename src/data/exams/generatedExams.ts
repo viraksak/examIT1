@@ -5,6 +5,8 @@ import type { Exam, Question, QuestionSolution } from '@/types/exam'
 export const GENERATED_SUBJECTS: string[] = [
   "Database",
   "Machine Learning",
+  "Network Security",
+  "Project managment",
   "Software Engineering"
 ]
 
@@ -75,7 +77,7 @@ export const GENERATED_EXAMS: Exam[] = [
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Database/database%20cuoi%20ky%202025.2.txt",
-        "uploadedAt": "2026-12-21T07:36:28.208Z"
+        "uploadedAt": "2026-12-21T07:38:06.645Z"
       }
     ],
     "pages": [
@@ -86,8 +88,8 @@ export const GENERATED_EXAMS: Exam[] = [
         "extractedText": "Câu 1: Cho sơ đồ quan hệ $R(ABCDEGH)$, tập phụ thuộc hàm $F = \\{AB \\rightarrow H, BC \\rightarrow D, CD \\rightarrow H, AE \\rightarrow D, AB \\rightarrow E, BD \\rightarrow G\\}$, kết quả tính $(AB)^+$ là? (Select one)\na. $ABCDEGH$\n*** b. $ABDEGH$ [ĐÁP ÁN ĐÚNG] ***\nc. $ABDEH$\nd. $ABEH$\n\nCâu 2: Cho sơ đồ quan hệ $R(ABCDEGHK)$, tập phụ thuộc hàm $F = \\{ABC \\rightarrow GH, AB \\rightarrow CH, BD \\rightarrow AGK, BEG \\rightarrow CK\\}$, một khóa tối thiểu của $R$ là? (Select one)\na. $BDH$\nb. $BDEH$\nc. $BEH$\n*** d. $BDE$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 3: Cho sơ đồ quan hệ $R(ABCDEGHK)$, tập phụ thuộc hàm $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, AE \\rightarrow H, AD \\rightarrow E\\}$, có $V1 = (CDK)^+$, $V2 = (AB)^+$, $V3 = (AC)^+$, $V4 = (AD)^+$, thứ tự sắp xếp các tập thuộc tính $V1, V2, V3, V4$ theo số lượng thuộc tính giảm dần là? (Select one)\na. $V4, V3, V2, V1$\n*** b. $V3, V2, V4, V1$ [ĐÁP ÁN ĐÚNG] ***\nc. $V2, V1, V4, V3$\nd. $V1, V2, V3, V4$\n\nCâu 4: Cho sơ đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F = \\{A \\rightarrow D, BE \\rightarrow CD, C \\rightarrow A, E \\rightarrow B\\}$, phủ tối thiểu của $F$ là? (Select one)\na. $\\{A \\rightarrow D, E \\rightarrow B, E \\rightarrow C, E \\rightarrow D, C \\rightarrow A\\}$\nb. $\\{A \\rightarrow D, E \\rightarrow B, E \\rightarrow C, E \\rightarrow D\\}$\n*** c. $\\{A \\rightarrow D, E \\rightarrow B, E \\rightarrow C, C \\rightarrow A\\}$ [ĐÁP ÁN ĐÚNG] ***\nd. $\\{E \\rightarrow B, E \\rightarrow C, E \\rightarrow D, C \\rightarrow A\\}$\n\nCâu 5: Cho sơ đồ quan hệ $R(ABCD)$ và tập phụ thuộc hàm $F = \\{AB \\rightarrow C, AC \\rightarrow B, BC \\rightarrow D\\}$, hãy cho biết $R$ ở dạng chuẩn cao nhất nào? (Select one)\n*** a. dạng chuẩn 1 [ĐÁP ÁN ĐÚNG] ***\nb. dạng chuẩn 2\nc. dạng chuẩn 3\n\nCâu 6: Cho sơ đồ quan hệ $R(ABCDEGH)$, tập phụ thuộc hàm $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, AE \\rightarrow H, AD \\rightarrow E\\}$, phép tách $\\rho = \\{R1(ADEH), R2(ABC), R3(CEG)\\}$. Khi thực hiện kiểm tra tính bảo toàn dữ liệu (kẻ bảng và đổi giá trị theo thuật toán) thì có hàng số mấy toàn giá trị $a_j$ ($j=1..7$)? (Select one)\na. Hàng tương ứng với $R1(ADEH)$\nb. Hàng tương ứng với $R2(ABC)$\nc. Hàng tương ứng với $R3(CEG)$\n*** d. Không có hàng nào có toàn giá trị $a_j$ ($j=1..7$) [ĐÁP ÁN ĐÚNG] ***\n\nCâu 7: Cho sơ đồ quan hệ $R(ABCDEGH)$, tập phụ thuộc hàm $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, AE \\rightarrow H, AD \\rightarrow E\\}$, tập phụ thuộc hàm nào dưới đây không thuộc tập hình chiếu của $F$ vào sơ đồ quan hệ con $S(ABE)$? (Select one)\na. $\\{A \\rightarrow E, AB \\rightarrow E\\}$\n*** b. $\\{A \\rightarrow E, B \\rightarrow E\\}$ [ĐÁP ÁN ĐÚNG] ***\nc. $\\{AB \\rightarrow E, AB \\rightarrow B\\}$\nd. $\\{AB \\rightarrow A, A \\rightarrow E\\}$\n\nCâu 8: Cho sơ đồ quan hệ $R(ABC)$, tập phụ thuộc hàm $F = \\{A \\rightarrow B, B \\rightarrow C, C \\rightarrow A\\}$, tách $R(ABC)$ thành hai sơ đồ quan hệ $R1(AB)$ và $R2(BC)$. Phép tách này là: (Select one)\na. Mất mát thông tin và không bảo toàn tập phụ thuộc hàm\nb. Mất mát thông tin và bảo toàn tập phụ thuộc hàm\n*** c. Không mất mát thông tin và không bảo toàn tập phụ thuộc hàm [ĐÁP ÁN ĐÚNG] ***\nd. Không mất mát thông tin và bảo toàn tập phụ thuộc hàm\n\nCâu 9: Cho sơ đồ quan hệ $R(ABCDE)$, tập phụ thuộc hàm $F = \\{AB \\rightarrow E, E \\rightarrow C, ABC \\rightarrow D, D \\rightarrow B\\}$, lựa chọn nào dưới đây chứa các khóa tối thiểu của $R(ABCDE)$? (Select one)\n*** a. $AB, AD$ [ĐÁP ÁN ĐÚNG] ***\nb. $AD, AC$\nc. $AC, AB$\nd. $ED, AB$\n\nCâu 10: Cho sơ đồ quan hệ $R(ABCDE)$, tập phụ thuộc hàm $F = \\{A \\rightarrow BC, CD \\rightarrow E\\}$. Phép tách về dạng chuẩn 3 không làm mất mát thông tin và bảo toàn tập phụ thuộc hàm là: (Select one)\n*** a. $r1(ABC), r2(CDE), r3(AD)$ [ĐÁP ÁN ĐÚNG] ***\nb. $r1(AB), r2(AC), r3(CE), r4(AD)$\nc. $r1(ABC), r2(CDE)$\nd. $r1(ABC), r2(CDE), r3(ACD)$\n\nCâu 11: Cho sơ đồ quan hệ $R(ABCDEF)$ và hai tập phụ thuộc hàm $G = \\{AB \\rightarrow CE, D \\rightarrow EF, C \\rightarrow D, E \\rightarrow F\\}$ và $H = \\{AB \\rightarrow CD, D \\rightarrow EF, C \\rightarrow DF\\}$. Phát biểu nào đúng? (Select one)\na. Bổ sung phụ thuộc hàm $C \\rightarrow F$ vào tập $G$ thì $G$ tương đương $H$\nb. Bổ sung phụ thuộc hàm $E \\rightarrow F$ vào tập $H$ thì $G$ tương đương $H$\n*** c. Bổ sung phụ thuộc hàm $AB \\rightarrow E$ vào tập $H$ thì $G$ tương đương $H$ [ĐÁP ÁN ĐÚNG] ***\nd. Hai tập $G$ và $H$ tương đương nhau.\n\nCâu 12: Cho cơ sở dữ liệu: NgườiDùng (MãND, HọTên, NămSinh, Email, ĐiệnThoại); NhómZalo (MãNZ, TênNhóm, NgàyTạo); ThamGia (MãTG, MãND, MãNZ, NgàyBắtĐầu); BàiĐăng (MãBD, TiêuĐề, NgàyĐăng, MãND). Hãy tìm biểu thức đại số quan hệ tương đương và tối ưu hơn so với biểu thức sau: $\\Pi_{\\text{HọTên, TênNhóm}}(\\sigma_{\\text{NămSinh}=2007 \\land \\text{NgàyTạo}='30/06/2026'}(\\text{NgườiDùng} * \\text{ThamGia} * \\text{NhómZalo}))$ (Select one)\n*** a. $\\Pi_{\\text{HọTên, TênNhóm}}(\\sigma_{\\text{NămSinh}=2007}(\\text{NgườiDùng}) * \\text{ThamGia} * \\sigma_{\\text{NgàyTạo}='30/06/2026'}(\\text{NhómZalo}))$ [ĐÁP ÁN ĐÚNG] ***\nb. $\\Pi_{\\text{HọTên, TênNhóm}}(\\sigma_{\\text{NămSinh}=2007}(\\text{NgườiDùng} * \\text{ThamGia}) * \\sigma_{\\text{NgàyTạo}='30/06/2026'}(\\text{NhómZalo}))$\nc. $\\Pi_{\\text{HọTên, TênNhóm}}(\\sigma_{\\text{NămSinh}=2007}(\\text{NgườiDùng}) * \\sigma_{\\text{NgàyTạo}='30/06/2026'}(\\text{NhómZalo}) * \\text{ThamGia})$\nd. $\\Pi_{\\text{HọTên, TênNhóm}}(\\sigma_{\\text{NămSinh}=2007 \\land \\text{NgàyTạo}='30/06/2026'}(\\text{NgườiDùng} * \\text{NhómZalo}) * \\text{ThamGia})$\n\nCâu 13: Giả sử year(<dữ liệu kiểu date>) là hàm trả ra năm của dữ liệu vào kiểu date, và getdate() là hàm trả ra ngày hiện thời. Câu truy vấn đưa ra tên và tuổi của các người dùng tại thời điểm truy vấn là: (Select one)\na. SELECT HọTên, YEAR(NămSinh) AS Tuoi FROM NgườiDùng\nb. SELECT HọTên, NămSinh - 2026 AS Tuoi FROM NgườiDùng\n*** c. SELECT TênNV, YEAR(GETDATE()) - NămSinh AS Tuoi FROM NgườiDùng [ĐÁP ÁN ĐÚNG] ***\nd. SELECT TênNV, YEAR(GETDATE()) - 2026 AS Tuoi FROM NgườiDùng\n\nCâu 14: Câu truy vấn đưa ra (MãND, HọTên) các người dùng tham gia đồng thời cả hai nhóm có tên là 'Hoàn Kiếm' và 'Đống Đa', nhưng không tham gia nhóm 'Tây Hồ' là: (Select one)\na. SELECT MãND, HọTên FROM NgườiDùng, ThamGia, NhómZalo WHERE NgườiDùng.MãND = ThamGia.MãND AND ThamGia.MãNZ = NhómZalo.MãNZ AND TênNhóm = 'Hoàn Kiếm' AND TênNhóm = 'Đống Đa' AND TênNhóm <> 'Tây Hồ'\nb. (SELECT MãND, HọTên FROM NgườiDùng WHERE MãND in (SELECT MãND FROM ThamGia WHERE MãNZ in (SELECT MãNZ FROM NhómZalo WHERE TênNhóm = 'Hoàn Kiếm'))) UNION (SELECT MãND, HọTên FROM NgườiDùng WHERE MãND in (SELECT MãND FROM ThamGia WHERE MãNZ in (SELECT MãNZ FROM NhómZalo WHERE TênNhóm = 'Đống Đa'))) MINUS (SELECT MãND, HọTên FROM NgườiDùng WHERE MãND in (SELECT MãND FROM ThamGia WHERE MãNZ in (SELECT MãNZ FROM NhómZalo WHERE TênNhóm = 'Tây Hồ')))\nc. (SELECT MãND, HọTên FROM NgườiDùng JOIN NhómZalo ON MãND = MãNZ WHERE TênNhóm = 'Hoàn Kiếm') INTERSECT (SELECT MãND, HọTên FROM NgườiDùng JOIN NhómZalo ON MãND = MãNZ WHERE TênNhóm = 'Đống Đa') MINUS (SELECT MãND, HọTên FROM NgườiDùng JOIN NhómZalo ON MãND = MãNZ WHERE TênNhóm = 'Tây Hồ')\n*** d. SELECT MãND, HọTên FROM NgườiDùng WHERE MãND in (SELECT MãND FROM ThamGia NATURAL JOIN NhómZalo WHERE TênNhóm = 'Hoàn Kiếm') AND MãND in (SELECT MãND FROM ThamGia NATURAL JOIN NhómZalo WHERE TênNhóm = 'Đống Đa') AND MãND not in (SELECT MãND FROM ThamGia NATURAL JOIN NhómZalo WHERE TênNhóm = 'Tây Hồ') [ĐÁP ÁN ĐÚNG] ***\n\nCâu 15: Câu truy vấn đưa ra mã nhóm Zalo và số lượng thành viên của mỗi nhóm Zalo là: (Select one)\na. SELECT MãNZ, SUM(MãND) FROM ThamGia GROUP BY MãNZ\n*** b. SELECT MãNZ, COUNT(MãNZ) FROM ThamGia GROUP BY MãNZ [ĐÁP ÁN ĐÚNG] ***\nc. SELECT MãNZ, COUNT(*) FROM NhómZalo GROUP BY MãNZ\nd. SELECT MãNZ, SUM(*) FROM NhómZalo GROUP BY MãNZ\n\nCâu 16: Đâu là lựa chọn hợp lý nhất cho phép xóa hoàn toàn nhóm Zalo có tên là 'Lĩnh Nam'? (Select one)\n*** a. DELETE FROM ThamGia WHERE MãNZ IN (SELECT MãNZ FROM NhómZalo WHERE TênNhóm = 'Lĩnh Nam'); DELETE FROM NhómZalo WHERE TênNhóm = 'Lĩnh Nam'; [ĐÁP ÁN ĐÚNG] ***\nb. DELETE FROM BàiĐăng WHERE MãND IN (SELECT MãND FROM ThamGia WHERE MãNZ in (SELECT MãNZ FROM NhómZalo WHERE TênNhóm = 'Lĩnh Nam')); DELETE FROM NhómZalo WHERE TênNhóm = 'Lĩnh Nam';\nc. DELETE FROM NhómZalo WHERE TênNhóm = 'Lĩnh Nam';\nd. DELETE FROM NgườiDùng WHERE MãND IN (SELECT MãND FROM ThamGia WHERE MãNZ in (SELECT MãNZ FROM NhómZalo WHERE TênNhóm = 'Lĩnh Nam')); DELETE FROM NhómZalo WHERE TênNhóm = 'Lĩnh Nam';\n\nCâu 17: Câu truy vấn tính số thành viên bắt đầu tham gia nhóm có tên là 'Tây Hồ' từ đầu năm 2026? Giả sử year(<dữ liệu kiểu date>) là hàm trả ra năm của dữ liệu vào kiểu date. (Select one)\na. SELECT count(MãND) FROM NhómZalo WHERE TênNhóm = 'Tây Hồ' AND YEAR(NgàyTạo) = 2026\nb. SELECT sum(MãND) FROM ThamGia WHERE MãNZ in (SELECT MãNZ FROM NhómZalo WHERE TênNhóm = 'Tây Hồ' AND YEAR(NgàyBắtĐầu) = 2026)\nc. SELECT count(MãND) FROM ThamGia WHERE MãNZ in (SELECT MãNZ FROM NhómZalo WHERE TênNhóm = 'Tây Hồ' AND YEAR() = 2026)\n*** d. SELECT count(MãND) FROM ThamGia WHERE MãNZ in (SELECT MãNZ FROM NhómZalo WHERE TênNhóm = 'Tây Hồ') AND YEAR(NgàyBắtĐầu) = 2026 [ĐÁP ÁN ĐÚNG] ***\n\nCâu 18: Câu truy vấn đưa ra danh sách (MãNZ, TênNhóm) của các nhóm Zalo mà người dùng với MãND = '1756498' tham gia: (Select one)\n*** a. SELECT (MãNZ, TênNhóm) FROM NhómZalo WHERE MãNZ in (SELECT MãNZ FROM ThamGia WHERE MãND = '1756498') [ĐÁP ÁN ĐÚNG] ***\nb. SELECT * FROM ThamGia WHERE MãND = '1756498'\nc. SELECT (MãNZ, TênNhóm) FROM NhómZalo, ThamGia WHERE MãND = '1756498'\nd. SELECT (MãNZ, TênNhóm) FROM NhómZalo NATURAL JOIN NgườiDùng WHERE MãND = '1756498'\n\nCâu 19: Câu lệnh nào cho phép lấy ra danh sách các nhóm được tạo trong tháng 6/2026 mà có số thành viên lớn hơn 500: (Select one)\na. SELECT nz.MãNZ, nz.TênNhóm FROM NhómZalo nz JOIN ThamGia tg ON nz.MãNZ = tg.MãNZ WHERE nz.NgàyTạo >= '2026-06-01' AND nz.NgàyTạo < '2026-07-01' HAVING COUNT(*) > 500 GROUP BY nz.MãNZ, nz.TênNhóm;\nb. SELECT nz.MãNZ, nz.TênNhóm FROM NhómZalo nz JOIN ThamGia tg ON nz.MãNZ = tg.MãNZ WHERE nz.NgàyTạo >= '2026-06-01' AND nz.NgàyTạo < '2026-07-01' AND COUNT(*) > 500 GROUP BY nz.MãNZ, nz.TênNhóm;\nc. SELECT nz.MãNZ, nz.TênNhóm FROM NhómZalo nz JOIN ThamGia tg ON nz.MãNZ = tg.MãNZ WHERE nz.NgàyTạo >= '2026-06-01' AND nz.NgàyTạo < '2026-07-01' HAVING COUNT(*) > 500;\n*** d. Không có đáp án đúng [ĐÁP ÁN ĐÚNG] ***\n\nCâu 20: So với hệ thống xử lý tệp truyền thống, ưu điểm quan trọng của hệ quản trị cơ sở dữ liệu là gì? (Select one)\na. Dữ liệu được lưu trong nhiều tệp riêng biệt, mỗi chương trình ứng dụng tự quản lý cấu trúc tệp của mình.\n*** b. Dữ liệu được quản lý tập trung hơn, giảm dư thừa, tăng khả năng chia sẻ, bảo đảm an toàn và toàn vẹn dữ liệu tốt hơn. [ĐÁP ÁN ĐÚNG] ***\nc. Mỗi ứng dụng phải tự viết toàn bộ chương trình kiểm tra quyền truy cập, sao lưu và phục hồi dữ liệu.\nd. Dữ liệu không cần có cấu trúc rõ ràng, nên có thể lưu trữ tùy ý mà không cần mô hình dữ liệu.\n\nCâu 21: Trong ER: Sinh Viên (1:N) → Đăng Ký (N:1) ← Lớp. Ý nghĩa đúng là: (Select one)\na. Mỗi sinh viên đăng ký đúng 1 lớp, mỗi lớp có nhiều sinh viên đăng ký\n*** b. Mỗi sinh viên đăng ký nhiều lớp, mỗi lớp có nhiều sinh viên đăng ký [ĐÁP ÁN ĐÚNG] ***\nc. Mỗi lớp chỉ có 1 sinh viên đăng ký\nd. Không biểu diễn được đăng ký học\n\nCâu 22: Cho sơ đồ ER sau. Nhận xét nào sau đây hợp lý nhất? (Select one)\n[img: images/erd_q22.svg]\na. Không cần liên kết \"Lập\" vì Hóa đơn không liên quan đến Khách hàng\nb. Hóa đơn nên là thuộc tính đa trị của Khách hàng\nc. Sơ đồ đúng chuẩn, không có lỗi\n*** d. Thuộc tính MãKH gắn vào thực thể Hóa đơn là dư thừa [ĐÁP ÁN ĐÚNG] ***\n\nCâu 23: Cho sơ đồ ER sau. Khi chuyển sang mô hình quan hệ, cách nào sau đây là hợp lý nhất? (Select one)\n[img: images/erd_q23.svg]\n*** a. SinhVien(MaSV, HoTen), MonHoc(MaMH, TenMH), DangKy(MaSV, MaMH, Diem) [ĐÁP ÁN ĐÚNG] ***\nb. SinhVien(MaSV, HoTen, MaMH), MonHoc(MaMH, TenMH)\nc. SinhVien(MaSV, HoTen), MonHoc(MaMH, TenMH, MaSV), DangKy(Diem)\nd. SinhVien(MaSV, HoTen, Diem), MonHoc(MaMH, TenMH)\n\nCâu 24: Cho các sơ đồ quan hệ sau: SinhVien(MaSV, HoTen, NgaySinh, MaLop); Lop(MaLop, TenLop, MaKhoa); Khoa(MaKhoa, TenKhoa). Phát biểu nào sau đây là đúng nhất? (Select one)\na. SinhVien.MaLop là khóa chính của bảng SinhVien.\n*** b. Lop.MaKhoa là khóa ngoài tham chiếu đến bảng Khoa. [ĐÁP ÁN ĐÚNG] ***\nc. Khoa.MaKhoa là khóa ngoài tham chiếu đến bảng Lop.\nd. SinhVien.MaSV là khóa ngoài tham chiếu đến bảng Lop.\n\nCâu 25: Cho quan hệ $R(ABCF)$, $S(BDEG)$, $T(ACHK)$, hãy cho biết sơ đồ quan hệ của phép toán $(S \\times T) \\div R$? (Select one)\na. $ABCD$\nb. $EGHK$\nc. $BDEG$\n*** d. Không có đáp án đúng [ĐÁP ÁN ĐÚNG] ***\n\nCâu 26: Cho các quan hệ $R(ABCD)$, $S(BDEG)$, $T(ACHK)$, và các quan hệ $V1 = (S * T) \\div R$, $V2 = R * S$, $V3 = S * \\Pi_{CHK}(T)$, $V4 = \\Pi_{AB}(R) * \\Pi_{BD}(S) * \\Pi_{CH}(T)$, hãy sắp xếp các quan hệ $V1, V2, V3, V4$ theo thứ tự giảm dần về bậc? (Select one)\na. $V1, V2, V3, V4$\nb. $V2, V3, V4, V1$\n*** c. $V3, V2, V4, V1$ [ĐÁP ÁN ĐÚNG] ***\nd. $V4, V1, V3, V2$\n\nCâu 27: Cho 3 quan hệ $r(ABC)$, $s(DEC)$, $t(DE)$ như sau:\nQuan hệ $r$:\nr.A | r.B | r.C\n1 | 5 | 8\n9 | 9 | 9\n6 | 5 | 7\n2 | 6 | 7\nQuan hệ $s$:\ns.D | s.E | s.C\n2 | 3 | 8\n4 | 6 | 8\n6 | 7 | 5\nQuan hệ $t$:\nt.D | t.E\n2 | 3\n4 | 6\nKết quả khi thực hiện biểu thức đại số quan hệ $(r * s) \\div t$ là? (Select one)\n*** a. (A B C): 1 5 8 [ĐÁP ÁN ĐÚNG] ***\nb. (A B C): 6 5 7\nc. (A B C): 9 9 9\nd. (A B C): 6 5 7, 2 6 7\n\nCâu 28: Cho hai bảng: SinhVien(MaSV, HoTen, MaLop); Lop(MaLop, TenLop). Trong đó MaLop trong bảng SinhVien là khóa ngoài tham chiếu đến MaLop trong bảng Lop. Ràng buộc này chủ yếu nhằm đảm bảo loại toàn vẹn dữ liệu nào? (Select one)\na. Toàn vẹn thực thể.\n*** b. Toàn vẹn tham chiếu. [ĐÁP ÁN ĐÚNG] ***\nc. Toàn vẹn miền giá trị.\nd. Toàn vẹn người dùng.\n\nCâu 29: Trong hệ quản trị cơ sở dữ liệu, phát biểu nào sau đây thể hiện đúng nhất ý nghĩa của an toàn dữ liệu? (Select one)\na. Đảm bảo dữ liệu luôn được lưu trữ ở dạng chuẩn 3NF.\n*** b. Đảm bảo chỉ những người dùng được cấp quyền phù hợp mới có thể truy cập hoặc thao tác trên dữ liệu. [ĐÁP ÁN ĐÚNG] ***\nc. Đảm bảo mọi bảng đều phải có khóa chính và khóa ngoài.\nd. Đảm bảo dữ liệu không bị dư thừa trong quá trình thiết kế cơ sở dữ liệu.\n\nCâu 30: Trong hệ quản trị cơ sở dữ liệu, khung nhìn - VIEW được hiểu đúng nhất là gì? (Select one)\na. Một bảng vật lý được lưu riêng trên đĩa, luôn chứa bản sao đầy đủ dữ liệu từ các bảng gốc.\n*** b. Một bảng ảo được định nghĩa bởi một câu truy vấn, cho phép người dùng xem hoặc thao tác với dữ liệu theo một góc nhìn nhất định từ một hoặc nhiều bảng. [ĐÁP ÁN ĐÚNG] ***\nc. Một loại chỉ mục đặc biệt dùng để tăng tốc mọi câu truy vấn SELECT.\nd. Một cơ chế sao lưu dữ liệu tự động khi bảng gốc bị thay đổi.\n\nCâu 31: Câu lệnh để người dùng uA có thể xem dữ liệu bảng KhachHang, và uA được phép cấp lại quyền đó cho người dùng khác là? (Select one)\na. GRANT SELECT KhachHang TO uA;\nb. GRANT VIEW ON KhachHang TO uA WITH GRANT OPTION;\nc. GRANT SELECT ON KhachHang TO PUBLIC;\n*** d. GRANT SELECT ON KhachHang TO uA WITH GRANT OPTION; [ĐÁP ÁN ĐÚNG] ***\n\nCâu 32: Biện pháp tăng hiệu quả tổng thể khi thiết kế giao dịch: (Select one)\n*** a. Giảm phạm vi và thời gian giữ khóa (lock) [ĐÁP ÁN ĐÚNG] ***\nb. Đặt nhập liệu người dùng bên trong transaction\nc. Luôn dùng mức SERIALIZABLE\nd. Đọc/ghi càng nhiều bản ghi càng tốt trong transaction\n\nCâu 33: Tính chất nào đảm bảo giao dịch không \"thấy\" trạng thái trung gian của giao dịch khác? (Select one)\na. Atomicity\nb. Consistency\n*** c. Isolation [ĐÁP ÁN ĐÚNG] ***\nd. Durability\n\nCâu 34: Cho cây toán tử sau. Biểu thức đúng với cây trên là: (Select one)\n[img: images/query_tree_q34.svg]\na. $\\sigma_{\\text{Price} \\ge 200}(\\Pi_{\\text{ProductName, Price}}(\\text{Product} \\bowtie_{\\text{SupplierID}} \\text{Supplier}))$\n*** b. $\\Pi_{\\text{ProductName, Price}}(\\sigma_{\\text{Price} \\ge 200}(\\text{Product} \\bowtie_{\\text{SupplierID}} \\text{Supplier}))$ [ĐÁP ÁN ĐÚNG] ***\nc. $\\Pi_{\\text{ProductName, Price}}(\\text{Product}) \\bowtie_{\\text{SupplierID}} \\sigma_{\\text{Price} \\ge 200}(\\text{Supplier})$\nd. $\\sigma_{\\text{Price} > 200}(\\text{Product}) \\bowtie_{\\text{SupplierID}} \\Pi_{\\text{ProductName, Price}}(\\text{Supplier})$\n\nCâu 35: Người dùng u1 từng được cấp quyền SELECT trên bảng KhachHang với tuỳ chọn \"WITH GRANT OPTION\", và đã cấp quyền này lại cho người khác. Lệnh nào cho phép thu hồi quyền SELECT từ u1 và từ các người dùng khác mà u1 đã cấp quyền? (Select one)\na. REVOKE SELECT ON KhachHang FROM u1 WITH GRANT OPTION;\nb. DENY SELECT ON KhachHang TO u1;\n*** c. REVOKE SELECT ON KhachHang FROM u1 CASCADE; [ĐÁP ÁN ĐÚNG] ***\nd. REMOVE SELECT ON KhachHang FROM u1;\n\nCâu 36: Bảng R(A1, A2, A3) rất lớn. Truy vấn thường xuyên:\n```sql\nSELECT *\nFROM R\nWHERE A3 BETWEEN 100 AND 200;\n```\nChọn giải pháp hợp lý nhất: (Select one)\n*** a. Đánh Index B-tree trên A3 [ĐÁP ÁN ĐÚNG] ***\nb. Đánh Index hash trên A3\nc. Không đánh index, dùng heap file\nd. Chỉ đánh index khóa chính (A1, A2)\n\nCâu 37: Trong câu lệnh tạo bảng sau, lỗi cú pháp nằm ở đâu?\n```sql\nCREATE TABLE DonHang (\n  MaDH INT PRIMARY KEY,\n  NgayDat DATE NOT NULL;\n  MaKH CHAR(8)\n);\n```\n(Select one)\na. Thiếu dấu phẩy giữa các khai báo cột\nb. Thiếu NOT NULL cho MaKH\nc. Không có lỗi\n*** d. Dấu chấm phẩy sau khai báo cột NgayDat [ĐÁP ÁN ĐÚNG] ***\n\nCâu 38: Cho bảng: SinhVien (MaSV, HoTen, Lop, DiemTB). Người quản trị thực hiện lệnh:\n```sql\nGRANT SELECT, UPDATE(DiemTB)\nON SinhVien TO GiangVien\nWITH GRANT OPTION;\n```\nSau đó người dùng GiangVien thực hiện:\n```sql\nGRANT SELECT ON SinhVien TO TroGiang;\n```\nPhát biểu nào sau đây là đúng nhất? (Select one)\na. Lệnh thứ hai sai vì GiangVien chỉ được quyền sử dụng bảng, không được cấp quyền cho người khác.\n*** b. Lệnh thứ hai đúng vì GiangVien được cấp quyền SELECT kèm theo WITH GRANT OPTION. [ĐÁP ÁN ĐÚNG] ***\nc. Lệnh thứ hai sai vì muốn cấp quyền cho người khác thì bắt buộc phải có quyền UPDATE trên tất cả các cột.\nd. Lệnh thứ hai đúng, nhưng TroGiang sẽ tự động có cả quyền UPDATE(DiemTB).\n\nCâu 39: Cho quan hệ $R$ có bậc $m$, lực lượng $k$, quan hệ $S$ có bậc $n$, lực lượng $h$, phát biểu nào dưới đây là đúng về tích đề các $R \\times S$? (Select one)\na. $R \\times S$ có bậc $\\min(m, n)$ và lực lượng $k + h$\nb. $R \\times S$ có bậc $\\max(m, n)$ và lực lượng $k \\cdot h$\nc. $R \\times S$ có bậc $m + n$ và lực lượng $k + h$\n*** d. $R \\times S$ có bậc $m + n$ và lực lượng $k \\cdot h$ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 40: Cho hai quan hệ $R$ và $S$ khả hợp, biểu thức đại số quan hệ nào không tương đương với $R \\cap S$? (Select one)\na. $R \\setminus (R \\setminus S)$\nb. $S \\setminus (S \\setminus R)$\nc. $(R \\cup S) \\setminus (R \\setminus S) \\setminus (S \\setminus R)$\n*** d. $R \\setminus R \\setminus S$ [ĐÁP ÁN ĐÚNG] ***"
       }
     ],
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1",
@@ -2064,8 +2066,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q2",
@@ -2108,8 +2110,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q3",
@@ -2152,8 +2154,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q4",
@@ -2196,8 +2198,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q5",
@@ -2233,8 +2235,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q6",
@@ -2277,8 +2279,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q7",
@@ -2321,8 +2323,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q8",
@@ -2365,8 +2367,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q9",
@@ -2409,8 +2411,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q10",
@@ -2453,8 +2455,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q11",
@@ -2497,8 +2499,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q12",
@@ -2541,8 +2543,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q13",
@@ -2585,8 +2587,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q14",
@@ -2629,8 +2631,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q15",
@@ -2673,8 +2675,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q16",
@@ -2717,8 +2719,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q17",
@@ -2761,8 +2763,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q18",
@@ -2805,8 +2807,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q19",
@@ -2849,8 +2851,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q20",
@@ -2893,8 +2895,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q21",
@@ -2937,8 +2939,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q22",
@@ -2981,8 +2983,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q23",
@@ -3025,8 +3027,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q24",
@@ -3069,8 +3071,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q25",
@@ -3113,8 +3115,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q26",
@@ -3157,8 +3159,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q27",
@@ -3201,8 +3203,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q28",
@@ -3245,8 +3247,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q29",
@@ -3289,8 +3291,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q30",
@@ -3333,8 +3335,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q31",
@@ -3377,8 +3379,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q32",
@@ -3421,8 +3423,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q33",
@@ -3465,8 +3467,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q34",
@@ -3509,8 +3511,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q35",
@@ -3553,8 +3555,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q36",
@@ -3597,8 +3599,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q37",
@@ -3641,8 +3643,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q38",
@@ -3685,8 +3687,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q39",
@@ -3729,8 +3731,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q40",
@@ -3773,8 +3775,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-21T07:36:28.208Z",
-    "updatedAt": "2026-12-21T07:36:28.208Z"
+    "createdAt": "2026-12-21T07:38:06.645Z",
+    "updatedAt": "2026-12-21T07:38:06.645Z"
   },
   {
     "id": "exam_machine_learning_ml_cuoi_ky_2021_1_q2",
@@ -16840,7 +16842,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q2": {
@@ -16851,7 +16853,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q3": {
@@ -16862,7 +16864,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q4": {
@@ -16873,7 +16875,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q5": {
@@ -16884,7 +16886,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q6": {
@@ -16895,7 +16897,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q7": {
@@ -16906,7 +16908,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q8": {
@@ -16917,7 +16919,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q9": {
@@ -16928,7 +16930,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q10": {
@@ -16939,7 +16941,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q11": {
@@ -16950,7 +16952,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q12": {
@@ -16961,7 +16963,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q13": {
@@ -16972,7 +16974,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q14": {
@@ -16983,7 +16985,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q15": {
@@ -16994,7 +16996,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q16": {
@@ -17005,7 +17007,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q17": {
@@ -17016,7 +17018,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q18": {
@@ -17027,7 +17029,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q19": {
@@ -17038,7 +17040,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q20": {
@@ -17049,7 +17051,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q21": {
@@ -17060,7 +17062,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q22": {
@@ -17071,7 +17073,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q23": {
@@ -17082,7 +17084,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q24": {
@@ -17093,7 +17095,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q25": {
@@ -17104,7 +17106,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q26": {
@@ -17115,7 +17117,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q27": {
@@ -17126,7 +17128,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q28": {
@@ -17137,7 +17139,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q29": {
@@ -17148,7 +17150,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q30": {
@@ -17159,7 +17161,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q31": {
@@ -17170,7 +17172,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q32": {
@@ -17181,7 +17183,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q33": {
@@ -17192,7 +17194,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q34": {
@@ -17203,7 +17205,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q35": {
@@ -17214,7 +17216,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q36": {
@@ -17225,7 +17227,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q37": {
@@ -17236,7 +17238,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q38": {
@@ -17247,7 +17249,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q39": {
@@ -17258,7 +17260,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q40": {
@@ -17269,7 +17271,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-21T07:36:28.208Z",
+    "verifiedAt": "2026-12-21T07:38:06.645Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_ml_cuoi_ky_2021_1_q2": {
