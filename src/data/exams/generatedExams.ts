@@ -312,12 +312,12 @@ export const GENERATED_EXAMS: Exam[] = [
         "examId": "exam_network_security_attt_cuoi_ky_2024_1",
         "fileName": "attt  cuoi ky 2024.1.txt",
         "mimeType": "text/plain",
-        "fileSize": 19017,
+        "fileSize": 29013,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Network%20Security/attt%20%20cuoi%20ky%202024.1.txt",
-        "uploadedAt": "2026-12-22T08:26:53.991Z"
+        "uploadedAt": "2026-12-22T08:29:59.196Z"
       }
     ],
     "pages": [
@@ -325,11 +325,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_network_security_attt_cuoi_ky_2024_1_p1",
         "documentId": "doc_network_security_attt_cuoi_ky_2024_1",
         "pageNumber": 1,
-        "extractedText": "Câu 1: Những tiêu chí nào sau đây là cần thiết cho hệ mật mã đối xứng an toàn? (Select one or more)\na. Hàm mã hoá và giải mã phải giữ bí mật\n*** b. Giữ bí mật khoá [ĐÁP ÁN ĐÚNG] ***\n*** c. Phải giữ bí mật thông điệp cần mã hoá [ĐÁP ÁN ĐÚNG] ***\nd. Đường truyền phải ổn định\nGiải thích: Theo nguyên lý Kerckhoffs, độ an toàn của hệ mật mã đối xứng phụ thuộc vào việc giữ bí mật khóa chứ không phải thuật toán mã hóa hay đường truyền.\n\nCâu 2: Với trình độ CNTT hiện tại, chưa có sự ra đời của máy tính lượng tử, sự an toàn của thuật toán mã hóa khóa công khai RSA dựa vào các yếu tố nào? (Select one or more)\n*** a. Bài toán phân tích thừa số nguyên tố là bất khả thi tính toán khi đầu vào có kích thước đủ lớn [ĐÁP ÁN ĐÚNG] ***\n*** b. Hai thừa số nguyên tố sử dụng để sinh modulo $n$ phải đủ lớn và có kích thước tương đương [ĐÁP ÁN ĐÚNG] ***\nc. Tính nghịch đảo đồng dư có thể thực hiện trên cơ sở ứng dụng thuật toán GCD mở rộng\nGiải thích: Độ an toàn của RSA dựa trên sự khó khăn của việc phân tích $n = p \\cdot q$ thành hai số nguyên tố lớn có kích thước tương đương; thuật toán GCD mở rộng chỉ dùng để tính khóa giải mã $d$.\n\nCâu 3: Trong mô hình Bell-La Padula, nhãn bảo mật cho người dùng là (Top Secret, $\\{Bob\\}$), (Secret, $\\{David\\}$), (Confidential, $\\{Alice, Charlie\\}$), nhãn bảo mật cho dữ liệu là (Secret, $\\{X\\}$). Những người dùng nào có quyền đọc file $X$? (Select one or more)\na. Alice\n*** b. Bob [ĐÁP ÁN ĐÚNG] ***\nc. Charlie\n*** d. David [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Theo quy tắc \"No Read Up\" của Bell-La Padula, người dùng có thể đọc đối tượng nếu mức bảo mật của người dùng $\\ge$ mức của đối tượng (Secret). Do đó Bob (Top Secret) và David (Secret) đều đọc được file $X$.\n\nCâu 4: Phát biểu nào sau đây là SAI về mật mã khóa công khai? (Select one)\na. Nếu kích thước khóa đủ lớn, rất khó để tính được khóa bí mật (khóa riêng) từ khóa công khai\nb. Mã hóa bản tin bằng khóa công khai để đảm bảo tính bí mật\nc. Khi dùng một khóa để mã hóa thì khóa còn lại được dùng để giải mã\n*** d. Trong hệ thống truyền tin, khóa công khai được công bố cho tất cả; còn khóa bí mật (khóa riêng) chỉ chia sẻ giữa hai bên [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trong mật mã khóa công khai, khóa bí mật (private key) chỉ do duy nhất chủ sở hữu giữ, không chia sẻ cho bất kỳ bên nào khác.\n\nCâu 5: Tại sao việc thêm một bước xác thực bằng mật khẩu OTP, sau khi xác thực bằng mật khẩu thông thường, khiến cho hệ thống kiểm soát truy cập trở nên an toàn hơn? (Select one or more)\n*** a. Để giành được quyền truy cập, kẻ tấn công phải chiếm đoạt được cả mật khẩu OTP và mật khẩu thông thường [ĐÁP ÁN ĐÚNG] ***\nb. Mật khẩu OTP thường khó đoán ra hơn mật khẩu thông thường bất kể mật khẩu thông thường có độ dài là bao nhiêu\n*** c. Cho dù đã biết mật khẩu thông thường và OTP, kẻ tấn công chỉ chiếm phiên truy cập được tối đa 1 lần [ĐÁP ÁN ĐÚNG] ***\nd. Có nhiều cách thức an toàn hơn để lưu trữ giá trị dùng để đối chứng mật khẩu OTP\nGiải thích: Xác thực hai yếu tố buộc kẻ tấn công phải có cả hai thông tin, và vì OTP chỉ dùng một lần nên rủi ro bị tấn công phát lại (replay attack) được giới hạn tối đa 1 phiên.\n\nCâu 6: Khi nhận được một email thông báo từ ngân hàng và yêu cầu đăng nhập vào một Website bằng tài khoản trực tuyến, chúng ta nên làm gì? (Select one)\na. Liên hệ với ngân hàng qua số điện thoại đã công bố trên website của ngân hàng để kiểm chứng\nb. Kiểm tra địa chỉ gửi email\nc. Kiểm tra đường dẫn (link) tới Website\n*** d. Tất cả các hành động trên [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Tất cả các bước trên đều là biện pháp tiêu chuẩn để phát hiện và phòng tránh tấn công lừa đảo (phishing).\n\nCâu 7: Nếu khóa và IV được giữ nguyên trong tất cả các lần mã hóa, chế độ mã nào sau đây tạo ra các bản mã khác nhau nếu các bản rõ là giống nhau? (Select one)\na. ECB\nb. CBC\nc. CTR\n*** d. Không chế độ nào đã liệt kê [ĐÁP ÁN ĐÚNG] ***\nGiải thích: ECB, CBC và CTR đều là các thuật toán tất định (deterministic). Khi giữ nguyên khóa, IV/Nonce và bản rõ, bản mã đầu ra luôn giống hệt nhau.\n\nCâu 8: Trong một hệ thống sử dụng mật mã khóa đối xứng, để xác suất tấn công vét cạn thành công giảm đi 1000 lần trong khi thời gian tấn công không đổi, cần phải tăng kích thước khóa lên tối thiểu bao nhiêu bit? (Chỉ điền đáp án là số, không kèm đơn vị) (Fill in the blank)\nFill: 10\nGiải thích: Mỗi bit tăng thêm làm không gian khóa tăng gấp đôi ($2^k$). Ta cần $2^k \\ge 1000$. Vì $2^9 = 512 < 1000$ và $2^{10} = 1024 \\ge 1000$ nên cần tăng tối thiểu $10$ bit.\n\nCâu 9: Giả sử $H$ và $H'$ là các hàm băm kháng xung đột (phi đụng độ). Hàm băm $H''$ nào dưới đây KHÔNG có khả năng kháng xung đột? (Select one)\na. $H''(x) = H(x) \\| H'(x)$\n*** b. $H''(x) = H(x) \\| 0\\dots0$ [ĐÁP ÁN ĐÚNG] ***\n*** c. $H''(x) = H(x) \\oplus H'(x)$ [ĐÁP ÁN ĐÚNG] ***\nd. $H''(x) = H(H'(x))$\nGiải thích: Trong phép kết hợp XOR ($H(x) \\oplus H'(x)$), nếu $H = H'$ thì đầu ra luôn bằng $0$, không đảm bảo kháng xung đột.\n\nCâu 10: Mã hóa thông điệp bằng phương pháp nào có thể đạt được cả yêu cầu về tính toàn vẹn? (Select one)\na. One-time-pad\nb. Mã hóa AES với chế độ ECB\nc. Mã hóa AES với chế độ CBC\nd. Mã hóa AES với chế độ CTR\n*** e. Không phải các phương pháp đã liệt kê [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Các chế độ mã hóa thuần túy (OTP, ECB, CBC, CTR) chỉ đảm bảo tính bí mật, không cung cấp tính toàn vẹn dữ liệu. Cần dùng MAC, chữ ký số hoặc chế độ AEAD (như GCM).\n\nCâu 11: Với các khái niệm Vai trò và Phiên trong mô hình điều khiển truy nhập RBAC, mệnh đề nào dưới đây là SAI? (Select one)\n*** a. Hai khái niệm có thể thay thế cho nhau [ĐÁP ÁN ĐÚNG] ***\nb. Tập quyền truy nhập (permission) ứng với một mã phiên cho trước được xác định thông qua các vai trò liên kết\nc. Một vai trò có thể dùng trong nhiều phiên\nd. Một phiên có thể có nhiều vai trò\nGiải thích: Vai trò (Role) là tập hợp quyền gắn với chức năng công việc, còn Phiên (Session) là sự ánh xạ tạm thời giữa người dùng và các vai trò được kích hoạt.\n\nCâu 12: Những phương pháp nào sau đây khiến cho kẻ tấn công mất nhiều thời gian hơn để đoán thử mật khẩu của người dùng? (Select one)\na. Tăng độ dài của mật khẩu\nb. Khóa tài khoản nếu đăng nhập sai nhiều lần\nc. Sử dụng nhiều loại ký tự khác nhau\n*** d. Tất cả các đáp án trên đều đúng [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Tăng độ dài và độ phức tạp ký tự làm tăng không gian khóa, còn khóa tài khoản làm giới hạn tốc độ thử mật khẩu.\n\nCâu 13: Ngài chủ tịch và phó chủ tịch của một công ty muốn trao đổi thông tin với nhau theo cách đảm bảo tính toàn vẹn thông tin. Phương pháp mật mã nào dưới đây hiệu quả nhất để giải quyết vấn đề này? (Select one)\n*** a. Dùng mã xác thực thông điệp, với khoá chia sẻ giữa hai người, và sinh tag cho mỗi thông điệp họ gửi. [ĐÁP ÁN ĐÚNG] ***\nb. Dùng mã xác thực thông điệp, với khoá dùng chung cho mọi người trong công ty, và sinh tag cho mỗi thông điệp họ gửi.\nc. Dùng một sơ đồ mã hoá khoá đối xứng, với khoá chia sẻ giữa họ, và mã hoá mỗi thông điệp họ gửi.\nd. Dùng sơ đồ chữ ký số, với khoá công khai mọi người trong công ty đều biết, và ký mỗi thông điệp họ gửi.\nGiải thích: Với đúng 2 bên giao tiếp và yêu cầu chính là tính toàn vẹn, dùng MAC với khóa chia sẻ riêng giữa 2 người là nhanh và hiệu quả nhất.\n\nCâu 14: Hãy dùng thuật toán Euclid mở rộng để tính $30^{-1} \\bmod 113$. Giá trị $30^{-1}$ là bao nhiêu? (Fill in the blank)\nFill: 49\nGiải thích: Áp dụng Euclid mở rộng:\n- $113 = 3 \\cdot 30 + 23$\n- $30 = 1 \\cdot 23 + 7$\n- $23 = 3 \\cdot 7 + 2$\n- $7 = 3 \\cdot 2 + 1$\n- Thế ngược: $1 = 7 - 3(2) = 10(7) - 3(23) = 10(30) - 13(23) = 49(30) - 13(113)$.\n- Kiểm tra: $49 \\cdot 30 = 1470 \\equiv 1 \\pmod{113}$.\n\nCâu 15: Giả sử chúng ta muốn sử dụng một hàm băm với kích thước đầu ra càng nhỏ càng tốt, và có khả năng kháng xung đột trước kiểu tấn công dùng nghịch lý ngày sinh nhật với thời gian chạy trong $2^{192}$ bước. Hàm băm nào sẽ là lựa chọn tốt nhất? (Select one)\na. MD5\nb. SHA-1\nc. SHA-2 với đầu ra được cắt đi còn 192 bits đầu tiên\n*** d. SHA-3 với kích thước đầu ra 384-bit [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Tấn công ngày sinh nhật cần $2^{n/2}$ bước để tìm xung đột. Để đạt mức an toàn $2^{192}$, cần $n/2 = 192 \\Rightarrow n = 384$ bits.\n\nCâu 16: Khi sử dụng mật mã khóa công khai, nếu Alice mã hóa bản tin bằng khóa công khai của Bob thì khóa nào có thể sử dụng để giải mã? (Select one)\na. Khóa công khai của Alice\n*** b. Khóa bí mật (khóa riêng) của Bob [ĐÁP ÁN ĐÚNG] ***\nc. Khóa công khai của Bob\nd. Khóa bí mật (khóa riêng) của Alice\nGiải thích: Bản tin được mã hóa bằng khóa công khai của ai thì chỉ có khóa bí mật tương ứng của người đó (Bob) mới giải mã được.\n\nCâu 17: Phát biểu nào sau đây là đúng về chứng chỉ số X.509 trong hệ thống PKI? (Select one or more)\n*** a. Dùng để chứng thực khóa công khai của một thực thể [ĐÁP ÁN ĐÚNG] ***\nb. Có chữ ký số của thực thể sở hữu khóa công khai\n*** c. Có chữ ký số của CA phát hành chứng chỉ số [ĐÁP ÁN ĐÚNG] ***\n*** d. Có thời hạn sử dụng [ĐÁP ÁN ĐÚNG] ***\ne. Thực thể sở hữu khóa công khai có thể tự mình thay đổi thông tin trên chứng chỉ số khi cần\nGiải thích: Chứng chỉ số X.509 gắn kết danh tính với khóa công khai, có thời hạn hiệu lực và được ký số bởi tổ chức chứng thực CA.\n\nCâu 18: Những số nào dưới đây KHÔNG thể dùng để làm số $p$ hoặc $q$ trong quá trình sinh khoá trong hệ mật mã RSA? (Select one or more)\n*** a. 21 [ĐÁP ÁN ĐÚNG] ***\nb. 11\nc. 19\n*** d. 39 [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trong RSA, $p$ và $q$ bắt buộc phải là số nguyên tố. $21 = 3 \\cdot 7$ và $39 = 3 \\cdot 13$ là hợp số.\n\nCâu 19: Sử dụng chữ ký số giúp đảm bảo sự an toàn nào cho dữ liệu? (Select one)\na. Tính bí mật\nb. Tính sẵn sàng\n*** c. Tính toàn vẹn [ĐÁP ÁN ĐÚNG] ***\nd. Tất cả đáp án trên đều sai\nGiải thích: Chữ ký số đảm bảo tính toàn vẹn, xác thực nguồn gốc và chống chối bỏ; nó không mã hóa nội dung nên không đảm bảo tính bí mật.\n\nCâu 20: Xét sơ đồ mã hoá RSA với các số nguyên tố $p = 13$ và $q = 19$. Khoá công khai có thành phần $e = 17$. Ta cần giải mã bản mã $y = 12$. Kết quả giải mã là bao nhiêu? (Fill in the blank)\nFill: 103\nGiải thích:\n- $n = 13 \\cdot 19 = 247$, $\\phi(n) = 12 \\cdot 18 = 216$.\n- Tìm $d = 17^{-1} \\bmod 216 \\Rightarrow d = 89$ (vì $17 \\cdot 89 = 1513 = 7 \\cdot 216 + 1$).\n- Tính $x = 12^{89} \\bmod 247$ bằng bình phương nhân ($89 = 64 + 16 + 8 + 1$): $12^{89} \\equiv (-12)(-12)(144)(12) \\equiv -144 \\equiv 103 \\pmod{247}$.\n\nCâu 21: Phương pháp mật mã nào sau đây là an toàn nhất? (Select one)\na. 3DES\n*** b. AES [ĐÁP ÁN ĐÚNG] ***\nc. DES\nd. Các phương pháp trên có độ an toàn giống nhau\nGiải thích: DES (56-bit) đã lỗi thời, 3DES kém hiệu quả hơn; AES là chuẩn mã hóa khối hiện đại và an toàn nhất trong các lựa chọn.\n\nCâu 22: Khi sử dụng hàm băm $H$, rất khó tìm thấy hai bản tin $m$ và $m'$ có $H(m) = H(m')$. Đây là tính chất nào của hàm băm? (Select one)\n*** a. Tính kháng xung đột (phi đụng độ) [ĐÁP ÁN ĐÚNG] ***\nb. Tính tất định\nc. Tính một chiều\nd. Tính ngẫu nhiên\nGiải thích: Đây là định nghĩa trực tiếp của tính kháng xung đột (collision resistance).\n\nCâu 23: Phương pháp mật mã nào sau đây không nằm cùng nhóm với các phương pháp mật mã còn lại? (Select one)\na. AES\nb. 3DES\n*** c. RSA [ĐÁP ÁN ĐÚNG] ***\nd. DES\nGiải thích: AES, 3DES và DES đều là mật mã khóa đối xứng; RSA là mật mã khóa công khai (bất đối xứng).\n\nCâu 24: Hãy chỉ ra phát biểu đúng dưới đây ($\\Phi$ là hàm số Euler dùng trong hệ mật mã công khai RSA). (Select one)\n*** a. $\\Phi(21) = 12$ và $\\Phi(12) = 4$ [ĐÁP ÁN ĐÚNG] ***\nb. $\\Phi(105) = 48$ và $\\Phi(21) = 16$\nc. $\\Phi(12) = 6$ và $\\Phi(36) = 12$\nd. $\\Phi(p^2 \\cdot q^2) = (p-1)^2 \\cdot (q-1)^2$ nếu $p, q$ là số nguyên tố\nGiải thích: $\\Phi(21) = \\Phi(3)\\Phi(7) = 2 \\cdot 6 = 12$ và $\\Phi(12) = \\Phi(2^2)\\Phi(3) = 2 \\cdot 2 = 4$.\n\nCâu 25: Giám thị sử dụng danh sách thi để gọi sinh viên vào phòng thi và kiểm tra thẻ của sinh viên đó. Danh sách thi là ví dụ của? (Select one)\na. Ma trận điều khiển truy cập (Access Control Matrix)\nb. Danh sách năng lực (Capability List)\n*** c. Danh sách điều khiển truy cập (Access Control List) [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Danh sách gắn với đối tượng (phòng thi) liệt kê các chủ thể (sinh viên) được phép truy cập là mô hình ACL.\n\nCâu 26: Phát biểu nào sau đây là đúng về giao thức trao đổi khóa Diffie-Hellman? (Select one)\na. Yêu cầu hai bên phải chia sẻ khóa nhóm một cách bí mật\nb. Được sử dụng để trao chuyển khóa công khai của hệ mật mã khóa bất đối xứng\n*** c. Được sử dụng để trao chuyển khóa bí mật của hệ mật mã khóa đối xứng [ĐÁP ÁN ĐÚNG] ***\nd. Sử dụng hệ mật mã RSA\nGiải thích: Diffie-Hellman cho phép hai bên thiết lập một khóa bí mật chung trên kênh truyền không an toàn để dùng cho mật mã đối xứng.\n\nCâu 27: Những thành phần mật mã nào dưới đây nhằm đảm bảo tính bí mật cho thông điệp? (Select one or more)\na. Hàm băm\nb. Sơ đồ chữ ký số\nc. Mã xác thực thông điệp\n*** d. Hệ mật mã khoá công khai [ĐÁP ÁN ĐÚNG] ***\n*** e. Hệ mật mã khoá đối xứng [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Chỉ hệ mật mã khóa đối xứng và công khai dùng để mã hóa che giấu nội dung (tính bí mật).\n\nCâu 28: Phát biểu nào sau đây là đúng về mật mã DES? (Select one)\na. Là phương pháp mã dòng (stream cipher)\nb. Khóa mã hóa và khóa giải mã khác nhau\nc. Rất khó để phá mã với hệ thống tính toán hiện đại ngày nay\n*** d. Tất cả đáp án trên đều sai [ĐÁP ÁN ĐÚNG] ***\nGiải thích: DES là mã khối (block cipher), khóa đối xứng (dùng chung 1 khóa) và khóa 56-bit quá ngắn nên không còn an toàn.\n\nCâu 29: Trong các hệ thống học trực tuyến như Microsoft Teams, tại sao không sử dụng hệ mật mã khóa công khai để mã hóa các luồng video được truyền đi? (Select one)\n*** a. Hệ mật mã khóa công khai có tốc độ tính toán chậm nên không phù hợp với yêu cầu truyền thời gian thực [ĐÁP ÁN ĐÚNG] ***\nb. Các giao thức trao chuyển khóa công khai rất phức tạp\nc. Hệ mật mã khóa công khai kém an toàn hơn so với hệ mật mã khóa đối xứng\nd. Hệ mật mã khóa công khai chỉ sử dụng cho sơ đồ chữ ký số nhằm xác thực thông điệp\nGiải thích: Do chi phí tính toán cao, hệ thống thời gian thực chỉ dùng khóa công khai để trao đổi khóa phiên, sau đó dùng mã đối xứng để mã hóa dữ liệu.\n\nCâu 30: Trong giao thức thách thức - phản hồi dựa trên MAC (Message Authentication Code), vai trò chính của khóa bí mật $k$ là gì? (Select one)\n*** a. Để tạo một thẻ (tag) xác minh tính xác thực của thông điệp và danh tính của người dùng. [ĐÁP ÁN ĐÚNG] ***\nb. Để được sử dụng như một mật khẩu dùng một lần (One Time Password).\nc. Để đóng vai trò như một khóa xác minh công khai.\nd. Để mã hóa thông điệp được gửi.\nGiải thích: MAC dùng khóa bí mật chia sẻ $k$ để tạo mã xác thực (tag) chứng minh nguồn gốc và tính toàn vẹn thông điệp.\n\nCâu 31: Kết quả mã hóa bằng mật mã one-time-pad cho chuỗi bit $m = 0011\\ 0110\\ 1100\\ 0111$ với giá trị khóa $k = 0000\\ 1111\\ 0011\\ 1100$ là bao nhiêu? (Select one)\na. `1100 1001 0011 1000`\n*** b. `0011 1001 1111 1011` [ĐÁP ÁN ĐÚNG] ***\nc. `0000 0110 0000 0100`\nd. `0011 1111 1111 1111`\nGiải thích: Thực hiện XOR từng nhóm 4 bit: `0011 ^ 0000 = 0011`, `0110 ^ 1111 = 1001`, `1100 ^ 0011 = 1111`, `0111 ^ 1100 = 1011`.\n\nCâu 32: Để lưu trữ mật khẩu an toàn với `salt` (không giữ bí mật) và `secret` (được giữ bí mật), công thức nào an toàn nhất? (Select one)\na. `SHA-256(password || salt)`\nb. `SHA-1(password)`\n*** c. `SHA-256(password || salt || secret)` [ĐÁP ÁN ĐÚNG] ***\nd. `SHA-256(password)`\nGiải thích: Kết hợp `salt` (chống rainbow table) và `secret`/pepper (lưu bí mật phía máy chủ) cung cấp mức bảo vệ cao nhất nếu cơ sở dữ liệu bị lộ."
+        "extractedText": "Câu 1: Những tiêu chí nào sau đây là cần thiết cho hệ mật mã đối xứng an toàn? (Select one or more)\na. Hàm mã hoá và giải mã phải giữ bí mật\n*** b. Giữ bí mật khoá [ĐÁP ÁN ĐÚNG] ***\n*** c. Phải giữ bí mật thông điệp cần mã hoá [ĐÁP ÁN ĐÚNG] ***\nd. Đường truyền phải ổn định\nGiải thích:\n- Bước 1: Nhớ quy tắc cơ bản (nguyên lý Kerckhoffs): Trong mật mã đối xứng, thuật toán (hàm mã hóa/giải mã) được phép công khai để mọi người kiểm tra lỗi. Thứ BẮT BUỘC phải giữ bí mật là KHÓA (Key). -> Chọn b.\n- Bước 2: Đương nhiên bản thân thông điệp gốc (bản rõ) cần được bảo vệ bí mật, nếu không thì không cần mã hóa làm gì. -> Chọn c.\n- Bước 3: Loại a (sai nguyên lý Kerckhoffs) và d (đường truyền ổn định là vấn đề của mạng, không phải tiêu chí bảo mật mật mã).\n\nCâu 2: Với trình độ CNTT hiện tại, chưa có sự ra đời của máy tính lượng tử, sự an toàn của thuật toán mã hóa khóa công khai RSA dựa vào các yếu tố nào? (Select one or more)\n*** a. Bài toán phân tích thừa số nguyên tố là bất khả thi tính toán khi đầu vào có kích thước đủ lớn [ĐÁP ÁN ĐÚNG] ***\n*** b. Hai thừa số nguyên tố sử dụng để sinh modulo $n$ phải đủ lớn và có kích thước tương đương [ĐÁP ÁN ĐÚNG] ***\nc. Tính nghịch đảo đồng dư có thể thực hiện trên cơ sở ứng dụng thuật toán GCD mở rộng\nGiải thích:\n- Bước 1: Hiểu cách hoạt động của RSA: người ta công khai số $n = p \\cdot q$. Kẻ tấn công muốn phá mã thì phải tách $n$ ngược lại thành $p$ và $q$.\n- Bước 2: Việc tách số $n$ cực lớn thành thừa số nguyên tố hiện nay máy tính thường giải không nổi. -> Chọn a.\n- Bước 3: Để không bị đoán dễ, cả hai số nguyên tố $p$ và $q$ đều phải rất lớn và gần bằng nhau về số chữ số (không được một số quá nhỏ, một số quá lớn). -> Chọn b.\n- Bước 4: Loại c vì thuật toán GCD mở rộng chỉ là công cụ để người tạo khóa tính ra khóa giải mã $d$, không phải yếu tố tạo nên độ khó cho kẻ tấn công.\n\nCâu 3: Trong mô hình Bell-La Padula, nhãn bảo mật cho người dùng là (Top Secret, $\\{Bob\\}$), (Secret, $\\{David\\}$), (Confidential, $\\{Alice, Charlie\\}$), nhãn bảo mật cho dữ liệu là (Secret, $\\{X\\}$). Những người dùng nào có quyền đọc file $X$? (Select one or more)\na. Alice\n*** b. Bob [ĐÁP ÁN ĐÚNG] ***\nc. Charlie\n*** d. David [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Sắp xếp thứ tự mức độ bảo mật từ CAO xuống THẤP: `Top Secret` > `Secret` > `Confidential`.\n- Bước 2: Nhớ quy tắc ĐỌC của Bell-La Padula: **\"No Read Up\"** (Không được đọc lên cao hơn). Nghĩa là người dùng chỉ đọc được file có mức $\\le$ mức của mình.\n- Bước 3: File $X$ ở mức `Secret`. So sánh từng người:\n  - Bob (`Top Secret` > `Secret`) -> ĐỌC ĐƯỢC.\n  - David (`Secret` = `Secret`) -> ĐỌC ĐƯỢC.\n  - Alice, Charlie (`Confidential` < `Secret`) -> KHÔNG đọc được.\n- Kết luận: Chọn Bob và David.\n\nCâu 4: Phát biểu nào sau đây là SAI về mật mã khóa công khai? (Select one)\na. Nếu kích thước khóa đủ lớn, rất khó để tính được khóa bí mật (khóa riêng) từ khóa công khai\nb. Mã hóa bản tin bằng khóa công khai để đảm bảo tính bí mật\nc. Khi dùng một khóa để mã hóa thì khóa còn lại được dùng để giải mã\n*** d. Trong hệ thống truyền tin, khóa công khai được công bố cho tất cả; còn khóa bí mật (khóa riêng) chỉ chia sẻ giữa hai bên [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Đọc kỹ đề hỏi câu **SAI**.\n- Bước 2: Kiểm tra từng ý:\n  - a Đúng: khóa đủ lớn thì không suy ngược từ khóa công khai ra khóa bí mật được.\n  - b Đúng: ai cũng có thể dùng khóa công khai của bạn để mã hóa gửi cho bạn.\n  - c Đúng: cặp khóa công khai - bí mật luôn đi đôi với nhau để mã hóa và giải mã.\n  - d **SAI**: trong mật mã khóa công khai, khóa bí mật (private key) **chỉ một mình chủ sở hữu giữ**, tuyệt đối KHÔNG chia sẻ cho bên thứ hai (nếu chia sẻ khóa bí mật giữa 2 bên thì đó là mật mã khóa đối xứng).\n\nCâu 5: Tại sao việc thêm một bước xác thực bằng mật khẩu OTP, sau khi xác thực bằng mật khẩu thông thường, khiến cho hệ thống kiểm soát truy cập trở nên an toàn hơn? (Select one or more)\n*** a. Để giành được quyền truy cập, kẻ tấn công phải chiếm đoạt được cả mật khẩu OTP và mật khẩu thông thường [ĐÁP ÁN ĐÚNG] ***\nb. Mật khẩu OTP thường khó đoán ra hơn mật khẩu thông thường bất kể mật khẩu thông thường có độ dài là bao nhiêu\n*** c. Cho dù đã biết mật khẩu thông thường và OTP, kẻ tấn công chỉ chiếm phiên truy cập được tối đa 1 lần [ĐÁP ÁN ĐÚNG] ***\nd. Có nhiều cách thức an toàn hơn để lưu trữ giá trị dùng để đối chứng mật khẩu OTP\nGiải thích:\n- Bước 1: Hiểu ý nghĩa xác thực 2 bước (mật khẩu + OTP): như 2 ổ khóa liên tiếp, muốn vào cửa thì kẻ trộm phải bẻ được CẢ 2 khóa. -> Chọn a.\n- Bước 2: Chữ OTP viết tắt của \"One-Time Password\" (mật khẩu dùng 1 lần). Dù kẻ gian có nghe lén được cả hai, thì mã OTP đó hết hạn ngay sau khi dùng, nên chỉ vào được tối đa 1 lần. -> Chọn c.\n- Bước 3: Loại b vì OTP thường chỉ có 6 chữ số (dễ đoán hơn mật khẩu dài 20 ký tự), và loại d vì không liên quan trực tiếp đến lý do bảo mật chính.\n\nCâu 6: Khi nhận được một email thông báo từ ngân hàng và yêu cầu đăng nhập vào một Website bằng tài khoản trực tuyến, chúng ta nên làm gì? (Select one)\na. Liên hệ với ngân hàng qua số điện thoại đã công bố trên website của ngân hàng để kiểm chứng\nb. Kiểm tra địa chỉ gửi email\nc. Kiểm tra đường dẫn (link) tới Website\n*** d. Tất cả các hành động trên [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Nhận diện tình huống: email yêu cầu đăng nhập web thường là dấu hiệu lừa đảo (phishing).\n- Bước 2: Kiểm tra xem các cách xử lý a, b, c có đúng không: gọi điện xác minh (đúng), soi kỹ địa chỉ người gửi (đúng), soi kỹ đường link giả mạo (đúng).\n- Bước 3: Cả 3 đều đúng -> Chọn d (Tất cả các hành động trên).\n\nCâu 7: Nếu khóa và IV được giữ nguyên trong tất cả các lần mã hóa, chế độ mã nào sau đây tạo ra các bản mã khác nhau nếu các bản rõ là giống nhau? (Select one)\na. ECB\nb. CBC\nc. CTR\n*** d. Không chế độ nào đã liệt kê [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Mọi chế độ mã hóa chuẩn (`ECB`, `CBC`, `CTR`) đều hoạt động như một công thức toán học cố định (tất định).\n- Bước 2: Nếu bạn đưa vào **cùng 1 bản rõ**, **cùng 1 khóa**, và **cùng 1 IV**, thì kết quả tính ra lúc nào cũng y hệt nhau.\n- Bước 3: Đề hỏi chế độ nào tạo ra bản mã KHÁC nhau -> Không có chế độ nào cả. -> Chọn d.\n\nCâu 8: Trong một hệ thống sử dụng mật mã khóa đối xứng, để xác suất tấn công vét cạn thành công giảm đi 1000 lần trong khi thời gian tấn công không đổi, cần phải tăng kích thước khóa lên tối thiểu bao nhiêu bit? (Chỉ điền đáp án là số, không kèm đơn vị) (Fill in the blank)\nFill: 10\nGiải thích:\n- Bước 1: Nhớ quy tắc: mỗi khi tăng thêm $k$ bit vào khóa, số lượng khóa có thể thử sẽ nhân lên $2^k$ lần (đồng nghĩa xác suất đoán trúng giảm đi $2^k$ lần).\n- Bước 2: Đề yêu cầu giảm ít nhất $1000$ lần, tức là tìm số nguyên $k$ nhỏ nhất sao cho $2^k \\ge 1000$.\n- Bước 3: Thử lần lượt lũy thừa của 2:\n  - $2^9 = 512$ (chưa đủ $1000$, loại)\n  - $2^{10} = 1024 \\ge 1000$ (đạt yêu cầu!)\n- Kết luận: Cần tăng tối thiểu **10** bit.\n\nCâu 9: Giả sử $H$ và $H'$ là các hàm băm kháng xung đột (phi đụng độ). Hàm băm $H''$ nào dưới đây KHÔNG có khả năng kháng xung đột? (Select one)\na. $H''(x) = H(x) \\| H'(x)$\n*** b. $H''(x) = H(x) \\| 0\\dots0$ [ĐÁP ÁN ĐÚNG] ***\n*** c. $H''(x) = H(x) \\oplus H'(x)$ [ĐÁP ÁN ĐÚNG] ***\nd. $H''(x) = H(H'(x))$\nGiải thích:\n- Bước 1: Kiểm tra phép nối chuỗi $H(x) \\| H'(x)$: muốn tìm 2 giá trị $x \\ne y$ có $H''(x) = H''(y)$ thì phải phá được cả $H$ lẫn $H'$ -> Vẫn an toàn.\n- Bước 2: Kiểm tra phép XOR $H(x) \\oplus H'(x)$: nếu $H$ và $H'$ tình cờ giống nhau ($H = H'$), thì $H(x) \\oplus H(x) = 0$ với MỌI $x$. Lúc đó bất kỳ 2 đầu vào nào cũng bị đụng độ -> Không an toàn.\n\nCâu 10: Mã hóa thông điệp bằng phương pháp nào có thể đạt được cả yêu cầu về tính toàn vẹn? (Select one)\na. One-time-pad\nb. Mã hóa AES với chế độ ECB\nc. Mã hóa AES với chế độ CBC\nd. Mã hóa AES với chế độ CTR\n*** e. Không phải các phương pháp đã liệt kê [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Phân biệt 2 khái niệm:\n  - **Tính bí mật**: người khác không đọc được nội dung (dùng mã hóa).\n  - **Tính toàn vẹn**: phát hiện được nếu dữ liệu bị sửa đổi (dùng hàm băm, MAC, chữ ký số).\n- Bước 2: Tất cả các lựa chọn `One-time-pad`, `ECB`, `CBC`, `CTR` đều chỉ là mã hóa thuần túy -> chỉ có tính bí mật, KHÔNG có tính toàn vẹn.\n- Kết luận: Chọn e (Không phải các phương pháp đã liệt kê).\n\nCâu 11: Với các khái niệm Vai trò và Phiên trong mô hình điều khiển truy nhập RBAC, mệnh đề nào dưới đây là SAI? (Select one)\n*** a. Hai khái niệm có thể thay thế cho nhau [ĐÁP ÁN ĐÚNG] ***\nb. Tập quyền truy nhập (permission) ứng với một mã phiên cho trước được xác định thông qua các vai trò liên kết\nc. Một vai trò có thể dùng trong nhiều phiên\nd. Một phiên có thể có nhiều vai trò\nGiải thích:\n- Bước 1: Hiểu ví dụ thực tế của RBAC:\n  - **Vai trò (Role)** là chức danh công việc cố định (ví dụ: Kế toán, Trưởng phòng).\n  - **Phiên (Session)** là lúc bạn đăng nhập vào hệ thống và chọn bật chức danh nào lên để làm việc.\n- Bước 2: Vì chức danh và lượt đăng nhập là hai thứ hoàn toàn khác nhau nên không thể thay thế cho nhau được -> Câu a SAI.\n\nCâu 12: Những phương pháp nào sau đây khiến cho kẻ tấn công mất nhiều thời gian hơn để đoán thử mật khẩu của người dùng? (Select one)\na. Tăng độ dài của mật khẩu\nb. Khóa tài khoản nếu đăng nhập sai nhiều lần\nc. Sử dụng nhiều loại ký tự khác nhau\n*** d. Tất cả các đáp án trên đều đúng [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Tăng độ dài (a) và dùng chữ hoa/thường/số/ký tự đặc biệt (c) làm số lượng mật khẩu có thể thử tăng lên khổng lồ.\n- Bước 2: Khóa tài khoản khi gõ sai nhiều lần (b) ngăn kẻ tấn công thử liên tục bằng máy tính.\n- Bước 3: Cả 3 cách đều làm kẻ tấn công tốn thời gian hơn -> Chọn d.\n\nCâu 13: Ngài chủ tịch và phó chủ tịch của một công ty muốn trao đổi thông tin với nhau theo cách đảm bảo tính toàn vẹn thông tin. Phương pháp mật mã nào dưới đây hiệu quả nhất để giải quyết vấn đề này? (Select one)\n*** a. Dùng mã xác thực thông điệp, với khoá chia sẻ giữa hai người, và sinh tag cho mỗi thông điệp họ gửi. [ĐÁP ÁN ĐÚNG] ***\nb. Dùng mã xác thực thông điệp, với khoá dùng chung cho mọi người trong công ty, và sinh tag cho mỗi thông điệp họ gửi.\nc. Dùng một sơ đồ mã hoá khoá đối xứng, với khoá chia sẻ giữa họ, và mã hoá mỗi thông điệp họ gửi.\nd. Dùng sơ đồ chữ ký số, với khoá công khai mọi người trong công ty đều biết, và ký mỗi thông điệp họ gửi.\nGiải thích:\n- Bước 1: Đọc yêu cầu đề: chỉ có **2 người** trao đổi, cần **tính toàn vẹn** và **hiệu quả nhất**.\n- Bước 2: Loại c vì mã hóa không đảm bảo tính toàn vẹn. Loại b vì dùng khóa chung cả công ty thì người khác có thể giả mạo.\n- Bước 3: So sánh a (MAC) và d (chữ ký số): cả hai đều đảm bảo toàn vẹn, nhưng vì chỉ có 2 người nên dùng **MAC với khóa chia sẻ riêng** (a) chạy nhanh và nhẹ hơn rất nhiều so với chữ ký số. -> Chọn a.\n\nCâu 14: Hãy dùng thuật toán Euclid mở rộng để tính $30^{-1} \\bmod 113$. Giá trị $30^{-1}$ là bao nhiêu? (Fill in the blank)\nFill: 49\nGiải thích:\n- Mục tiêu: Tìm số $x$ sao cho $30 \\cdot x$ chia cho $113$ dư $1$.\n- Bước 1: Chia liên tiếp để tìm ước chung lớn nhất bằng $1$:\n  - $113 = 3 \\times 30 + 23 \\implies 23 = 113 - 3 \\times 30$\n  - $30 = 1 \\times 23 + 7 \\implies 7 = 30 - 1 \\times 23$\n  - $23 = 3 \\times 7 + 2 \\implies 2 = 23 - 3 \\times 7$\n  - $7 = 3 \\times 2 + 1 \\implies 1 = 7 - 3 \\times 2$\n- Bước 2: Thế ngược từ dưới lên để biểu diễn số $1$ theo $30$ và $113$:\n  - Thay $2 = 23 - 3 \\times 7$: $1 = 7 - 3(23 - 3 \\times 7) = 10 \\times 7 - 3 \\times 23$\n  - Thay $7 = 30 - 23$: $1 = 10(30 - 23) - 3 \\times 23 = 10 \\times 30 - 13 \\times 23$\n  - Thay $23 = 113 - 3 \\times 30$: $1 = 10 \\times 30 - 13(113 - 3 \\times 30) = \\mathbf{49} \\times 30 - 13 \\times 113$\n- Bước 3: Kiểm tra lại cho chắc: $30 \\times 49 = 1470$. Lấy $1470 - 13 \\times 113 = 1470 - 1469 = 1$ (Đúng!).\n- Kết luận: Đáp án là **49**.\n\nCâu 15: Giả sử chúng ta muốn sử dụng một hàm băm với kích thước đầu ra càng nhỏ càng tốt, và có khả năng kháng xung đột trước kiểu tấn công dùng nghịch lý ngày sinh nhật với thời gian chạy trong $2^{192}$ bước. Hàm băm nào sẽ là lựa chọn tốt nhất? (Select one)\na. MD5\nb. SHA-1\nc. SHA-2 với đầu ra được cắt đi còn 192 bits đầu tiên\n*** d. SHA-3 với kích thước đầu ra 384-bit [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Nhớ công thức tấn công ngày sinh nhật: nếu hàm băm dài $n$ bit, kẻ tấn công chỉ cần thử khoảng $2^{n/2}$ bước là tìm ra xung đột.\n- Bước 2: Đề muốn chịu được $2^{192}$ bước, ta cho: $\\frac{n}{2} = 192 \\implies n = 192 \\times 2 = 384$ bit.\n- Bước 3: Chọn hàm băm có đầu ra đúng $384$ bit -> Chọn d (`SHA-3 384-bit`).\n\nCâu 16: Khi sử dụng mật mã khóa công khai, nếu Alice mã hóa bản tin bằng khóa công khai của Bob thì khóa nào có thể sử dụng để giải mã? (Select one)\na. Khóa công khai của Alice\n*** b. Khóa bí mật (khóa riêng) của Bob [ĐÁP ÁN ĐÚNG] ***\nc. Khóa công khai của Bob\nd. Khóa bí mật (khóa riêng) của Alice\nGiải thích:\n- Bước 1: Tưởng tượng khóa công khai của Bob giống như một cái ổ khóa đang mở, ai cũng có thể bấm khóa lại (mã hóa).\n- Bước 2: Một khi đã bấm khóa bằng ổ khóa của Bob thì CHỈ có chìa khóa riêng (khóa bí mật) của Bob mới mở được (giải mã). -> Chọn b.\n\nCâu 17: Phát biểu nào sau đây là đúng về chứng chỉ số X.509 trong hệ thống PKI? (Select one or more)\n*** a. Dùng để chứng thực khóa công khai của một thực thể [ĐÁP ÁN ĐÚNG] ***\nb. Có chữ ký số của thực thể sở hữu khóa công khai\n*** c. Có chữ ký số của CA phát hành chứng chỉ số [ĐÁP ÁN ĐÚNG] ***\n*** d. Có thời hạn sử dụng [ĐÁP ÁN ĐÚNG] ***\ne. Thực thể sở hữu khóa công khai có thể tự mình thay đổi thông tin trên chứng chỉ số khi cần\nGiải thích:\n- Bước 1: Coi chứng chỉ số X.509 giống như \"CMND/CCCD\" trên mạng:\n  - Dùng để chứng minh khóa công khai này thuộc về ai -> a Đúng.\n  - Phải do cơ quan có thẩm quyền (CA) ký đóng dấu, không phải chủ sở hữu tự ký -> c Đúng, b Sai.\n  - Có ngày hết hạn rõ ràng -> d Đúng.\n  - Không ai được phép tự sửa thông tin trên chứng chỉ -> e Sai.\n\nCâu 18: Những số nào dưới đây KHÔNG thể dùng để làm số $p$ hoặc $q$ trong quá trình sinh khoá trong hệ mật mã RSA? (Select one or more)\n*** a. 21 [ĐÁP ÁN ĐÚNG] ***\nb. 11\nc. 19\n*** d. 39 [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Quy tắc bắt buộc của RSA: $p$ và $q$ phải là **số nguyên tố** (chỉ chia hết cho 1 và chính nó).\n- Bước 2: Kiểm tra từng số:\n  - $11$: số nguyên tố (dùng được).\n  - $19$: số nguyên tố (dùng được).\n  - $21 = 3 \\times 7$: hợp số (KHÔNG dùng được).\n  - $39 = 3 \\times 13$: hợp số (KHÔNG dùng được).\n- Kết luận: Chọn 21 và 39.\n\nCâu 19: Sử dụng chữ ký số giúp đảm bảo sự an toàn nào cho dữ liệu? (Select one)\na. Tính bí mật\nb. Tính sẵn sàng\n*** c. Tính toàn vẹn [ĐÁP ÁN ĐÚNG] ***\nd. Tất cả đáp án trên đều sai\nGiải thích:\n- Bước 1: Chữ ký số giống như chữ ký tay trên hợp đồng: ai cũng đọc được nội dung (không có tính bí mật), nhưng nếu ai sửa dù chỉ 1 chữ thì chữ ký sẽ bị sai ngay.\n- Bước 2: Do đó chữ ký số đảm bảo **tính toàn vẹn** (cùng với xác thực người gửi và chống chối bỏ). -> Chọn c.\n\nCâu 20: Xét sơ đồ mã hoá RSA với các số nguyên tố $p = 13$ và $q = 19$. Khoá công khai có thành phần $e = 17$. Ta cần giải mã bản mã $y = 12$. Kết quả giải mã là bao nhiêu? (Fill in the blank)\nFill: 103\nGiải thích:\n- Bước 1: Tính $n$ và $\\phi(n)$:\n  - $n = p \\times q = 13 \\times 19 = 247$\n  - $\\phi(n) = (p - 1)(q - 1) = 12 \\times 18 = 216$\n- Bước 2: Tìm khóa giải mã $d$ sao cho $e \\cdot d \\equiv 1 \\pmod{\\phi(n)}$, tức $17 \\cdot d \\equiv 1 \\pmod{216}$:\n  - Dùng Euclid mở rộng: $216 = 12 \\times 17 + 12$, $17 = 1 \\times 12 + 5$, $12 = 2 \\times 5 + 2$, $5 = 2 \\times 2 + 1$.\n  - Thế ngược được $d = 89$. Kiểm tra: $17 \\times 89 = 1513 = 7 \\times 216 + 1$ (Đúng!).\n- Bước 3: Tính bản rõ $x = y^d \\bmod n = 12^{89} \\bmod 247$:\n  - Đổi $89$ ra lũy thừa của 2: $89 = 64 + 16 + 8 + 1$.\n  - Tính lần lượt bình phương rồi lấy dư cho $247$:\n    - $12^1 \\equiv 12$\n    - $12^2 = 144$\n    - $12^4 = 144^2 = 20736 \\equiv 235 \\equiv -12 \\pmod{247}$\n    - $12^8 \\equiv (-12)^2 = 144$\n    - $12^{16} \\equiv 144^2 \\equiv -12$\n    - $12^{32} \\equiv 144$\n    - $12^{64} \\equiv -12$\n  - Nhân các phần cần thiết lại:\n    $$12^{89} \\equiv 12^{64} \\cdot 12^{16} \\cdot 12^8 \\cdot 12^1 \\equiv (-12) \\cdot (-12) \\cdot 144 \\cdot 12$$\n    $$= 144 \\cdot 144 \\cdot 12 \\equiv (-12) \\cdot 12 = -144 \\equiv 247 - 144 = \\mathbf{103} \\pmod{247}$$\n- Kết luận: Đáp án là **103**.\n\nCâu 21: Phương pháp mật mã nào sau đây là an toàn nhất? (Select one)\na. 3DES\n*** b. AES [ĐÁP ÁN ĐÚNG] ***\nc. DES\nd. Các phương pháp trên có độ an toàn giống nhau\nGiải thích:\n- Bước 1: So sánh độ an toàn theo lịch sử: `DES` (ra đời lâu, khóa 56-bit quá yếu) < `3DES` (bản vá tạm thời, chậm) < `AES` (chuẩn hiện đại nhất, khóa 128/192/256-bit rất mạnh).\n- Bước 2: Chọn b (`AES`).\n\nCâu 22: Khi sử dụng hàm băm $H$, rất khó tìm thấy hai bản tin $m$ và $m'$ có $H(m) = H(m')$. Đây là tính chất nào của hàm băm? (Select one)\n*** a. Tính kháng xung đột (phi đụng độ) [ĐÁP ÁN ĐÚNG] ***\nb. Tính tất định\nc. Tính một chiều\nd. Tính ngẫu nhiên\nGiải thích:\n- Bước 1: Hiểu từ khóa \"xung đột / đụng độ\": hai đầu vào khác nhau ($m \\ne m'$) mà lại ra cùng một kết quả băm ($H(m) = H(m')$).\n- Bước 2: Việc \"rất khó tìm\" ra cặp này chính là **Tính kháng xung đột**. -> Chọn a.\n\nCâu 23: Phương pháp mật mã nào sau đây không nằm cùng nhóm với các phương pháp mật mã còn lại? (Select one)\na. AES\nb. 3DES\n*** c. RSA [ĐÁP ÁN ĐÚNG] ***\nd. DES\nGiải thích:\n- Bước 1: Phân loại nhóm: `AES`, `3DES`, `DES` đều dùng chung 1 khóa để mã hóa và giải mã (**mật mã khóa đối xứng**).\n- Bước 2: Riêng `RSA` dùng cặp khóa công khai và khóa bí mật (**mật mã khóa bất đối xứng**). -> Chọn c.\n\nCâu 24: Hãy chỉ ra phát biểu đúng dưới đây ($\\Phi$ là hàm số Euler dùng trong hệ mật mã công khai RSA). (Select one)\n*** a. $\\Phi(21) = 12$ và $\\Phi(12) = 4$ [ĐÁP ÁN ĐÚNG] ***\nb. $\\Phi(105) = 48$ và $\\Phi(21) = 16$\nc. $\\Phi(12) = 6$ và $\\Phi(36) = 12$\nd. $\\Phi(p^2 \\cdot q^2) = (p-1)^2 \\cdot (q-1)^2$ nếu $p, q$ là số nguyên tố\nGiải thích:\n- Bước 1: Nhớ công thức nhanh: nếu $n = p_1^{a_1} \\cdot p_2^{a_2} \\dots$ thì $\\Phi(n) = n \\cdot \\left(1 - \\frac{1}{p_1}\\right)\\left(1 - \\frac{1}{p_2}\\right)\\dots$\n- Bước 2: Kiểm tra câu a:\n  - $21 = 3 \\times 7 \\implies \\Phi(21) = (3 - 1)(7 - 1) = 2 \\times 6 = 12$ (Đúng).\n  - $12 = 2^2 \\times 3 \\implies \\Phi(12) = 12 \\times \\left(1 - \\frac{1}{2}\\right)\\left(1 - \\frac{1}{3}\\right) = 12 \\times \\frac{1}{2} \\times \\frac{2}{3} = 4$ (Đúng).\n- Bước 3: Thấy câu a cả hai vế đều đúng -> Chọn a.\n\nCâu 25: Giám thị sử dụng danh sách thi để gọi sinh viên vào phòng thi và kiểm tra thẻ của sinh viên đó. Danh sách thi là ví dụ của? (Select one)\na. Ma trận điều khiển truy cập (Access Control Matrix)\nb. Danh sách năng lực (Capability List)\n*** c. Danh sách điều khiển truy cập (Access Control List) [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Nhớ mẹo phân biệt:\n  - Danh sách gắn ở **cửa/tài nguyên** ghi rõ \"ai được vào\" -> **ACL (Access Control List)**.\n  - Thẻ gắn ở **người dùng** ghi rõ \"người này được đi đâu\" -> **Capability List**.\n- Bước 2: Ở đây danh sách thi do giám thị cầm ở phòng thi để soát ai được vào -> Chọn c.\n\nCâu 26: Phát biểu nào sau đây là đúng về giao thức trao đổi khóa Diffie-Hellman? (Select one)\na. Yêu cầu hai bên phải chia sẻ khóa nhóm một cách bí mật\nb. Được sử dụng để trao chuyển khóa công khai của hệ mật mã khóa bất đối xứng\n*** c. Được sử dụng để trao chuyển khóa bí mật của hệ mật mã khóa đối xứng [ĐÁP ÁN ĐÚNG] ***\nd. Sử dụng hệ mật mã RSA\nGiải thích:\n- Bước 1: Diffie-Hellman là cách giúp 2 người chưa từng gặp nhau tự tính toán ra **cùng một khóa bí mật chung** qua mạng Internet (dù có kẻ nghe lén cũng không biết khóa đó là gì).\n- Bước 2: Khóa bí mật chung này sau đó được dùng cho mật mã khóa đối xứng (như AES). -> Chọn c.\n\nCâu 27: Những thành phần mật mã nào dưới đây nhằm đảm bảo tính bí mật cho thông điệp? (Select one or more)\na. Hàm băm\nb. Sơ đồ chữ ký số\nc. Mã xác thực thông điệp\n*** d. Hệ mật mã khoá công khai [ĐÁP ÁN ĐÚNG] ***\n*** e. Hệ mật mã khoá đối xứng [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Muốn giữ **bí mật** (người khác không đọc được) thì phải dùng **mã hóa**.\n- Bước 2: Trong 5 lựa chọn, chỉ có `Hệ mật mã khóa công khai` (d) và `Hệ mật mã khóa đối xứng` (e) là để mã hóa nội dung. Ba cái còn lại chỉ dùng để kiểm tra toàn vẹn/xác thực.\n\nCâu 28: Phát biểu nào sau đây là đúng về mật mã DES? (Select one)\na. Là phương pháp mã dòng (stream cipher)\nb. Khóa mã hóa và khóa giải mã khác nhau\nc. Rất khó để phá mã với hệ thống tính toán hiện đại ngày nay\n*** d. Tất cả đáp án trên đều sai [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- Bước 1: Kiểm tra từng câu:\n  - a Sai: DES là mã khối (block cipher, chia từng khối 64-bit), không phải mã dòng.\n  - b Sai: DES là khóa đối xứng nên khóa mã hóa và giải mã GIỐNG nhau.\n  - c Sai: khóa DES chỉ dài 56-bit, máy tính hiện đại phá rất nhanh.\n- Bước 2: Cả 3 đều sai -> Chọn d.\n\nCâu 29: Trong các hệ thống học trực tuyến như Microsoft Teams, tại sao không sử dụng hệ mật mã khóa công khai để mã hóa các luồng video được truyền đi? (Select one)\n*** a. Hệ mật mã khóa công khai có tốc độ tính toán chậm nên không phù hợp với yêu cầu truyền thời gian thực [ĐÁP ÁN ĐÚNG] ***\nb. Các giao thức trao chuyển khóa công khai rất phức tạp\nc. Hệ mật mã khóa công khai kém an toàn hơn so với hệ mật mã khóa đối xứng\nd. Hệ mật mã khóa công khai chỉ sử dụng cho sơ đồ chữ ký số nhằm xác thực thông điệp\nGiải thích:\n- Bước 1: Nhớ ưu/nhược điểm: mã hóa khóa công khai (như RSA) tính toán lũy thừa số rất lớn nên **chạy rất chậm**.\n- Bước 2: Video học trực tuyến cần truyền liên tục theo thời gian thực (không được giật lag), nên không thể dùng khóa công khai để mã hóa toàn bộ video. -> Chọn a.\n\nCâu 30: Trong giao thức thách thức - phản hồi dựa trên MAC (Message Authentication Code), vai trò chính của khóa bí mật $k$ là gì? (Select one)\n*** a. Để tạo một thẻ (tag) xác minh tính xác thực của thông điệp và danh tính của người dùng. [ĐÁP ÁN ĐÚNG] ***\nb. Để được sử dụng như một mật khẩu dùng một lần (One Time Password).\nc. Để đóng vai trò như một khóa xác minh công khai.\nd. Để mã hóa thông điệp được gửi.\nGiải thích:\n- Bước 1: Đề nhắc đến **MAC** (Mã xác thực thông điệp), không phải mã hóa hay OTP.\n- Bước 2: Công dụng duy nhất của khóa $k$ trong MAC là kết hợp với thông điệp để tính ra một đoạn mã kiểm tra (gọi là **tag**), giúp bên nhận xác minh đúng người gửi và tin nhắn chưa bị sửa. -> Chọn a.\n\nCâu 31: Kết quả mã hóa bằng mật mã one-time-pad cho chuỗi bit $m = 0011\\ 0110\\ 1100\\ 0111$ với giá trị khóa $k = 0000\\ 1111\\ 0011\\ 1100$ là bao nhiêu? (Select one)\na. `1100 1001 0011 1000`\n*** b. `0011 1001 1111 1011` [ĐÁP ÁN ĐÚNG] ***\nc. `0000 0110 0000 0100`\nd. `0011 1111 1111 1111`\nGiải thích:\n- Bước 1: Nhớ quy tắc phép **XOR** ($\\oplus$): **Giống nhau ra `0`, Khác nhau ra `1`**.\n- Bước 2: Đặt $m$ và $k$ thẳng hàng rồi XOR từng cụm 4 bit:\n  - Cụm 1: `0011` $\\oplus$ `0000` = `0011`\n  - Cụm 2: `0110` $\\oplus$ `1111` = `1001`\n  - Cụm 3: `1100` $\\oplus$ `0011` = `1111`\n  - Cụm 4: `0111` $\\oplus$ `1100` = `1011`\n- Bước 3: Ghép 4 cụm lại: `0011 1001 1111 1011`. -> Chọn b.\n\nCâu 32: Để lưu trữ mật khẩu an toàn với `salt` (không giữ bí mật) và `secret` (được giữ bí mật), công thức nào an toàn nhất? (Select one)\na. `SHA-256(password || salt)`\nb. `SHA-1(password)`\n*** c. `SHA-256(password || salt || secret)` [ĐÁP ÁN ĐÚNG] ***\nd. `SHA-256(password)`\nGiải thích:\n- Bước 1: Loại `SHA-1` (b) vì đã yếu và không có `salt`. Loại `SHA-256(password)` (d) vì không có `salt`, dễ bị dò bằng bảng tra cứu sẵn (rainbow table).\n- Bước 2: So sánh a và c: câu a chỉ có `salt` (công khai), còn câu c có thêm `secret` (giữ bí mật ở máy chủ). Nếu hacker trộm được database chứa mật khẩu băm + salt, chúng vẫn không dò được mật khẩu vì thiếu `secret`. -> Chọn c."
       }
     ],
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_software_engineering_se_final_20222",
@@ -11916,8 +11916,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q2",
@@ -11953,8 +11953,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q3",
@@ -11997,8 +11997,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q4",
@@ -12041,8 +12041,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q5",
@@ -12085,8 +12085,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q6",
@@ -12129,8 +12129,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q7",
@@ -12173,8 +12173,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q8",
@@ -12188,8 +12188,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q9",
@@ -12232,8 +12232,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q10",
@@ -12283,8 +12283,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q11",
@@ -12327,8 +12327,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q12",
@@ -12371,8 +12371,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q13",
@@ -12415,8 +12415,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q14",
@@ -12430,8 +12430,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q15",
@@ -12474,8 +12474,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q16",
@@ -12518,8 +12518,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q17",
@@ -12569,8 +12569,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q18",
@@ -12613,8 +12613,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q19",
@@ -12657,8 +12657,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q20",
@@ -12672,8 +12672,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q21",
@@ -12716,8 +12716,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q22",
@@ -12760,8 +12760,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q23",
@@ -12804,8 +12804,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q24",
@@ -12848,8 +12848,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q25",
@@ -12885,8 +12885,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q26",
@@ -12929,8 +12929,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q27",
@@ -12980,8 +12980,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q28",
@@ -13024,8 +13024,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q29",
@@ -13068,8 +13068,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q30",
@@ -13112,8 +13112,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q31",
@@ -13156,8 +13156,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q32",
@@ -13200,8 +13200,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-22T08:26:53.991Z",
-    "updatedAt": "2026-12-22T08:26:53.991Z"
+    "createdAt": "2026-12-22T08:29:59.196Z",
+    "updatedAt": "2026-12-22T08:29:59.196Z"
   },
   {
     "id": "exam_software_engineering_se_final_20222_q1",
@@ -20926,10 +20926,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
       "exam_network_security_attt_cuoi_ky_2024_1_q1_opt_b",
       "exam_network_security_attt_cuoi_ky_2024_1_q1_opt_c"
     ],
-    "explanation": "Theo nguyên lý Kerckhoffs, độ an toàn của hệ mật mã đối xứng phụ thuộc vào việc giữ bí mật khóa chứ không phải thuật toán mã hóa hay đường truyền.",
+    "explanation": "- Bước 1: Nhớ quy tắc cơ bản (nguyên lý Kerckhoffs): Trong mật mã đối xứng, thuật toán (hàm mã hóa/giải mã) được phép công khai để mọi người kiểm tra lỗi. Thứ BẮT BUỘC phải giữ bí mật là KHÓA (Key). -> Chọn b.\n- Bước 2: Đương nhiên bản thân thông điệp gốc (bản rõ) cần được bảo vệ bí mật, nếu không thì không cần mã hóa làm gì. -> Chọn c.\n- Bước 3: Loại a (sai nguyên lý Kerckhoffs) và d (đường truyền ổn định là vấn đề của mạng, không phải tiêu chí bảo mật mật mã).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q2": {
@@ -20939,10 +20939,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
       "exam_network_security_attt_cuoi_ky_2024_1_q2_opt_a",
       "exam_network_security_attt_cuoi_ky_2024_1_q2_opt_b"
     ],
-    "explanation": "Độ an toàn của RSA dựa trên sự khó khăn của việc phân tích $n = p \\cdot q$ thành hai số nguyên tố lớn có kích thước tương đương; thuật toán GCD mở rộng chỉ dùng để tính khóa giải mã $d$.",
+    "explanation": "- Bước 1: Hiểu cách hoạt động của RSA: người ta công khai số $n = p \\cdot q$. Kẻ tấn công muốn phá mã thì phải tách $n$ ngược lại thành $p$ và $q$.\n- Bước 2: Việc tách số $n$ cực lớn thành thừa số nguyên tố hiện nay máy tính thường giải không nổi. -> Chọn a.\n- Bước 3: Để không bị đoán dễ, cả hai số nguyên tố $p$ và $q$ đều phải rất lớn và gần bằng nhau về số chữ số (không được một số quá nhỏ, một số quá lớn). -> Chọn b.\n- Bước 4: Loại c vì thuật toán GCD mở rộng chỉ là công cụ để người tạo khóa tính ra khóa giải mã $d$, không phải yếu tố tạo nên độ khó cho kẻ tấn công.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q3": {
@@ -20952,10 +20952,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
       "exam_network_security_attt_cuoi_ky_2024_1_q3_opt_b",
       "exam_network_security_attt_cuoi_ky_2024_1_q3_opt_d"
     ],
-    "explanation": "Theo quy tắc \"No Read Up\" của Bell-La Padula, người dùng có thể đọc đối tượng nếu mức bảo mật của người dùng $\\ge$ mức của đối tượng (Secret). Do đó Bob (Top Secret) và David (Secret) đều đọc được file $X$.",
+    "explanation": "- Bước 1: Sắp xếp thứ tự mức độ bảo mật từ CAO xuống THẤP: `Top Secret` > `Secret` > `Confidential`.\n- Bước 2: Nhớ quy tắc ĐỌC của Bell-La Padula: **\"No Read Up\"** (Không được đọc lên cao hơn). Nghĩa là người dùng chỉ đọc được file có mức $\\le$ mức của mình.\n- Bước 3: File $X$ ở mức `Secret`. So sánh từng người:\n- Bob (`Top Secret` > `Secret`) -> ĐỌC ĐƯỢC.\n- David (`Secret` = `Secret`) -> ĐỌC ĐƯỢC.\n- Alice, Charlie (`Confidential` < `Secret`) -> KHÔNG đọc được.\n- Kết luận: Chọn Bob và David.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q4": {
@@ -20964,10 +20964,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q4_opt_d"
     ],
-    "explanation": "Trong mật mã khóa công khai, khóa bí mật (private key) chỉ do duy nhất chủ sở hữu giữ, không chia sẻ cho bất kỳ bên nào khác.",
+    "explanation": "- Bước 1: Đọc kỹ đề hỏi câu **SAI**.\n- Bước 2: Kiểm tra từng ý:\n- a Đúng: khóa đủ lớn thì không suy ngược từ khóa công khai ra khóa bí mật được.\n- b Đúng: ai cũng có thể dùng khóa công khai của bạn để mã hóa gửi cho bạn.\n- c Đúng: cặp khóa công khai - bí mật luôn đi đôi với nhau để mã hóa và giải mã.\n- d **SAI**: trong mật mã khóa công khai, khóa bí mật (private key) **chỉ một mình chủ sở hữu giữ**, tuyệt đối KHÔNG chia sẻ cho bên thứ hai (nếu chia sẻ khóa bí mật giữa 2 bên thì đó là mật mã khóa đối xứng).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q5": {
@@ -20977,10 +20977,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
       "exam_network_security_attt_cuoi_ky_2024_1_q5_opt_a",
       "exam_network_security_attt_cuoi_ky_2024_1_q5_opt_c"
     ],
-    "explanation": "Xác thực hai yếu tố buộc kẻ tấn công phải có cả hai thông tin, và vì OTP chỉ dùng một lần nên rủi ro bị tấn công phát lại (replay attack) được giới hạn tối đa 1 phiên.",
+    "explanation": "- Bước 1: Hiểu ý nghĩa xác thực 2 bước (mật khẩu + OTP): như 2 ổ khóa liên tiếp, muốn vào cửa thì kẻ trộm phải bẻ được CẢ 2 khóa. -> Chọn a.\n- Bước 2: Chữ OTP viết tắt của \"One-Time Password\" (mật khẩu dùng 1 lần). Dù kẻ gian có nghe lén được cả hai, thì mã OTP đó hết hạn ngay sau khi dùng, nên chỉ vào được tối đa 1 lần. -> Chọn c.\n- Bước 3: Loại b vì OTP thường chỉ có 6 chữ số (dễ đoán hơn mật khẩu dài 20 ký tự), và loại d vì không liên quan trực tiếp đến lý do bảo mật chính.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q6": {
@@ -20989,10 +20989,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q6_opt_d"
     ],
-    "explanation": "Tất cả các bước trên đều là biện pháp tiêu chuẩn để phát hiện và phòng tránh tấn công lừa đảo (phishing).",
+    "explanation": "- Bước 1: Nhận diện tình huống: email yêu cầu đăng nhập web thường là dấu hiệu lừa đảo (phishing).\n- Bước 2: Kiểm tra xem các cách xử lý a, b, c có đúng không: gọi điện xác minh (đúng), soi kỹ địa chỉ người gửi (đúng), soi kỹ đường link giả mạo (đúng).\n- Bước 3: Cả 3 đều đúng -> Chọn d (Tất cả các hành động trên).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q7": {
@@ -21001,10 +21001,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q7_opt_d"
     ],
-    "explanation": "ECB, CBC và CTR đều là các thuật toán tất định (deterministic). Khi giữ nguyên khóa, IV/Nonce và bản rõ, bản mã đầu ra luôn giống hệt nhau.",
+    "explanation": "- Bước 1: Mọi chế độ mã hóa chuẩn (`ECB`, `CBC`, `CTR`) đều hoạt động như một công thức toán học cố định (tất định).\n- Bước 2: Nếu bạn đưa vào **cùng 1 bản rõ**, **cùng 1 khóa**, và **cùng 1 IV**, thì kết quả tính ra lúc nào cũng y hệt nhau.\n- Bước 3: Đề hỏi chế độ nào tạo ra bản mã KHÁC nhau -> Không có chế độ nào cả. -> Chọn d.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q8": {
@@ -21014,10 +21014,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "acceptedTextAnswers": [
       "10"
     ],
-    "explanation": "Mỗi bit tăng thêm làm không gian khóa tăng gấp đôi ($2^k$). Ta cần $2^k \\ge 1000$. Vì $2^9 = 512 < 1000$ và $2^{10} = 1024 \\ge 1000$ nên cần tăng tối thiểu $10$ bit.",
+    "explanation": "- Bước 1: Nhớ quy tắc: mỗi khi tăng thêm $k$ bit vào khóa, số lượng khóa có thể thử sẽ nhân lên $2^k$ lần (đồng nghĩa xác suất đoán trúng giảm đi $2^k$ lần).\n- Bước 2: Đề yêu cầu giảm ít nhất $1000$ lần, tức là tìm số nguyên $k$ nhỏ nhất sao cho $2^k \\ge 1000$.\n- Bước 3: Thử lần lượt lũy thừa của 2:\n- $2^9 = 512$ (chưa đủ $1000$, loại)\n- $2^{10} = 1024 \\ge 1000$ (đạt yêu cầu!)\n- Kết luận: Cần tăng tối thiểu **10** bit.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q9": {
@@ -21027,10 +21027,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
       "exam_network_security_attt_cuoi_ky_2024_1_q9_opt_b",
       "exam_network_security_attt_cuoi_ky_2024_1_q9_opt_c"
     ],
-    "explanation": "Trong phép kết hợp XOR ($H(x) \\oplus H'(x)$), nếu $H = H'$ thì đầu ra luôn bằng $0$, không đảm bảo kháng xung đột.",
+    "explanation": "- Bước 1: Kiểm tra phép nối chuỗi $H(x) \\| H'(x)$: muốn tìm 2 giá trị $x \\ne y$ có $H''(x) = H''(y)$ thì phải phá được cả $H$ lẫn $H'$ -> Vẫn an toàn.\n- Bước 2: Kiểm tra phép XOR $H(x) \\oplus H'(x)$: nếu $H$ và $H'$ tình cờ giống nhau ($H = H'$), thì $H(x) \\oplus H(x) = 0$ với MỌI $x$. Lúc đó bất kỳ 2 đầu vào nào cũng bị đụng độ -> Không an toàn.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q10": {
@@ -21039,10 +21039,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q10_opt_e"
     ],
-    "explanation": "Các chế độ mã hóa thuần túy (OTP, ECB, CBC, CTR) chỉ đảm bảo tính bí mật, không cung cấp tính toàn vẹn dữ liệu. Cần dùng MAC, chữ ký số hoặc chế độ AEAD (như GCM).",
+    "explanation": "- Bước 1: Phân biệt 2 khái niệm:\n- **Tính bí mật**: người khác không đọc được nội dung (dùng mã hóa).\n- **Tính toàn vẹn**: phát hiện được nếu dữ liệu bị sửa đổi (dùng hàm băm, MAC, chữ ký số).\n- Bước 2: Tất cả các lựa chọn `One-time-pad`, `ECB`, `CBC`, `CTR` đều chỉ là mã hóa thuần túy -> chỉ có tính bí mật, KHÔNG có tính toàn vẹn.\n- Kết luận: Chọn e (Không phải các phương pháp đã liệt kê).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q11": {
@@ -21051,10 +21051,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q11_opt_a"
     ],
-    "explanation": "Vai trò (Role) là tập hợp quyền gắn với chức năng công việc, còn Phiên (Session) là sự ánh xạ tạm thời giữa người dùng và các vai trò được kích hoạt.",
+    "explanation": "- Bước 1: Hiểu ví dụ thực tế của RBAC:\n- **Vai trò (Role)** là chức danh công việc cố định (ví dụ: Kế toán, Trưởng phòng).\n- **Phiên (Session)** là lúc bạn đăng nhập vào hệ thống và chọn bật chức danh nào lên để làm việc.\n- Bước 2: Vì chức danh và lượt đăng nhập là hai thứ hoàn toàn khác nhau nên không thể thay thế cho nhau được -> Câu a SAI.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q12": {
@@ -21063,10 +21063,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q12_opt_d"
     ],
-    "explanation": "Tăng độ dài và độ phức tạp ký tự làm tăng không gian khóa, còn khóa tài khoản làm giới hạn tốc độ thử mật khẩu.",
+    "explanation": "- Bước 1: Tăng độ dài (a) và dùng chữ hoa/thường/số/ký tự đặc biệt (c) làm số lượng mật khẩu có thể thử tăng lên khổng lồ.\n- Bước 2: Khóa tài khoản khi gõ sai nhiều lần (b) ngăn kẻ tấn công thử liên tục bằng máy tính.\n- Bước 3: Cả 3 cách đều làm kẻ tấn công tốn thời gian hơn -> Chọn d.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q13": {
@@ -21075,10 +21075,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q13_opt_a"
     ],
-    "explanation": "Với đúng 2 bên giao tiếp và yêu cầu chính là tính toàn vẹn, dùng MAC với khóa chia sẻ riêng giữa 2 người là nhanh và hiệu quả nhất.",
+    "explanation": "- Bước 1: Đọc yêu cầu đề: chỉ có **2 người** trao đổi, cần **tính toàn vẹn** và **hiệu quả nhất**.\n- Bước 2: Loại c vì mã hóa không đảm bảo tính toàn vẹn. Loại b vì dùng khóa chung cả công ty thì người khác có thể giả mạo.\n- Bước 3: So sánh a (MAC) và d (chữ ký số): cả hai đều đảm bảo toàn vẹn, nhưng vì chỉ có 2 người nên dùng **MAC với khóa chia sẻ riêng** (a) chạy nhanh và nhẹ hơn rất nhiều so với chữ ký số. -> Chọn a.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q14": {
@@ -21088,10 +21088,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "acceptedTextAnswers": [
       "49"
     ],
-    "explanation": "Áp dụng Euclid mở rộng:\n- $113 = 3 \\cdot 30 + 23$\n- $30 = 1 \\cdot 23 + 7$\n- $23 = 3 \\cdot 7 + 2$\n- $7 = 3 \\cdot 2 + 1$\n- Thế ngược: $1 = 7 - 3(2) = 10(7) - 3(23) = 10(30) - 13(23) = 49(30) - 13(113)$.\n- Kiểm tra: $49 \\cdot 30 = 1470 \\equiv 1 \\pmod{113}$.",
+    "explanation": "- Mục tiêu: Tìm số $x$ sao cho $30 \\cdot x$ chia cho $113$ dư $1$.\n- Bước 1: Chia liên tiếp để tìm ước chung lớn nhất bằng $1$:\n- $113 = 3 \\times 30 + 23 \\implies 23 = 113 - 3 \\times 30$\n- $30 = 1 \\times 23 + 7 \\implies 7 = 30 - 1 \\times 23$\n- $23 = 3 \\times 7 + 2 \\implies 2 = 23 - 3 \\times 7$\n- $7 = 3 \\times 2 + 1 \\implies 1 = 7 - 3 \\times 2$\n- Bước 2: Thế ngược từ dưới lên để biểu diễn số $1$ theo $30$ và $113$:\n- Thay $2 = 23 - 3 \\times 7$: $1 = 7 - 3(23 - 3 \\times 7) = 10 \\times 7 - 3 \\times 23$\n- Thay $7 = 30 - 23$: $1 = 10(30 - 23) - 3 \\times 23 = 10 \\times 30 - 13 \\times 23$\n- Thay $23 = 113 - 3 \\times 30$: $1 = 10 \\times 30 - 13(113 - 3 \\times 30) = \\mathbf{49} \\times 30 - 13 \\times 113$\n- Bước 3: Kiểm tra lại cho chắc: $30 \\times 49 = 1470$. Lấy $1470 - 13 \\times 113 = 1470 - 1469 = 1$ (Đúng!).\n- Kết luận: Đáp án là **49**.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q15": {
@@ -21100,10 +21100,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q15_opt_d"
     ],
-    "explanation": "Tấn công ngày sinh nhật cần $2^{n/2}$ bước để tìm xung đột. Để đạt mức an toàn $2^{192}$, cần $n/2 = 192 \\Rightarrow n = 384$ bits.",
+    "explanation": "- Bước 1: Nhớ công thức tấn công ngày sinh nhật: nếu hàm băm dài $n$ bit, kẻ tấn công chỉ cần thử khoảng $2^{n/2}$ bước là tìm ra xung đột.\n- Bước 2: Đề muốn chịu được $2^{192}$ bước, ta cho: $\\frac{n}{2} = 192 \\implies n = 192 \\times 2 = 384$ bit.\n- Bước 3: Chọn hàm băm có đầu ra đúng $384$ bit -> Chọn d (`SHA-3 384-bit`).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q16": {
@@ -21112,10 +21112,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q16_opt_b"
     ],
-    "explanation": "Bản tin được mã hóa bằng khóa công khai của ai thì chỉ có khóa bí mật tương ứng của người đó (Bob) mới giải mã được.",
+    "explanation": "- Bước 1: Tưởng tượng khóa công khai của Bob giống như một cái ổ khóa đang mở, ai cũng có thể bấm khóa lại (mã hóa).\n- Bước 2: Một khi đã bấm khóa bằng ổ khóa của Bob thì CHỈ có chìa khóa riêng (khóa bí mật) của Bob mới mở được (giải mã). -> Chọn b.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q17": {
@@ -21126,10 +21126,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
       "exam_network_security_attt_cuoi_ky_2024_1_q17_opt_c",
       "exam_network_security_attt_cuoi_ky_2024_1_q17_opt_d"
     ],
-    "explanation": "Chứng chỉ số X.509 gắn kết danh tính với khóa công khai, có thời hạn hiệu lực và được ký số bởi tổ chức chứng thực CA.",
+    "explanation": "- Bước 1: Coi chứng chỉ số X.509 giống như \"CMND/CCCD\" trên mạng:\n- Dùng để chứng minh khóa công khai này thuộc về ai -> a Đúng.\n- Phải do cơ quan có thẩm quyền (CA) ký đóng dấu, không phải chủ sở hữu tự ký -> c Đúng, b Sai.\n- Có ngày hết hạn rõ ràng -> d Đúng.\n- Không ai được phép tự sửa thông tin trên chứng chỉ -> e Sai.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q18": {
@@ -21139,10 +21139,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
       "exam_network_security_attt_cuoi_ky_2024_1_q18_opt_a",
       "exam_network_security_attt_cuoi_ky_2024_1_q18_opt_d"
     ],
-    "explanation": "Trong RSA, $p$ và $q$ bắt buộc phải là số nguyên tố. $21 = 3 \\cdot 7$ và $39 = 3 \\cdot 13$ là hợp số.",
+    "explanation": "- Bước 1: Quy tắc bắt buộc của RSA: $p$ và $q$ phải là **số nguyên tố** (chỉ chia hết cho 1 và chính nó).\n- Bước 2: Kiểm tra từng số:\n- $11$: số nguyên tố (dùng được).\n- $19$: số nguyên tố (dùng được).\n- $21 = 3 \\times 7$: hợp số (KHÔNG dùng được).\n- $39 = 3 \\times 13$: hợp số (KHÔNG dùng được).\n- Kết luận: Chọn 21 và 39.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q19": {
@@ -21151,10 +21151,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q19_opt_c"
     ],
-    "explanation": "Chữ ký số đảm bảo tính toàn vẹn, xác thực nguồn gốc và chống chối bỏ; nó không mã hóa nội dung nên không đảm bảo tính bí mật.",
+    "explanation": "- Bước 1: Chữ ký số giống như chữ ký tay trên hợp đồng: ai cũng đọc được nội dung (không có tính bí mật), nhưng nếu ai sửa dù chỉ 1 chữ thì chữ ký sẽ bị sai ngay.\n- Bước 2: Do đó chữ ký số đảm bảo **tính toàn vẹn** (cùng với xác thực người gửi và chống chối bỏ). -> Chọn c.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q20": {
@@ -21164,10 +21164,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "acceptedTextAnswers": [
       "103"
     ],
-    "explanation": "- $n = 13 \\cdot 19 = 247$, $\\phi(n) = 12 \\cdot 18 = 216$.\n- Tìm $d = 17^{-1} \\bmod 216 \\Rightarrow d = 89$ (vì $17 \\cdot 89 = 1513 = 7 \\cdot 216 + 1$).\n- Tính $x = 12^{89} \\bmod 247$ bằng bình phương nhân ($89 = 64 + 16 + 8 + 1$): $12^{89} \\equiv (-12)(-12)(144)(12) \\equiv -144 \\equiv 103 \\pmod{247}$.",
+    "explanation": "- Bước 1: Tính $n$ và $\\phi(n)$:\n- $n = p \\times q = 13 \\times 19 = 247$\n- $\\phi(n) = (p - 1)(q - 1) = 12 \\times 18 = 216$\n- Bước 2: Tìm khóa giải mã $d$ sao cho $e \\cdot d \\equiv 1 \\pmod{\\phi(n)}$, tức $17 \\cdot d \\equiv 1 \\pmod{216}$:\n- Dùng Euclid mở rộng: $216 = 12 \\times 17 + 12$, $17 = 1 \\times 12 + 5$, $12 = 2 \\times 5 + 2$, $5 = 2 \\times 2 + 1$.\n- Thế ngược được $d = 89$. Kiểm tra: $17 \\times 89 = 1513 = 7 \\times 216 + 1$ (Đúng!).\n- Bước 3: Tính bản rõ $x = y^d \\bmod n = 12^{89} \\bmod 247$:\n- Đổi $89$ ra lũy thừa của 2: $89 = 64 + 16 + 8 + 1$.\n- Tính lần lượt bình phương rồi lấy dư cho $247$:\n- $12^1 \\equiv 12$\n- $12^2 = 144$\n- $12^4 = 144^2 = 20736 \\equiv 235 \\equiv -12 \\pmod{247}$\n- $12^8 \\equiv (-12)^2 = 144$\n- $12^{16} \\equiv 144^2 \\equiv -12$\n- $12^{32} \\equiv 144$\n- $12^{64} \\equiv -12$\n- Nhân các phần cần thiết lại:\n$$12^{89} \\equiv 12^{64} \\cdot 12^{16} \\cdot 12^8 \\cdot 12^1 \\equiv (-12) \\cdot (-12) \\cdot 144 \\cdot 12$$\n$$= 144 \\cdot 144 \\cdot 12 \\equiv (-12) \\cdot 12 = -144 \\equiv 247 - 144 = \\mathbf{103} \\pmod{247}$$\n- Kết luận: Đáp án là **103**.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q21": {
@@ -21176,10 +21176,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q21_opt_b"
     ],
-    "explanation": "DES (56-bit) đã lỗi thời, 3DES kém hiệu quả hơn; AES là chuẩn mã hóa khối hiện đại và an toàn nhất trong các lựa chọn.",
+    "explanation": "- Bước 1: So sánh độ an toàn theo lịch sử: `DES` (ra đời lâu, khóa 56-bit quá yếu) < `3DES` (bản vá tạm thời, chậm) < `AES` (chuẩn hiện đại nhất, khóa 128/192/256-bit rất mạnh).\n- Bước 2: Chọn b (`AES`).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q22": {
@@ -21188,10 +21188,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q22_opt_a"
     ],
-    "explanation": "Đây là định nghĩa trực tiếp của tính kháng xung đột (collision resistance).",
+    "explanation": "- Bước 1: Hiểu từ khóa \"xung đột / đụng độ\": hai đầu vào khác nhau ($m \\ne m'$) mà lại ra cùng một kết quả băm ($H(m) = H(m')$).\n- Bước 2: Việc \"rất khó tìm\" ra cặp này chính là **Tính kháng xung đột**. -> Chọn a.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q23": {
@@ -21200,10 +21200,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q23_opt_c"
     ],
-    "explanation": "AES, 3DES và DES đều là mật mã khóa đối xứng; RSA là mật mã khóa công khai (bất đối xứng).",
+    "explanation": "- Bước 1: Phân loại nhóm: `AES`, `3DES`, `DES` đều dùng chung 1 khóa để mã hóa và giải mã (**mật mã khóa đối xứng**).\n- Bước 2: Riêng `RSA` dùng cặp khóa công khai và khóa bí mật (**mật mã khóa bất đối xứng**). -> Chọn c.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q24": {
@@ -21212,10 +21212,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q24_opt_a"
     ],
-    "explanation": "$\\Phi(21) = \\Phi(3)\\Phi(7) = 2 \\cdot 6 = 12$ và $\\Phi(12) = \\Phi(2^2)\\Phi(3) = 2 \\cdot 2 = 4$.",
+    "explanation": "- Bước 1: Nhớ công thức nhanh: nếu $n = p_1^{a_1} \\cdot p_2^{a_2} \\dots$ thì $\\Phi(n) = n \\cdot \\left(1 - \\frac{1}{p_1}\\right)\\left(1 - \\frac{1}{p_2}\\right)\\dots$\n- Bước 2: Kiểm tra câu a:\n- $21 = 3 \\times 7 \\implies \\Phi(21) = (3 - 1)(7 - 1) = 2 \\times 6 = 12$ (Đúng).\n- $12 = 2^2 \\times 3 \\implies \\Phi(12) = 12 \\times \\left(1 - \\frac{1}{2}\\right)\\left(1 - \\frac{1}{3}\\right) = 12 \\times \\frac{1}{2} \\times \\frac{2}{3} = 4$ (Đúng).\n- Bước 3: Thấy câu a cả hai vế đều đúng -> Chọn a.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q25": {
@@ -21224,10 +21224,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q25_opt_c"
     ],
-    "explanation": "Danh sách gắn với đối tượng (phòng thi) liệt kê các chủ thể (sinh viên) được phép truy cập là mô hình ACL.",
+    "explanation": "- Bước 1: Nhớ mẹo phân biệt:\n- Danh sách gắn ở **cửa/tài nguyên** ghi rõ \"ai được vào\" -> **ACL (Access Control List)**.\n- Thẻ gắn ở **người dùng** ghi rõ \"người này được đi đâu\" -> **Capability List**.\n- Bước 2: Ở đây danh sách thi do giám thị cầm ở phòng thi để soát ai được vào -> Chọn c.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q26": {
@@ -21236,10 +21236,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q26_opt_c"
     ],
-    "explanation": "Diffie-Hellman cho phép hai bên thiết lập một khóa bí mật chung trên kênh truyền không an toàn để dùng cho mật mã đối xứng.",
+    "explanation": "- Bước 1: Diffie-Hellman là cách giúp 2 người chưa từng gặp nhau tự tính toán ra **cùng một khóa bí mật chung** qua mạng Internet (dù có kẻ nghe lén cũng không biết khóa đó là gì).\n- Bước 2: Khóa bí mật chung này sau đó được dùng cho mật mã khóa đối xứng (như AES). -> Chọn c.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q27": {
@@ -21249,10 +21249,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
       "exam_network_security_attt_cuoi_ky_2024_1_q27_opt_d",
       "exam_network_security_attt_cuoi_ky_2024_1_q27_opt_e"
     ],
-    "explanation": "Chỉ hệ mật mã khóa đối xứng và công khai dùng để mã hóa che giấu nội dung (tính bí mật).",
+    "explanation": "- Bước 1: Muốn giữ **bí mật** (người khác không đọc được) thì phải dùng **mã hóa**.\n- Bước 2: Trong 5 lựa chọn, chỉ có `Hệ mật mã khóa công khai` (d) và `Hệ mật mã khóa đối xứng` (e) là để mã hóa nội dung. Ba cái còn lại chỉ dùng để kiểm tra toàn vẹn/xác thực.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q28": {
@@ -21261,10 +21261,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q28_opt_d"
     ],
-    "explanation": "DES là mã khối (block cipher), khóa đối xứng (dùng chung 1 khóa) và khóa 56-bit quá ngắn nên không còn an toàn.",
+    "explanation": "- Bước 1: Kiểm tra từng câu:\n- a Sai: DES là mã khối (block cipher, chia từng khối 64-bit), không phải mã dòng.\n- b Sai: DES là khóa đối xứng nên khóa mã hóa và giải mã GIỐNG nhau.\n- c Sai: khóa DES chỉ dài 56-bit, máy tính hiện đại phá rất nhanh.\n- Bước 2: Cả 3 đều sai -> Chọn d.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q29": {
@@ -21273,10 +21273,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q29_opt_a"
     ],
-    "explanation": "Do chi phí tính toán cao, hệ thống thời gian thực chỉ dùng khóa công khai để trao đổi khóa phiên, sau đó dùng mã đối xứng để mã hóa dữ liệu.",
+    "explanation": "- Bước 1: Nhớ ưu/nhược điểm: mã hóa khóa công khai (như RSA) tính toán lũy thừa số rất lớn nên **chạy rất chậm**.\n- Bước 2: Video học trực tuyến cần truyền liên tục theo thời gian thực (không được giật lag), nên không thể dùng khóa công khai để mã hóa toàn bộ video. -> Chọn a.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q30": {
@@ -21285,10 +21285,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q30_opt_a"
     ],
-    "explanation": "MAC dùng khóa bí mật chia sẻ $k$ để tạo mã xác thực (tag) chứng minh nguồn gốc và tính toàn vẹn thông điệp.",
+    "explanation": "- Bước 1: Đề nhắc đến **MAC** (Mã xác thực thông điệp), không phải mã hóa hay OTP.\n- Bước 2: Công dụng duy nhất của khóa $k$ trong MAC là kết hợp với thông điệp để tính ra một đoạn mã kiểm tra (gọi là **tag**), giúp bên nhận xác minh đúng người gửi và tin nhắn chưa bị sửa. -> Chọn a.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q31": {
@@ -21297,10 +21297,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q31_opt_b"
     ],
-    "explanation": "Thực hiện XOR từng nhóm 4 bit: `0011 ^ 0000 = 0011`, `0110 ^ 1111 = 1001`, `1100 ^ 0011 = 1111`, `0111 ^ 1100 = 1011`.",
+    "explanation": "- Bước 1: Nhớ quy tắc phép **XOR** ($\\oplus$): **Giống nhau ra `0`, Khác nhau ra `1`**.\n- Bước 2: Đặt $m$ và $k$ thẳng hàng rồi XOR từng cụm 4 bit:\n- Cụm 1: `0011` $\\oplus$ `0000` = `0011`\n- Cụm 2: `0110` $\\oplus$ `1111` = `1001`\n- Cụm 3: `1100` $\\oplus$ `0011` = `1111`\n- Cụm 4: `0111` $\\oplus$ `1100` = `1011`\n- Bước 3: Ghép 4 cụm lại: `0011 1001 1111 1011`. -> Chọn b.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q32": {
@@ -21309,10 +21309,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_cuoi_ky_2024_1_q32_opt_c"
     ],
-    "explanation": "Kết hợp `salt` (chống rainbow table) và `secret`/pepper (lưu bí mật phía máy chủ) cung cấp mức bảo vệ cao nhất nếu cơ sở dữ liệu bị lộ.",
+    "explanation": "- Bước 1: Loại `SHA-1` (b) vì đã yếu và không có `salt`. Loại `SHA-256(password)` (d) vì không có `salt`, dễ bị dò bằng bảng tra cứu sẵn (rainbow table).\n- Bước 2: So sánh a và c: câu a chỉ có `salt` (công khai), còn câu c có thêm `secret` (giữ bí mật ở máy chủ). Nếu hacker trộm được database chứa mật khẩu băm + salt, chúng vẫn không dò được mật khẩu vì thiếu `secret`. -> Chọn c.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-22T08:26:53.991Z",
+    "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_20222_q1": {

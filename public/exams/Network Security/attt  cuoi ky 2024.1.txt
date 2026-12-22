@@ -3,59 +3,96 @@ a. Hàm mã hoá và giải mã phải giữ bí mật
 *** b. Giữ bí mật khoá [ĐÁP ÁN ĐÚNG] ***
 *** c. Phải giữ bí mật thông điệp cần mã hoá [ĐÁP ÁN ĐÚNG] ***
 d. Đường truyền phải ổn định
-Giải thích: Theo nguyên lý Kerckhoffs, độ an toàn của hệ mật mã đối xứng phụ thuộc vào việc giữ bí mật khóa chứ không phải thuật toán mã hóa hay đường truyền.
+Giải thích:
+- Bước 1: Nhớ quy tắc cơ bản (nguyên lý Kerckhoffs): Trong mật mã đối xứng, thuật toán (hàm mã hóa/giải mã) được phép công khai để mọi người kiểm tra lỗi. Thứ BẮT BUỘC phải giữ bí mật là KHÓA (Key). -> Chọn b.
+- Bước 2: Đương nhiên bản thân thông điệp gốc (bản rõ) cần được bảo vệ bí mật, nếu không thì không cần mã hóa làm gì. -> Chọn c.
+- Bước 3: Loại a (sai nguyên lý Kerckhoffs) và d (đường truyền ổn định là vấn đề của mạng, không phải tiêu chí bảo mật mật mã).
 
 Câu 2: Với trình độ CNTT hiện tại, chưa có sự ra đời của máy tính lượng tử, sự an toàn của thuật toán mã hóa khóa công khai RSA dựa vào các yếu tố nào? (Select one or more)
 *** a. Bài toán phân tích thừa số nguyên tố là bất khả thi tính toán khi đầu vào có kích thước đủ lớn [ĐÁP ÁN ĐÚNG] ***
 *** b. Hai thừa số nguyên tố sử dụng để sinh modulo $n$ phải đủ lớn và có kích thước tương đương [ĐÁP ÁN ĐÚNG] ***
 c. Tính nghịch đảo đồng dư có thể thực hiện trên cơ sở ứng dụng thuật toán GCD mở rộng
-Giải thích: Độ an toàn của RSA dựa trên sự khó khăn của việc phân tích $n = p \cdot q$ thành hai số nguyên tố lớn có kích thước tương đương; thuật toán GCD mở rộng chỉ dùng để tính khóa giải mã $d$.
+Giải thích:
+- Bước 1: Hiểu cách hoạt động của RSA: người ta công khai số $n = p \cdot q$. Kẻ tấn công muốn phá mã thì phải tách $n$ ngược lại thành $p$ và $q$.
+- Bước 2: Việc tách số $n$ cực lớn thành thừa số nguyên tố hiện nay máy tính thường giải không nổi. -> Chọn a.
+- Bước 3: Để không bị đoán dễ, cả hai số nguyên tố $p$ và $q$ đều phải rất lớn và gần bằng nhau về số chữ số (không được một số quá nhỏ, một số quá lớn). -> Chọn b.
+- Bước 4: Loại c vì thuật toán GCD mở rộng chỉ là công cụ để người tạo khóa tính ra khóa giải mã $d$, không phải yếu tố tạo nên độ khó cho kẻ tấn công.
 
 Câu 3: Trong mô hình Bell-La Padula, nhãn bảo mật cho người dùng là (Top Secret, $\{Bob\}$), (Secret, $\{David\}$), (Confidential, $\{Alice, Charlie\}$), nhãn bảo mật cho dữ liệu là (Secret, $\{X\}$). Những người dùng nào có quyền đọc file $X$? (Select one or more)
 a. Alice
 *** b. Bob [ĐÁP ÁN ĐÚNG] ***
 c. Charlie
 *** d. David [ĐÁP ÁN ĐÚNG] ***
-Giải thích: Theo quy tắc "No Read Up" của Bell-La Padula, người dùng có thể đọc đối tượng nếu mức bảo mật của người dùng $\ge$ mức của đối tượng (Secret). Do đó Bob (Top Secret) và David (Secret) đều đọc được file $X$.
+Giải thích:
+- Bước 1: Sắp xếp thứ tự mức độ bảo mật từ CAO xuống THẤP: `Top Secret` > `Secret` > `Confidential`.
+- Bước 2: Nhớ quy tắc ĐỌC của Bell-La Padula: **"No Read Up"** (Không được đọc lên cao hơn). Nghĩa là người dùng chỉ đọc được file có mức $\le$ mức của mình.
+- Bước 3: File $X$ ở mức `Secret`. So sánh từng người:
+  - Bob (`Top Secret` > `Secret`) -> ĐỌC ĐƯỢC.
+  - David (`Secret` = `Secret`) -> ĐỌC ĐƯỢC.
+  - Alice, Charlie (`Confidential` < `Secret`) -> KHÔNG đọc được.
+- Kết luận: Chọn Bob và David.
 
 Câu 4: Phát biểu nào sau đây là SAI về mật mã khóa công khai? (Select one)
 a. Nếu kích thước khóa đủ lớn, rất khó để tính được khóa bí mật (khóa riêng) từ khóa công khai
 b. Mã hóa bản tin bằng khóa công khai để đảm bảo tính bí mật
 c. Khi dùng một khóa để mã hóa thì khóa còn lại được dùng để giải mã
 *** d. Trong hệ thống truyền tin, khóa công khai được công bố cho tất cả; còn khóa bí mật (khóa riêng) chỉ chia sẻ giữa hai bên [ĐÁP ÁN ĐÚNG] ***
-Giải thích: Trong mật mã khóa công khai, khóa bí mật (private key) chỉ do duy nhất chủ sở hữu giữ, không chia sẻ cho bất kỳ bên nào khác.
+Giải thích:
+- Bước 1: Đọc kỹ đề hỏi câu **SAI**.
+- Bước 2: Kiểm tra từng ý:
+  - a Đúng: khóa đủ lớn thì không suy ngược từ khóa công khai ra khóa bí mật được.
+  - b Đúng: ai cũng có thể dùng khóa công khai của bạn để mã hóa gửi cho bạn.
+  - c Đúng: cặp khóa công khai - bí mật luôn đi đôi với nhau để mã hóa và giải mã.
+  - d **SAI**: trong mật mã khóa công khai, khóa bí mật (private key) **chỉ một mình chủ sở hữu giữ**, tuyệt đối KHÔNG chia sẻ cho bên thứ hai (nếu chia sẻ khóa bí mật giữa 2 bên thì đó là mật mã khóa đối xứng).
 
 Câu 5: Tại sao việc thêm một bước xác thực bằng mật khẩu OTP, sau khi xác thực bằng mật khẩu thông thường, khiến cho hệ thống kiểm soát truy cập trở nên an toàn hơn? (Select one or more)
 *** a. Để giành được quyền truy cập, kẻ tấn công phải chiếm đoạt được cả mật khẩu OTP và mật khẩu thông thường [ĐÁP ÁN ĐÚNG] ***
 b. Mật khẩu OTP thường khó đoán ra hơn mật khẩu thông thường bất kể mật khẩu thông thường có độ dài là bao nhiêu
 *** c. Cho dù đã biết mật khẩu thông thường và OTP, kẻ tấn công chỉ chiếm phiên truy cập được tối đa 1 lần [ĐÁP ÁN ĐÚNG] ***
 d. Có nhiều cách thức an toàn hơn để lưu trữ giá trị dùng để đối chứng mật khẩu OTP
-Giải thích: Xác thực hai yếu tố buộc kẻ tấn công phải có cả hai thông tin, và vì OTP chỉ dùng một lần nên rủi ro bị tấn công phát lại (replay attack) được giới hạn tối đa 1 phiên.
+Giải thích:
+- Bước 1: Hiểu ý nghĩa xác thực 2 bước (mật khẩu + OTP): như 2 ổ khóa liên tiếp, muốn vào cửa thì kẻ trộm phải bẻ được CẢ 2 khóa. -> Chọn a.
+- Bước 2: Chữ OTP viết tắt của "One-Time Password" (mật khẩu dùng 1 lần). Dù kẻ gian có nghe lén được cả hai, thì mã OTP đó hết hạn ngay sau khi dùng, nên chỉ vào được tối đa 1 lần. -> Chọn c.
+- Bước 3: Loại b vì OTP thường chỉ có 6 chữ số (dễ đoán hơn mật khẩu dài 20 ký tự), và loại d vì không liên quan trực tiếp đến lý do bảo mật chính.
 
 Câu 6: Khi nhận được một email thông báo từ ngân hàng và yêu cầu đăng nhập vào một Website bằng tài khoản trực tuyến, chúng ta nên làm gì? (Select one)
 a. Liên hệ với ngân hàng qua số điện thoại đã công bố trên website của ngân hàng để kiểm chứng
 b. Kiểm tra địa chỉ gửi email
 c. Kiểm tra đường dẫn (link) tới Website
 *** d. Tất cả các hành động trên [ĐÁP ÁN ĐÚNG] ***
-Giải thích: Tất cả các bước trên đều là biện pháp tiêu chuẩn để phát hiện và phòng tránh tấn công lừa đảo (phishing).
+Giải thích:
+- Bước 1: Nhận diện tình huống: email yêu cầu đăng nhập web thường là dấu hiệu lừa đảo (phishing).
+- Bước 2: Kiểm tra xem các cách xử lý a, b, c có đúng không: gọi điện xác minh (đúng), soi kỹ địa chỉ người gửi (đúng), soi kỹ đường link giả mạo (đúng).
+- Bước 3: Cả 3 đều đúng -> Chọn d (Tất cả các hành động trên).
 
 Câu 7: Nếu khóa và IV được giữ nguyên trong tất cả các lần mã hóa, chế độ mã nào sau đây tạo ra các bản mã khác nhau nếu các bản rõ là giống nhau? (Select one)
 a. ECB
 b. CBC
 c. CTR
 *** d. Không chế độ nào đã liệt kê [ĐÁP ÁN ĐÚNG] ***
-Giải thích: ECB, CBC và CTR đều là các thuật toán tất định (deterministic). Khi giữ nguyên khóa, IV/Nonce và bản rõ, bản mã đầu ra luôn giống hệt nhau.
+Giải thích:
+- Bước 1: Mọi chế độ mã hóa chuẩn (`ECB`, `CBC`, `CTR`) đều hoạt động như một công thức toán học cố định (tất định).
+- Bước 2: Nếu bạn đưa vào **cùng 1 bản rõ**, **cùng 1 khóa**, và **cùng 1 IV**, thì kết quả tính ra lúc nào cũng y hệt nhau.
+- Bước 3: Đề hỏi chế độ nào tạo ra bản mã KHÁC nhau -> Không có chế độ nào cả. -> Chọn d.
 
 Câu 8: Trong một hệ thống sử dụng mật mã khóa đối xứng, để xác suất tấn công vét cạn thành công giảm đi 1000 lần trong khi thời gian tấn công không đổi, cần phải tăng kích thước khóa lên tối thiểu bao nhiêu bit? (Chỉ điền đáp án là số, không kèm đơn vị) (Fill in the blank)
 Fill: 10
-Giải thích: Mỗi bit tăng thêm làm không gian khóa tăng gấp đôi ($2^k$). Ta cần $2^k \ge 1000$. Vì $2^9 = 512 < 1000$ và $2^{10} = 1024 \ge 1000$ nên cần tăng tối thiểu $10$ bit.
+Giải thích:
+- Bước 1: Nhớ quy tắc: mỗi khi tăng thêm $k$ bit vào khóa, số lượng khóa có thể thử sẽ nhân lên $2^k$ lần (đồng nghĩa xác suất đoán trúng giảm đi $2^k$ lần).
+- Bước 2: Đề yêu cầu giảm ít nhất $1000$ lần, tức là tìm số nguyên $k$ nhỏ nhất sao cho $2^k \ge 1000$.
+- Bước 3: Thử lần lượt lũy thừa của 2:
+  - $2^9 = 512$ (chưa đủ $1000$, loại)
+  - $2^{10} = 1024 \ge 1000$ (đạt yêu cầu!)
+- Kết luận: Cần tăng tối thiểu **10** bit.
 
 Câu 9: Giả sử $H$ và $H'$ là các hàm băm kháng xung đột (phi đụng độ). Hàm băm $H''$ nào dưới đây KHÔNG có khả năng kháng xung đột? (Select one)
 a. $H''(x) = H(x) \| H'(x)$
 *** b. $H''(x) = H(x) \| 0\dots0$ [ĐÁP ÁN ĐÚNG] ***
 *** c. $H''(x) = H(x) \oplus H'(x)$ [ĐÁP ÁN ĐÚNG] ***
 d. $H''(x) = H(H'(x))$
-Giải thích: Trong phép kết hợp XOR ($H(x) \oplus H'(x)$), nếu $H = H'$ thì đầu ra luôn bằng $0$, không đảm bảo kháng xung đột.
+Giải thích:
+- Bước 1: Kiểm tra phép nối chuỗi $H(x) \| H'(x)$: muốn tìm 2 giá trị $x \ne y$ có $H''(x) = H''(y)$ thì phải phá được cả $H$ lẫn $H'$ -> Vẫn an toàn.
+- Bước 2: Kiểm tra phép XOR $H(x) \oplus H'(x)$: nếu $H$ và $H'$ tình cờ giống nhau ($H = H'$), thì $H(x) \oplus H(x) = 0$ với MỌI $x$. Lúc đó bất kỳ 2 đầu vào nào cũng bị đụng độ -> Không an toàn.
 
 Câu 10: Mã hóa thông điệp bằng phương pháp nào có thể đạt được cả yêu cầu về tính toàn vẹn? (Select one)
 a. One-time-pad
@@ -63,52 +100,78 @@ b. Mã hóa AES với chế độ ECB
 c. Mã hóa AES với chế độ CBC
 d. Mã hóa AES với chế độ CTR
 *** e. Không phải các phương pháp đã liệt kê [ĐÁP ÁN ĐÚNG] ***
-Giải thích: Các chế độ mã hóa thuần túy (OTP, ECB, CBC, CTR) chỉ đảm bảo tính bí mật, không cung cấp tính toàn vẹn dữ liệu. Cần dùng MAC, chữ ký số hoặc chế độ AEAD (như GCM).
+Giải thích:
+- Bước 1: Phân biệt 2 khái niệm:
+  - **Tính bí mật**: người khác không đọc được nội dung (dùng mã hóa).
+  - **Tính toàn vẹn**: phát hiện được nếu dữ liệu bị sửa đổi (dùng hàm băm, MAC, chữ ký số).
+- Bước 2: Tất cả các lựa chọn `One-time-pad`, `ECB`, `CBC`, `CTR` đều chỉ là mã hóa thuần túy -> chỉ có tính bí mật, KHÔNG có tính toàn vẹn.
+- Kết luận: Chọn e (Không phải các phương pháp đã liệt kê).
 
 Câu 11: Với các khái niệm Vai trò và Phiên trong mô hình điều khiển truy nhập RBAC, mệnh đề nào dưới đây là SAI? (Select one)
 *** a. Hai khái niệm có thể thay thế cho nhau [ĐÁP ÁN ĐÚNG] ***
 b. Tập quyền truy nhập (permission) ứng với một mã phiên cho trước được xác định thông qua các vai trò liên kết
 c. Một vai trò có thể dùng trong nhiều phiên
 d. Một phiên có thể có nhiều vai trò
-Giải thích: Vai trò (Role) là tập hợp quyền gắn với chức năng công việc, còn Phiên (Session) là sự ánh xạ tạm thời giữa người dùng và các vai trò được kích hoạt.
+Giải thích:
+- Bước 1: Hiểu ví dụ thực tế của RBAC:
+  - **Vai trò (Role)** là chức danh công việc cố định (ví dụ: Kế toán, Trưởng phòng).
+  - **Phiên (Session)** là lúc bạn đăng nhập vào hệ thống và chọn bật chức danh nào lên để làm việc.
+- Bước 2: Vì chức danh và lượt đăng nhập là hai thứ hoàn toàn khác nhau nên không thể thay thế cho nhau được -> Câu a SAI.
 
 Câu 12: Những phương pháp nào sau đây khiến cho kẻ tấn công mất nhiều thời gian hơn để đoán thử mật khẩu của người dùng? (Select one)
 a. Tăng độ dài của mật khẩu
 b. Khóa tài khoản nếu đăng nhập sai nhiều lần
 c. Sử dụng nhiều loại ký tự khác nhau
 *** d. Tất cả các đáp án trên đều đúng [ĐÁP ÁN ĐÚNG] ***
-Giải thích: Tăng độ dài và độ phức tạp ký tự làm tăng không gian khóa, còn khóa tài khoản làm giới hạn tốc độ thử mật khẩu.
+Giải thích:
+- Bước 1: Tăng độ dài (a) và dùng chữ hoa/thường/số/ký tự đặc biệt (c) làm số lượng mật khẩu có thể thử tăng lên khổng lồ.
+- Bước 2: Khóa tài khoản khi gõ sai nhiều lần (b) ngăn kẻ tấn công thử liên tục bằng máy tính.
+- Bước 3: Cả 3 cách đều làm kẻ tấn công tốn thời gian hơn -> Chọn d.
 
 Câu 13: Ngài chủ tịch và phó chủ tịch của một công ty muốn trao đổi thông tin với nhau theo cách đảm bảo tính toàn vẹn thông tin. Phương pháp mật mã nào dưới đây hiệu quả nhất để giải quyết vấn đề này? (Select one)
 *** a. Dùng mã xác thực thông điệp, với khoá chia sẻ giữa hai người, và sinh tag cho mỗi thông điệp họ gửi. [ĐÁP ÁN ĐÚNG] ***
 b. Dùng mã xác thực thông điệp, với khoá dùng chung cho mọi người trong công ty, và sinh tag cho mỗi thông điệp họ gửi.
 c. Dùng một sơ đồ mã hoá khoá đối xứng, với khoá chia sẻ giữa họ, và mã hoá mỗi thông điệp họ gửi.
 d. Dùng sơ đồ chữ ký số, với khoá công khai mọi người trong công ty đều biết, và ký mỗi thông điệp họ gửi.
-Giải thích: Với đúng 2 bên giao tiếp và yêu cầu chính là tính toàn vẹn, dùng MAC với khóa chia sẻ riêng giữa 2 người là nhanh và hiệu quả nhất.
+Giải thích:
+- Bước 1: Đọc yêu cầu đề: chỉ có **2 người** trao đổi, cần **tính toàn vẹn** và **hiệu quả nhất**.
+- Bước 2: Loại c vì mã hóa không đảm bảo tính toàn vẹn. Loại b vì dùng khóa chung cả công ty thì người khác có thể giả mạo.
+- Bước 3: So sánh a (MAC) và d (chữ ký số): cả hai đều đảm bảo toàn vẹn, nhưng vì chỉ có 2 người nên dùng **MAC với khóa chia sẻ riêng** (a) chạy nhanh và nhẹ hơn rất nhiều so với chữ ký số. -> Chọn a.
 
 Câu 14: Hãy dùng thuật toán Euclid mở rộng để tính $30^{-1} \bmod 113$. Giá trị $30^{-1}$ là bao nhiêu? (Fill in the blank)
 Fill: 49
-Giải thích: Áp dụng Euclid mở rộng:
-- $113 = 3 \cdot 30 + 23$
-- $30 = 1 \cdot 23 + 7$
-- $23 = 3 \cdot 7 + 2$
-- $7 = 3 \cdot 2 + 1$
-- Thế ngược: $1 = 7 - 3(2) = 10(7) - 3(23) = 10(30) - 13(23) = 49(30) - 13(113)$.
-- Kiểm tra: $49 \cdot 30 = 1470 \equiv 1 \pmod{113}$.
+Giải thích:
+- Mục tiêu: Tìm số $x$ sao cho $30 \cdot x$ chia cho $113$ dư $1$.
+- Bước 1: Chia liên tiếp để tìm ước chung lớn nhất bằng $1$:
+  - $113 = 3 \times 30 + 23 \implies 23 = 113 - 3 \times 30$
+  - $30 = 1 \times 23 + 7 \implies 7 = 30 - 1 \times 23$
+  - $23 = 3 \times 7 + 2 \implies 2 = 23 - 3 \times 7$
+  - $7 = 3 \times 2 + 1 \implies 1 = 7 - 3 \times 2$
+- Bước 2: Thế ngược từ dưới lên để biểu diễn số $1$ theo $30$ và $113$:
+  - Thay $2 = 23 - 3 \times 7$: $1 = 7 - 3(23 - 3 \times 7) = 10 \times 7 - 3 \times 23$
+  - Thay $7 = 30 - 23$: $1 = 10(30 - 23) - 3 \times 23 = 10 \times 30 - 13 \times 23$
+  - Thay $23 = 113 - 3 \times 30$: $1 = 10 \times 30 - 13(113 - 3 \times 30) = \mathbf{49} \times 30 - 13 \times 113$
+- Bước 3: Kiểm tra lại cho chắc: $30 \times 49 = 1470$. Lấy $1470 - 13 \times 113 = 1470 - 1469 = 1$ (Đúng!).
+- Kết luận: Đáp án là **49**.
 
 Câu 15: Giả sử chúng ta muốn sử dụng một hàm băm với kích thước đầu ra càng nhỏ càng tốt, và có khả năng kháng xung đột trước kiểu tấn công dùng nghịch lý ngày sinh nhật với thời gian chạy trong $2^{192}$ bước. Hàm băm nào sẽ là lựa chọn tốt nhất? (Select one)
 a. MD5
 b. SHA-1
 c. SHA-2 với đầu ra được cắt đi còn 192 bits đầu tiên
 *** d. SHA-3 với kích thước đầu ra 384-bit [ĐÁP ÁN ĐÚNG] ***
-Giải thích: Tấn công ngày sinh nhật cần $2^{n/2}$ bước để tìm xung đột. Để đạt mức an toàn $2^{192}$, cần $n/2 = 192 \Rightarrow n = 384$ bits.
+Giải thích:
+- Bước 1: Nhớ công thức tấn công ngày sinh nhật: nếu hàm băm dài $n$ bit, kẻ tấn công chỉ cần thử khoảng $2^{n/2}$ bước là tìm ra xung đột.
+- Bước 2: Đề muốn chịu được $2^{192}$ bước, ta cho: $\frac{n}{2} = 192 \implies n = 192 \times 2 = 384$ bit.
+- Bước 3: Chọn hàm băm có đầu ra đúng $384$ bit -> Chọn d (`SHA-3 384-bit`).
 
 Câu 16: Khi sử dụng mật mã khóa công khai, nếu Alice mã hóa bản tin bằng khóa công khai của Bob thì khóa nào có thể sử dụng để giải mã? (Select one)
 a. Khóa công khai của Alice
 *** b. Khóa bí mật (khóa riêng) của Bob [ĐÁP ÁN ĐÚNG] ***
 c. Khóa công khai của Bob
 d. Khóa bí mật (khóa riêng) của Alice
-Giải thích: Bản tin được mã hóa bằng khóa công khai của ai thì chỉ có khóa bí mật tương ứng của người đó (Bob) mới giải mã được.
+Giải thích:
+- Bước 1: Tưởng tượng khóa công khai của Bob giống như một cái ổ khóa đang mở, ai cũng có thể bấm khóa lại (mã hóa).
+- Bước 2: Một khi đã bấm khóa bằng ổ khóa của Bob thì CHỈ có chìa khóa riêng (khóa bí mật) của Bob mới mở được (giải mã). -> Chọn b.
 
 Câu 17: Phát biểu nào sau đây là đúng về chứng chỉ số X.509 trong hệ thống PKI? (Select one or more)
 *** a. Dùng để chứng thực khóa công khai của một thực thể [ĐÁP ÁN ĐÚNG] ***
@@ -116,69 +179,117 @@ b. Có chữ ký số của thực thể sở hữu khóa công khai
 *** c. Có chữ ký số của CA phát hành chứng chỉ số [ĐÁP ÁN ĐÚNG] ***
 *** d. Có thời hạn sử dụng [ĐÁP ÁN ĐÚNG] ***
 e. Thực thể sở hữu khóa công khai có thể tự mình thay đổi thông tin trên chứng chỉ số khi cần
-Giải thích: Chứng chỉ số X.509 gắn kết danh tính với khóa công khai, có thời hạn hiệu lực và được ký số bởi tổ chức chứng thực CA.
+Giải thích:
+- Bước 1: Coi chứng chỉ số X.509 giống như "CMND/CCCD" trên mạng:
+  - Dùng để chứng minh khóa công khai này thuộc về ai -> a Đúng.
+  - Phải do cơ quan có thẩm quyền (CA) ký đóng dấu, không phải chủ sở hữu tự ký -> c Đúng, b Sai.
+  - Có ngày hết hạn rõ ràng -> d Đúng.
+  - Không ai được phép tự sửa thông tin trên chứng chỉ -> e Sai.
 
 Câu 18: Những số nào dưới đây KHÔNG thể dùng để làm số $p$ hoặc $q$ trong quá trình sinh khoá trong hệ mật mã RSA? (Select one or more)
 *** a. 21 [ĐÁP ÁN ĐÚNG] ***
 b. 11
 c. 19
 *** d. 39 [ĐÁP ÁN ĐÚNG] ***
-Giải thích: Trong RSA, $p$ và $q$ bắt buộc phải là số nguyên tố. $21 = 3 \cdot 7$ và $39 = 3 \cdot 13$ là hợp số.
+Giải thích:
+- Bước 1: Quy tắc bắt buộc của RSA: $p$ và $q$ phải là **số nguyên tố** (chỉ chia hết cho 1 và chính nó).
+- Bước 2: Kiểm tra từng số:
+  - $11$: số nguyên tố (dùng được).
+  - $19$: số nguyên tố (dùng được).
+  - $21 = 3 \times 7$: hợp số (KHÔNG dùng được).
+  - $39 = 3 \times 13$: hợp số (KHÔNG dùng được).
+- Kết luận: Chọn 21 và 39.
 
 Câu 19: Sử dụng chữ ký số giúp đảm bảo sự an toàn nào cho dữ liệu? (Select one)
 a. Tính bí mật
 b. Tính sẵn sàng
 *** c. Tính toàn vẹn [ĐÁP ÁN ĐÚNG] ***
 d. Tất cả đáp án trên đều sai
-Giải thích: Chữ ký số đảm bảo tính toàn vẹn, xác thực nguồn gốc và chống chối bỏ; nó không mã hóa nội dung nên không đảm bảo tính bí mật.
+Giải thích:
+- Bước 1: Chữ ký số giống như chữ ký tay trên hợp đồng: ai cũng đọc được nội dung (không có tính bí mật), nhưng nếu ai sửa dù chỉ 1 chữ thì chữ ký sẽ bị sai ngay.
+- Bước 2: Do đó chữ ký số đảm bảo **tính toàn vẹn** (cùng với xác thực người gửi và chống chối bỏ). -> Chọn c.
 
 Câu 20: Xét sơ đồ mã hoá RSA với các số nguyên tố $p = 13$ và $q = 19$. Khoá công khai có thành phần $e = 17$. Ta cần giải mã bản mã $y = 12$. Kết quả giải mã là bao nhiêu? (Fill in the blank)
 Fill: 103
 Giải thích:
-- $n = 13 \cdot 19 = 247$, $\phi(n) = 12 \cdot 18 = 216$.
-- Tìm $d = 17^{-1} \bmod 216 \Rightarrow d = 89$ (vì $17 \cdot 89 = 1513 = 7 \cdot 216 + 1$).
-- Tính $x = 12^{89} \bmod 247$ bằng bình phương nhân ($89 = 64 + 16 + 8 + 1$): $12^{89} \equiv (-12)(-12)(144)(12) \equiv -144 \equiv 103 \pmod{247}$.
+- Bước 1: Tính $n$ và $\phi(n)$:
+  - $n = p \times q = 13 \times 19 = 247$
+  - $\phi(n) = (p - 1)(q - 1) = 12 \times 18 = 216$
+- Bước 2: Tìm khóa giải mã $d$ sao cho $e \cdot d \equiv 1 \pmod{\phi(n)}$, tức $17 \cdot d \equiv 1 \pmod{216}$:
+  - Dùng Euclid mở rộng: $216 = 12 \times 17 + 12$, $17 = 1 \times 12 + 5$, $12 = 2 \times 5 + 2$, $5 = 2 \times 2 + 1$.
+  - Thế ngược được $d = 89$. Kiểm tra: $17 \times 89 = 1513 = 7 \times 216 + 1$ (Đúng!).
+- Bước 3: Tính bản rõ $x = y^d \bmod n = 12^{89} \bmod 247$:
+  - Đổi $89$ ra lũy thừa của 2: $89 = 64 + 16 + 8 + 1$.
+  - Tính lần lượt bình phương rồi lấy dư cho $247$:
+    - $12^1 \equiv 12$
+    - $12^2 = 144$
+    - $12^4 = 144^2 = 20736 \equiv 235 \equiv -12 \pmod{247}$
+    - $12^8 \equiv (-12)^2 = 144$
+    - $12^{16} \equiv 144^2 \equiv -12$
+    - $12^{32} \equiv 144$
+    - $12^{64} \equiv -12$
+  - Nhân các phần cần thiết lại:
+    $$12^{89} \equiv 12^{64} \cdot 12^{16} \cdot 12^8 \cdot 12^1 \equiv (-12) \cdot (-12) \cdot 144 \cdot 12$$
+    $$= 144 \cdot 144 \cdot 12 \equiv (-12) \cdot 12 = -144 \equiv 247 - 144 = \mathbf{103} \pmod{247}$$
+- Kết luận: Đáp án là **103**.
 
 Câu 21: Phương pháp mật mã nào sau đây là an toàn nhất? (Select one)
 a. 3DES
 *** b. AES [ĐÁP ÁN ĐÚNG] ***
 c. DES
 d. Các phương pháp trên có độ an toàn giống nhau
-Giải thích: DES (56-bit) đã lỗi thời, 3DES kém hiệu quả hơn; AES là chuẩn mã hóa khối hiện đại và an toàn nhất trong các lựa chọn.
+Giải thích:
+- Bước 1: So sánh độ an toàn theo lịch sử: `DES` (ra đời lâu, khóa 56-bit quá yếu) < `3DES` (bản vá tạm thời, chậm) < `AES` (chuẩn hiện đại nhất, khóa 128/192/256-bit rất mạnh).
+- Bước 2: Chọn b (`AES`).
 
 Câu 22: Khi sử dụng hàm băm $H$, rất khó tìm thấy hai bản tin $m$ và $m'$ có $H(m) = H(m')$. Đây là tính chất nào của hàm băm? (Select one)
 *** a. Tính kháng xung đột (phi đụng độ) [ĐÁP ÁN ĐÚNG] ***
 b. Tính tất định
 c. Tính một chiều
 d. Tính ngẫu nhiên
-Giải thích: Đây là định nghĩa trực tiếp của tính kháng xung đột (collision resistance).
+Giải thích:
+- Bước 1: Hiểu từ khóa "xung đột / đụng độ": hai đầu vào khác nhau ($m \ne m'$) mà lại ra cùng một kết quả băm ($H(m) = H(m')$).
+- Bước 2: Việc "rất khó tìm" ra cặp này chính là **Tính kháng xung đột**. -> Chọn a.
 
 Câu 23: Phương pháp mật mã nào sau đây không nằm cùng nhóm với các phương pháp mật mã còn lại? (Select one)
 a. AES
 b. 3DES
 *** c. RSA [ĐÁP ÁN ĐÚNG] ***
 d. DES
-Giải thích: AES, 3DES và DES đều là mật mã khóa đối xứng; RSA là mật mã khóa công khai (bất đối xứng).
+Giải thích:
+- Bước 1: Phân loại nhóm: `AES`, `3DES`, `DES` đều dùng chung 1 khóa để mã hóa và giải mã (**mật mã khóa đối xứng**).
+- Bước 2: Riêng `RSA` dùng cặp khóa công khai và khóa bí mật (**mật mã khóa bất đối xứng**). -> Chọn c.
 
 Câu 24: Hãy chỉ ra phát biểu đúng dưới đây ($\Phi$ là hàm số Euler dùng trong hệ mật mã công khai RSA). (Select one)
 *** a. $\Phi(21) = 12$ và $\Phi(12) = 4$ [ĐÁP ÁN ĐÚNG] ***
 b. $\Phi(105) = 48$ và $\Phi(21) = 16$
 c. $\Phi(12) = 6$ và $\Phi(36) = 12$
 d. $\Phi(p^2 \cdot q^2) = (p-1)^2 \cdot (q-1)^2$ nếu $p, q$ là số nguyên tố
-Giải thích: $\Phi(21) = \Phi(3)\Phi(7) = 2 \cdot 6 = 12$ và $\Phi(12) = \Phi(2^2)\Phi(3) = 2 \cdot 2 = 4$.
+Giải thích:
+- Bước 1: Nhớ công thức nhanh: nếu $n = p_1^{a_1} \cdot p_2^{a_2} \dots$ thì $\Phi(n) = n \cdot \left(1 - \frac{1}{p_1}\right)\left(1 - \frac{1}{p_2}\right)\dots$
+- Bước 2: Kiểm tra câu a:
+  - $21 = 3 \times 7 \implies \Phi(21) = (3 - 1)(7 - 1) = 2 \times 6 = 12$ (Đúng).
+  - $12 = 2^2 \times 3 \implies \Phi(12) = 12 \times \left(1 - \frac{1}{2}\right)\left(1 - \frac{1}{3}\right) = 12 \times \frac{1}{2} \times \frac{2}{3} = 4$ (Đúng).
+- Bước 3: Thấy câu a cả hai vế đều đúng -> Chọn a.
 
 Câu 25: Giám thị sử dụng danh sách thi để gọi sinh viên vào phòng thi và kiểm tra thẻ của sinh viên đó. Danh sách thi là ví dụ của? (Select one)
 a. Ma trận điều khiển truy cập (Access Control Matrix)
 b. Danh sách năng lực (Capability List)
 *** c. Danh sách điều khiển truy cập (Access Control List) [ĐÁP ÁN ĐÚNG] ***
-Giải thích: Danh sách gắn với đối tượng (phòng thi) liệt kê các chủ thể (sinh viên) được phép truy cập là mô hình ACL.
+Giải thích:
+- Bước 1: Nhớ mẹo phân biệt:
+  - Danh sách gắn ở **cửa/tài nguyên** ghi rõ "ai được vào" -> **ACL (Access Control List)**.
+  - Thẻ gắn ở **người dùng** ghi rõ "người này được đi đâu" -> **Capability List**.
+- Bước 2: Ở đây danh sách thi do giám thị cầm ở phòng thi để soát ai được vào -> Chọn c.
 
 Câu 26: Phát biểu nào sau đây là đúng về giao thức trao đổi khóa Diffie-Hellman? (Select one)
 a. Yêu cầu hai bên phải chia sẻ khóa nhóm một cách bí mật
 b. Được sử dụng để trao chuyển khóa công khai của hệ mật mã khóa bất đối xứng
 *** c. Được sử dụng để trao chuyển khóa bí mật của hệ mật mã khóa đối xứng [ĐÁP ÁN ĐÚNG] ***
 d. Sử dụng hệ mật mã RSA
-Giải thích: Diffie-Hellman cho phép hai bên thiết lập một khóa bí mật chung trên kênh truyền không an toàn để dùng cho mật mã đối xứng.
+Giải thích:
+- Bước 1: Diffie-Hellman là cách giúp 2 người chưa từng gặp nhau tự tính toán ra **cùng một khóa bí mật chung** qua mạng Internet (dù có kẻ nghe lén cũng không biết khóa đó là gì).
+- Bước 2: Khóa bí mật chung này sau đó được dùng cho mật mã khóa đối xứng (như AES). -> Chọn c.
 
 Câu 27: Những thành phần mật mã nào dưới đây nhằm đảm bảo tính bí mật cho thông điệp? (Select one or more)
 a. Hàm băm
@@ -186,39 +297,59 @@ b. Sơ đồ chữ ký số
 c. Mã xác thực thông điệp
 *** d. Hệ mật mã khoá công khai [ĐÁP ÁN ĐÚNG] ***
 *** e. Hệ mật mã khoá đối xứng [ĐÁP ÁN ĐÚNG] ***
-Giải thích: Chỉ hệ mật mã khóa đối xứng và công khai dùng để mã hóa che giấu nội dung (tính bí mật).
+Giải thích:
+- Bước 1: Muốn giữ **bí mật** (người khác không đọc được) thì phải dùng **mã hóa**.
+- Bước 2: Trong 5 lựa chọn, chỉ có `Hệ mật mã khóa công khai` (d) và `Hệ mật mã khóa đối xứng` (e) là để mã hóa nội dung. Ba cái còn lại chỉ dùng để kiểm tra toàn vẹn/xác thực.
 
 Câu 28: Phát biểu nào sau đây là đúng về mật mã DES? (Select one)
 a. Là phương pháp mã dòng (stream cipher)
 b. Khóa mã hóa và khóa giải mã khác nhau
 c. Rất khó để phá mã với hệ thống tính toán hiện đại ngày nay
 *** d. Tất cả đáp án trên đều sai [ĐÁP ÁN ĐÚNG] ***
-Giải thích: DES là mã khối (block cipher), khóa đối xứng (dùng chung 1 khóa) và khóa 56-bit quá ngắn nên không còn an toàn.
+Giải thích:
+- Bước 1: Kiểm tra từng câu:
+  - a Sai: DES là mã khối (block cipher, chia từng khối 64-bit), không phải mã dòng.
+  - b Sai: DES là khóa đối xứng nên khóa mã hóa và giải mã GIỐNG nhau.
+  - c Sai: khóa DES chỉ dài 56-bit, máy tính hiện đại phá rất nhanh.
+- Bước 2: Cả 3 đều sai -> Chọn d.
 
 Câu 29: Trong các hệ thống học trực tuyến như Microsoft Teams, tại sao không sử dụng hệ mật mã khóa công khai để mã hóa các luồng video được truyền đi? (Select one)
 *** a. Hệ mật mã khóa công khai có tốc độ tính toán chậm nên không phù hợp với yêu cầu truyền thời gian thực [ĐÁP ÁN ĐÚNG] ***
 b. Các giao thức trao chuyển khóa công khai rất phức tạp
 c. Hệ mật mã khóa công khai kém an toàn hơn so với hệ mật mã khóa đối xứng
 d. Hệ mật mã khóa công khai chỉ sử dụng cho sơ đồ chữ ký số nhằm xác thực thông điệp
-Giải thích: Do chi phí tính toán cao, hệ thống thời gian thực chỉ dùng khóa công khai để trao đổi khóa phiên, sau đó dùng mã đối xứng để mã hóa dữ liệu.
+Giải thích:
+- Bước 1: Nhớ ưu/nhược điểm: mã hóa khóa công khai (như RSA) tính toán lũy thừa số rất lớn nên **chạy rất chậm**.
+- Bước 2: Video học trực tuyến cần truyền liên tục theo thời gian thực (không được giật lag), nên không thể dùng khóa công khai để mã hóa toàn bộ video. -> Chọn a.
 
 Câu 30: Trong giao thức thách thức - phản hồi dựa trên MAC (Message Authentication Code), vai trò chính của khóa bí mật $k$ là gì? (Select one)
 *** a. Để tạo một thẻ (tag) xác minh tính xác thực của thông điệp và danh tính của người dùng. [ĐÁP ÁN ĐÚNG] ***
 b. Để được sử dụng như một mật khẩu dùng một lần (One Time Password).
 c. Để đóng vai trò như một khóa xác minh công khai.
 d. Để mã hóa thông điệp được gửi.
-Giải thích: MAC dùng khóa bí mật chia sẻ $k$ để tạo mã xác thực (tag) chứng minh nguồn gốc và tính toàn vẹn thông điệp.
+Giải thích:
+- Bước 1: Đề nhắc đến **MAC** (Mã xác thực thông điệp), không phải mã hóa hay OTP.
+- Bước 2: Công dụng duy nhất của khóa $k$ trong MAC là kết hợp với thông điệp để tính ra một đoạn mã kiểm tra (gọi là **tag**), giúp bên nhận xác minh đúng người gửi và tin nhắn chưa bị sửa. -> Chọn a.
 
 Câu 31: Kết quả mã hóa bằng mật mã one-time-pad cho chuỗi bit $m = 0011\ 0110\ 1100\ 0111$ với giá trị khóa $k = 0000\ 1111\ 0011\ 1100$ là bao nhiêu? (Select one)
 a. `1100 1001 0011 1000`
 *** b. `0011 1001 1111 1011` [ĐÁP ÁN ĐÚNG] ***
 c. `0000 0110 0000 0100`
 d. `0011 1111 1111 1111`
-Giải thích: Thực hiện XOR từng nhóm 4 bit: `0011 ^ 0000 = 0011`, `0110 ^ 1111 = 1001`, `1100 ^ 0011 = 1111`, `0111 ^ 1100 = 1011`.
+Giải thích:
+- Bước 1: Nhớ quy tắc phép **XOR** ($\oplus$): **Giống nhau ra `0`, Khác nhau ra `1`**.
+- Bước 2: Đặt $m$ và $k$ thẳng hàng rồi XOR từng cụm 4 bit:
+  - Cụm 1: `0011` $\oplus$ `0000` = `0011`
+  - Cụm 2: `0110` $\oplus$ `1111` = `1001`
+  - Cụm 3: `1100` $\oplus$ `0011` = `1111`
+  - Cụm 4: `0111` $\oplus$ `1100` = `1011`
+- Bước 3: Ghép 4 cụm lại: `0011 1001 1111 1011`. -> Chọn b.
 
 Câu 32: Để lưu trữ mật khẩu an toàn với `salt` (không giữ bí mật) và `secret` (được giữ bí mật), công thức nào an toàn nhất? (Select one)
 a. `SHA-256(password || salt)`
 b. `SHA-1(password)`
 *** c. `SHA-256(password || salt || secret)` [ĐÁP ÁN ĐÚNG] ***
 d. `SHA-256(password)`
-Giải thích: Kết hợp `salt` (chống rainbow table) và `secret`/pepper (lưu bí mật phía máy chủ) cung cấp mức bảo vệ cao nhất nếu cơ sở dữ liệu bị lộ.
+Giải thích:
+- Bước 1: Loại `SHA-1` (b) vì đã yếu và không có `salt`. Loại `SHA-256(password)` (d) vì không có `salt`, dễ bị dò bằng bảng tra cứu sẵn (rainbow table).
+- Bước 2: So sánh a và c: câu a chỉ có `salt` (công khai), còn câu c có thêm `secret` (giữ bí mật ở máy chủ). Nếu hacker trộm được database chứa mật khẩu băm + salt, chúng vẫn không dò được mật khẩu vì thiếu `secret`. -> Chọn c.
