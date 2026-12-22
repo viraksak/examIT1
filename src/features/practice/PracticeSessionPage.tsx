@@ -6,6 +6,7 @@ import {
   Clock,
   Flag,
   HelpCircle,
+  Lightbulb,
   RotateCcw,
   Send,
   XCircle,
@@ -386,8 +387,14 @@ export function PracticeSessionPage() {
               )}
 
               {practiceSolution?.explanation ? (
-                <div className="text-xs sm:text-sm text-[var(--text)] leading-relaxed pt-1">
-                  <MathText text={practiceSolution.explanation} />
+                <div className="mt-2 rounded-2xl bg-[var(--panel)] border border-[var(--border)] p-3.5 space-y-1.5">
+                  <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[var(--accent)]">
+                    <Lightbulb className="h-3.5 w-3.5" />
+                    <span>How to Solve</span>
+                  </div>
+                  <div className="text-xs sm:text-sm text-[var(--text)] leading-relaxed">
+                    <MathText text={practiceSolution.explanation} />
+                  </div>
                 </div>
               ) : null}
 

@@ -4,6 +4,7 @@ import {
   FileText,
   HelpCircle,
   LayoutDashboard,
+  Lightbulb,
   ListChecks,
   RotateCcw,
   Target,
@@ -288,9 +289,9 @@ export function ResultsPage() {
               )}
 
               {solution?.explanation ? (
-                <div className="soft-inset p-3.5 text-xs sm:text-sm">
-                  <span className="font-semibold text-[var(--success-strong)] block mb-1">
-                    Explanation
+                <div className="rounded-2xl bg-[var(--surface-subtle)] border border-[var(--border)] p-3.5 text-xs sm:text-sm space-y-1.5">
+                  <span className="font-bold text-xs uppercase tracking-wide text-[var(--accent)] flex items-center gap-1.5">
+                    <Lightbulb className="h-3.5 w-3.5" /> How to Solve
                   </span>
                   <MathText text={solution.explanation} />
                 </div>

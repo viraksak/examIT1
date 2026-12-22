@@ -45,6 +45,8 @@ const INLINE_ANSWER_RE =
   /^(?:Answer|Correct\s*Answer|Đáp\s*án)\s*[:-]\s*([A-H](?:\s*[,&/]\s*[A-H])*)$/i
 const FILL_ANSWER_RE =
   /^(?:\*{1,3}\s*)?(?:Fill|Answer|Correct\s*Answer|Đáp\s*án(?:\s*đúng)?)\s*[:-]\s*(.+)$/i
+const EXPLANATION_START_RE =
+  /^(?:Explanation|Explain|Solution|How\s+to\s+solve|Giải\s*thích|Cách\s*giải|Lời\s*giải|Hướng\s*dẫn)\s*[:-]\s*(.*)$/i
 const ANSWER_KEY_HEADER_RE = /^(?:answer\s+key|solutions?|corrig[eé]|đáp\s+án)\s*:?$/i
 const DIVIDER_LINE_RE = /^[-=_*]{4,}$/
 const MARKED_CORRECT_RE = /(?:^\*{2,3}\s*|\[\s*(?:ĐÁP\s*ÁN\s*ĐÚNG|CORRECT|ANSWER)\s*\]|\*{2,3}\s*$)/i
@@ -216,6 +218,7 @@ function parseQcmFromPages(pages) {
       sourcePage: current.sourcePage,
       detectedAnswerLabels: type === 'fill_blank' ? [] : detected,
       acceptedTextAnswers: fillAnswers,
+      explanation: current.explanationLines.join('\n').trim() || undefined,
       verifiedFromMarker: current.markedAnswers.length > 0 || fillAnswers.length > 0,
     })
     current = null
@@ -248,7 +251,9 @@ function parseQcmFromPages(pages) {
       if (line.startsWith('```')) {
         inCodeFence = !inCodeFence
         if (current) {
-          if (current.options.length > 0) {
+          if (current.inExplanation) {
+            current.explanationLines.push(line)
+          } else if (current.options.length > 0) {
             const lastOpt = current.options[current.options.length - 1]
             lastOpt.text = `${lastOpt.text}\n${line}`
           } else {
@@ -260,7 +265,9 @@ function parseQcmFromPages(pages) {
 
       if (inCodeFence) {
         if (current) {
-          if (current.options.length > 0) {
+          if (current.inExplanation) {
+            current.explanationLines.push(rawLine.trimEnd())
+          } else if (current.options.length > 0) {
             const lastOpt = current.options[current.options.length - 1]
             lastOpt.text = `${lastOpt.text}\n${rawLine.trimEnd()}`
           } else {
@@ -310,12 +317,22 @@ function parseQcmFromPages(pages) {
           inlineAnswers: [],
           markedAnswers: [],
           fillAnswers: [],
+          explanationLines: [],
+          inExplanation: false,
         }
         continue
       }
 
+      const expMatch = line.match(EXPLANATION_START_RE)
+      if (expMatch && current) {
+        current.inExplanation = true
+        const firstLine = expMatch[1].trim()
+        if (firstLine) current.explanationLines.push(firstLine)
+        continue
+      }
+
       const optMatch = line.match(OPTION_START_RE)
-      if (optMatch && current) {
+      if (optMatch && current && !current.inExplanation) {
         const label = optMatch[1].toUpperCase()
         const isMarked = MARKED_CORRECT_RE.test(line)
         if (isMarked && !current.markedAnswers.includes(label)) {
@@ -329,7 +346,9 @@ function parseQcmFromPages(pages) {
       }
 
       if (current) {
-        if (current.options.length > 0) {
+        if (current.inExplanation) {
+          current.explanationLines.push(line)
+        } else if (current.options.length > 0) {
           const lastOpt = current.options[current.options.length - 1]
           if (MARKED_CORRECT_RE.test(line) && !current.markedAnswers.includes(lastOpt.label)) {
             current.markedAnswers.push(lastOpt.label)
@@ -878,6 +897,9 @@ async function main() {
             questionId: qId,
             correctOptionIds: correctIds,
             acceptedTextAnswers: isFillBlank ? acceptedTextAnswers : undefined,
+            explanation: draft.explanation
+              ? resolveImageRefs(draft.explanation, subjectName)
+              : undefined,
             isVerified: isVerifiedKey,
             verifiedBy: fromHighlight ? 'PDF Highlight' : fromMarker ? 'Exam File Marker' : undefined,
             verifiedAt: isVerifiedKey ? createdAt : undefined,
