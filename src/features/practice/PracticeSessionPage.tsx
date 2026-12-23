@@ -1,8 +1,6 @@
 import {
   Check,
   CheckCircle2,
-  ChevronLeft,
-  ChevronRight,
   Clock,
   Flag,
   HelpCircle,
@@ -23,6 +21,7 @@ import { Card } from '@/components/ui/Card'
 import { Input } from '@/components/ui/Input'
 import { Modal } from '@/components/ui/Modal'
 import { formatDuration } from '@/lib/utils'
+import type { Question } from '@/types/exam'
 
 export function PracticeSessionPage() {
   const { sessionId } = useParams<{ sessionId: string }>()
@@ -45,7 +44,6 @@ export function PracticeSessionPage() {
   )
   const [confirmSubmitOpen, setConfirmSubmitOpen] = useState(false)
   const submittedRef = useRef(false)
-  const feedbackRef = useRef<HTMLDivElement | null>(null)
 
   // Redirect if already completed
   useEffect(() => {
@@ -89,18 +87,6 @@ export function PracticeSessionPage() {
   )
   const totalQuestions = validQuestionIds.length
   const safeIndex = Math.min(Math.max(0, currentIndex), Math.max(0, totalQuestions - 1))
-  const currentQuestionId = validQuestionIds[safeIndex] ?? ''
-  const currentQuestion = currentQuestionId ? questionMap.get(currentQuestionId) : undefined
-
-  const orderedOptions = useMemo(() => {
-    if (!currentQuestion || !session) return []
-    const order = session.optionOrderMap[currentQuestion.id]
-    if (!order) return currentQuestion.options
-    const optMap = new Map(currentQuestion.options.map((o) => [o.id, o]))
-    return order
-      .map((id) => optMap.get(id))
-      .filter((o): o is NonNullable<typeof o> => Boolean(o))
-  }, [currentQuestion, session])
 
   if (!session) {
     return (
@@ -113,18 +99,6 @@ export function PracticeSessionPage() {
     )
   }
 
-  const currentRecord = session.answers[currentQuestionId]
-  const selectedIds = currentRecord?.selectedOptionIds ?? []
-  const typedAnswer = currentRecord?.textAnswer ?? ''
-  const isFlagged = currentRecord?.isFlagged ?? false
-  const isCheckedInPractice = session.mode === 'practice' && Boolean(currentRecord?.isChecked)
-
-  // Strictly protect answer keys in Exam Mode: NEVER read solutions during Exam Mode!
-  const practiceSolution =
-    session.mode === 'practice' && isCheckedInPractice && currentQuestion
-      ? getSolutionForReview(currentQuestion.id)
-      : undefined
-
   const answeredCount = validQuestionIds.filter((qId) => {
     const rec = session.answers[qId]
     return (
@@ -133,37 +107,64 @@ export function PracticeSessionPage() {
   }).length
   const progressPercent = totalQuestions > 0 ? Math.round((answeredCount / totalQuestions) * 100) : 0
 
-  const handleSelectOption = (optId: string) => {
-    if (!currentQuestion) return
-    if (isCheckedInPractice) return
+  const getOrderedOptions = (q: Question) => {
+    const order = session.optionOrderMap[q.id]
+    if (!order) return q.options
+    const optMap = new Map(q.options.map((o) => [o.id, o]))
+    return order
+      .map((id) => optMap.get(id))
+      .filter((o): o is NonNullable<typeof o> => Boolean(o))
+  }
 
+  const handleSelectOption = (q: Question, idx: number, optId: string) => {
+    const rec = session.answers[q.id]
+    if (session.mode === 'practice' && rec?.isChecked) return
+    setCurrentIndex(idx)
+
+    const currentSelected = rec?.selectedOptionIds ?? []
     let nextSelected: string[]
-    if (currentQuestion.type === 'multiple_select') {
-      nextSelected = selectedIds.includes(optId)
-        ? selectedIds.filter((id) => id !== optId)
-        : [...selectedIds, optId]
+    if (q.type === 'multiple_select') {
+      nextSelected = currentSelected.includes(optId)
+        ? currentSelected.filter((id) => id !== optId)
+        : [...currentSelected, optId]
     } else {
       nextSelected = [optId]
     }
-    updateSessionAnswer(session.id, currentQuestion.id, nextSelected, false)
+    updateSessionAnswer(session.id, q.id, nextSelected, false)
   }
 
-  const handleTextAnswerChange = (val: string) => {
-    if (!currentQuestion || isCheckedInPractice) return
-    updateSessionAnswer(session.id, currentQuestion.id, [], false, val)
+  const handleTextAnswerChange = (q: Question, idx: number, val: string) => {
+    const rec = session.answers[q.id]
+    if (session.mode === 'practice' && rec?.isChecked) return
+    setCurrentIndex(idx)
+    updateSessionAnswer(session.id, q.id, [], false, val)
   }
 
-  const handleCheckPracticeAnswer = () => {
-    if (!currentQuestion || session.mode !== 'practice') return
-    updateSessionAnswer(session.id, currentQuestion.id, selectedIds, true, typedAnswer)
-    window.setTimeout(() => {
-      feedbackRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
-    }, 60)
+  const handleCheckPracticeAnswer = (q: Question, idx: number) => {
+    if (session.mode !== 'practice') return
+    setCurrentIndex(idx)
+    const rec = session.answers[q.id]
+    updateSessionAnswer(
+      session.id,
+      q.id,
+      rec?.selectedOptionIds ?? [],
+      true,
+      rec?.textAnswer ?? '',
+    )
   }
 
-  const handleRetryPracticeQuestion = () => {
-    if (!currentQuestion || session.mode !== 'practice') return
-    updateSessionAnswer(session.id, currentQuestion.id, [], false, '')
+  const handleRetryPracticeQuestion = (q: Question, idx: number) => {
+    if (session.mode !== 'practice') return
+    setCurrentIndex(idx)
+    updateSessionAnswer(session.id, q.id, [], false, '')
+  }
+
+  const handleJumpToQuestion = (idx: number) => {
+    setCurrentIndex(idx)
+    const el = document.getElementById(`exam-q-${idx}`)
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
   }
 
   const handleFinalSubmit = () => {
@@ -175,48 +176,56 @@ export function PracticeSessionPage() {
     navigate(`/results/${session.id}`, { replace: true })
   }
 
-  if (!currentQuestion) {
-    return null
+  if (totalQuestions === 0) {
+    return (
+      <EmptyState
+        icon={<HelpCircle className="h-7 w-7" />}
+        title="No Questions Available in This Session"
+        description="The underlying exam questions may have been removed."
+        action={<Button onClick={() => navigate('/practice')}>Back to Practice</Button>}
+      />
+    )
   }
 
   return (
-    <div className="max-w-5xl mx-auto space-y-3">
-      {/* Compact Top Session Bar */}
-      <Card padding="none" className="px-3.5 py-2.5 sm:px-4 sm:py-3 space-y-2">
+    <div className="space-y-3 sm:space-y-4">
+      {/* Compact Top Bar: Mode, Progress, Timer, Submit */}
+      <Card padding="none" className="px-3.5 py-2.5 sm:px-4 sm:py-3 space-y-2 sticky top-15 lg:top-[74px] z-10">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 min-w-0">
-            <Badge tone={session.mode === 'exam' ? 'warning' : 'primary'} className="capitalize">
-              {session.mode} mode
+            <Badge tone={session.mode === 'exam' ? 'warning' : 'primary'}>
+              {session.mode === 'exam' ? 'Exam Mode' : 'Practice Mode'}
             </Badge>
-            <h1 className="font-display font-bold text-sm truncate">
+            <h1 className="font-display font-bold text-sm sm:text-base truncate">
               {session.title}
             </h1>
           </div>
 
           <div className="flex items-center gap-2">
             <div
-              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-semibold ${
-                remainingSeconds !== null && remainingSeconds <= 60
-                  ? 'bg-[var(--danger-soft)] text-[var(--danger-strong)]'
-                  : 'bg-[var(--surface-subtle)] text-[var(--text)] border border-[var(--border)]'
+              className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border text-xs font-semibold ${
+                remainingSeconds !== null && remainingSeconds <= 120
+                  ? 'bg-[var(--danger-soft)] border-[var(--danger)] text-[var(--danger-strong)]'
+                  : 'bg-[var(--surface-subtle)] border-[var(--border)] text-[var(--text)]'
               }`}
+              aria-label="Session timer"
             >
               <Clock className="h-3.5 w-3.5" />
               {remainingSeconds !== null
-                ? `${formatDuration(remainingSeconds)} left`
+                ? formatDuration(remainingSeconds)
                 : formatDuration(elapsedSeconds)}
             </div>
+
             <Button size="xs" variant="primary" onClick={() => setConfirmSubmitOpen(true)}>
               <Send className="h-3.5 w-3.5" /> Submit
             </Button>
           </div>
         </div>
 
-        {/* Progress bar */}
         <div className="space-y-1">
           <div className="flex items-center justify-between text-[11px] text-[var(--muted)]">
             <span>
-              Question <strong>{safeIndex + 1}</strong> of <strong>{totalQuestions}</strong>
+              <strong>{totalQuestions}</strong> questions
             </span>
             <span>
               {answeredCount}/{totalQuestions} answered ({progressPercent}%)
@@ -231,256 +240,270 @@ export function PracticeSessionPage() {
         </div>
       </Card>
 
-      {/* Main Split: Question Card + Navigator */}
+      {/* Main Split: Continuous Vertical Exam Sheet + Sticky Question Navigator */}
       <div className="grid lg:grid-cols-12 gap-4 items-start">
-        <div className="lg:col-span-8 rounded-xl border border-[var(--border)] bg-[var(--panel)] p-5 sm:p-7 space-y-5 min-w-0 shadow-[var(--shadow-soft)]">
-          {/* Header: clean edX / HUST exam style */}
-          <div className="space-y-1.5">
-            <div className="flex items-center justify-between gap-2">
-              <h2 className="font-display text-base sm:text-lg font-bold text-[var(--muted)] tracking-tight">
-                Question #{safeIndex + 1}
-              </h2>
+        <div className="lg:col-span-8 rounded-xl border border-[var(--border)] bg-[var(--panel)] divide-y divide-[var(--border)] min-w-0 shadow-[var(--shadow-soft)]">
+          {validQuestionIds.map((qId, idx) => {
+            const q = questionMap.get(qId)
+            if (!q) return null
 
-              <Button
-                size="xs"
-                variant={isFlagged ? 'danger' : 'ghost'}
-                onClick={() => toggleSessionFlag(session.id, currentQuestion.id)}
+            const rec = session.answers[q.id]
+            const selectedIds = rec?.selectedOptionIds ?? []
+            const typedAnswer = rec?.textAnswer ?? ''
+            const isFlagged = Boolean(rec?.isFlagged)
+            const isCheckedInPractice = session.mode === 'practice' && Boolean(rec?.isChecked)
+
+            // Strictly protect answer keys in Exam Mode: NEVER read solutions during Exam Mode!
+            const practiceSolution =
+              session.mode === 'practice' && isCheckedInPractice
+                ? getSolutionForReview(q.id)
+                : undefined
+
+            const orderedOptions = getOrderedOptions(q)
+
+            return (
+              <section
+                key={q.id}
+                id={`exam-q-${idx}`}
+                className="p-5 sm:p-7 space-y-4 scroll-mt-36"
               >
-                <Flag className={`h-3.5 w-3.5 ${isFlagged ? 'fill-current' : ''}`} />
-                {isFlagged ? 'Flagged' : 'Flag'}
-              </Button>
-            </div>
+                {/* Header: clean edX / HUST exam style */}
+                <div className="space-y-1">
+                  <div className="flex items-center justify-between gap-2">
+                    <h2 className="font-display text-base sm:text-lg font-bold text-[var(--muted)] tracking-tight">
+                      Question #{idx + 1}
+                    </h2>
 
-            <p className="text-xs text-[var(--muted)]">
-              1 point possible (
-              {currentQuestion.type === 'fill_blank'
-                ? 'Fill in the blank'
-                : currentQuestion.type === 'multiple_select'
-                  ? 'Select all that apply'
-                  : currentQuestion.type === 'true_false'
-                    ? 'True / False'
-                    : 'Single choice'}
-              {session.mode === 'exam' ? ', results hidden' : ''} · p.{currentQuestion.sourcePage})
-            </p>
-          </div>
-
-          {/* Question Statement */}
-          <div className="text-[15px] leading-relaxed text-[var(--fg)] min-w-0 overflow-hidden">
-            <MathText text={currentQuestion.text} />
-          </div>
-
-          {/* Fill-in-the-Blank Input OR Clean Minimal Answer Options */}
-          {currentQuestion.type === 'fill_blank' ? (
-            <div className="space-y-2.5 max-w-lg">
-              <label
-                htmlFor="fill-blank-answer"
-                className="block text-xs font-semibold uppercase tracking-wide text-[var(--muted)]"
-              >
-                Your Answer
-              </label>
-              <Input
-                id="fill-blank-answer"
-                placeholder="Type your answer here…"
-                value={typedAnswer}
-                disabled={isCheckedInPractice}
-                onChange={(e) => handleTextAnswerChange(e.target.value)}
-                onKeyDown={(e) => {
-                  if (
-                    e.key === 'Enter' &&
-                    session.mode === 'practice' &&
-                    !isCheckedInPractice &&
-                    typedAnswer.trim().length > 0
-                  ) {
-                    handleCheckPracticeAnswer()
-                  }
-                }}
-                className="rounded-lg text-sm py-2.5"
-              />
-              {isCheckedInPractice && practiceSolution?.acceptedTextAnswers?.length ? (
-                <div className="pt-1 text-sm">
-                  <span className="text-xs font-semibold text-[var(--success-strong)] block mb-1">
-                    Accepted Answer{practiceSolution.acceptedTextAnswers.length > 1 ? 's' : ''}:
-                  </span>
-                  <div className="flex flex-wrap gap-2">
-                    {practiceSolution.acceptedTextAnswers.map((ans) => (
-                      <Badge key={ans} tone="success" size="md">
-                        <MathText text={ans} />
-                      </Badge>
-                    ))}
-                  </div>
-                </div>
-              ) : null}
-            </div>
-          ) : (
-            <div className="space-y-1.5">
-              {orderedOptions.map((opt) => {
-                const isSelected = selectedIds.includes(opt.id)
-                const isCorrectOption = Boolean(
-                  practiceSolution?.correctOptionIds.includes(opt.id),
-                )
-
-                let rowStyle = 'hover:bg-[var(--surface-subtle)]'
-                if (isCheckedInPractice && practiceSolution) {
-                  if (isCorrectOption) {
-                    rowStyle = 'bg-[var(--success-soft)]/70'
-                  } else if (isSelected && !isCorrectOption) {
-                    rowStyle = 'bg-[var(--danger-soft)]/70'
-                  }
-                }
-
-                return (
-                  <button
-                    key={opt.id}
-                    type="button"
-                    onClick={() => handleSelectOption(opt.id)}
-                    className={`w-full text-left flex items-start gap-3 px-2.5 py-2 -mx-2.5 rounded-lg transition-colors cursor-pointer min-w-0 ${rowStyle}`}
-                  >
-                    {/* Crisp checkbox (square) for multiple-select, radio (circle) for single-choice */}
-                    <span
-                      aria-hidden="true"
-                      className={`mt-[3px] h-[18px] w-[18px] shrink-0 border flex items-center justify-center transition-colors ${
-                        currentQuestion.type === 'multiple_select' ? 'rounded-[4px]' : 'rounded-full'
-                      } ${
-                        isSelected
-                          ? 'border-[#0B6EFD] bg-[#0B6EFD] text-white'
-                          : 'border-[var(--muted)]/60 bg-[var(--panel)]'
-                      }`}
+                    <Button
+                      size="xs"
+                      variant={isFlagged ? 'danger' : 'ghost'}
+                      onClick={() => toggleSessionFlag(session.id, q.id)}
                     >
-                      {isSelected ? (
-                        currentQuestion.type === 'multiple_select' ? (
-                          <Check className="h-3.5 w-3.5 stroke-[3]" />
-                        ) : (
-                          <span className="h-2 w-2 rounded-full bg-white" />
-                        )
-                      ) : null}
-                    </span>
+                      <Flag className={`h-3.5 w-3.5 ${isFlagged ? 'fill-current' : ''}`} />
+                      {isFlagged ? 'Flagged' : 'Flag'}
+                    </Button>
+                  </div>
 
-                    <div className="flex-1 text-sm sm:text-[15px] text-[var(--fg)] leading-relaxed min-w-0">
-                      <MathText text={opt.text} />
-                    </div>
-
-                    {isCheckedInPractice && practiceSolution && isCorrectOption ? (
-                      <CheckCircle2 className="h-5 w-5 text-[var(--success-strong)] shrink-0 mt-0.5" />
-                    ) : null}
-                    {isCheckedInPractice && practiceSolution && isSelected && !isCorrectOption ? (
-                      <XCircle className="h-5 w-5 text-[var(--danger-strong)] shrink-0 mt-0.5" />
-                    ) : null}
-                  </button>
-                )
-              })}
-            </div>
-          )}
-
-          {/* Inline Check Answer button (clean outlined style like reference image) */}
-          {session.mode === 'practice' && !isCheckedInPractice ? (
-            <div className="pt-1">
-              <button
-                type="button"
-                onClick={handleCheckPracticeAnswer}
-                className="px-5 py-2 rounded-lg border border-[#0B6EFD] text-sm font-medium text-[var(--fg)] bg-transparent hover:bg-[#0B6EFD]/10 transition-colors cursor-pointer active:scale-95"
-              >
-                Check Answer
-              </button>
-            </div>
-          ) : null}
-
-          {/* Bottom Status & Explanation Bar (matching top-accented info bar) */}
-          {session.mode === 'practice' && isCheckedInPractice ? (
-            <div
-              ref={feedbackRef}
-              className={`border-t-[3px] border-b border-b-[var(--border)] bg-[var(--surface-subtle)]/60 px-4 py-3.5 space-y-3 ${
-                currentRecord?.isCorrect === true
-                  ? 'border-t-[var(--success)]'
-                  : currentRecord?.isCorrect === false
-                    ? 'border-t-[var(--danger)]'
-                    : 'border-t-[#0B6EFD]'
-              }`}
-            >
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                {currentRecord?.isCorrect === true ? (
-                  <p className="text-sm font-semibold text-[var(--success-strong)] flex items-center gap-2">
-                    <CheckCircle2 className="h-4 w-4 shrink-0" /> Answer submitted — Correct!
+                  <p className="text-xs text-[var(--muted)]">
+                    1 point possible (
+                    {q.type === 'fill_blank'
+                      ? 'Fill in the blank'
+                      : q.type === 'multiple_select'
+                        ? 'Select all that apply'
+                        : q.type === 'true_false'
+                          ? 'True / False'
+                          : 'Single choice'}
+                    {session.mode === 'exam' ? ', results hidden' : ''} · p.{q.sourcePage})
                   </p>
-                ) : currentRecord?.isCorrect === false ? (
-                  <p className="text-sm font-semibold text-[var(--danger-strong)] flex items-center gap-2">
-                    <XCircle className="h-4 w-4 shrink-0" /> Answer submitted — Not quite right.
-                  </p>
+                </div>
+
+                {/* Question Statement */}
+                <div className="text-[15px] leading-relaxed text-[var(--fg)] min-w-0 overflow-hidden">
+                  <MathText text={q.text} />
+                </div>
+
+                {/* Fill-in-the-Blank Input OR Clean Unboxed Vertical Answer Options */}
+                {q.type === 'fill_blank' ? (
+                  <div className="space-y-2.5 max-w-lg">
+                    <label
+                      htmlFor={`fill-blank-${q.id}`}
+                      className="block text-xs font-semibold uppercase tracking-wide text-[var(--muted)]"
+                    >
+                      Your Answer
+                    </label>
+                    <Input
+                      id={`fill-blank-${q.id}`}
+                      placeholder="Type your answer here…"
+                      value={typedAnswer}
+                      disabled={isCheckedInPractice}
+                      onChange={(e) => handleTextAnswerChange(q, idx, e.target.value)}
+                      onKeyDown={(e) => {
+                        if (
+                          e.key === 'Enter' &&
+                          session.mode === 'practice' &&
+                          !isCheckedInPractice &&
+                          typedAnswer.trim().length > 0
+                        ) {
+                          handleCheckPracticeAnswer(q, idx)
+                        }
+                      }}
+                      className="rounded-lg text-sm py-2.5"
+                    />
+                    {isCheckedInPractice && practiceSolution?.acceptedTextAnswers?.length ? (
+                      <div className="pt-1 text-sm">
+                        <span className="text-xs font-semibold text-[var(--success-strong)] block mb-1">
+                          Accepted Answer{practiceSolution.acceptedTextAnswers.length > 1 ? 's' : ''}:
+                        </span>
+                        <div className="flex flex-wrap gap-2">
+                          {practiceSolution.acceptedTextAnswers.map((ans) => (
+                            <Badge key={ans} tone="success" size="md">
+                              <MathText text={ans} />
+                            </Badge>
+                          ))}
+                        </div>
+                      </div>
+                    ) : null}
+                  </div>
                 ) : (
-                  <p className="text-sm font-medium text-[var(--fg)] flex items-center gap-2">
-                    <Info className="h-4 w-4 shrink-0 text-[#0B6EFD]" /> Answer submitted.
-                  </p>
+                  <div className="space-y-1.5">
+                    {orderedOptions.map((opt) => {
+                      const isSelected = selectedIds.includes(opt.id)
+                      const isCorrectOption = Boolean(
+                        practiceSolution?.correctOptionIds.includes(opt.id),
+                      )
+
+                      let rowStyle = 'hover:bg-[var(--surface-subtle)]'
+                      if (isCheckedInPractice && practiceSolution) {
+                        if (isCorrectOption) {
+                          rowStyle = 'bg-[var(--success-soft)]/70'
+                        } else if (isSelected && !isCorrectOption) {
+                          rowStyle = 'bg-[var(--danger-soft)]/70'
+                        }
+                      }
+
+                      return (
+                        <button
+                          key={opt.id}
+                          type="button"
+                          onClick={() => handleSelectOption(q, idx, opt.id)}
+                          className={`w-full text-left flex items-start gap-3 px-2.5 py-2 -mx-2.5 rounded-lg transition-colors cursor-pointer min-w-0 ${rowStyle}`}
+                        >
+                          {/* Crisp checkbox (square) for multiple-select, radio (circle) for single-choice */}
+                          <span
+                            aria-hidden="true"
+                            className={`mt-[3px] h-[18px] w-[18px] shrink-0 border flex items-center justify-center transition-colors ${
+                              q.type === 'multiple_select' ? 'rounded-[4px]' : 'rounded-full'
+                            } ${
+                              isSelected
+                                ? 'border-[#0B6EFD] bg-[#0B6EFD] text-white'
+                                : 'border-[var(--muted)]/60 bg-[var(--panel)]'
+                            }`}
+                          >
+                            {isSelected ? (
+                              q.type === 'multiple_select' ? (
+                                <Check className="h-3.5 w-3.5 stroke-[3]" />
+                              ) : (
+                                <span className="h-2 w-2 rounded-full bg-white" />
+                              )
+                            ) : null}
+                          </span>
+
+                          <div className="flex-1 text-sm sm:text-[15px] text-[var(--fg)] leading-relaxed min-w-0">
+                            <MathText text={opt.text} />
+                          </div>
+
+                          {isCheckedInPractice && practiceSolution && isCorrectOption ? (
+                            <CheckCircle2 className="h-5 w-5 text-[var(--success-strong)] shrink-0 mt-0.5" />
+                          ) : null}
+                          {isCheckedInPractice && practiceSolution && isSelected && !isCorrectOption ? (
+                            <XCircle className="h-5 w-5 text-[var(--danger-strong)] shrink-0 mt-0.5" />
+                          ) : null}
+                        </button>
+                      )
+                    })}
+                  </div>
                 )}
 
-                <button
-                  type="button"
-                  onClick={handleRetryPracticeQuestion}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--muted)] hover:text-[var(--fg)] cursor-pointer transition-colors"
-                >
-                  <RotateCcw className="h-3.5 w-3.5" /> Retry Question
-                </button>
-              </div>
-
-              {practiceSolution ? (
-                <div className="rounded-lg bg-[var(--panel)] border border-[var(--border)] p-3.5 space-y-1.5">
-                  <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[#0B6EFD] dark:text-[var(--accent)]">
-                    <Lightbulb className="h-3.5 w-3.5" />
-                    <span>How to Solve</span>
+                {/* Inline Check Answer button (Practice Mode only) */}
+                {session.mode === 'practice' && !isCheckedInPractice ? (
+                  <div className="pt-1">
+                    <button
+                      type="button"
+                      onClick={() => handleCheckPracticeAnswer(q, idx)}
+                      className="px-5 py-2 rounded-lg border border-[#0B6EFD] text-sm font-medium text-[var(--fg)] bg-transparent hover:bg-[#0B6EFD]/10 transition-colors cursor-pointer active:scale-95"
+                    >
+                      Check Answer
+                    </button>
                   </div>
-                  {practiceSolution.explanation ? (
-                    <div className="text-xs sm:text-sm text-[var(--text)] leading-relaxed">
-                      <MathText text={practiceSolution.explanation} />
-                    </div>
-                  ) : (
-                    <p className="text-xs sm:text-sm text-[var(--muted)] leading-relaxed">
-                      {practiceSolution.correctOptionIds.length > 0 ? (
-                        <>
-                          Correct answer:{' '}
-                          <strong className="text-[var(--fg)]">
-                            {currentQuestion.options
-                              .filter((o) => practiceSolution.correctOptionIds.includes(o.id))
-                              .map((o) => o.label)
-                              .join(', ')}
-                          </strong>
-                          . Step-by-step explanation has not been added for this exam file yet.
-                        </>
+                ) : null}
+
+                {/* Top-accented Status & How to Solve bar */}
+                {session.mode === 'practice' && isCheckedInPractice ? (
+                  <div
+                    className={`border-t-[3px] border-b border-b-[var(--border)] bg-[var(--surface-subtle)]/60 px-4 py-3.5 space-y-3 ${
+                      rec?.isCorrect === true
+                        ? 'border-t-[var(--success)]'
+                        : rec?.isCorrect === false
+                          ? 'border-t-[var(--danger)]'
+                          : 'border-t-[#0B6EFD]'
+                    }`}
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      {rec?.isCorrect === true ? (
+                        <p className="text-sm font-semibold text-[var(--success-strong)] flex items-center gap-2">
+                          <CheckCircle2 className="h-4 w-4 shrink-0" /> Answer submitted — Correct!
+                        </p>
+                      ) : rec?.isCorrect === false ? (
+                        <p className="text-sm font-semibold text-[var(--danger-strong)] flex items-center gap-2">
+                          <XCircle className="h-4 w-4 shrink-0" /> Answer submitted — Not quite right.
+                        </p>
                       ) : (
-                        'Step-by-step explanation has not been added for this question yet.'
+                        <p className="text-sm font-medium text-[var(--fg)] flex items-center gap-2">
+                          <Info className="h-4 w-4 shrink-0 text-[#0B6EFD]" /> Answer submitted.
+                        </p>
                       )}
-                    </p>
-                  )}
-                </div>
-              ) : null}
-            </div>
-          ) : null}
 
-          {/* Navigation Footer */}
-          <div className="pt-2 flex flex-wrap items-center justify-between gap-2">
-            <Button
-              variant="outline"
-              disabled={safeIndex <= 0}
-              onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-            >
-              <ChevronLeft className="h-4 w-4" /> Previous
+                      <button
+                        type="button"
+                        onClick={() => handleRetryPracticeQuestion(q, idx)}
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--muted)] hover:text-[var(--fg)] cursor-pointer transition-colors"
+                      >
+                        <RotateCcw className="h-3.5 w-3.5" /> Retry Question
+                      </button>
+                    </div>
+
+                    {practiceSolution ? (
+                      <div className="rounded-lg bg-[var(--panel)] border border-[var(--border)] p-3.5 space-y-1.5">
+                        <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[#0B6EFD] dark:text-[var(--accent)]">
+                          <Lightbulb className="h-3.5 w-3.5" />
+                          <span>How to Solve</span>
+                        </div>
+                        {practiceSolution.explanation ? (
+                          <div className="text-xs sm:text-sm text-[var(--text)] leading-relaxed">
+                            <MathText text={practiceSolution.explanation} />
+                          </div>
+                        ) : (
+                          <p className="text-xs sm:text-sm text-[var(--muted)] leading-relaxed">
+                            {practiceSolution.correctOptionIds.length > 0 ? (
+                              <>
+                                Correct answer:{' '}
+                                <strong className="text-[var(--fg)]">
+                                  {q.options
+                                    .filter((o) => practiceSolution.correctOptionIds.includes(o.id))
+                                    .map((o) => o.label)
+                                    .join(', ')}
+                                </strong>
+                                . Step-by-step explanation has not been added for this exam file yet.
+                              </>
+                            ) : (
+                              'Step-by-step explanation has not been added for this question yet.'
+                            )}
+                          </p>
+                        )}
+                      </div>
+                    ) : null}
+                  </div>
+                ) : null}
+              </section>
+            )
+          })}
+
+          {/* Bottom Finish & Submit Footer */}
+          <div className="p-5 sm:p-7 flex flex-wrap items-center justify-between gap-3 bg-[var(--surface-subtle)]/40 rounded-b-xl">
+            <span className="text-xs sm:text-sm text-[var(--muted)]">
+              Answered <strong>{answeredCount}</strong> of <strong>{totalQuestions}</strong>{' '}
+              questions
+            </span>
+            <Button variant="success" onClick={() => setConfirmSubmitOpen(true)}>
+              <Send className="h-4 w-4" /> Finish & Submit
             </Button>
-
-            <div className="flex items-center gap-2">
-              {safeIndex < totalQuestions - 1 ? (
-                <Button onClick={() => setCurrentIndex((i) => Math.min(totalQuestions - 1, i + 1))}>
-                  Next <ChevronRight className="h-4 w-4" />
-                </Button>
-              ) : (
-                <Button variant="success" onClick={() => setConfirmSubmitOpen(true)}>
-                  Finish & Submit
-                </Button>
-              )}
-            </div>
           </div>
         </div>
 
-        {/* Question Navigator */}
-        <Card padding="sm" className="lg:col-span-4 space-y-3">
+        {/* Sticky Question Navigator */}
+        <Card padding="sm" className="lg:col-span-4 lg:sticky lg:top-[185px] space-y-3">
           <h2 className="font-display font-semibold text-sm">Question Navigator</h2>
-          <div className="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5 max-h-[340px] overflow-y-auto pr-1">
+          <div className="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5 max-h-[360px] overflow-y-auto pr-1">
             {validQuestionIds.map((qId, idx) => {
               const rec = session.answers[qId]
               const isAnswered =
@@ -493,7 +516,7 @@ export function PracticeSessionPage() {
                 <button
                   key={qId}
                   type="button"
-                  onClick={() => setCurrentIndex(idx)}
+                  onClick={() => handleJumpToQuestion(idx)}
                   className={`relative h-9 rounded-full text-xs font-bold border transition-all cursor-pointer ${
                     active
                       ? 'bg-[var(--accent)] text-[var(--accent-fg)] border-[var(--accent)]'
