@@ -6,6 +6,7 @@ import {
   Clock,
   Flag,
   HelpCircle,
+  Info,
   Lightbulb,
   RotateCcw,
   Send,
@@ -231,43 +232,46 @@ export function PracticeSessionPage() {
       </Card>
 
       {/* Main Split: Question Card + Navigator */}
-      <div className="grid lg:grid-cols-12 gap-3 sm:gap-4 items-start">
-        <Card padding="none" className="lg:col-span-8 p-3.5 sm:p-5 space-y-3 sm:space-y-3.5 min-w-0">
-          <div className="flex items-center justify-between gap-2">
-            <div className="flex items-center gap-1.5 flex-wrap">
-              <Badge tone="primary">Q{safeIndex + 1}</Badge>
-              <Badge tone="neutral">
-                {currentQuestion.type === 'fill_blank'
-                  ? 'Fill in the Blank'
-                  : currentQuestion.type === 'multiple_select'
-                    ? 'Select all that apply'
-                    : currentQuestion.type === 'true_false'
-                      ? 'True / False'
-                      : 'Single Choice'}
-              </Badge>
-              <span className="text-[11px] text-[var(--muted)]">
-                p.{currentQuestion.sourcePage}
-              </span>
+      <div className="grid lg:grid-cols-12 gap-4 items-start">
+        <div className="lg:col-span-8 rounded-xl border border-[var(--border)] bg-[var(--panel)] p-5 sm:p-7 space-y-5 min-w-0 shadow-[var(--shadow-soft)]">
+          {/* Header: clean edX / HUST exam style */}
+          <div className="space-y-1.5">
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="font-display text-base sm:text-lg font-bold text-[var(--muted)] tracking-tight">
+                Question #{safeIndex + 1}
+              </h2>
+
+              <Button
+                size="xs"
+                variant={isFlagged ? 'danger' : 'ghost'}
+                onClick={() => toggleSessionFlag(session.id, currentQuestion.id)}
+              >
+                <Flag className={`h-3.5 w-3.5 ${isFlagged ? 'fill-current' : ''}`} />
+                {isFlagged ? 'Flagged' : 'Flag'}
+              </Button>
             </div>
 
-            <Button
-              size="xs"
-              variant={isFlagged ? 'danger' : 'ghost'}
-              onClick={() => toggleSessionFlag(session.id, currentQuestion.id)}
-            >
-              <Flag className={`h-3.5 w-3.5 ${isFlagged ? 'fill-current' : ''}`} />
-              {isFlagged ? 'Flagged' : 'Flag'}
-            </Button>
+            <p className="text-xs text-[var(--muted)]">
+              1 point possible (
+              {currentQuestion.type === 'fill_blank'
+                ? 'Fill in the blank'
+                : currentQuestion.type === 'multiple_select'
+                  ? 'Select all that apply'
+                  : currentQuestion.type === 'true_false'
+                    ? 'True / False'
+                    : 'Single choice'}
+              {session.mode === 'exam' ? ', results hidden' : ''} · p.{currentQuestion.sourcePage})
+            </p>
           </div>
 
           {/* Question Statement */}
-          <div className="text-sm sm:text-[15px] font-medium leading-relaxed text-[var(--text)] min-w-0 overflow-hidden">
+          <div className="text-[15px] leading-relaxed text-[var(--fg)] min-w-0 overflow-hidden">
             <MathText text={currentQuestion.text} />
           </div>
 
-          {/* Fill-in-the-Blank Input OR Answer Options */}
+          {/* Fill-in-the-Blank Input OR Clean Minimal Answer Options */}
           {currentQuestion.type === 'fill_blank' ? (
-            <div className="space-y-2.5">
+            <div className="space-y-2.5 max-w-lg">
               <label
                 htmlFor="fill-blank-answer"
                 className="block text-xs font-semibold uppercase tracking-wide text-[var(--muted)]"
@@ -290,12 +294,12 @@ export function PracticeSessionPage() {
                     handleCheckPracticeAnswer()
                   }
                 }}
-                className="text-base py-3"
+                className="rounded-lg text-sm py-2.5"
               />
               {isCheckedInPractice && practiceSolution?.acceptedTextAnswers?.length ? (
-                <div className="soft-inset p-3 text-sm">
-                  <span className="text-xs font-semibold uppercase tracking-wide text-[var(--success-strong)] block mb-1">
-                    Accepted Answer{practiceSolution.acceptedTextAnswers.length > 1 ? 's' : ''}
+                <div className="pt-1 text-sm">
+                  <span className="text-xs font-semibold text-[var(--success-strong)] block mb-1">
+                    Accepted Answer{practiceSolution.acceptedTextAnswers.length > 1 ? 's' : ''}:
                   </span>
                   <div className="flex flex-wrap gap-2">
                     {practiceSolution.acceptedTextAnswers.map((ans) => (
@@ -308,25 +312,20 @@ export function PracticeSessionPage() {
               ) : null}
             </div>
           ) : (
-            <div className="space-y-2">
-              {orderedOptions.map((opt, idx) => {
-                const displayLetter = String.fromCharCode(65 + idx)
+            <div className="space-y-1.5">
+              {orderedOptions.map((opt) => {
                 const isSelected = selectedIds.includes(opt.id)
                 const isCorrectOption = Boolean(
                   practiceSolution?.correctOptionIds.includes(opt.id),
                 )
 
-                let optionStyle =
-                  'bg-[var(--surface-subtle)] border-[var(--border)] hover:border-[var(--primary)]'
+                let rowStyle = 'hover:bg-[var(--surface-subtle)]'
                 if (isCheckedInPractice && practiceSolution) {
                   if (isCorrectOption) {
-                    optionStyle = 'bg-[var(--success-soft)] border-[var(--success)]'
+                    rowStyle = 'bg-[var(--success-soft)]/70'
                   } else if (isSelected && !isCorrectOption) {
-                    optionStyle = 'bg-[var(--danger-soft)] border-[var(--danger)]'
+                    rowStyle = 'bg-[var(--danger-soft)]/70'
                   }
-                } else if (isSelected) {
-                  optionStyle =
-                    'bg-[var(--primary-soft)] border-[var(--primary)] ring-1 ring-[var(--primary)]'
                 }
 
                 return (
@@ -334,33 +333,32 @@ export function PracticeSessionPage() {
                     key={opt.id}
                     type="button"
                     onClick={() => handleSelectOption(opt.id)}
-                    className={`w-full text-left flex items-start gap-2.5 px-3 py-2.5 sm:px-3.5 sm:py-3 rounded-xl border transition-all cursor-pointer min-w-0 ${optionStyle}`}
+                    className={`w-full text-left flex items-start gap-3 px-2.5 py-2 -mx-2.5 rounded-lg transition-colors cursor-pointer min-w-0 ${rowStyle}`}
                   >
-                    {/* Circle indicator for single answer, Square indicator for multiple select */}
+                    {/* Crisp checkbox (square) for multiple-select, radio (circle) for single-choice */}
                     <span
                       aria-hidden="true"
-                      className={`mt-0.5 h-4.5 w-4.5 shrink-0 border-2 flex items-center justify-center transition-colors ${
-                        currentQuestion.type === 'multiple_select' ? 'rounded-[5px]' : 'rounded-full'
+                      className={`mt-[3px] h-[18px] w-[18px] shrink-0 border flex items-center justify-center transition-colors ${
+                        currentQuestion.type === 'multiple_select' ? 'rounded-[4px]' : 'rounded-full'
                       } ${
                         isSelected
-                          ? 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-fg)]'
-                          : 'border-[var(--muted)]/55 bg-[var(--surface)]'
+                          ? 'border-[#0B6EFD] bg-[#0B6EFD] text-white'
+                          : 'border-[var(--muted)]/60 bg-[var(--panel)]'
                       }`}
                     >
                       {isSelected ? (
                         currentQuestion.type === 'multiple_select' ? (
-                          <Check className="h-3 w-3 stroke-[3]" />
+                          <Check className="h-3.5 w-3.5 stroke-[3]" />
                         ) : (
-                          <span className="h-1.5 w-1.5 rounded-full bg-[var(--accent-fg)]" />
+                          <span className="h-2 w-2 rounded-full bg-white" />
                         )
                       ) : null}
                     </span>
-                    <span className="text-xs font-bold text-[var(--muted)] mt-0.5 shrink-0">
-                      {displayLetter}.
-                    </span>
-                    <div className="flex-1 text-sm min-w-0">
+
+                    <div className="flex-1 text-sm sm:text-[15px] text-[var(--fg)] leading-relaxed min-w-0">
                       <MathText text={opt.text} />
                     </div>
+
                     {isCheckedInPractice && practiceSolution && isCorrectOption ? (
                       <CheckCircle2 className="h-5 w-5 text-[var(--success-strong)] shrink-0 mt-0.5" />
                     ) : null}
@@ -373,26 +371,58 @@ export function PracticeSessionPage() {
             </div>
           )}
 
-          {/* Practice Mode Immediate Feedback Panel (never shown in Exam Mode) */}
+          {/* Inline Check Answer button (clean outlined style like reference image) */}
+          {session.mode === 'practice' && !isCheckedInPractice ? (
+            <div className="pt-1">
+              <button
+                type="button"
+                onClick={handleCheckPracticeAnswer}
+                className="px-5 py-2 rounded-lg border border-[#0B6EFD] text-sm font-medium text-[var(--fg)] bg-transparent hover:bg-[#0B6EFD]/10 transition-colors cursor-pointer active:scale-95"
+              >
+                Check Answer
+              </button>
+            </div>
+          ) : null}
+
+          {/* Bottom Status & Explanation Bar (matching top-accented info bar) */}
           {session.mode === 'practice' && isCheckedInPractice ? (
-            <div ref={feedbackRef} className="soft-inset p-4 space-y-2.5">
-              {currentRecord?.isCorrect === true ? (
-                <p className="text-sm font-semibold text-[var(--success-strong)] flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4" /> Correct!
-                </p>
-              ) : currentRecord?.isCorrect === false ? (
-                <p className="text-sm font-semibold text-[var(--danger-strong)] flex items-center gap-1.5">
-                  <XCircle className="h-4 w-4" /> Not quite right — review the correct answer above.
-                </p>
-              ) : (
-                <p className="text-sm font-semibold text-[var(--muted)]">
-                  This question does not have a verified answer key yet, so it cannot be auto-graded.
-                </p>
-              )}
+            <div
+              ref={feedbackRef}
+              className={`border-t-[3px] border-b border-b-[var(--border)] bg-[var(--surface-subtle)]/60 px-4 py-3.5 space-y-3 ${
+                currentRecord?.isCorrect === true
+                  ? 'border-t-[var(--success)]'
+                  : currentRecord?.isCorrect === false
+                    ? 'border-t-[var(--danger)]'
+                    : 'border-t-[#0B6EFD]'
+              }`}
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                {currentRecord?.isCorrect === true ? (
+                  <p className="text-sm font-semibold text-[var(--success-strong)] flex items-center gap-2">
+                    <CheckCircle2 className="h-4 w-4 shrink-0" /> Answer submitted — Correct!
+                  </p>
+                ) : currentRecord?.isCorrect === false ? (
+                  <p className="text-sm font-semibold text-[var(--danger-strong)] flex items-center gap-2">
+                    <XCircle className="h-4 w-4 shrink-0" /> Answer submitted — Not quite right.
+                  </p>
+                ) : (
+                  <p className="text-sm font-medium text-[var(--fg)] flex items-center gap-2">
+                    <Info className="h-4 w-4 shrink-0 text-[#0B6EFD]" /> Answer submitted.
+                  </p>
+                )}
+
+                <button
+                  type="button"
+                  onClick={handleRetryPracticeQuestion}
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--muted)] hover:text-[var(--fg)] cursor-pointer transition-colors"
+                >
+                  <RotateCcw className="h-3.5 w-3.5" /> Retry Question
+                </button>
+              </div>
 
               {practiceSolution ? (
-                <div className="mt-2 rounded-2xl bg-[var(--panel)] border border-[var(--border)] p-3.5 space-y-1.5">
-                  <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[var(--accent)]">
+                <div className="rounded-lg bg-[var(--panel)] border border-[var(--border)] p-3.5 space-y-1.5">
+                  <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[#0B6EFD] dark:text-[var(--accent)]">
                     <Lightbulb className="h-3.5 w-3.5" />
                     <span>How to Solve</span>
                   </div>
@@ -420,17 +450,11 @@ export function PracticeSessionPage() {
                   )}
                 </div>
               ) : null}
-
-              <div className="pt-1">
-                <Button size="xs" variant="outline" onClick={handleRetryPracticeQuestion}>
-                  <RotateCcw className="h-3.5 w-3.5" /> Retry Question
-                </Button>
-              </div>
             </div>
           ) : null}
 
-          {/* Action Footer */}
-          <div className="pt-3 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
+          {/* Navigation Footer */}
+          <div className="pt-2 flex flex-wrap items-center justify-between gap-2">
             <Button
               variant="outline"
               disabled={safeIndex <= 0}
@@ -440,12 +464,6 @@ export function PracticeSessionPage() {
             </Button>
 
             <div className="flex items-center gap-2">
-              {session.mode === 'practice' && !isCheckedInPractice ? (
-                <Button variant="soft" onClick={handleCheckPracticeAnswer}>
-                  Check Answer
-                </Button>
-              ) : null}
-
               {safeIndex < totalQuestions - 1 ? (
                 <Button onClick={() => setCurrentIndex((i) => Math.min(totalQuestions - 1, i + 1))}>
                   Next <ChevronRight className="h-4 w-4" />
@@ -457,7 +475,7 @@ export function PracticeSessionPage() {
               )}
             </div>
           </div>
-        </Card>
+        </div>
 
         {/* Question Navigator */}
         <Card padding="sm" className="lg:col-span-4 space-y-3">
