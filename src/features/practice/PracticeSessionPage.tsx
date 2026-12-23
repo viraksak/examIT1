@@ -240,9 +240,9 @@ export function PracticeSessionPage() {
         </div>
       </Card>
 
-      {/* Main Split: Continuous Vertical Exam Sheet + Sticky Question Navigator */}
+      {/* Main Split: Continuous Vertical Exam Sheet + Question Navigator */}
       <div className="grid lg:grid-cols-12 gap-4 items-start">
-        <div className="lg:col-span-8 rounded-xl border border-[var(--border)] bg-[var(--panel)] divide-y divide-[var(--border)] min-w-0 shadow-[var(--shadow-soft)]">
+        <div className="lg:col-span-8 rounded-xl border border-[var(--border)] bg-[var(--panel)] min-w-0 shadow-[var(--shadow-soft)]">
           {validQuestionIds.map((qId, idx) => {
             const q = questionMap.get(qId)
             if (!q) return null
@@ -417,7 +417,7 @@ export function PracticeSessionPage() {
                   </div>
                 ) : null}
 
-                {/* Top-accented Status & How to Solve bar */}
+                {/* Clean horizontal accent line under every question (matching reference image) */}
                 {session.mode === 'practice' && isCheckedInPractice ? (
                   <div
                     className={`border-t-[3px] border-b border-b-[var(--border)] bg-[var(--surface-subtle)]/60 px-4 py-3.5 space-y-3 ${
@@ -483,7 +483,11 @@ export function PracticeSessionPage() {
                       </div>
                     ) : null}
                   </div>
-                ) : null}
+                ) : (
+                  <div className="pt-2">
+                    <div className="border-t-[2.5px] border-[#0B6EFD] w-full" />
+                  </div>
+                )}
               </section>
             )
           })}
@@ -500,10 +504,10 @@ export function PracticeSessionPage() {
           </div>
         </div>
 
-        {/* Sticky Question Navigator */}
+        {/* Question Navigator (no inner scroll) */}
         <Card padding="sm" className="lg:col-span-4 lg:sticky lg:top-[185px] space-y-3">
           <h2 className="font-display font-semibold text-sm">Question Navigator</h2>
-          <div className="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5 max-h-[360px] overflow-y-auto pr-1">
+          <div className="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5">
             {validQuestionIds.map((qId, idx) => {
               const rec = session.answers[qId]
               const isAnswered =
