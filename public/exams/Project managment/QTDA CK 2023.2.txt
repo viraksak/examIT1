@@ -1,0 +1,568 @@
+ĐỀ ÔN TẬP CUỐI KỲ – QUẢN TRỊ DỰ ÁN CNTT (20232)
+(Đã kiểm tra, tính toán lại các bài tập và đánh dấu đáp án đúng bằng *** [ĐÁP ÁN ĐÚNG] ***)
+
+======================================================================
+Question #9201be (Source: 1, 41)
+Trong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến.
+Tuy nhiên, đoạn hội thoại ngắn sau đây cho thấy cách trình bày của bạn Thành Nam bị thiếu 2 yếu tố là gì?
+
+Sếp: giao cho Thành Nam phụ trách phát triển tính năng Z1 và Z2.
+Thành Nam: Oh. Thủy đang phụ trách có mỗi 1 tính năng X1. Em thì đang phụ trách cả 3 tính năng Y1, Y2, Y3. Vì vậy em bận hơn...
+Sếp: (không thoải mái)
+
+- thiếu Describe
+- thiếu Express
+*** thiếu Specify [ĐÁP ÁN ĐÚNG] ***
+*** thiếu Consequences [ĐÁP ÁN ĐÚNG] ***
+(Giải thích: Nam đã mô tả tình hình (Describe) và giải thích mình bận hơn (Express), nhưng chưa đưa ra đề xuất cụ thể (Specify) và chưa phân tích hệ quả/ưu nhược điểm (Consequences).)
+
+----------------------------------------------------------------------
+Question #e0ba69 (Source: 6, 7, 22)
+Trong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến.
+Tuy nhiên, đoạn hội thoại ngắn sau đây cho thấy cách trình bày của bạn Minh Đức bị thiếu 2 yếu tố là gì?
+
+Sếp: Minh Đức làm ngay và luôn tính năng X1 và X2 mới.
+Minh Đức: "Em bận quá. Sếp giao cho người khác đi. Em không làm đâu."
+Sếp: (tức giận)
+
+- thiếu Describe
+*** thiếu Express [ĐÁP ÁN ĐÚNG] ***
+- thiếu Specify
+*** thiếu Consequences [ĐÁP ÁN ĐÚNG] ***
+(Giải thích: Đức đã mô tả trạng thái "em bận quá" (Describe) và nêu yêu cầu "giao người khác" (Specify), nhưng thiếu giải thích lý do/cảm xúc cụ thể (Express) và hệ quả (Consequences).)
+
+----------------------------------------------------------------------
+Question #e732b1 (Source: 70)
+Trong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến.
+Tuy nhiên, đoạn hội thoại ngắn sau đây cho thấy một lỗi phổ biến mà bạn Chiến đã mắc phải. Bạn Chiến bị thiếu 2 yếu tố là gì?
+
+Sếp: Nhiệm vụ phát triển sản phẩm X tôi giao cho cậu làm đến đâu rồi?
+Chiến: Việc 1 và 2 em đã làm xong. Việc 3 đang kẹt vì thiếu tiền, thiếu nhân sự, kỹ thuật hiểm, vậy phải làm thế nào?
+Sếp: Cậu chỉ có thể là thực thi công việc, chứ không thể trở thành người quản lý được.
+
+- thiếu Describe
+- thiếu Express
+*** thiếu Specify [ĐÁP ÁN ĐÚNG] ***
+*** thiếu Consequences [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #9e3756 / #906406 / #8376b3 (Source: 1, 4, 5, 60, 66, 67)
+Công ty TCIOS thực hiện một dự án IT có 3 module BACK-END, FRONT-END và IOT. Thời gian ước lượng cho mỗi hoạt động là như sau:
+1. Module BACK-END: O = 5 ngày, M = 7 ngày, P = 9 ngày.
+2. Module FRONT-END: O = 4 ngày, M = 6 ngày, P = 8 ngày.
+3. Module IOT: O = 3 ngày, M = 5 ngày, P = 7 ngày.
+Biết rằng chi phí lao động là 500000 vnđ mỗi ngày.
+Hãy tính toán chi phí ước lượng của dự án này bằng phương pháp ước lượng 3 điểm (PERT). Lưu ý chỉ viết đáp án dạng số nguyên.
+
+*** Answer: 9000000 vnd [ĐÁP ÁN ĐÚNG] ***
+(Cách tính:
+- E_BE = (5 + 4*7 + 9) / 6 = 7 ngày
+- E_FE = (4 + 4*6 + 8) / 6 = 6 ngày
+- E_IOT = (3 + 4*5 + 7) / 6 = 5 ngày
+- Tổng thời gian = 7 + 6 + 5 = 18 ngày
+- Tổng chi phí = 18 * 500,000 = 9,000,000 vnđ)
+
+----------------------------------------------------------------------
+Question #4df115 (Source: 15, 19)
+Công ty TCIOS tính toán chi phí cho dự án web xephang.online. Họ xác định tình huống bình thường cần 200 triệu để làm sản phẩm. Với khung chi phí đó, TCIOS áp dụng phương pháp ước lượng chi phí 3 điểm (Three-point estimating) để tính toán tiếp:
+- Nếu may mắn dự án kế thừa được nhiều từ dự án trước, họ sẽ giảm được 50 triệu chi phí văn phòng và lương, và trích từ đó để tạo phần thưởng 30 triệu cho dev.
+- Nếu dự án bị muộn, họ phải chi trả thêm 80 triệu.
+Hỏi chi phí dự án được xác định là bao nhiêu triệu? (Ví dụ điền 200)
+
+*** Answer: 210 [ĐÁP ÁN ĐÚNG] ***
+(Cách tính:
+- Chi phí bình thường (M) = 200 triệu
+- Chi phí lạc quan (O) = 200 - 50 + 30 = 180 triệu
+- Chi phí bi quan (P) = 200 + 80 = 280 triệu
+- Theo PERT (Beta distribution): E = (180 + 4*200 + 280) / 6 = 1260 / 6 = 210 triệu)
+
+----------------------------------------------------------------------
+Question #972158 (Source: 42, 64)
+Công ty TCIOS tính toán chi phí cho dự án web xephang.online. Họ xác định tình huống bình thường cần 180 triệu để làm sản phẩm. Với khung chi phí đó, TCIOS áp dụng phương pháp ước lượng chi phí 3 điểm (Three-point estimating) để tính toán tiếp:
+- Nếu may mắn dự án kế thừa được nhiều từ dự án trước, họ sẽ giảm được 40 triệu chi phí văn phòng và lương, và trích từ đó để tạo phần thưởng 30 triệu cho dev.
+- Nếu dự án bị muộn, họ phải chi trả thêm 70 triệu.
+Hỏi chi phí dự án được xác định là bao nhiêu triệu? (Ví dụ điền 170)
+
+*** Answer: 190 [ĐÁP ÁN ĐÚNG] ***
+(Cách tính:
+- M = 180; O = 180 - 40 + 30 = 170; P = 180 + 70 = 250
+- E = (170 + 4*180 + 250) / 6 = 1140 / 6 = 190 triệu)
+
+----------------------------------------------------------------------
+Question #68d71d (Source: 14, 15)
+Công ty TCIOS đang thực hiện một dự án IT mới. Dự án này có kế hoạch hoàn thành trong vòng 8 tháng với tổng dự toán chi phí là 600 triệu vnđ. Sau 4 tháng, công ty đã chi tiêu 300 triệu vnd và hoàn thành được 40% tổng số công việc của dự án. Giả định rằng mọi đường chi phí, tiến độ đều tuyến tính. Vậy nếu tình trạng này tiếp tục duy trì thì:
+
+- Chi phí dự kiến khi kết thúc cả dự án sẽ vượt ngân sách ban đầu bao nhiêu triệu vnd?
+*** Answer: 150 [ĐÁP ÁN ĐÚNG] ***
+(Cách tính: BAC = 600, AC = 300, EV = 40% * 600 = 240. CPI = EV/AC = 240/300 = 0.8. EAC = BAC/CPI = 600/0.8 = 750 triệu. Vượt ngân sách = 750 - 600 = 150 triệu.)
+
+- Hoàn thành sớm/muộn so với kế hoạch ban đầu bao nhiêu tháng?
+*** Answer: 2 [ĐÁP ÁN ĐÚNG] ***
+(Cách tính: 4 tháng hoàn thành 40% => 100% mất 4 / 0.4 = 10 tháng. Muộn hơn kế hoạch = 10 - 8 = 2 tháng.)
+
+----------------------------------------------------------------------
+Question #e283ab (Source: 68)
+Công ty TCIOS đang thực hiện một dự án IT mới. Dự án này có kế hoạch hoàn thành trong vòng 7 tháng với tổng dự toán chi phí là 600 triệu vnd. Sau đúng 7 tháng, công ty chi tiêu 350 triệu vnd và hoàn thành được 70% tổng số công việc của dự án. Giả định rằng mọi đường chi phí, tiến độ đều tuyến tính. Vậy nếu tình trạng này tiếp tục duy trì thì:
+
+- Chi phí dự kiến khi kết thúc cả dự án sẽ tiết kiệm/thấp hơn so với ngân sách ban đầu bao nhiêu triệu vnd?
+*** Answer: 100 [ĐÁP ÁN ĐÚNG] ***
+(Cách tính: EAC = 350 / 0.7 = 500 triệu. Tiết kiệm = 600 - 500 = 100 triệu.)
+
+- Hoàn thành muộn hơn so với kế hoạch ban đầu bao nhiêu tháng?
+*** Answer: 3 [ĐÁP ÁN ĐÚNG] ***
+(Cách tính: 7 tháng hoàn thành 70% => 100% mất 10 tháng. Muộn hơn = 10 - 7 = 3 tháng.)
+
+----------------------------------------------------------------------
+Question #de8f12 (Source: 23, 30)
+Công ty TCIOS đã thu thập được bảng đánh giá KPI tốc độ lập trình của các thành viên như sau:
+- Kiên: Python 180 dòng/ngày, Java 150 dòng/ngày
+- Thành: Python 200 dòng/ngày, Java 50 dòng/ngày
+- Tiến: Python 120 dòng/ngày, Java 200 dòng/ngày
+- Thống kê lỗi bình quân: Python 4 lỗi/100 lệnh, Java 3 lỗi/100 lệnh
+Vậy tất cả thành viên này cùng lập trình một dự án nào đó trong 30 ngày bằng ngôn ngữ Python thì ước lượng dự án này sẽ mắc bao nhiêu lỗi?
+
+*** Answer: 600 [ĐÁP ÁN ĐÚNG] ***
+(Cách tính: Tổng dòng lệnh/ngày Python = 180 + 200 + 120 = 500 dòng/ngày. Sau 30 ngày = 15,000 dòng. Số lỗi = 15,000 * 4 / 100 = 600 lỗi.)
+
+----------------------------------------------------------------------
+Question #389e15 (Source: 34, 39)
+Cho bảng các công việc cần làm của một dự án (Critical path):
+A (2, —), B (3, A), C (4, A), D (2, B), E (5, C,D), F (2, B,C), G (1, D,E), H (2, F,G), I (2, H).
+Hãy xác định số ngày làm việc của đường critical path?
+
+*** Answer: 16 [ĐÁP ÁN ĐÚNG] ***
+(Đường găng: A(2) -> C(4) -> E(5) -> G(1) -> H(2) -> I(2) = 16 ngày.)
+
+----------------------------------------------------------------------
+Question #e3498b (Source: 42, 70)
+Cho bảng các công việc cần làm của một dự án (Critical path):
+A (2, —), B (4, A), C (1, A), D (1, A,B), E (3, C), F (3, D,E), End (—, C,F).
+Hãy xác định số ngày làm việc của đường critical path?
+
+*** Answer: 10 [ĐÁP ÁN ĐÚNG] ***
+(Đường găng: A(2) -> B(4) -> D(1) -> F(3) = 10 ngày.)
+
+----------------------------------------------------------------------
+Question #abb56 / #a280a4 (Source: 2, 28, 44)
+Hãy giải thích tại sao Ước lượng dự án ở giai đoạn sau của dự án - Thiết kế hệ thống/System Design - có độ chính xác cao, nhưng thường ít ảnh hưởng tới kinh phí toàn bộ dự án?
+
+- Vì nhằm tính toán các công việc kỹ thuật, không phải tính kinh phí dự án.
+- Vì người thực hiện là các lập trình viên, không phải người có chuyên môn về kinh tế.
+*** Vì cần nhiều nguồn lực để thực hiện, nên thường xảy ra khi hợp đồng dự án đã được thực hiện, giá trị hợp đồng đã xác định. [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #2799 (Source: 63)
+Hãy giải thích tại sao Ước lượng dự án ở giai đoạn đầu của dự án (Giới thiệu công việc/Business Talk) lại có độ chính xác thấp, nhưng vẫn phải thực hiện?
+
+*** Vì thời gian chuẩn bị rất ngắn, mọi thông tin đều rất sơ lược [ĐÁP ÁN ĐÚNG] ***
+- Vì người thực hiện không phải thành viên chủ chốt
+- Vì giai đoạn đầu bàn về kinh doanh/business, không cần ước lượng
+
+----------------------------------------------------------------------
+Question #ea7094 (Source: 5, 19)
+Một cửa hàng bán quần áo đề nghị công ty TCIOS xây dựng cho họ website giới thiệu sản phẩm. Công ty nhận thấy rằng trước đây đã từng làm website quần áo với giá 74 triệu. Do ảnh hưởng Covid-19, TCIOS cân nhắc giảm giá rồi đề xuất chi phí cho dự án này là 68 triệu. Đây là kỹ thuật ước lượng nào?
+
+- Bottom-up / Ước lượng chi tiết từ dưới lên
+*** Analogous / Ước lượng tương tự [ĐÁP ÁN ĐÚNG] ***
+- Parametric / Ước lượng có tham số hiệu chỉnh
+- Three-point estimating / PERT / Ước lượng 3 điểm
+
+----------------------------------------------------------------------
+Question #9cb742 (Source: 71)
+Một cửa hàng bán máy tính đề nghị công ty TCIOS xây dựng cho họ website giới thiệu sản phẩm. Công ty TCIOS phân tích rất kỳ công từng tính năng, vẽ các loại sơ đồ UML rất chi tiết... rồi dựa vào đó tính toán giá thành sản phẩm cho chính xác và chặt chẽ. Cuối cùng TCIOS chốt lại giá trị hợp đồng là 96 triệu. Kỹ thuật ước lượng này là gì?
+
+*** Bottom-up / Ước lượng chi tiết từ dưới lên [ĐÁP ÁN ĐÚNG] ***
+- Analogous / Ước lượng tương tự
+- Parametric / Ước lượng có tham số hiệu chỉnh
+- Three-point estimating / PERT / Ước lượng 3 điểm
+
+----------------------------------------------------------------------
+Question #152664 (Source: 3, 18)
+Công ty TCIOS phát triển một phần mềm được đặt hàng dành riêng cho 1 khách hàng. Khi chuẩn bị hoàn thiện sản phẩm, TCIOS gửi phiên bản alpha1 cho khách hàng để đánh giá và dùng thử, khách hàng gửi về 50 lỗi. TCIOS sửa lỗi rồi lại gửi phần mềm phiên bản alpha2 cho khách hàng dùng thử, khách lại gửi về 46 lỗi.
+Hỏi nguồn lực được sử dụng để khắc phục các lỗi nói trên thuộc về giai đoạn nào của quản lý dự án?
+
+*** Thực hiện [ĐÁP ÁN ĐÚNG] ***
+- Giám sát và Điều khiển
+- Khởi tạo dự án
+- Đóng
+- Lập kế hoạch
+
+----------------------------------------------------------------------
+Question #707764 (Source: 3, 26)
+Loại chi phí nào KHÔNG liên quan khi ước lượng chi phí phát triển sản phẩm phần mềm?
+
+- Chi phí máy móc thiết bị
+*** Chi phí quảng cáo tiếp thị [ĐÁP ÁN ĐÚNG] ***
+- Chi phí đào tạo kỹ năng liên quan cho các lập trình viên
+- Chi phí vận chuyển bàn giao sản phẩm
+
+----------------------------------------------------------------------
+Question #e07a55 / #763607 (Source: 12, 13, 20, 50, 58)
+Công ty TCIOS đã xây dựng được hệ thống nhận dạng ảnh CCCD, Thẻ sinh viên... "Cứ trong 10000 ảnh, mà nhận dạng sai 2 bức ảnh thì chúng tôi sẽ bồi thường 20 triệu cho mỗi lần sai."
+Biên bản trên cho thấy TCIOS đang áp dụng kỹ thuật đối phó rủi ro nào?
+
+- Avoid / Tránh
+- Mitigate / Giảm
+*** Accept / Chấp nhận [ĐÁP ÁN ĐÚNG] ***
+- Transfer / Chuyển
+
+----------------------------------------------------------------------
+Question (Unlabeled Risk Response) (Source: 54)
+Triển khai 2 hệ thống đồng thời kiểu fail-over để sẵn sàng chuyển truy cập sang hệ thống dự phòng khi có sự cố. Đây là kỹ thuật đối phó rủi ro nào?
+
+- Transfer / Chuyển
+- Accept / Chấp nhận
+*** Mitigate / Giảm [ĐÁP ÁN ĐÚNG] ***
+- Avoid / Tránh
+
+----------------------------------------------------------------------
+Question #565fed (Source: 24)
+1. Bổ sung thêm 2 ngày tập huấn sử dụng phần mềm. Sự kiện này nghĩa là gì?
+  *** Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] ***
+  - Khách hàng đã thay đổi phạm vi sản phẩm
+2. Thực hiện bổ sung 300 testcase. Sự kiện này nghĩa là gì?
+  *** Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] ***
+  - Khách hàng đã thay đổi phạm vi sản phẩm
+
+----------------------------------------------------------------------
+Question #16d0fa / #3c755c (Source: 57, 61)
+1. Bổ sung thêm các báo cáo chi tiết về các lần kiểm thử, mô tả lỗi và cách giải quyết. Sự kiện này nghĩa là gì?
+  *** Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] ***
+  - Khách hàng đã thay đổi phạm vi sản phẩm
+2. Làm cho sản phẩm chạy đa nền tảng. Sự kiện này nghĩa là gì?
+  - Khách hàng đã thay đổi phạm vi quản lý dự án
+  *** Khách hàng đã thay đổi phạm vi sản phẩm [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #5f6be4 (Source: 10, 30)
+Một số người biết python, số còn lại biết java. Nhóm dự án quyết định: Lựa chọn ngôn ngữ java. Thành viên nào chưa biết thì tự học thêm. Đây là giải quyết mâu thuẫn kiểu nào?
+
+- Phục tùng
+- Tránh
+- Thỏa hiệp
+*** Cạnh tranh [ĐÁP ÁN ĐÚNG] *** (Hoặc Thỏa hiệp nếu xét theo ngữ cảnh buộc một phía theo; trong PMBOK ép buộc dùng 1 lựa chọn của 1 bên là Forcing/Cạnh tranh)
+- Pha trộn, hợp tác
+
+----------------------------------------------------------------------
+Question #746876 (Source: 62, 64)
+Lớp lõi thuật toán viết bằng python, lớp vỏ giao diện viết bằng java để phù hợp về nhân sự. Đây là giải quyết mâu thuẫn kiểu nào?
+
+*** Pha trộn, hợp tác [ĐÁP ÁN ĐÚNG] ***
+- Cạnh tranh
+- Phục tùng
+- Tránh
+- Thỏa hiệp
+
+----------------------------------------------------------------------
+Question #c48335 & #c58189 (Source: 33, 36, 53, 65)
+SMART là viết tắt của các chữ cái nào?
+*** - S: Specific [ĐÁP ÁN ĐÚNG] ***
+*** - M: Measurable [ĐÁP ÁN ĐÚNG] ***
+*** - A: Attainable / Achievable [ĐÁP ÁN ĐÚNG] ***
+*** - R: Realistic / Relevant [ĐÁP ÁN ĐÚNG] ***
+*** - T: Time-bound [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #1497 (Source: 2, 31)
+Yếu tố cơ hội trong dự án là (SWOT - Opportunities - yếu tố BÊN NGOÀI tích cực):
+
+*** Chưa ai cung cấp sản phẩm hay dịch vụ cụ thể này ra thị trường [ĐÁP ÁN ĐÚNG] ***
+*** Ít đối thủ cạnh tranh mạnh trong lĩnh vực [ĐÁP ÁN ĐÚNG] ***
+*** Nhu cầu mới nổi cho sản phẩm hoặc dịch vụ mà doanh nghiệp đã biết được [ĐÁP ÁN ĐÚNG] ***
+- Quản lý dự án giỏi, có khả năng tuyển người trong thời gian ngắn (Strengths - bên trong)
+- Lượng khách hàng trung thành tạo tiền đề cho sự mở rộng và phát triển (Strengths - bên trong)
+
+----------------------------------------------------------------------
+Question #c86462 (Source: 49, 67)
+Yếu tố điểm mạnh trong dự án là (SWOT - Strengths - yếu tố BÊN TRONG tích cực):
+
+*** Những việc doanh nghiệp bạn làm tốt [ĐÁP ÁN ĐÚNG] ***
+*** Những tố chất khiến bạn nổi bật hơn đối thủ [ĐÁP ÁN ĐÚNG] ***
+*** Nguồn lực nội bộ như kỹ năng nghề nghiệp, kiến thức chuyên môn [ĐÁP ÁN ĐÚNG] ***
+*** Các tài sản hữu hình như máy móc, thiết bị tiên tiến [ĐÁP ÁN ĐÚNG] ***
+*** Các tài sản vô hình như kỹ thuật độc quyền, bằng phát minh, sáng chế [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #fd5bcf (Source: 56)
+Yếu tố điểm yếu trong dự án là (SWOT - Weaknesses - yếu tố BÊN TRONG tiêu cực):
+
+*** Những khía cạnh hay chuyên môn doanh nghiệp làm chưa tốt [ĐÁP ÁN ĐÚNG] ***
+*** Những việc đối thủ làm tốt hơn bạn [ĐÁP ÁN ĐÚNG] ***
+*** Những nguồn lực bị giới hạn so với đối thủ [ĐÁP ÁN ĐÚNG] ***
+*** Những yếu điểm trong nội bộ [ĐÁP ÁN ĐÚNG] ***
+*** Những điểm cần cải thiện của đội ngũ [ĐÁP ÁN ĐÚNG] ***
+- Những điều khoản hợp đồng mua bán chưa rõ ràng (Rủi ro/Threats)
+
+----------------------------------------------------------------------
+Question #6da782 (Source: 28, 35)
+Yếu tố nguy cơ trong dự án là (SWOT - Threats - yếu tố BÊN NGOÀI tiêu cực):
+
+*** Có những đối thủ mạnh, đối thủ mới nổi [ĐÁP ÁN ĐÚNG] ***
+*** Nhu cầu mới nổi cho sản phẩm hoặc dịch vụ nhưng không nắm bắt [ĐÁP ÁN ĐÚNG] ***
+- Nguồn lực hữu hạn khó đảm bảo thực thi dự án (Weakness)
+- Nguy cơ thiếu vốn (Weakness/Risk nội bộ)
+*** Khả năng chấp nhận sản phẩm của dự án trong thị trường [ĐÁP ÁN ĐÚNG] ***
+- Khả năng về trình độ kỹ thuật, khoa học công nghệ để đảm bảo chất lượng của sản phẩm
+*** Sản phẩm có thể lỗi thời trước khi ra thị trường [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #d55 / #a8b582 (Source: 3, 29, 31, 68)
+Khởi tạo dự án:
+*** Là quy trình đầu tiên trong dự án [ĐÁP ÁN ĐÚNG] ***
+*** Cần xác định mục đích của dự án [ĐÁP ÁN ĐÚNG] ***
+*** Cần xác định tuyên ngôn của dự án [ĐÁP ÁN ĐÚNG] ***
+*** Có sự giao tiếp giữa các bên liên quan trong dự án [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #56 (Source: 29, 31, 32)
+Khởi tạo dự án là tiến trình để dự án được xét duyệt có đầu vào là:
+*** Quy trình nghiệp vụ [ĐÁP ÁN ĐÚNG] ***
+*** Môi trường doanh nghiệp [ĐÁP ÁN ĐÚNG] ***
+*** Điều kiện làm việc [ĐÁP ÁN ĐÚNG] ***
+*** Quy trình tổ chức [ĐÁP ÁN ĐÚNG] ***
+- Công cụ, kĩ thuật
+
+----------------------------------------------------------------------
+Question #34fd07 / #2c3703 (Source: 35, 39, 43)
+Khởi tạo dự án:
+*** Thực hiện việc định nghĩa một dự án mới hoặc một phát sinh (hoặc trộn lẫn) mới của một dự án có sẵn [ĐÁP ÁN ĐÚNG] ***
+*** Cần xác định yêu cầu dự án [ĐÁP ÁN ĐÚNG] ***
+*** Cần xác định mức độ ưu tiên của dự án [ĐÁP ÁN ĐÚNG] ***
+*** Phân tích các yêu cầu đầu tư [ĐÁP ÁN ĐÚNG] ***
+*** Phân công trách nhiệm cho các bộ phận thực hiện [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #d26b8c / #8689e1 (Source: 6, 38, 56)
+Lập kế hoạch dự án:
+*** Thiết lập phạm vi công việc của dự án [ĐÁP ÁN ĐÚNG] ***
+*** Cần xác định yêu cầu dự án [ĐÁP ÁN ĐÚNG] ***
+- Điều chỉnh mục tiêu của dự án
+*** Xác định đường đi tới mục tiêu của dự án [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #a (Triển khai dự án) (Source: 48, 52)
+Triển khai dự án:
+*** Thực hiện hoàn thành các công việc [ĐÁP ÁN ĐÚNG] ***
+*** Mục đích đảm bảo các yêu cầu của dự án [ĐÁP ÁN ĐÚNG] ***
+*** Cần có việc giám sát và kiểm soát trong quá trình triển khai [ĐÁP ÁN ĐÚNG] ***
+*** Triển khai dự án cần rà soát và điều chỉnh lại tiến độ [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #6 (Source: 17, 29, 32)
+Dự án có đặc điểm nào sau đây:
+*** Có tính tạm thời [ĐÁP ÁN ĐÚNG] ***
+*** Tạo ra một sản phẩm hoặc dịch vụ hoặc kết quả [ĐÁP ÁN ĐÚNG] ***
+*** Có tính đơn nhất [ĐÁP ÁN ĐÚNG] ***
+- Các dự án khác nhau có mục đích và phạm vi khác nhau
+
+----------------------------------------------------------------------
+Question #200008 (Source: 57)
+Các dự án khác nhau có thể vì lý do nào:
+*** Người thực hiện mới [ĐÁP ÁN ĐÚNG] ***
+*** Thời gian bắt đầu và kết thúc khác nhau [ĐÁP ÁN ĐÚNG] ***
+*** Có mục đích và hoạt động khác nhau [ĐÁP ÁN ĐÚNG] ***
+*** Có sản phẩm mới [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #329874 (Source: 9, 37)
+Tiểu dự án và dự án có những đặc điểm nào:
+*** Đều có mục tiêu và kết quả đầu ra [ĐÁP ÁN ĐÚNG] ***
+*** Đều có phạm vi, nguồn nhân lực [ĐÁP ÁN ĐÚNG] ***
+*** Đều có lịch trình, chi phí [ĐÁP ÁN ĐÚNG] ***
+- Ước lượng rủi ro sẽ được thực hiện ở tiểu dự án, phân tích rủi ro sẽ được thực hiện ở dự án
+
+----------------------------------------------------------------------
+Question #ecf0cc (Source: 9, 23)
+Lựa chọn mục tiêu của dự án dựa trên yếu tố (SWOT):
+*** Điểm mạnh cần được sử dụng làm nền tảng [ĐÁP ÁN ĐÚNG] ***
+*** Điểm yếu cần được sửa chữa, thay thế hoặc chấm dứt [ĐÁP ÁN ĐÚNG] ***
+*** Các cơ hội cần được tận dụng, ưu tiên và nắm bắt kịp thời [ĐÁP ÁN ĐÚNG] ***
+*** Các nguy cơ cần được lên phương án giải quyết [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #20aca3 (Source: 7, 22, 36)
+Tuyên ngôn dự án bao gồm:
+*** Mục đích [ĐÁP ÁN ĐÚNG] ***
+*** Các mục tiêu cụ thể [ĐÁP ÁN ĐÚNG] ***
+*** Các yêu cầu [ĐÁP ÁN ĐÚNG] ***
+*** Các mốc thời gian [ĐÁP ÁN ĐÚNG] ***
+- Bản kế hoạch
+
+----------------------------------------------------------------------
+Question #7696fa / #d9cedc (Source: 12, 13, 33, 66, 69)
+Các mục tiêu của dự án:
+*** Được xác định và viết rõ ràng trong tuyên ngôn dự án [ĐÁP ÁN ĐÚNG] ***
+*** Các mục tiêu có sự hỗ trợ lẫn nhau [ĐÁP ÁN ĐÚNG] ***
+*** Mục tiêu là cụ thể và phải thực hiện được [ĐÁP ÁN ĐÚNG] ***
+*** Có mốc thời gian cụ thể [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #527400 / #00a5e5 (Source: 17, 27, 53)
+Quản lý dự án giúp cho việc:
+- Xây dựng một nhóm thực hiện và một đội thực hiện dự án.
+- Xác định và đánh giá yêu cầu.
+*** Xây dựng các cấu trúc phân chia công việc [ĐÁP ÁN ĐÚNG] ***
+*** Lập dự toán dự án và tiến độ dự án. [ĐÁP ÁN ĐÚNG] ***
+*** Tạo ra kế hoạch dự án. [ĐÁP ÁN ĐÚNG] ***
+*** Quản lý kiểm soát thay đổi của dự án. [ĐÁP ÁN ĐÚNG] ***
+- Hoàn thành dự án với chiến lược chặt chẽ.
+
+----------------------------------------------------------------------
+Question #5e2955 / #998200 (Source: 14, 38, 63)
+Chọn phát biểu đúng về quản lý dự án:
+*** Người quản lý dự án là trung tâm kết nối [ĐÁP ÁN ĐÚNG] ***
+*** Quản lý dự án là một công việc toàn thời gian [ĐÁP ÁN ĐÚNG] ***
+*** Người quản lý dự án phải biết về vòng đời dự án [ĐÁP ÁN ĐÚNG] ***
+- Vai trò của người quản lý dự án trong việc thực hiện dự án trong các giai đoạn vòng đời là khác nhau
+- Người lãnh đạo thay người quản lý phải nhận ra sự phức tạp của môi trường
+*** Các dự án thất bại chủ yếu đến từ nguyên nhân quản lý [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #194361 / #611d87 (Source: 8, 20, 46)
+Người quản lý dự án cần:
+*** Giữ đúng kế hoạch [ĐÁP ÁN ĐÚNG] ***
+*** Bắt buộc hoàn thành sản phẩm trong phạm vi ngân sách [ĐÁP ÁN ĐÚNG] ***
+*** Đáp ứng yêu cầu của khách hàng [ĐÁP ÁN ĐÚNG] ***
+- Tập trung vào chất lượng của sản phẩm
+- Chú trọng đến kết quả kinh doanh sản phẩm
+
+----------------------------------------------------------------------
+Question #7bcd45 (Source: 6, 47)
+Kỹ năng lãnh đạo là:
+*** Đưa ra mục tiêu và tập hợp các cá nhân để hoàn thành mục tiêu đó [ĐÁP ÁN ĐÚNG] ***
+*** Tìm ra những nhân tố đặc thù [ĐÁP ÁN ĐÚNG] ***
+*** Định hướng về tương lai [ĐÁP ÁN ĐÚNG] ***
+*** Hợp nhất các thành viên [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #eafbee (Source: 11, 24)
+Kỹ năng quản lý là:
+*** Hiểu và kiểm soát các thành viên [ĐÁP ÁN ĐÚNG] ***
+*** Quản lý thành viên và nhiệm vụ cần thực hiện [ĐÁP ÁN ĐÚNG] ***
+*** Tuân theo các bước "Plan-Do-Check-Act" [ĐÁP ÁN ĐÚNG] ***
+- Tìm ra đặc trưng ở các thành viên và khai thác chúng
+
+----------------------------------------------------------------------
+Question #3c1c49 / #63c1c4 (Source: 10, 40, 45)
+Phát biểu nào là đúng về người lãnh đạo và người quản lý:
+*** Người lãnh đạo hướng về tương lai còn người quản lý hướng về hiện tại [ĐÁP ÁN ĐÚNG] ***
+*** Người lãnh đạo chú trọng đến tầm nhìn còn người quản lý chú trọng về phần hỗ trợ [ĐÁP ÁN ĐÚNG] ***
+*** Lãnh đạo là sáng tạo, truyền cảm hứng còn quản lý là phân tích và gỡ rối [ĐÁP ÁN ĐÚNG] ***
+- Lãnh đạo cần tư duy có cấu trúc, quản lý cần có tư duy tiến bộ
+
+----------------------------------------------------------------------
+Question #d5bf3b / #bf3bfd (Source: 47, 51, 53)
+Các nhân tố được vận dụng trong quản lý:
+*** Là chân lý và kết quả thông qua kinh nghiệm và học tập [ĐÁP ÁN ĐÚNG] ***
+*** Được đo lường kĩ năng bằng hành động [ĐÁP ÁN ĐÚNG] ***
+- Là tài năng dựa trên bản năng và hành vi
+*** Giúp nhận biết các rủi ro để có cách hành xử phù hợp [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #e37718 (Source: 8, 16, 20)
+Sự phân lớp của thành công theo mức độ từ cao xuống thấp:
+*** Thành công về cơ hội phát triển - Thành công về kinh tế, lợi nhuận - Thành công về kinh nghiệm, tri thức - Thành công về chất lượng, giá thành và chuyển giao [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #865599 (Source: 65)
+Thành công của dự án và các bên liên quan:
+*** Đáp ứng nhu cầu của các bên liên quan [ĐÁP ÁN ĐÚNG] ***
+*** Đáp ứng các kỳ vọng của các bên liên quan trong phạm vi, chi phí, thời gian và chất lượng [ĐÁP ÁN ĐÚNG] ***
+*** Đạt được mục tiêu trong thời gian và ngân sách được phân bổ để làm hài lòng tất cả các bên liên quan [ĐÁP ÁN ĐÚNG] ***
+- Đáp ứng các yêu cầu đã xác định lẫn các yêu cầu chưa xác định của dự án
+
+----------------------------------------------------------------------
+Question #2a9ee5 / #e52a9e (Source: 16, 25, 54)
+Trong 5 giai đoạn/tiến trình của quản lý dự án theo PMBOK, giai đoạn nào thường tiêu tốn nhiều ngân sách (tiền) nhất?
+*** Executing - Thực hiện [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #c25fda (Source: 25)
+Trong 5 giai đoạn/tiến trình của quản lý dự án theo PMBOK, giai đoạn nào có thời gian thực hiện lâu nhất?
+*** Monitoring and Controlling - Giám sát và Điều khiển [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #90b766 / #26770f (Source: 46, 61)
+Trong 5 giai đoạn tiến trình của quản lý dự án theo PMBOK, giai đoạn nào tiềm ẩn rủi ro nhiều nhất?
+*** Executing - Thực hiện [ĐÁP ÁN ĐÚNG] *** (Hoặc Initiation ở góc độ bất định cao nhất; trong bài tập PMBOK/đề thi, giai đoạn Thực hiện (Executing) tiêu tốn nguồn lực lớn nhất và rủi ro xảy ra nhiều nhất khi triển khai)
+
+----------------------------------------------------------------------
+Question #2a8a20 (Source: 37)
+Khẳng định nào sau đây là sai:
+*** Chương trình thường tạo ra một kết quả đầu ra và sau đó sẽ kết thúc [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #b05f6 / #1fe03b (Source: 45, 48, 52)
+Khẳng định nào sau đây là đúng:
+*** Chương trình (programme) là một nhóm các dự án [ĐÁP ÁN ĐÚNG] ***
+*** Các thành phần trong chương trình được quản lý theo cách phối hợp để thu được lợi ích lớn nhất [ĐÁP ÁN ĐÚNG] ***
+- Việc quản lý các thành phần trong chương trình có thể thực hiện riêng lẻ tùy theo phạm vi của chương trình
+*** Lợi ích và vấn đề kiểm soát là các vấn đề quan trọng đối với một chương trình [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #a0ef94 (Source: 40, 41)
+Chọn phát biểu đúng về danh mục dự án:
+*** Tập hợp các dự án mà một tổ chức hoặc một nhóm các bên liên quan đang thực hiện [ĐÁP ÁN ĐÚNG] ***
+*** Trong danh mục, các dự án thường khác nhau về loại hình, độ phức tạp, chi phí, yêu cầu thời gian [ĐÁP ÁN ĐÚNG] ***
+- Mức độ rủi ro, mức độ ưu tiên của các dự án trong danh mục phụ thuộc chặt chẽ với nhau
+*** Có danh mục đầu tư có thể đang trong các giai đoạn bắt đầu, lập kế hoạch và thực hiện khác nhau ở các dự án khác nhau [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #a532c8 (Source: 18, 27)
+Thông số nào được coi là Thước đo cho chất lượng của dự án?
+*** Số lỗi; Tỷ lệ lỗi [ĐÁP ÁN ĐÚNG] ***
+- Thời gian thực hiện dự án
+- Năng lực người tham gia, của lập trình viên
+- Số testcase; Độ phủ testcase
+
+----------------------------------------------------------------------
+Question #5914fc / #a9fc3c (Source: 51, 62)
+Xác định các tác nhân và tổ chức ảnh hưởng:
+*** Cần đầu vào là tuyên ngôn dự án [ĐÁP ÁN ĐÚNG] ***
+*** Việc phân tích các tổ chức hoặc cá nhân có thể được thực hiện bởi các công cụ hoặc các chuyên gia [ĐÁP ÁN ĐÚNG] ***
+*** Đầu ra là chiến lược quản lý các đối tượng có ảnh hưởng đến dự án [ĐÁP ÁN ĐÚNG] ***
+- Các nhân tố ảnh hưởng đến dự án sẽ quyết định đến việc xây dựng đội ngũ dự án
+
+----------------------------------------------------------------------
+Question #b63f48 (Source: 69)
+Các bên liên quan (Project Stakeholders) của dự án:
+*** Là cá nhân, nhóm, tổ chức có ảnh hưởng hoặc bị ảnh hưởng bởi các quyết định, các hoạt động, đầu ra của dự án [ĐÁP ÁN ĐÚNG] ***
+*** Có thể có mục tiêu khác nhau nên có thể nảy sinh mâu thuẫn, thách thức [ĐÁP ÁN ĐÚNG] ***
+*** Cần được xác định nhu cầu và kì vọng [ĐÁP ÁN ĐÚNG] ***
+*** Có vai trò và trách nhiệm khác nhau [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #930f3d / #0cdb6b (Source: 55, 71)
+Mô hình (Đầu vào - Công cụ và Kĩ thuật - Đầu ra) có:
+*** Đầu vào là danh sách các hành động [ĐÁP ÁN ĐÚNG] ***
+- Công cụ và Kĩ thuật để quyết định chuyên môn dựa trên việc ước lượng và phân tích
+- Đầu ra là thời lượng hành động
+*** Phạm vi yêu cầu được xác định trong quá trình cập nhật tài liệu ở đầu ra [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #4fd609 / #410609 (Source: 48, 49, 59)
+Quản lý dự án có các lĩnh vực:
+*** Quản lý hợp nhất [ĐÁP ÁN ĐÚNG] ***
+*** Quản lý phạm vi [ĐÁP ÁN ĐÚNG] ***
+*** Quản lý thời gian [ĐÁP ÁN ĐÚNG] ***
+*** Quản lý chi phí [ĐÁP ÁN ĐÚNG] ***
+*** Quản lý nguồn nhân lực [ĐÁP ÁN ĐÚNG] ***
+*** Quản lý giao tiếp [ĐÁP ÁN ĐÚNG] ***
+*** Quản lý rủi ro [ĐÁP ÁN ĐÚNG] ***
+*** Quản lý mua sắm [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Question #8088de / #0c9808 (Source: 21, 26, 52)
+Trong số các cách đặt mục tiêu học tập sau, cách viết nào hiệu quả?
+- Cố gắng chăm chỉ hơn nữa
+*** Mỗi học kỳ không bị nợ quá 2 môn. [ĐÁP ÁN ĐÚNG] *** (Vì đây là mục tiêu duy nhất thỏa mãn tiêu chí SMART: cụ thể, đo lường được)
+- Nâng cao hiểu biết, học tập sâu rộng ở nhiều lĩnh vực
+- Dành thời gian học càng nhiều càng tốt
+
+----------------------------------------------------------------------
+Question #52fe71 (Source: 21, 26)
+Nếu bị điểm kém ở môn học này, bạn nghĩ nguyên nhân là do đâu?
+*** Cũng phải. Mình chểnh mảng, học không cẩn thận môn này [ĐÁP ÁN ĐÚNG] *** (Câu hỏi phản ánh tư duy chịu trách nhiệm cá nhân/kiểm soát nội tại - Internal Locus of Control)
+- Môn này không phù hợp, không thích. Chỉ cần đạt/qua môn là ổn.
+- Đen quá. Ôn mà không trúng tủ
+- Lỗi là do giáo viên dạy nói kém. Chẳng hiểu gì cả.
