@@ -1,5 +1,5 @@
 import { zodResolver } from '@hookform/resolvers/zod'
-import { AlertCircle, CheckCircle2, Eye, EyeOff, Lock, Mail, User } from 'lucide-react'
+import { AlertCircle, Eye, EyeOff, Lock, Mail, User } from 'lucide-react'
 import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { z } from 'zod'
@@ -36,8 +36,6 @@ export function AuthModal({ open, onClose }: { open: boolean; onClose: () => voi
   const [tab, setTab] = useState<'signup' | 'signin'>(rememberedEmail ? 'signin' : 'signup')
   const [showPassword, setShowPassword] = useState(false)
   const [authError, setAuthError] = useState<string | null>(null)
-  const [authMessage, setAuthMessage] = useState<string | null>(null)
-  const [submitting, setSubmitting] = useState(false)
 
   const signInForm = useForm<SignInValues>({
     resolver: zodResolver(signInSchema),
@@ -49,42 +47,25 @@ export function AuthModal({ open, onClose }: { open: boolean; onClose: () => voi
     defaultValues: { fullName: '', email: '', password: '', university: '' },
   })
 
-  const handleSignIn = async (values: SignInValues) => {
+  const handleSignIn = (values: SignInValues) => {
     setAuthError(null)
-    setAuthMessage(null)
-    setSubmitting(true)
-    try {
-      const result = await signIn(values.email, values.password)
-      if (!result.ok) {
-        setAuthError(result.error ?? 'Sign in failed.')
-        return
-      }
-      signInForm.reset()
-    } finally {
-      setSubmitting(false)
+    const result = signIn(values.email, values.password)
+    if (!result.ok) {
+      setAuthError(result.error ?? 'Sign in failed.')
+      return
     }
+    signInForm.reset()
   }
 
-  const handleSignUp = async (values: SignUpValues) => {
+  const handleSignUp = (values: SignUpValues) => {
     setAuthError(null)
-    setAuthMessage(null)
-    setSubmitting(true)
-    try {
-      const university = values.university?.trim() || inferUniversityFromEmail(values.email)
-      const result = await signUp(values.email, values.password, values.fullName, university)
-      if (!result.ok) {
-        setAuthError(result.error ?? 'Account creation failed.')
-        return
-      }
-      if (result.message) {
-        setAuthMessage(result.message)
-        setTab('signin')
-        signInForm.setValue('email', values.email)
-      }
-      signUpForm.reset()
-    } finally {
-      setSubmitting(false)
+    const university = values.university?.trim() || inferUniversityFromEmail(values.email)
+    const result = signUp(values.email, values.password, values.fullName, university)
+    if (!result.ok) {
+      setAuthError(result.error ?? 'Account creation failed.')
+      return
     }
+    signUpForm.reset()
   }
 
   return (
@@ -130,13 +111,6 @@ export function AuthModal({ open, onClose }: { open: boolean; onClose: () => voi
         <div className="mb-4 p-3 rounded-xl bg-[var(--danger-soft)] text-[var(--danger-strong)] text-xs flex items-center gap-2">
           <AlertCircle className="h-4 w-4 shrink-0" />
           <span>{authError}</span>
-        </div>
-      ) : null}
-
-      {authMessage ? (
-        <div className="mb-4 p-3 rounded-xl bg-[var(--success-soft)] text-[var(--success-strong)] text-xs flex items-center gap-2">
-          <CheckCircle2 className="h-4 w-4 shrink-0" />
-          <span>{authMessage}</span>
         </div>
       ) : null}
 
@@ -194,8 +168,8 @@ export function AuthModal({ open, onClose }: { open: boolean; onClose: () => voi
             ) : null}
           </div>
 
-          <Button type="submit" size="lg" className="w-full mt-2" disabled={submitting}>
-            {submitting ? 'Signing In…' : 'Sign In'}
+          <Button type="submit" size="lg" className="w-full mt-2">
+            Sign In
           </Button>
         </form>
       ) : (
@@ -281,8 +255,8 @@ export function AuthModal({ open, onClose }: { open: boolean; onClose: () => voi
             />
           </div>
 
-          <Button type="submit" size="lg" className="w-full mt-2" disabled={submitting}>
-            {submitting ? 'Creating Account…' : 'Create Account & Continue'}
+          <Button type="submit" size="lg" className="w-full mt-2">
+            Create Account & Continue
           </Button>
         </form>
       )}
