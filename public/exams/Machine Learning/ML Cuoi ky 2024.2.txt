@@ -1,231 +1,461 @@
 Câu 1: Xét một mô hình hồi quy tuyến tính. Sau khi cực tiểu hoá hàm lỗi thực nghiệm, ta sẽ thu được một hàm $f^*(x)$ mà có lỗi thực nghiệm là 0. Phát biểu nào sau đây là SAI? (Select one)
+
 *** a. $f^*(x)$ có khả năng tổng quát cao nhất trong lớp hàm dạng tuyến tính [ĐÁP ÁN ĐÚNG] ***
+
 b. $f^*(x)$ có thể bị overfitting
+
 c. $f^*(x)$ có thể bị underfitting
+
 d. $f^*(x)$ có thể có khả năng tổng quát hoá cao
+
 e. $f^*(x)$ có thể có khả năng tổng quát hoá tệ
 
+
+
 Câu 2: Độ chính xác phân loại (Classification accuracy) là: (Select one)
+
 *** a. Độ đo để đo đạc chất lượng của một mô hình phân loại đối với tập huấn luyện [ĐÁP ÁN ĐÚNG] ***
+
 b. Một nhiệm vụ gán nhãn lớp cho một tập dữ liệu
 
-Câu 3: Giả sử bạn huấn luyện một mô hình phân loại trên một tập huấn luyện gồm 10,000 điểm và thu được độ chính xác trên tập đó là 99%. Tuy nhiên, khi bạn gửi nó lên Kaggle thì thu được độ chính xác là 67%. Cách làm nào sau đây có khả năng giúp bạn tăng hiệu quả trên Kaggle? (Select one)
+
+
+Câu 3: Giả sử bạn huấn luyện một mô hình phân loại trên một tập huấn luyện gồm 10,000 điểm và thu được độ chính xác trên tập đó là 99%. Tuy nhiên, khi bạn gửi nó lên Kaggle thì thu được độ chính xác là 67%. Cách làm nào sau đây có khả năng giúp bạn tăng hiệu quả trên Kaggle? (Select one or more)
+
 a. Đặt hệ số hiệu chỉnh (nếu có) bằng 0
-b. Huấn luyện trên nhiều dữ liệu hơn
+
+*** b. Huấn luyện trên nhiều dữ liệu hơn [ĐÁP ÁN ĐÚNG] ***
+
 *** c. Dùng bước tối ưu/lựa chọn tham số [ĐÁP ÁN ĐÚNG] ***
+
 d. Bỏ bớt dữ liệu một cách ngẫu nhiên khi huấn luyện
 
+
+
 Câu 4: Những phát biểu nào sau đây SAI về thuật toán K-means: (Select one or more)
+
 a. Khi số lượng cụm tăng, lỗi huấn luyện sẽ có thể giảm
+
 *** b. K-means không thể bị quá khớp (overfitting) do không có hàm lỗi nào được sử dụng cho huấn luyện [ĐÁP ÁN ĐÚNG] ***
+
 *** c. K-means có thể chịu kết quả học tồi (underfitting) khi tăng số lượng cụm [ĐÁP ÁN ĐÚNG] ***
+
 d. Hiệu năng của thuật toán K-means có thể phụ thuộc vào chọn độ đo khoảng cách giữa 2 điểm
+
 e. Hiệu năng của thuật toán K-means có thể thay đổi khi chạy các lần khác nhau với các khởi tạo tâm cụm khác nhau
 
+
+
 Câu 5: Trong quá trình phát triển cây quyết định cho bài toán phân loại, độ phân biệt (discriminativeness) được dùng để lựa chọn thuộc tính kiểm tra cho 1 nút trung gian. Một thuộc tính có độ phân biệt cao: (Select one)
+
 a. nhằm giảm độ phân biệt (discriminativeness) của tập học khi được phân chia vào các nhánh mới.
+
 b. nhằm tăng độ hỗn tạp của tập học khi được phân chia vào các nhánh mới.
+
 *** c. nhằm giảm độ hỗn tạp của tập học khi được phân chia vào các nhánh mới. [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 6: Trong hard-margin SVM cho dữ liệu phân tách tuyến tính, các vector hỗ trợ nằm: (Select one)
+
 a. trên đường phân tách dương
+
 b. trên đường phân tách âm
+
 c. nằm ở vùng giữa đường phân tách âm hoặc đường phân tách dương
+
 *** d. trên đường phân tách âm hoặc đường phân tách dương [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 7: Những công việc nào dưới đây mà sử dụng phân cụm có thể là cách tiếp cận phù hợp? (Select one or more)
+
 a. Cho trước dữ liệu bán hàng từ một số lượng lớn sản phẩm trong siêu thị, hãy dự đoán doanh số bán hàng trong tương lai cho từng sản phẩm này.
+
 *** b. Cho trước cơ sở dữ liệu về người dùng, tự động nhóm họ thành các phân khúc thị trường khác nhau. [ĐÁP ÁN ĐÚNG] ***
+
 *** c. Từ các kiểu sử dụng của người dùng trên một trang web, hãy xác định các nhóm người dùng khác nhau. [ĐÁP ÁN ĐÚNG] ***
+
 d. Cho trước dữ liệu lịch sử thời tiết, hãy dự đoán xem thời tiết ngày mai là nắng hay mưa.
 
+
+
 Câu 8: Phát biểu nào sau đây là SAI? (Select one)
+
 a. Lựa chọn mô hình là một bước bắt buộc khi muốn so sánh nhiều mô hình (hoặc phương pháp) học máy khác nhau
+
 *** b. Đánh giá mô hình và lựa chọn mô hình trong Học máy là hai thứ độc lập với nhau [ĐÁP ÁN ĐÚNG] ***
+
 c. Đánh giá mô hình thường yêu cầu thực hiện bước lựa chọn mô hình
 
+
+
 Câu 9: Chuẩn hóa dữ liệu (Normalization / Feature Scaling) là: (Select one)
+
 *** a. biến đổi dữ liệu để chuyển vào trong một khoảng phổ biến [ĐÁP ÁN ĐÚNG] ***
+
 b. thay thế giá trị khuyết (missing values)
+
 c. xóa ngoại lai (outliers)
 
+
+
 Câu 10: Những phát biểu nào sau đây là SAI? (Select one or more)
+
 a. Rừng ngẫu nhiên (Random forest) kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học quá khớp
+
 *** b. Rừng ngẫu nhiên kết hợp các cây học quá khớp khác nhau để xử lý vấn đề học chưa khớp (underfitting) [ĐÁP ÁN ĐÚNG] ***
+
 *** c. Để đạt độ chính xác cao hơn, rừng ngẫu nhiên cần thực hiện việc cắt tỉa (pruning) đối với các cây để giảm bớt vấn đề học quá khớp [ĐÁP ÁN ĐÚNG] ***
+
 d. Các cây quyết định riêng lẻ có thể không tốt trong dự đoán, nhưng sự kết hợp đơn giản của chúng có thể mạnh hơn nhiều
 
+
+
 Câu 11: Phân loại Bayes là: (Select one)
+
 a. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện
+
 b. Một lớp các thuật toán mà sử dụng information gain
+
 *** c. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 12: Một biến quan sát được có thể biểu diễn: (Select one)
+
 *** a. một sự kiện mà có thể quan sát được trong thực tế [ĐÁP ÁN ĐÚNG] ***
+
 b. một sự kiện mà không thể quan sát được
+
 c. bất kể thứ gì
 
+
+
 Câu 13: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo)... (Select one)
+
 a. đường đi có độ sâu nhỏ nhất trong cây
+
 *** b. một đường đi duy nhất trong cây [ĐÁP ÁN ĐÚNG] ***
+
 c. đường đi có độ sâu lớn nhất trong cây
+
 d. tất cả các đường đi trong cây
 
+
+
 Câu 14: Nhắc lại hàm mục tiêu của soft-margin SVM có dạng $\|w\|^2 + C\sum_i \xi_i$. Giá trị nào của $C$ rất có thể dẫn đến quá khớp (overfitting)? (Select one)
+
 a. $C = 0.001$
+
 *** b. $C = 100$ [ĐÁP ÁN ĐÚNG] ***
+
 c. $C = 0.01$
+
 d. $C = 1$
 
+
+
 Câu 15: Giá trị trả về của hàm khoảng cách Euclidean giữa 2 điểm dữ liệu $X(1,7)$ và $Y(4,3)$ là bao nhiêu? (Select one)
+
 a. 9
+
 b. 7
+
 c. 3
+
 *** d. 5 [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 16: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\alpha_i$ (hoặc $\xi_i$) khác 0? (Select one)
+
 a. Tất cả các mẫu bị sai lớp
+
 *** b. Tất cả các mẫu nằm bên trong lề [ĐÁP ÁN ĐÚNG] ***
+
 c. Tất cả các mẫu nằm trên siêu phẳng lề
+
 d. Tất cả các mẫu nằm ngoài lề
 
+
+
 Câu 17: Công việc của bạn yêu cầu xây dựng một bộ phân loại mà có thể phán đoán một email cho trước là thường hay rác. Tuy nhiên bạn chỉ có thể thu thập được một tập dữ liệu rất mất cân đối, trong đó có 99.9% là email rác. Độ đo nào sau đây bạn nên dùng để đánh giá hiệu quả của bộ phân loại? (Select one or more)
+
 a. Accuracy
+
 *** b. Precision cho từng lớp [ĐÁP ÁN ĐÚNG] ***
+
 *** c. Recall cho từng lớp [ĐÁP ÁN ĐÚNG] ***
+
 d. Trung bình bình phương lỗi (Mean squared error)
 
+
+
 Câu 18: Những cách nào sau đây được xem là giải pháp cho khuyết dữ liệu (missing value)? (Select one or more)
+
 *** a. Điền thủ công những ô thiếu dữ liệu [ĐÁP ÁN ĐÚNG] ***
+
 *** b. Sử dụng giá trị trung bình (mean) và trung vị (median) cho các điểm thuộc cùng lớp [ĐÁP ÁN ĐÚNG] ***
+
 c. Chuẩn hóa dữ liệu (Normalization)
 
-Câu 19: Lựa chọn các phương án phù hợp: (Select one)
+
+
+Câu 19: Lựa chọn các phương án phù hợp: (missed questions) (Select one)
+
 a. 2
+
 b. 3
+
 *** c. 2 and 3 [ĐÁP ÁN ĐÚNG] ***
+
 d. 1
+
 e. 1 and 3
+
 f. 1, 2 and 3
+
 g. 1 and 2
 
+
+
 Câu 20: Cực đại hoá khả năng (Maximum Likelihood estimation) có thể được sử dụng để: (Select one)
+
 a. thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát)
+
 b. khám phá tri thức của một mô hình đã học
+
 c. ước lượng khả năng cực đại của một mô hình
+
 *** d. học một mô hình từ một tập huấn luyện [ĐÁP ÁN ĐÚNG] ***
+
 e. suy diễn sự chính xác của một mô hình
 
+
+
 Câu 21: Những phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất?
+
 1. Nếu số lượng các láng giềng gần nhất là rất lớn, giải thuật học láng giềng gần nhất rất dễ đưa các ví dụ có nhãn lớp khác nhau vào trong tập láng giềng gần nhất.
+
 2. Nếu số lượng các láng giềng gần nhất là rất nhỏ, giải thuật học láng giềng gần nhất rất dễ mắc lỗi dự đoán vì các ví dụ nhiễu (lỗi). (Select one)
+
 a. 2
+
 *** b. 1 và 2 [ĐÁP ÁN ĐÚNG] ***
+
 c. Không phải 1, cũng không phải 2
 
+
+
 Câu 22: Quá khớp (Overfitting) có thể do: (Select one or more)
+
 *** a. Nhiễu trong dữ liệu [ĐÁP ÁN ĐÚNG] ***
+
 *** b. Mô hình đang dùng quá phức tạp [ĐÁP ÁN ĐÚNG] ***
+
 c. Lựa chọn mô hình không phù hợp
+
 d. Một lỗi nào đó trong quá trình huấn luyện
+
 e. Độ phức tạp của bài toán học
 
+
+
 Câu 23: K-means là: (Select one)
+
 a. một thuật toán giám sát làm việc trên dữ liệu không có nhãn
+
 b. một thuật toán giám sát làm việc trên dữ liệu có nhãn
+
 c. một thuật toán không giám sát làm việc trên dữ liệu có nhãn
+
 *** d. một thuật toán không giám sát làm việc trên dữ liệu không có nhãn [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 24: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1 x_1 + \cdots + w_n x_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \ldots, w_n^*)$, trong đó: (Select one)
+
 a. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \cdots - w_n x_{in})$
+
 *** b. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \cdots - w_n x_{in})^2$ [ĐÁP ÁN ĐÚNG] ***
+
 c. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \cdots - w_n x_{in})^2 + \lambda \|w\|_2^2$
 
+
+
 Câu 25: Mô hình nào sau đây thuộc nhóm mô hình phi tham số / dựa trên mẫu (Instance-based / Non-parametric model)? (Select one)
+
 a. Neural nets
+
 b. linear SVM
+
 *** c. K-NN [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 26: Phát biểu nào sau đây sai? (Select one)
+
 *** a. Tiền xử lý giữ toàn bộ thông tin từ tập dữ liệu gốc [ĐÁP ÁN ĐÚNG] ***
+
 b. Tiền xử lý thường dẫn đến một số mất mát thông tin trên một tập dữ liệu cho trước
+
 c. Tiền xử lý thường được yêu cầu trước bất kỳ một bước phân tích sâu hơn trên một tập dữ liệu cho trước
 
+
+
 Câu 27: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất? (Select one)
+
 a. Giải thuật học láng giềng gần nhất học một mô hình để đưa ra dự đoán cho các ví dụ mới.
+
 b. Giải thuật học láng giềng gần nhất học nhiều mô hình để đưa ra dự đoán cho các ví dụ mới.
+
 c. Độ phức tạp tính toán của giải thuật học láng giềng gần nhất không phụ thuộc vào số lượng các ví dụ học.
+
 *** d. Độ phức tạp tính toán của giải thuật học láng giềng gần nhất phụ thuộc vào số lượng các ví dụ học. [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 28: Cho tập dữ liệu sau (Buy a computer: khách hàng mua hay không mua máy tính):
+
 Age | Income | Buy a computer
+
 Young | Low | No
+
 Young | High | Yes
+
 Medium | Low | Yes
+
 Old | Low | No
+
 Old | High | Yes
+
 Old | High | Yes
+
 Medium | High | Yes
+
 Young | Low | No
+
 Young | High | Yes
+
 Old | Low | No
+
 Áp dụng giải thuật học cây quyết định ID3, hãy xác định thuộc tính kiểm tra cho nút gốc của cây quyết định học được? (Select one)
+
 *** a. Income [ĐÁP ÁN ĐÚNG] ***
+
 b. Age
 
+
+
 Câu 29: Cái gì là nhược điểm của Hold-out, nhưng lại có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)
+
 a. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé
+
 b. Ảnh hưởng xấu của thời gian đánh giá
+
 *** c. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 30: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)
+
 *** a. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn [ĐÁP ÁN ĐÚNG] ***
+
 b. Tất cả các lựa chọn khác là sai
+
 c. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai
 
+
+
 Câu 31: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)
+
 a. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính
+
 b. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính
+
 *** c. Đúng [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 32: Một máy học có thể: (Select one or more)
+
 *** a. Học từ một tập dữ liệu cho trước và sau đó tạo ra các phán đoán cho dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***
+
 *** b. Học một hàm mà có thể ánh xạ từ một đầu vào tới một đầu ra [ĐÁP ÁN ĐÚNG] ***
+
 c. Học mà không cần dữ liệu
+
 d. Phán đoán mà không cần học từ dữ liệu
 
+
+
 Câu 33: Giải thuật học cây quyết định ID3... (Select one)
+
 *** a. có thể dùng cho bài toán phân loại [ĐÁP ÁN ĐÚNG] ***
+
 b. có thể dùng cho cả bài toán phân loại và bài toán hồi quy
+
 c. không thể dùng cho bài toán phân loại cũng như bài toán hồi quy
+
 d. có thể dùng cho bài toán hồi quy
 
+
+
 Câu 34: K-means điều chỉnh số lượng cụm một cách tự động? (Select one)
+
 a. Đúng
+
 *** b. Sai [ĐÁP ÁN ĐÚNG] ***
+
+
 
 Câu 35: Trong hồi quy tuyến tính, ta thường muốn tìm một hàm $f(x;w) = w_0 + w_1 x_1 + \cdots + w_n x_n$ từ không gian hàm $F$, trong đó $w = (w_0, w_1, \ldots, w_n)$ thuộc một không gian tham số $W$. Ta có thể nói gì về $F$ và $W$? (Select one)
+
 a. Chúng có thể giao nhau
+
 *** b. Chúng không giao nhau [ĐÁP ÁN ĐÚNG] ***
+
 c. Ta không thể nói chúng giao nhau hay không giao nhau
+
 d. Chúng là một
 
+
+
 Câu 36: Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1 x_1 + \cdots + w_n x_n$ trong đó $w_0, w_1, \ldots, w_n$ là các hệ số hồi quy: (Select one)
+
 a. Mô hình phi tham số
+
 *** b. Mô hình tuyến tính [ĐÁP ÁN ĐÚNG] ***
+
 c. Mô hình phi tuyến
 
+
+
 Câu 37: Định nghĩa nào sau đây đúng về Quá khớp (Overfitting)? (Select one)
+
 *** a. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai [ĐÁP ÁN ĐÚNG] ***
+
 b. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn
+
 c. Tất cả các lựa chọn khác là sai
 
+
+
 Câu 38: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)
+
 a. Đúng
+
 *** b. Sai [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 39: Cho tập dữ liệu gồm các điểm dữ liệu sau: $A=(0;2)$, $B=(0;1)$ và $C=(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với 2 cụm và tâm cụm được khởi tạo tại A và B. Khi hội tụ, tâm cụm sẽ là: (Select one)
+
 a. A và C
+
 b. A và B
+
 *** c. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***
+
 d. C và trung điểm AB

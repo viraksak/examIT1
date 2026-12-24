@@ -1,267 +1,533 @@
 ĐỀ ÔN TẬP TRẮC NGHIỆM CUỐI KỲ – HỌC MÁY (2022)
+
 Prepared by sak
+
 (Đáp án đúng được đánh dấu nổi bật bằng *** và [ĐÁP ÁN ĐÚNG])
 
+
+
 ------------------------------------------------------------
+
 Câu 1: Cho tập dữ liệu gồm các điểm dữ liệu sau: $A(0;2)$, $B(0;1)$ và $C(1;0)$. Thuật toán K-means (với khoảng cách Euclid) với $2$ cụm và tâm cụm được khởi tạo tại $A$ và $B$. Khi hội tụ, tâm cụm sẽ là: (Select one)
+
 a. A và C
+
 *** b. A và trung điểm BC [ĐÁP ÁN ĐÚNG] ***
+
 c. C và trung điểm AB
+
 d. A và B
 
+
+
 Câu 2: Trong mạng nơ-ron, ưu điểm của hàm kích hoạt ReLU so với Sigmoid là gì? (Select one)
+
 *** a. ReLU chấp nhận tính toán lan truyền ngược gradient nhanh hơn. [ĐÁP ÁN ĐÚNG] ***
+
 b. ReLU có thể sử dụng cho từng đầu ra, trong khi hàm Sigmoid thì không thể.
+
 c. ReLU chấp nhận mô hình học một đường quyết định phi tuyến.
+
 d. ... (lựa chọn bị khuất trong ảnh)
 
+
+
 Câu 3: Cây quyết định (Decision Tree): (Select one)
+
 a. Không phải là phương pháp học có giám sát và cũng không phải là phương pháp học không giám sát.
+
 b. Là một phương pháp học có giám sát và cũng là một phương pháp học không giám sát.
+
 *** c. Là một phương pháp học có giám sát. [ĐÁP ÁN ĐÚNG] ***
+
 d. Là một phương pháp học không giám sát.
 
+
+
 Câu 4: Một biến quan sát được có thể biểu diễn: (Select one)
+
 a. Bất kể thứ gì.
+
 b. Một sự kiện mà không thể quan sát được.
+
 c. Một sự kiện mà có thể quan sát được hoặc không.
+
 *** d. Một sự kiện mà có thể quan sát được trong thực tế. [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 5: Hàm đánh giá nào để chọn thuộc tính kiểm tra là phù hợp nhất đối với các biến (thuộc tính) kiểu định danh có nhiều giá trị? (Select one)
+
 a. Entropy
+
 *** b. Gain Ratio [ĐÁP ÁN ĐÚNG] ***
+
 c. Information Gain
+
 d. Gini Index (nếu có)
 
+
+
 Câu 6: Cho trước tập dữ liệu không có nhãn gồm $N$ điểm dữ liệu $\{x_1, x_2, \dots, x_N\}$. Chúng ta chạy K-means với $50$ lần khởi tạo ngẫu nhiên tâm cụm khác nhau (luôn với cùng số lượng tâm cụm $K$) và thu được $50$ bộ tâm cụm khác nhau. Đâu là cách được gợi ý cho việc chọn $1$ kết quả từ $50$ kết quả trên để sử dụng? (Select one)
+
 a. Chỉ có cách duy nhất để chọn là yêu cầu dữ liệu phải có nhãn trước.
+
 *** b. Chọn kết quả mà $\frac{1}{N} \sum_{i=1}^{N} \|x_i - m_{z_i}\|^2$ đạt giá trị nhỏ nhất trong $50$ lần, với $m_{z_i}$ là tâm cụm mà $x_i$ được gán vào. [ĐÁP ÁN ĐÚNG] ***
+
 c. Luôn chọn lần cuối cùng thứ $50$, vì lần này có khả năng đã hội tụ thành một giải pháp tốt.
 
+
+
 Câu 7: Hãy chọn phát biểu đúng về Quá khớp (Overfitting): (Select one)
+
 a. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.
+
 b. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn.
+
 *** c. Một hàm được gọi là bị quá khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai. [ĐÁP ÁN ĐÚNG] ***
+
 d. Tất cả các lựa chọn khác là sai.
 
+
+
 Câu 8: Phương pháp bình phương tối thiểu chỉ có thể áp dụng được khi hàm hồi quy có độ lệch (slope/bias) dương? (Select one)
+
 a. True
+
 *** b. False [ĐÁP ÁN ĐÚNG] ***
+
+
 
 Câu 9: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ một tập huấn luyện kích thước m? (Select one or more)
+
 *** a. Có thể không có vector hỗ trợ. [ĐÁP ÁN ĐÚNG] ***
+
 b. Số lượng vector hỗ trợ phụ thuộc vào việc chọn hằng số phạt C.
+
 c. Số lượng vector hỗ trợ phụ thuộc vào m.
-*** d. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***
+
+d. Bộ phân loại học được có thể đưa ra dự đoán sai cho tất cả tập dữ liệu huấn luyện.
+
 *** e. Số lượng vector hỗ trợ độc lập với m. [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 10: Với soft-margin SVM, những mẫu nào sẽ có giá trị $\alpha_i$ khác $0$? (Select one or more)
+
 *** a. Tất cả các mẫu nằm trên siêu phẳng lề. [ĐÁP ÁN ĐÚNG] ***
+
 b. Tất cả các mẫu nằm ngoài lề.
+
 *** c. Tất cả các mẫu bị phân sai lớp. [ĐÁP ÁN ĐÚNG] ***
+
 *** d. Tất cả các mẫu nằm bên trong lề. [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 11: Trong hồi quy tuyến tính ta thường muốn tìm một hàm $f(x;w)$ từ không gian hàm $\mathcal{F}$, trong đó $w$ thuộc một không gian tham số $\mathcal{W}$. Ta có thể nói gì về $\mathcal{F}$ và $\mathcal{W}$? (Select one)
+
 a. Chúng có thể giao nhau.
+
 *** b. Chúng không giao nhau. [ĐÁP ÁN ĐÚNG] ***
+
 c. Chúng là một.
+
 d. Là không thể nói chúng giao nhau hay không giao nhau.
 
+
+
 Câu 12: Mô hình hồi quy sau đây thuộc lớp nào? $f(x) = w_0 + w_1 x_1 + \cdots + w_n x_n$ trong đó $w_0, w_1, \dots, w_n$ là các hệ số hồi quy: (Select one)
+
 *** a. Mô hình tuyến tính. [ĐÁP ÁN ĐÚNG] ***
+
 b. Mô hình phi tuyến.
+
 c. Mô hình phi tham số.
 
+
+
 Câu 13: Định nghĩa "mode": (Select one)
+
 *** a. Giá trị lặp lại nhiều nhất. [ĐÁP ÁN ĐÚNG] ***
+
 b. Giá trị trung bình.
+
 c. Giá trị nằm ở giữa.
+
 d. Độ phân tán dữ liệu.
 
+
+
 Câu 14: Mình đang sử dụng một mạng nơ-ron nhiều tầng và nhận thấy rằng lỗi huấn luyện đang giảm và hội tụ tới một cực tiểu cục bộ. Sau đó, khi kiểm tra trên dữ liệu mới, lỗi cao bất thường. Có lẽ những điều gì đang xảy ra và chúng ta khuyên nên làm gì? (Select one or more)
+
 a. Sử dụng cùng dữ liệu huấn luyện nhưng thêm nhiều tầng ẩn hơn.
+
 *** b. Dữ liệu huấn luyện không đủ lớn. Thu thập một tập dữ liệu lớn hơn và huấn luyện lại nó. [ĐÁP ÁN ĐÚNG] ***
+
 c. Sử dụng cách khởi tạo khác và huấn luyện mạng nhiều lần, sử dụng kết quả dự đoán trung bình của các mạng đã được huấn luyện để đưa ra dự đoán cho dữ liệu kiểm thử.
+
 *** d. Thử nghiệm với các tốc độ học khác nhau (learning rate) và bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu. [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 15: Hồi quy Ridge sẽ tìm $w = \arg\min_w \left[ \sum_{k=1}^M (y_k - w_0 - w_1 x_{k1} - \cdots)^2 + \lambda \|w\|^2 \right]$ khi cần học một hàm từ một tập học $\{(x_1,y_1), \dots, (x_M,y_M)\}$. Tham số $\lambda$ gợi ý điều gì? (Select one or more)
+
 *** a. Khi $\lambda \to \infty$, hàm học được sẽ có xu hướng bị underfitting. [ĐÁP ÁN ĐÚNG] ***
+
 b. Khi $\lambda \to \infty$, hàm học được sẽ có xu hướng bị overfitting.
+
 c. Khi $\lambda \to 0$, hàm học được sẽ có xu hướng bị underfitting.
+
 d. $\lambda$ chẳng liên quan gì đến overfitting hay underfitting.
+
 *** e. Khi $\lambda \to 0$, hàm học được sẽ có xu hướng bị overfitting. [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 16: Điều gì có thể được giải quyết trong lấy mẫu phân tầng (stratified sampling) khi đánh giá hiệu quả? (Select one)
+
 *** a. Ảnh hưởng xấu của sự mất cân bằng giữa các lớp. [ĐÁP ÁN ĐÚNG] ***
+
 b. Ảnh hưởng xấu của thời gian đánh giá.
+
 c. Ảnh hưởng xấu của tính ngẫu nhiên lên kết quả đánh giá, do cỡ của tập dữ liệu bé.
 
+
+
 Câu 17: Xét tập học sau đây (x1, x2 là các thuộc tính đầu vào và C1, C2 là các nhãn lớp):
+
 x1 | x2 | Class
+
 -1 |  1 | C2
+
  0 |  1 | C1
+
  0 |  2 | C2
+
  1 | -1 | C2
+
  1 |  0 | C2
+
  1 |  2 | C1
+
  2 |  2 | C2
+
  2 |  3 | C1
+
 Áp dụng giải thuật học láng giềng gần nhất và hàm khoảng cách Euclid, sử dụng 7 láng giềng gần nhất, hãy xác định nhãn lớp cho ví dụ (x1=1, x2=1)? (Select one)
+
 a. Không xác định
+
 b. C1
+
 *** c. C2 [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 18: Phát biểu nào sau đây là đúng về giải thuật học láng giềng gần nhất (k-NN)? (Select one)
+
 a. Khi số lượng các thuộc tính kiểu số là ít, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.
+
 *** b. Bất kể số lượng các thuộc tính kiểu số, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị. [ĐÁP ÁN ĐÚNG] ***
+
 c. Khi số lượng các thuộc tính kiểu số là nhiều, giải thuật học láng giềng gần nhất đạt độ chính xác cao hơn nếu các thuộc tính kiểu số đó có cùng khoảng giá trị.
 
+
+
 Câu 19: Maximum A Posteriori estimation (MAP): (Select one or more)
+
 *** a. MAP cần biết trước phân phối tiên nghiệm về các (siêu) tham số của mô hình. [ĐÁP ÁN ĐÚNG] ***
+
 *** b. MAP có thể được dùng để học một mô hình từ dữ liệu. [ĐÁP ÁN ĐÚNG] ***
+
 c. MAP không cần biết bất kỳ thông tin gì về các siêu tham số của mô hình.
+
 d. MAP có thể ước lượng phân bố hậu nghiệm đầy đủ từ một tập dữ liệu.
+
 e. MAP có thể thực hiện suy diễn và phán đoán cho các ví dụ (quan sát) cụ thể.
 
+
+
 Câu 20: Đánh giá mô hình là: (Select one)
+
 a. Việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu chỉ bằng cách sử dụng các kịch bản thực tế.
+
 *** b. Việc đánh giá hiệu quả (chất lượng) của một mô hình hoặc phương pháp phân tích dữ liệu bằng cách sử dụng một hoặc nhiều tập dữ liệu. [ĐÁP ÁN ĐÚNG] ***
+
 c. Việc khám phá của chúng ta về một mô hình đã được học để tìm ra tri thức mới.
 
+
+
 Câu 21: Với một tập dữ liệu huấn luyện rất lớn, thuật toán nào có thời gian huấn luyện nhỏ nhất? (Select one)
+
 a. Random forests
+
 *** b. k-NN [ĐÁP ÁN ĐÚNG] ***
+
 c. SVM
+
 d. Neural nets
 
+
+
 Câu 22: Hãy chọn phát biểu đúng về Kém khớp (Underfitting): (Select one)
+
 a. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ chính xác hơn trên tập dữ liệu huấn luyện, nhưng kém chính xác hơn khi phán đoán các dữ liệu trong tương lai.
+
 *** b. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện và phán đoán các dữ liệu trong tương lai kém chính xác hơn. [ĐÁP ÁN ĐÚNG] ***
+
 c. Tất cả các lựa chọn khác là sai.
+
 d. Một hàm được gọi là bị kém khớp so với hàm khác nếu nó xấp xỉ kém chính xác hơn trên tập dữ liệu huấn luyện, nhưng chính xác hơn khi phán đoán các dữ liệu trong tương lai.
 
+
+
 Câu 23: Thuật toán Apriori làm những gì? (Select one)
+
 a. Sinh ra những luật có confidence lớn hơn ngưỡng minconf.
+
 b. Sinh ra những luật có confidence nhỏ hơn ngưỡng minconf.
+
 c. Cắt đi những luật (tập mục) có support lớn hơn ngưỡng minsup.
+
 *** d. Cắt đi những luật (tập mục) có support nhỏ hơn ngưỡng minsup. [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 24: Cực đại hóa khả năng (Maximum Likelihood Estimation – MLE) có thể được sử dụng để: (Select one or more)
+
 a. Thực hiện suy diễn hoặc phán đoán cho một ví dụ (quan sát).
+
 b. Ước lượng khả năng cực đại của một mô hình.
+
 *** c. Học một mô hình từ một tập dữ liệu huấn luyện. [ĐÁP ÁN ĐÚNG] ***
+
 d. Khám phá tri thức từ mô hình đã học.
 
+
+
 Câu 25: Phát biểu nào sau đây là đúng về hàm khoảng cách Manhattan? (Select one)
+
 a. Hàm khoảng cách Manhattan được dùng cho các biến kiểu định danh.
+
 *** b. Hàm khoảng cách Manhattan được dùng cho các biến thuộc tính kiểu liên tục. [ĐÁP ÁN ĐÚNG] ***
+
 c. Hàm khoảng cách Manhattan không dùng được cho các biến kiểu liên tục hoặc kiểu định danh.
+
 d. Hàm khoảng cách Manhattan được dùng cho cả biến kiểu liên tục hoặc kiểu định danh.
 
+
+
 Câu 26: Một cụm (cluster) là: (Select one)
+
 a. Một phép toán làm việc trên cơ sở dữ liệu để biến đổi hoặc đơn giản hóa dữ liệu nhằm chuẩn bị cho thuật toán máy học hoặc khai phá dữ liệu.
+
 b. Là nhóm các đối tượng giống và khác nhau.
+
 c. Dữ liệu điển tượng trưng về một thực thể hoặc ý tưởng mà từ đó thông tin có thể được trích xuất.
+
 *** d. Là một nhóm các đối tượng giống nhau và chúng khác biệt lớn với các đối tượng của nhóm khác. [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 27: Với một cây quyết định học được, thì nhãn phân loại đối với 1 ví dụ mới được xác định bởi việc duyệt (đi theo): (Select one)
+
 *** a. Một đường đi duy nhất trong cây. [ĐÁP ÁN ĐÚNG] ***
+
 b. Đường đi có độ sâu lớn nhất trong cây.
+
 c. Tất cả các đường đi trong cây.
+
 d. Đường đi có độ sâu nhỏ nhất trong cây.
 
+
+
 Câu 28: Giả sử rằng chúng ta có một cơ sở dữ liệu trong đó mỗi giao dịch chứa cả tên và giá của từng item. Thông tin về giá có ảnh hưởng đến chất lượng của thuật toán Apriori không? (Select one)
+
 a. True
+
 *** b. False [ĐÁP ÁN ĐÚNG] ***
+
+
 
 Câu 29: Tại sao bước tìm tập mục thường xuyên với kích thước 2 (2-itemsets) thường là khó nhất? (Select one)
+
 a. Đây luôn là bước bắt buộc để tìm bất kỳ tập mục thường xuyên lớn hơn.
-b. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác.
-*** c. Lý do chính là thời gian tính toán lớn. [ĐÁP ÁN ĐÚNG] ***
+
+*** b. Với một xác suất cao, nó yêu cầu bộ nhớ lớn nhất so với các loại tập thường xuyên kích thước khác. [ĐÁP ÁN ĐÚNG] ***
+
+c. Lý do chính là thời gian tính toán lớn.
+
+
 
 Câu 30: Hàm đánh giá Information Gain có xu hướng: (Select one)
+
 a. Đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn các nút lá.
+
 *** b. Đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn nút gốc. [ĐÁP ÁN ĐÚNG] ***
+
 c. Đẩy các thuộc tính có độ giảm ít hơn về mức độ hỗn tạp về phía gần hơn nút gốc.
+
 d. Đẩy các thuộc tính có độ giảm nhiều hơn về mức độ hỗn tạp về phía gần hơn các nút lá.
 
+
+
 Câu 31: Rời rạc hóa dữ liệu (Discretization) là: (Select one)
+
 *** a. Chuyển đổi từ liên tục thành rời rạc. [ĐÁP ÁN ĐÚNG] ***
+
 b. Loại bỏ nhiễu/ngoại lai (outliers).
+
 c. Chuyển đổi từ rời rạc thành liên tục.
+
 d. Mở rộng dữ liệu (scale up data).
 
+
+
 Câu 32: Cho trước các tập mục kích thước là 2 (2-itemsets) và tổng số hỗ trợ (support count) của chúng như trong bảng sau đây:
+
 2-itemset | Count
+
 {i1, i2}  | 6
+
 {i1, i3}  | 7
+
 {i1, i4}  | 4
+
 {i2, i3}  | 6
+
 {i2, i4}  | 9
+
 {i3, i4}  | 6
+
 Nếu ngưỡng của support count là 6, theo thuật toán Apriori, tập mục 3-itemset nào sau đây không phải là tập mục thường xuyên? (Select one)
+
 a. {i2, i3, i4}
+
 *** b. {i1, i2, i4} [ĐÁP ÁN ĐÚNG] ***
+
 c. Tất cả các tập mục kích thước 3 (3-itemsets)
+
 d. {i1, i2, i3}
 
+
+
 Câu 33: Phương pháp bình phương tối thiểu học một hàm $f(x) = w_0 + w_1 x_1 + \cdots + w_n x_n$ từ một tập học có cỡ $M$ bằng cách tìm véctơ $w^* = (w_0^*, w_1^*, \dots, w_n^*)$, trong đó: (Select one)
+
 a. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \cdots - w_n x_{in})^2 + \lambda \|w\|_2^2$
+
 b. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \cdots - w_n x_{in})$
+
 *** c. $w^* = \arg\min_w \sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \cdots - w_n x_{in})^2$ [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 34: Đối với giải thuật học láng giềng gần nhất (k-NN), điều gì xảy ra nếu sử dụng một số lượng rất lớn các láng giềng gần nhất (k) để đưa ra dự đoán? (Select one or more)
+
 a. Kết quả dự đoán sẽ có xu hướng trở nên chính xác hơn.
+
 *** b. Kết quả dự đoán sẽ có xu hướng là hiển nhiên (trivial). [ĐÁP ÁN ĐÚNG] ***
+
 c. Giải thuật học láng giềng gần nhất sẽ có xu hướng học quá khớp (overfitting).
+
 *** d. Giải thuật học láng giềng gần nhất sẽ có xu hướng học chưa khớp (underfitting). [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 35: Một mạng nơ-ron nhân tạo có thể được coi là một hàm phi tuyến. Hàm phi tuyến đó theo gì? (Select one)
+
 *** a. Tín hiệu vào x và bộ trọng số w. [ĐÁP ÁN ĐÚNG] ***
+
 b. Tín hiệu vào x.
+
 c. Bộ trọng số w.
 
+
+
 Câu 36: Tại hàm mục tiêu của soft-margin SVM có dạng $\frac{1}{2}\|w\|^2 + C \sum_i \xi_i$. Giảm giá trị của $C$ có thể dẫn đến: (Select one)
+
 a. Tăng khả năng overfitting.
+
 *** b. Giảm khả năng overfitting. [ĐÁP ÁN ĐÚNG] ***
+
 c. Nhạy cảm với ngoại lai (outliers).
 
+
+
 Câu 37: Thuật toán K-means: (Select one or more)
+
 *** a. Có thể hội tụ tới các cụm khác nhau phụ thuộc vào cách khởi tạo tâm cụm. [ĐÁP ÁN ĐÚNG] ***
+
 b. Luôn hội tụ tới một cách phân cụm duy nhất.
+
 *** c. Nhạy cảm với dữ liệu ngoại lai (outliers). [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 38: Tất cả các mạng nơ-ron tính toán các hàm phi tuyến theo bộ tham số của nó? (Select one)
+
 a. True
+
 *** b. False [ĐÁP ÁN ĐÚNG] ***
 
+
+
 Câu 39: Giảm chiều dữ liệu có thể được sử dụng như một cách tiền xử lý cho các thuật toán học máy như cây quyết định, K-means, mạng nơ-ron, etc.? (Select one)
+
 *** a. True [ĐÁP ÁN ĐÚNG] ***
+
 b. False
 
+
+
 Câu 40: Những phát biểu nào sau đây là đúng về bài toán đối ngẫu và SVM? (Select one or more)
+
 *** a. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức tuyến tính. [ĐÁP ÁN ĐÚNG] ***
+
 *** b. Khi giải quyết bài toán đối ngẫu của SVM, chúng ta chỉ cần tích vô hướng của $x_i$ và $x_j$ cho tất cả $i, j$, và không cần thông tin cụ thể của $\varphi(x_i)$. [ĐÁP ÁN ĐÚNG] ***
+
 c. Chúng ta sử dụng nhân tử Lagrange trong vấn đề tối ưu với ràng buộc bất đẳng thức bậc 2.
 
+
+
 Câu 41: Phân loại Bayes là: (Select one)
+
 a. Một lớp các thuật toán mà sử dụng tính toán về tần suất xuất hiện của các giá trị thuộc tính trong tập huấn luyện.
+
 *** b. Một lớp các thuật toán mà sử dụng các tính toán về xác suất hậu nghiệm. [ĐÁP ÁN ĐÚNG] ***
+
 c. Một lớp các thuật toán mà sử dụng Information Gain.
 
+
+
 Câu 42: Học máy (Machine Learning) cung cấp các phương pháp để phân tích dữ liệu, tạo các phán đoán cho các quan sát trong tương lai: (Select one)
+
 *** a. Đúng. [ĐÁP ÁN ĐÚNG] ***
+
 b. Sai, nó cung cấp các phương pháp tăng tốc tính toán của máy tính.
+
 c. Đúng, nó còn cung cấp các phương pháp tăng tốc tính toán của máy tính.
 
+
+
 Câu 43: Phát biểu nào sau đây là phù hợp nhất về lựa chọn mô hình (model selection)? (Select one)
+
 *** a. Lựa chọn mô hình quan tâm đến việc tìm thiết đặt tốt nhất về dữ liệu, tham số trong một mô hình khi huấn luyện nó từ một tập dữ liệu. Đôi khi nó cũng nói đến việc lựa chọn một trong số các mô hình đang có. [ĐÁP ÁN ĐÚNG] ***
+
 b. Các phát biểu khác đều sai.
+
 c. Chỉ quan tâm đến việc lựa chọn một mô hình tốt nhất từ một tập đang có.
 
+
+
 Câu 44: Hãy chọn phát biểu đúng về đánh giá chéo (Cross-validation): (Select one or more)
+
 *** a. Đánh giá chéo có thể được dùng để đánh giá hiệu quả và lựa chọn tham số cho một mô hình học máy. [ĐÁP ÁN ĐÚNG] ***
+
 b. Đánh giá chéo không tốn kém thời gian.
+
 *** c. Đánh giá chéo có thể tốn thời gian. [ĐÁP ÁN ĐÚNG] ***
+
 d. Đánh giá chéo không bị ảnh hưởng bởi sự ngẫu nhiên, nghĩa là việc chia tập dữ liệu một cách ngẫu nhiên không làm ảnh hưởng nhiều đến kết quả đánh giá.
+
 e. Đánh giá chéo (Cross-validation) chỉ được sử dụng để đánh giá hiệu quả của một mô hình học máy.
