@@ -2,6 +2,7 @@ import {
   Check,
   CheckCircle2,
   Clock,
+  Copy,
   Flag,
   HelpCircle,
   Info,
@@ -43,6 +44,7 @@ export function PracticeSessionPage() {
     session?.remainingSeconds ?? null,
   )
   const [confirmSubmitOpen, setConfirmSubmitOpen] = useState(false)
+  const [copiedQuestionId, setCopiedQuestionId] = useState<string | null>(null)
   const submittedRef = useRef(false)
 
   // Redirect if already completed
@@ -157,6 +159,37 @@ export function PracticeSessionPage() {
     if (session.mode !== 'practice') return
     setCurrentIndex(idx)
     updateSessionAnswer(session.id, q.id, [], false, '')
+  }
+
+  const handleCopyQuestion = async (q: Question, idx: number, orderedOptions: Question['options']) => {
+    const lines = [
+      `Question #${idx + 1}: ${q.text}`,
+      ...orderedOptions.map((opt, optIdx) => {
+        const letter = String.fromCharCode(65 + optIdx)
+        return `${letter}. ${opt.text}`
+      }),
+    ]
+    const payload = lines.join('\n')
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(payload)
+      } else {
+        const ta = document.createElement('textarea')
+        ta.value = payload
+        ta.style.position = 'fixed'
+        ta.style.opacity = '0'
+        document.body.appendChild(ta)
+        ta.select()
+        document.execCommand('copy')
+        document.body.removeChild(ta)
+      }
+      setCopiedQuestionId(q.id)
+      window.setTimeout(() => {
+        setCopiedQuestionId((prev) => (prev === q.id ? null : prev))
+      }, 1800)
+    } catch {
+      // Ignore clipboard errors
+    }
   }
 
   const handleJumpToQuestion = (idx: number) => {
@@ -274,14 +307,35 @@ export function PracticeSessionPage() {
                       Question #{idx + 1}
                     </h2>
 
-                    <Button
-                      size="xs"
-                      variant={isFlagged ? 'danger' : 'ghost'}
-                      onClick={() => toggleSessionFlag(session.id, q.id)}
-                    >
-                      <Flag className={`h-3.5 w-3.5 ${isFlagged ? 'fill-current' : ''}`} />
-                      {isFlagged ? 'Flagged' : 'Flag'}
-                    </Button>
+                    <div className="flex items-center gap-1">
+                      <Button
+                        size="xs"
+                        variant="ghost"
+                        onClick={() => void handleCopyQuestion(q, idx, orderedOptions)}
+                        aria-label={`Copy question ${idx + 1}`}
+                      >
+                        {copiedQuestionId === q.id ? (
+                          <>
+                            <Check className="h-3.5 w-3.5 text-[var(--success-strong)]" />
+                            <span className="text-[var(--success-strong)]">Copied</span>
+                          </>
+                        ) : (
+                          <>
+                            <Copy className="h-3.5 w-3.5" />
+                            Copy
+                          </>
+                        )}
+                      </Button>
+
+                      <Button
+                        size="xs"
+                        variant={isFlagged ? 'danger' : 'ghost'}
+                        onClick={() => toggleSessionFlag(session.id, q.id)}
+                      >
+                        <Flag className={`h-3.5 w-3.5 ${isFlagged ? 'fill-current' : ''}`} />
+                        {isFlagged ? 'Flagged' : 'Flag'}
+                      </Button>
+                    </div>
                   </div>
 
                   <p className="text-xs text-[var(--muted)]">
