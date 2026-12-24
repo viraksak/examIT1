@@ -1,3 +1,4 @@
+import type { User as SupabaseUser } from '@supabase/supabase-js'
 import {
   createContext,
   useCallback,
@@ -14,6 +15,7 @@ import {
   PROJECT_SUBJECTS,
 } from '@/data/exams'
 import { trackEvent } from '@/lib/analytics'
+import { supabase } from '@/lib/supabase'
 import { generateId, shuffleArray } from '@/lib/utils'
 import type {
   Exam,
@@ -134,13 +136,16 @@ interface ExamStoreContextValue {
   openAuthModal: (onSuccess?: () => void) => void
   closeAuthModal: () => void
   requireAuth: (action: () => void) => void
-  signIn: (email: string, password: string) => { ok: boolean; error?: string }
+  signIn: (
+    email: string,
+    password: string,
+  ) => Promise<{ ok: boolean; error?: string; message?: string }>
   signUp: (
     email: string,
     password: string,
     fullName: string,
     university?: string,
-  ) => { ok: boolean; error?: string }
+  ) => Promise<{ ok: boolean; error?: string; message?: string }>
   signOut: () => void
   updateProfile: (patch: Partial<Pick<UserProfile, 'fullName' | 'university' | 'email'>>) => void
   resetProgress: () => void
@@ -205,6 +210,32 @@ export interface ExamDatasetOverride {
   initialUser?: UserProfile | null
 }
 
+function mapSupabaseUser(su: SupabaseUser): UserProfile {
+  const email = su.email ?? ''
+  const meta = (su.user_metadata ?? {}) as Record<string, unknown>
+  const fullName =
+    (typeof meta.full_name === 'string' && meta.full_name.trim()) ||
+    email.split('@')[0] ||
+    'Student'
+  const university =
+    (typeof meta.university === 'string' && meta.university.trim()) || 'University Student'
+  const initials = fullName
+    .split(/\s+/)
+    .slice(0, 2)
+    .map((part) => part[0]?.toUpperCase() ?? '')
+    .join('')
+
+  return {
+    id: su.id,
+    email,
+    fullName,
+    university,
+    role: 'student',
+    avatarInitials: initials || 'ST',
+    createdAt: su.created_at ?? new Date().toISOString(),
+  }
+}
+
 export function ExamStoreProvider({
   children,
   datasetOverride,
@@ -234,6 +265,35 @@ export function ExamStoreProvider({
       // Ignore storage quota errors
     }
   }, [progress])
+
+  // Sync cross-device cloud session when Supabase Auth is configured
+  useEffect(() => {
+    if (!supabase || datasetOverride?.initialUser !== undefined) return
+
+    let active = true
+    void supabase.auth.getSession().then(({ data }) => {
+      if (!active) return
+      if (data.session?.user) {
+        const mapped = mapSupabaseUser(data.session.user)
+        setProgress((prev) => ({ ...prev, user: mapped }))
+      }
+    })
+
+    const { data: listener } = supabase.auth.onAuthStateChange((event, session) => {
+      if (!active) return
+      if (session?.user) {
+        const mapped = mapSupabaseUser(session.user)
+        setProgress((prev) => ({ ...prev, user: mapped }))
+      } else if (event === 'SIGNED_OUT') {
+        setProgress((prev) => ({ ...prev, user: null }))
+      }
+    })
+
+    return () => {
+      active = false
+      listener.subscription.unsubscribe()
+    }
+  }, [datasetOverride?.initialUser])
 
   const bookmarks = useMemo(() => new Set(progress.bookmarks), [progress.bookmarks])
 
@@ -295,18 +355,46 @@ export function ExamStoreProvider({
   )
 
   const signUp = useCallback(
-    (
+    async (
       email: string,
       password: string,
       fullName: string,
       university?: string,
-    ): { ok: boolean; error?: string } => {
+    ): Promise<{ ok: boolean; error?: string; message?: string }> => {
       const normEmail = email.trim().toLowerCase()
+      const trimmedName = fullName.trim() || normEmail.split('@')[0] || 'Student'
+      const trimmedUni = university?.trim() || undefined
+
+      if (supabase) {
+        const { data, error } = await supabase.auth.signUp({
+          email: normEmail,
+          password,
+          options: {
+            data: {
+              full_name: trimmedName,
+              university: trimmedUni ?? 'University Student',
+            },
+          },
+        })
+        if (error) {
+          return { ok: false, error: error.message }
+        }
+        trackEvent('sign_up', { method: 'supabase_email' })
+        if (data.session && data.user) {
+          completeAuthSuccess(mapSupabaseUser(data.user))
+          return { ok: true }
+        }
+        return {
+          ok: true,
+          message:
+            'Account created! Please check your email to confirm your address, then sign in.',
+        }
+      }
+
       const accounts = loadAccounts()
       if (accounts.some((a) => a.email === normEmail)) {
         return { ok: false, error: 'An account with this email already exists. Please Sign In.' }
       }
-      const trimmedName = fullName.trim() || normEmail.split('@')[0] || 'Student'
       const now = new Date().toISOString()
       const nextAccounts: StoredAccount[] = [
         ...accounts,
@@ -314,7 +402,7 @@ export function ExamStoreProvider({
           email: normEmail,
           password,
           fullName: trimmedName,
-          university: university?.trim() || undefined,
+          university: trimmedUni,
           createdAt: now,
         },
       ]
@@ -331,7 +419,7 @@ export function ExamStoreProvider({
         id: generateId('user'),
         email: normEmail,
         fullName: trimmedName,
-        university: university?.trim() || 'University Student',
+        university: trimmedUni || 'University Student',
         role: 'student',
         avatarInitials: initials || 'ST',
         createdAt: now,
@@ -342,8 +430,28 @@ export function ExamStoreProvider({
   )
 
   const signIn = useCallback(
-    (email: string, password: string): { ok: boolean; error?: string } => {
+    async (
+      email: string,
+      password: string,
+    ): Promise<{ ok: boolean; error?: string; message?: string }> => {
       const normEmail = email.trim().toLowerCase()
+
+      if (supabase) {
+        const { data, error } = await supabase.auth.signInWithPassword({
+          email: normEmail,
+          password,
+        })
+        if (error) {
+          return { ok: false, error: error.message }
+        }
+        if (data.user) {
+          trackEvent('login', { method: 'supabase_email' })
+          completeAuthSuccess(mapSupabaseUser(data.user))
+          return { ok: true }
+        }
+        return { ok: false, error: 'Sign in failed. Please try again.' }
+      }
+
       const accounts = loadAccounts()
       const found = accounts.find((a) => a.email === normEmail)
       if (!found) {
@@ -377,6 +485,9 @@ export function ExamStoreProvider({
   )
 
   const signOut = useCallback(() => {
+    if (supabase) {
+      void supabase.auth.signOut()
+    }
     try {
       window.localStorage.setItem(SIGNED_OUT_KEY, 'true')
     } catch {
@@ -395,6 +506,14 @@ export function ExamStoreProvider({
 
   const updateProfile = useCallback(
     (patch: Partial<Pick<UserProfile, 'fullName' | 'university' | 'email'>>) => {
+      if (supabase && (patch.fullName || patch.university)) {
+        void supabase.auth.updateUser({
+          data: {
+            ...(patch.fullName ? { full_name: patch.fullName.trim() } : {}),
+            ...(patch.university ? { university: patch.university.trim() } : {}),
+          },
+        })
+      }
       setProgress((prev) => {
         if (!prev.user) return prev
         const nextName = patch.fullName?.trim() || prev.user.fullName
