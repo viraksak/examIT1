@@ -528,7 +528,7 @@ Giải thích: 3 thành phần kiến trúc cốt lõi của một HQT CSDL (DBM
 
 Câu 31: Cho sơ đồ thực thể liên kết sau. Khi chuyển đổi sơ đồ này sang sơ đồ CSDL quan hệ, số bảng tạo ra từ sơ đồ này là: (Select one)
 
-[img: images/erd_q31.png]
+[img: images/erd_q31.svg]
 
 *** a. 4 [ĐÁP ÁN ĐÚNG] ***
 
@@ -538,7 +538,11 @@ c. 3
 
 d. 2
 
-Giải thích: Quy tắc chuyển ER sang quan hệ: mỗi thực thể mạnh tạo 1 bảng, mỗi liên kết nhiều–nhiều (hoặc thực thể yếu / thuộc tính đa trị) tạo thêm 1 bảng riêng; tổng cộng sơ đồ đề cho sinh ra 4 bảng.
+Giải thích: Quy tắc chuyển đổi sơ đồ ER sang mô hình quan hệ tạo ra **4 bảng**:
+- `TaiKhoan(TKID, MatKhau, TKID_tao)` (từ thực thể `TaiKhoan` + khóa ngoài của liên kết 1–m đệ quy `Tạo`).
+- `Doituong(DTuongID, Ten, TKID, ThoiGianTao)` (từ thực thể `Doituong` + khóa ngoài và thuộc tính của liên kết 1–n `Sở hữu`).
+- `TaiKhoan_Email(TKID, Email)` (từ thuộc tính đa trị `Email` — hình bầu dục nét đôi).
+- `CoQuyen(TKID, DTuongID, ThoiHan)` (từ liên kết nhiều–nhiều n–m `Có quyền`).
 
 
 

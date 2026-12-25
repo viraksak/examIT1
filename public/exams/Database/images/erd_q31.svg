@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="1720" height="880">
+  <rect width="860" height="440" fill="#FFFFFF" />
+  <style>
+    .line { stroke: #4A5568; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .entity { fill: #FFFFFF; stroke: #2D3748; stroke-width: 2.6; }
+    .oval { fill: #FFFFFF; stroke: #2D3748; stroke-width: 2.2; }
+    .oval-inner { fill: none; stroke: #2D3748; stroke-width: 1.8; }
+    .diamond { fill: #F8F5FF; stroke: #4A5568; stroke-width: 2.2; }
+    .label { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #1A1033; text-anchor: middle; dominant-baseline: middle; }
+    .pk { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #1A1033; text-anchor: middle; dominant-baseline: middle; text-decoration: underline; }
+    .attr { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 14.5px; font-weight: 600; fill: #1A1033; text-anchor: middle; dominant-baseline: middle; }
+    .rel { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 14.5px; font-weight: 600; fill: #1A1033; text-anchor: middle; dominant-baseline: middle; }
+    .card { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 15px; font-weight: 800; fill: #7A3BFF; text-anchor: middle; dominant-baseline: middle; }
+    .role { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #4A5568; text-anchor: middle; dominant-baseline: middle; }
+  </style>
+
+  <!-- TaiKhoan attribute lines -->
+  <line x1="255" y1="142" x2="145" y2="104" class="line" />
+  <line x1="285" y1="142" x2="265" y2="96" class="line" />
+  <line x1="315" y1="142" x2="385" y2="104" class="line" />
+
+  <!-- Tạo recursive relationship lines -->
+  <line x1="92" y1="170" x2="220" y2="170" class="line" />
+  <line x1="92" y1="252" x2="265" y2="198" class="line" />
+
+  <!-- Sở hữu relationship lines -->
+  <line x1="355" y1="170" x2="495" y2="170" class="line" />
+  <line x1="555" y1="210" x2="555" y2="278" class="line" />
+  <line x1="615" y1="170" x2="640" y2="132" class="line" />
+
+  <!-- Có quyền relationship lines -->
+  <line x1="285" y1="198" x2="315" y2="262" class="line" />
+  <line x1="378" y1="306" x2="485" y2="306" class="line" />
+  <line x1="315" y1="350" x2="330" y2="378" class="line" />
+
+  <!-- Doituong attribute lines -->
+  <line x1="625" y1="296" x2="715" y2="256" class="line" />
+  <line x1="625" y1="312" x2="712" y2="328" class="line" />
+
+  <!-- Ovals: TaiKhoan attributes -->
+  <ellipse cx="140" cy="80" rx="52" ry="25" class="oval" />
+  <text x="140" y="80" class="pk">TKID</text>
+
+  <ellipse cx="265" cy="70" rx="64" ry="25" class="oval" />
+  <text x="265" y="70" class="attr">MatKhau</text>
+
+  <!-- Double Oval (Multivalued): Email -->
+  <ellipse cx="408" cy="80" rx="66" ry="27" class="oval" />
+  <ellipse cx="408" cy="80" rx="60" ry="21.5" class="oval-inner" />
+  <text x="408" y="80" class="attr">Email</text>
+
+  <!-- Oval: ThoiGianTao -->
+  <ellipse cx="715" cy="130" rx="76" ry="26" class="oval" />
+  <text x="715" y="130" class="attr">ThoiGianTao</text>
+
+  <!-- Ovals: Doituong attributes -->
+  <ellipse cx="772" cy="240" rx="60" ry="25" class="oval" />
+  <text x="772" y="240" class="attr">Ten</text>
+
+  <ellipse cx="772" cy="332" rx="66" ry="25" class="oval" />
+  <text x="772" y="332" class="pk">DTuongID</text>
+
+  <!-- Oval: ThoiHan -->
+  <ellipse cx="332" cy="404" rx="78" ry="24" class="oval" />
+  <text x="332" y="404" class="attr">ThoiHan</text>
+
+  <!-- Entities -->
+  <rect x="220" y="142" width="135" height="56" rx="4" class="entity" />
+  <text x="287.5" y="170" class="label">TaiKhoan</text>
+
+  <rect x="485" y="278" width="140" height="56" rx="4" class="entity" />
+  <text x="555" y="306" class="label">Doituong</text>
+
+  <!-- Diamonds -->
+  <polygon points="92,170 146,211 92,252 38,211" class="diamond" />
+  <text x="92" y="211" class="rel">Tạo</text>
+
+  <polygon points="555,130 615,170 555,210 495,170" class="diamond" />
+  <text x="555" y="162" class="rel">Sở</text>
+  <text x="555" y="180" class="rel">hữu</text>
+
+  <polygon points="315,262 378,306 315,350 252,306" class="diamond" />
+  <text x="315" y="298" class="rel">Có</text>
+  <text x="315" y="316" class="rel">quyền</text>
+
+  <!-- Cardinalities & Role labels -->
+  <text x="190" y="156" class="card">m</text>
+  <text x="172" y="184" class="role">&lt;tk được tạo&gt;</text>
+
+  <text x="218" y="205" class="card">1</text>
+  <text x="234" y="232" class="role">&lt;tk tạo&gt;</text>
+
+  <text x="374" y="188" class="card">1</text>
+  <text x="538" y="262" class="card">n</text>
+
+  <text x="312" y="216" class="card">n</text>
+  <text x="466" y="290" class="card">m</text>
+</svg>
