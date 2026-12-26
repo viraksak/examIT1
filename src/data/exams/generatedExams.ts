@@ -492,6 +492,86 @@ export const GENERATED_EXAMS: Exam[] = [
     "updatedAt": "2026-12-24T10:10:39.166Z"
   },
   {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "ownerId": "project",
+    "title": "CNPM on tap 2026.1",
+    "university": "examIT1",
+    "subject": "Software Engineering",
+    "academicYear": "2026",
+    "semester": "Main",
+    "examType": "Practice",
+    "description": "",
+    "processingStatus": "extracted",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 16,
+    "verifiedCount": 0,
+    "documents": [
+      {
+        "id": "doc_software_engineering_cnpm_on_tap_2026_1",
+        "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+        "fileName": "CNPM on tap 2026.1.txt",
+        "mimeType": "text/plain",
+        "fileSize": 3962,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Software%20Engineering/CNPM%20on%20tap%202026.1.txt",
+        "uploadedAt": "2026-12-26T09:09:53.393Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_software_engineering_cnpm_on_tap_2026_1_p1",
+        "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+        "pageNumber": 1,
+        "extractedText": "Câu 9: Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây? (Select one)\n[img: images/cnpm2026_q9.png]\na. Một giáo viên chỉ dạy hai khóa học\nb. Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên\nc. Một số giáo viên có thể dạy ba khóa học\nd. Một số giáo viên có thể không dạy bất kỳ khóa học nào\n\nCâu 11: Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: \"A Person keeps animals as pets. An animal as a single person as its owner\". (Select one)\n[img: images/cnpm2026_q11.png]\na. Option 1\nb. Option 2\nc. Option 3\nd. Option 4\n\nCâu 12: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/cnpm2026_q12.png]\na. Package Diagram\nb. Object Diagram\nc. Component Diagram\nd. Deployment Diagram\n\nCâu 14: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/cnpm2026_q14.png]\na. Activity Diagram\nb. Object Diagram\nc. Communication Diagram\nd. State Transition Diagram\n\nCâu 15: Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one)\n[img: images/cnpm2026_q15.png]\na. Mỗi Student có thể liên kết với nhiều Instructor\nb. Nhiều Student có thể được liên kết với mỗi Instructor\nc. Tất cả các lựa chọn còn lại\nd. Mỗi Instructor có một hoặc nhiều Student\n\nCâu 45: Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào? (Select one)\n[img: images/cnpm2026_q45.png]\na. Aggregation (kết tập)\nb. Association (kết hợp)\nc. Generalization (tổng quát hóa)\nd. Composition (hợp thành)\n\nCâu 48: Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[img: images/cnpm2026_q48.png]\na. Không có hướng dẫn / giúp đỡ\nb. Quá nhiều ghi nhớ\nc. Thiếu nhất quán\nd. Đáp ứng kém\n\nCâu 52: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/cnpm2026_q52.png]\na. Component Diagram\nb. Package Diagram\nc. Profile Diagram\nd. Object Diagram\n\nCâu 57: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/cnpm2026_q57.png]\na. Component Diagram\nb. Class Diagram\nc. Deployment Diagram\nd. Object Diagram\n\nCâu 68: Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[img: images/cnpm2026_q68.png]\na. Không có hướng dẫn / giúp đỡ\nb. Không nhạy cảm với ngữ cảnh\nc. Phức tạp / không thân thiện\nd. Thiếu nhất quán\n\nCâu 78: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/cnpm2026_q78.png]\na. Object Diagram\nb. Activity Diagram\nc. State Machine Diagram\nd. Class Diagram\n\nCâu 81: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/cnpm2026_q81.png]\na. Deployment Diagram\nb. Object Diagram\nc. Use-Case Diagram\nd. Package Diagram\n\nCâu 84: Mô tả về quy trình xoắn ốc (spiral model): Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one)\n[img: images/cnpm2026_q84.png]\na. 0\nb. 4\nc. 1\nd. 2\n\nCâu 97: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/cnpm2026_q97.png]\na. Deployment Diagram\nb. Class Diagram\nc. Package Diagram\nd. Activity Diagram\n\nCâu 99: Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[img: images/cnpm2026_q99.png]\na. Không có hướng dẫn / giúp đỡ\nb. Quá nhiều ghi nhớ\nc. Thiếu nhất quán\nd. Không nhạy cảm với ngữ cảnh\n\nCâu 100: Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one)\n[img: images/cnpm2026_q100.png]\na. Biểu đồ ca sử dụng\nb. Biểu đồ lớp\nc. Biểu đồ hoạt động\nd. Biểu đồ trình tự\n"
+      }
+    ],
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "ownerId": "project",
+    "title": "nhap mon cong nghe phan mem 105 cau hoi da chinh sua",
+    "university": "examIT1",
+    "subject": "Software Engineering",
+    "academicYear": "2026",
+    "semester": "Main",
+    "examType": "Other",
+    "description": "",
+    "processingStatus": "verified",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 105,
+    "verifiedCount": 105,
+    "documents": [
+      {
+        "id": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+        "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+        "fileName": "nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua.txt",
+        "mimeType": "text/plain",
+        "fileSize": 59691,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Software%20Engineering/nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua.txt",
+        "uploadedAt": "2026-12-26T09:03:33.813Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_p1",
+        "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+        "pageNumber": 1,
+        "extractedText": "NGÂN HÀNG CÂU HỎI – NHẬP MÔN CÔNG NGHỆ PHẦN MỀM (105 CÂU)\n(Đáp án đúng được đánh dấu bằng *** [ĐÁP ÁN ĐÚNG] ***)\n(Phân loại: Single choice = Select one | Multiple choice = Select one or more | Fill/Essay = Điền đáp án / Tự luận)\n\n======================================================================\nCâu 1: Điều nào sau đây là lý do để thực hiện xét duyệt mã (code review)? (Select one)\n- A. Huấn luyện thành viên mới\n*** B. Mã có dễ hiểu không? [ĐÁP ÁN ĐÚNG] ***\n- C. Sản xuất các trường hợp kiểm thử mới\n- D. Đánh giá lập trình viên để thăng chức\nGiải thích: Code review giúp phát hiện lỗi, đảm bảo chuẩn code và tính dễ đọc/dễ bảo trì.\n\n----------------------------------------------------------------------\nCâu 2: Phát biểu \"Các danh sách dữ liệu cần hiển thị để thuận tiện cho việc quản lý với không quá 20 mục trên một trang màn hình và thời gian tải mỗi trang không quá 0.5 giây\" là? (Select one)\n- A. Tất cả các lựa chọn còn lại\n- B. Yêu cầu chức năng\n- C. Yêu cầu phần cứng\n*** D. Yêu cầu phi chức năng [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Quy định về hiệu năng (0.5s) và trình bày (20 mục/trang) là ràng buộc chất lượng (yêu cầu phi chức năng).\n\n----------------------------------------------------------------------\nCâu 3: Việc biên soạn tài liệu đi kèm với mã nguồn nhằm mục tiêu? (Select one)\n*** A. Dễ dàng xác minh sự phù hợp giữa mã nguồn với bản đặc tả của nó [ĐÁP ÁN ĐÚNG] ***\n- B. Giúp phần mềm có hiệu quả kinh tế cao\n- C. Các thủ tục xử lý chi tiết được thiết kế, mã hoá và hiệu chỉnh\n- D. Ước lượng thời gian truy nhập và dung lượng\nGiải thích: Mục tiêu chính của tài liệu đi kèm mã nguồn là dễ hiểu, dễ bảo trì và kiểm chứng sự phù hợp với đặc tả.\n\n----------------------------------------------------------------------\nCâu 4: Sự quan trọng của thiết kế phần mềm thể hiện qua mối quan hệ của thiết kế với? (Select one)\n*** A. Chất lượng [ĐÁP ÁN ĐÚNG] ***\n- B. Sự phức tạp\n- C. Phạm vi\n- D. Sự chính xác\nGiải thích: Thiết kế là nền tảng quyết định trực tiếp đến chất lượng phần mềm.\n\n----------------------------------------------------------------------\nCâu 5: Hoàn chỉnh phát biểu sau về mối quan hệ giữa các usecases: \"Sử dụng ...... khi chúng ta muốn tạo một use case mới bằng cách thêm một số bước vào một use case có sẵn.\" (Select one)\n- A. include\n- B. generalization\n*** C. extend [ĐÁP ÁN ĐÚNG] ***\n- D. delegation\nGiải thích: Quan hệ extend dùng khi mở rộng thêm bước cho use case cơ sở trong một số tình huống.\n\n----------------------------------------------------------------------\nCâu 6: Chọn phát biểu đúng nhất trong các phát biểu sau? (Select one)\n- A. Mục tiêu chính của kiểm thử chấp nhận là kiểm tra hệ thống tương thích với các hệ thống khác\n*** B. Mục tiêu chính của kiểm thử chấp nhận là đảm bảo rằng hệ thống có thể đáp ứng đúng nhu cầu, chấp nhận đối với người dùng [ĐÁP ÁN ĐÚNG] ***\n- C. Mục tiêu chính của kiểm thử chấp nhận là kiểm tra việc đáp ứng yêu cầu phi chức năng\n- D. Mục tiêu chính của kiểm thử chấp nhận là tìm lỗi trong hệ thống\nGiải thích: Định nghĩa chuẩn của Acceptance Testing.\n\n----------------------------------------------------------------------\nCâu 7: Khái niệm về hệ thống (system) là? (Select one)\n*** A. Một tập hợp các thành phần liên kết với nhau, thể hiện trong một phạm vi xác định, hoạt động liên kết với nhau nhằm tạo tới mục đích xác định [ĐÁP ÁN ĐÚNG] ***\n- B. Một tập hợp của nhiều tổ chức\n- C. Một phần mềm hoàn chỉnh\n- D. Một tập hợp của nhiều thành phần độc lập\nGiải thích: Định nghĩa chuẩn về hệ thống.\n\n----------------------------------------------------------------------\nCâu 8: Lệnh để xem phiên bản Git đã cài đặt là gì? (Select one)\n- A. getGitVersion\n*** B. git --version [ĐÁP ÁN ĐÚNG] ***\n- C. gitVersion\n- D. git help version\nGiải thích: Lệnh kiểm tra phiên bản Git trên terminal.\n\n----------------------------------------------------------------------\nCâu 9: Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây? (Select one)\n[Hình ảnh: Sơ đồ lớp Teacher (2) --- teaches > --- (0..3) Course]\n*** A. Một giáo viên chỉ dạy hai khóa học [ĐÁP ÁN ĐÚNG] ***\n- B. Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên\n- C. Một số giáo viên có thể dạy ba khóa học\n- D. Một số giáo viên có thể không dạy bất kỳ khóa học nào\nGiải thích: Bội số 0..3 phía Course nghĩa là mỗi Teacher dạy từ 0 đến 3 khóa học; bội số 2 phía Teacher nghĩa là mỗi Course do chính xác 2 giáo viên giảng dạy.\n\n----------------------------------------------------------------------\nCâu 10: Kỹ thuật kiểm thử nào thường dùng cho mức kiểm thử đơn vị? (Select one)\n- A. Kỹ thuật kiểm thử hộp đen\n- B. Kỹ thuật kiểm thử hồi quy\n*** C. Kỹ thuật kiểm thử hộp trắng [ĐÁP ÁN ĐÚNG] ***\n- D. Kỹ thuật kiểm thử tích hợp\nGiải thích: Unit testing thường kiểm tra logic bên trong từng hàm/module nên dùng White-box testing.\n\n----------------------------------------------------------------------\nCâu 11: Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: \"A Person keeps animals as pets. An animal has a single person as its owner\". (Select one)\n[Hình ảnh: 4 Option UML về Person và Animal]\n- A. Option 1\n- B. Option 2\n*** C. Option 4 [ĐÁP ÁN ĐÚNG] ***\n- D. Option 3\nGiải thích: Trong Option 4, phía Person là +Owner với bội số 1 (một con vật có 1 chủ), phía Animal là +pet với bội số 1..* (một người nuôi nhiều thú cưng).\n\n----------------------------------------------------------------------\nCâu 12: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ các khối hộp 3D <<device>> chứa <<artifact>>]\n- A. Package Diagram\n- B. Object Diagram\n- C. Component Diagram\n*** D. Deployment Diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Hình vẽ thể hiện các node thiết bị phần cứng (<<device>>) chứa các artifact phần mềm (<<artifact>>).\n\n----------------------------------------------------------------------\nCâu 13: Những lựa chọn nào sau đây là phát biểu thích hợp trong một tài liệu đặc tả yêu cầu? (Select one or more)\n*** A. Nhiều người dùng sẽ có thể đăng nhập mà không gặp xung đột hoặc thời gian tải chậm [ĐÁP ÁN ĐÚNG] ***\n- B. Hệ thống sẽ ngắt kết nối và trừng phạt người dùng nếu họ nhập giá trị không hợp lệ vào bất kỳ phần nào\n- C. Chương trình sẽ không có bất kỳ lỗi nào\n*** D. Nếu hệ thống gặp phải một vấn đề nghiêm trọng, nó sẽ lưu trạng thái và khởi động lại [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Yêu cầu cần cụ thể, hợp lý và có thể kiểm chứng. Loại câu \"không có bất kỳ lỗi nào\" và \"trừng phạt người dùng\".\n\n----------------------------------------------------------------------\nCâu 14: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ tương tác User, Account Page, Transaction có đánh số thứ tự thông điệp]\n- A. Activity Diagram\n- B. Object Diagram\n*** C. Communication Diagram [ĐÁP ÁN ĐÚNG] ***\n- D. State Transition Diagram\nGiải thích: Sơ đồ thể hiện tương tác giữa các đối tượng qua liên kết (Link) và thông điệp đánh số thứ tự (1: visit, 2: transfer...).\n\n----------------------------------------------------------------------\nCâu 15: Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one)\n[Hình ảnh: Sơ đồ lớp Student --- 1..* Instructor]\n- A. Mỗi Student có thể liên kết với nhiều Instructor\n- B. Nhiều Student có thể được liên kết với mỗi Instructor\n*** C. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\n- D. Mỗi Instructor có một hoặc nhiều Student\nGiải thích: Phía Instructor có bội số 1..* và phía Student để trống (mặc định nhiều / không giới hạn).\n\n----------------------------------------------------------------------\nCâu 16: Nếu muốn tổ chức các phần tử vào trong các nhóm được sử dụng lại với sự che dấu thông tin đầy đủ, có thể sử dụng một trong các cấu trúc nào của UML? (Select one)\n- A. Package\n- B. Class và interface\n*** C. Subsystem hoặc Component [ĐÁP ÁN ĐÚNG] ***\n- D. Class\nGiải thích: Subsystem và Component là hai cấu trúc UML hỗ trợ đóng gói, tái sử dụng và che giấu thông tin đầy đủ.\n\n----------------------------------------------------------------------\nCâu 17: Đâu là mô tả chính xác nhất về kiểm thử tích hợp trong tiến trình phát triển hệ thống, ngay sau kiểm thử đơn vị (kiểm thử module) được hoàn tất? (Select one)\n- A. Xác nhận mục tiêu cần đạt được về thời gian xử lý và hồi đáp\n- B. Xác nhận về không có vấn đề về kiểu và số lượng các thiết bị vào/ra; các thiết bị truyền thông được ghép nối\n- C. Xác nhận hệ thống có thể thi hành một cách hoàn hảo tất cả các chức năng trong tài liệu thiết kế\n*** D. Xác nhận không có vấn đề về giao diện giữa các module – các thành phần của chương trình [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trọng tâm của kiểm thử tích hợp (Integration Testing) là kiểm tra giao tiếp giữa các module.\n\n----------------------------------------------------------------------\nCâu 18: Việc che dấu thông tin trong lập trình hướng đối tượng (OOP) được thực hiện theo khái niệm? (Select one)\n- A. Polymorphism\n*** B. Encapsulation [ĐÁP ÁN ĐÚNG] ***\n- C. Inheritance\n- D. Abstraction\nGiải thích: Tính đóng gói (Encapsulation) giúp che giấu thông tin bên trong đối tượng.\n\n----------------------------------------------------------------------\nCâu 19: Loại biểu đồ nào thường dùng để nắm bắt các luồng sự kiện (flow of event) của một usecase? (Select one)\n- A. Deployment diagram\n- B. Class diagram\n- C. Relationship diagram\n*** D. Activity diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Biểu đồ hoạt động thường dùng để mô tả luồng sự kiện (flow of events) của use case.\n\n----------------------------------------------------------------------\nCâu 20: Trong biểu đồ trình tự (sequence diagram), dòng đời hoạt động (life line) là? (Select one)\n- A. Hình chữ nhật hẹp đứng để nhấn mạnh rằng một đối tượng chỉ hoạt động trong suốt phần kịch bản tương ứng\n*** B. Đường thẳng đứng dưới một đối tượng chỉ rõ khoảng thời gian trôi qua của đối tượng [ĐÁP ÁN ĐÚNG] ***\n- C. Thông điệp\n- D. Thông điệp phản hồi\nGiải thích: Đường đời (lifeline) là đường nét đứt thẳng đứng dưới đối tượng.\n\n----------------------------------------------------------------------\nCâu 21: Trong Scrum, ai chịu trách nhiệm đo lường hiệu suất của dự án? (Select one)\n*** A. Development Team [ĐÁP ÁN ĐÚNG] ***\n- B. Product Owner\n- C. Scrum Master\n- D. Delivery Manager\nGiải thích: Trong Scrum, đội phát triển tự quản lý và theo dõi tiến độ/hiệu suất qua Sprint Backlog & Burndown chart.\n\n----------------------------------------------------------------------\nCâu 22: Tính gắn kết (cohesion) là một chỉ số chất lượng để đánh giá thiết kế một module? (Select one)\n- A. Có thể được viết gọn hơn\n*** B. Tập trung vào một nhiệm vụ đơn nhất [ĐÁP ÁN ĐÚNG] ***\n- C. Được kết nối với các module khác và thế giới bên ngoài\n- D. Hoàn thành chức năng của nó một cách kịp thời\nGiải thích: Cohesion cao nghĩa là module tập trung làm tốt một việc duy nhất.\n\n----------------------------------------------------------------------\nCâu 23: Mô hình quy trình phần mềm dựa trên mẫu thử là? (Select one)\n- A. Một phương pháp thích hợp được sử dụng khi các yêu cầu đã được xác định rõ ràng\n*** B. Một phương pháp hữu ích khi khách hàng không thể xác định yêu cầu một cách rõ ràng [ĐÁP ÁN ĐÚNG] ***\n- C. Phương pháp tốt nhất được sử dụng trong các dự án có nhiều thành viên\n- D. Một mô hình rất rủi ro, khó đưa ra được một sản phẩm tốt\nGiải thích: Prototype giúp khách hàng hình dung và làm rõ yêu cầu.\n\n----------------------------------------------------------------------\nCâu 24: Mẫu kiến trúc (kiểu kiến trúc) nhấn mạnh tới những nội dung? (Select one)\n*** A. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\n- B. Ràng buộc hay kết nối giữa các thành phần\n- C. Mô hình ngữ nghĩa\n- D. Tập hợp những thành phần\nGiải thích: Kiểu kiến trúc gồm thành phần, ràng buộc/kết nối và mô hình ngữ nghĩa.\n\n----------------------------------------------------------------------\nCâu 25: Phát biểu nào sau đây là sai khi nói về thiết kế? (Select one)\n- A. Thiết kế phải chỉ ra được hệ thống thực thi như thế nào, các yêu cầu được hiện thực hóa ra sao\n- B. Thiết kế phải được đánh giá chất lượng khi nó đang được tạo không phải khi nó có vấn đề\n- C. Mô hình thiết kế cung cấp chi tiết về kiến trúc (architecture), giao diện (interfaces) và thành phần (component) cần thiết để cài đặt phần mềm\n*** D. Thiết kế không là code, code không là thiết kế [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trong bộ đề này, đáp án D được chọn là phát biểu sai vì thiết kế và code có mối liên hệ chặt chẽ với nhau.\n\n----------------------------------------------------------------------\nCâu 26: Trong nhận diện rủi ro dự án, việc không chắc chắn đáp ứng về lịch biểu thuộc loại rủi ro? (Select one)\n- A. Về hỗ trợ\n- B. Về hiệu năng\n- C. Về con người\n*** D. Về tiến độ [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Rủi ro liên quan đến lịch biểu là Schedule risk (rủi ro về tiến độ).\n\n----------------------------------------------------------------------\nCâu 27: Burndown chart thể hiện thông tin gì? (Select one)\n- A. Biên bản của các cuộc họp đứng hàng ngày\n- B. Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành\n- C. Danh sách đầy đủ các yêu cầu — bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất — hiện không có trong bản phát hành sản phẩm\n*** D. Biểu diễn trực quan của công việc còn tồn đọng lại phải làm theo thời gian [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trục tung là khối lượng công việc còn lại, trục hoành là thời gian.\n\n----------------------------------------------------------------------\nCâu 28: Phiên bản được phê duyệt của sản phẩm công việc mà chỉ có thể được thay đổi thông qua các quy trình kiểm soát thay đổi chính thức và được sử dụng làm cơ sở để so sánh với kết quả thực tế là gì? (Select one)\n*** A. Mốc giới hay Đường cơ sở (baseline) [ĐÁP ÁN ĐÚNG] ***\n- B. Bản phát hành (release)\n- C. Cơ sở dữ liệu dự án (project database)\n- D. Kho lưu trữ (repository)\nGiải thích: Định nghĩa chuẩn của Baseline trong quản lý cấu hình.\n\n----------------------------------------------------------------------\nCâu 29: Phân chia các kết quả (sản phẩm) chính của dự án thành những thành phần nhỏ hơn, dễ quản lý hơn gọi là? (Select one)\n- A. Xác định phạm vi\n*** B. Xây dựng cấu trúc phân chia công việc (WBS) [ĐÁP ÁN ĐÚNG] ***\n- C. Kiểm tra phạm vi\n- D. Hoạch định phạm vi\nGiải thích: Work Breakdown Structure (WBS).\n\n----------------------------------------------------------------------\nCâu 30: Mô hình xoắn ốc WINWIN khác với mô hình xoắn ốc như thế nào? (Select one)\n- A. Nó xác định các nhiệm vụ cần thiết để đánh giá cả rủi ro quản lý và kỹ thuật\n*** B. Khi bắt đầu mỗi lần vượt qua vòng xoắn ốc, nó xác định một tập hợp các hoạt động liên quan đến đàm phán [ĐÁP ÁN ĐÚNG] ***\n- C. Nó xác định các nhiệm vụ cần thiết để kiểm tra, cài đặt, xây dựng và cung cấp hỗ trợ người dùng\n- D. Nó xác định các nhiệm vụ cần thiết để xác định các mốc thời gian, tài nguyên và các thông tin liên quan đến dự án khác\nGiải thích: Đàm phán để cả hai bên cùng thắng (Win-Win).\n\n----------------------------------------------------------------------\nCâu 31: Phát biểu đúng về biểu đồ thực thể - quan hệ (ER diagram)? (Select one)\n- A. Đưa ra hình ảnh những chức năng biến đổi luồng dữ liệu\n*** B. Đưa ra hình ảnh quan hệ giữa các đối tượng dữ liệu [ĐÁP ÁN ĐÚNG] ***\n- C. Chỉ ra sự tương tác của hệ thống với sự kiện bên ngoài\n- D. Chỉ ra những quyết định logic chính khi chúng xuất hiện\nGiải thích: Mục đích của ER Diagram.\n\n----------------------------------------------------------------------\nCâu 32: Hoạt động sau đây thuộc loại bảo trì nào: “Làm cho hệ thống tốt hơn, nhanh hơn, nhỏ hơn, tài liệu đầy đủ hơn”? (Select one)\n- A. Bảo trì sửa lỗi (Corrective maintenance)\n- B. Bảo trì phòng tránh (Preventive maintenance)\n*** C. Bảo trì hoàn chỉnh (Perfective maintenance) [ĐÁP ÁN ĐÚNG] ***\n- D. Bảo trì thích nghi (Adaptive maintenance)\nGiải thích: Nâng cấp, tối ưu hiệu năng và tài liệu là Perfective maintenance.\n\n----------------------------------------------------------------------\nCâu 33: Đâu là quy trình đúng của mô hình xoắn ốc (spiral)? (Select one)\n- A. Lập kế hoạch phát triển, Kỹ nghệ, Phân tích rủi ro, Xây dựng & Xuất xưởng, Đánh giá, Giao tiếp khách hàng\n- B. Phân tích rủi ro, Giao tiếp khách hàng, Lập kế hoạch phát triển, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá\n*** C. Giao tiếp khách hàng, Lập kế hoạch phát triển, Phân tích rủi ro, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá [ĐÁP ÁN ĐÚNG] ***\n- D. Kỹ nghệ, Lập kế hoạch phát triển, Phân tích rủi ro, Đánh giá, Xây dựng & Xuất xưởng, Giao tiếp khách hàng\nGiải thích: 6 vùng tác vụ theo chiều kim đồng hồ của mô hình xoắn ốc.\n\n----------------------------------------------------------------------\nCâu 34: Cách viết chú thích nào sau đây là phù hợp? (Select one)\n- A. Chú thích cho từng câu lệnh đơn trong chương trình\n- B. Chú thích mô tả phân công nhiệm vụ của người lập trình viên\n*** C. Chú thích ở đầu các module / hàm, mô tả mục đích, chức năng của module, tham số, giá trị trả về [ĐÁP ÁN ĐÚNG] ***\n- D. Chú thích cho tất cả các biến khai báo trong chương trình\nGiải thích: Thực hành tốt nhất khi comment code.\n\n----------------------------------------------------------------------\nCâu 35: Giả sử ta đã thực thi/chạy bộ kiểm thử T trên chương trình P và thu được kết quả kiểm thử. Chọn kết luận đúng trong các kết luận sau: (Select one)\n- A. Nếu có 1 ca kiểm thử thất bại thì chương trình P chỉ có 1 lỗi\n- B. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì P không còn lỗi\n*** C. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T không phát hiện được lỗi của chương trình P [ĐÁP ÁN ĐÚNG] ***\n- D. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T đã chứng minh rằng P không có lỗi\nGiải thích: Không thể kết luận phần mềm hết lỗi, chỉ kết luận bộ test hiện tại chưa tìm ra lỗi.\n\n----------------------------------------------------------------------\nCâu 36: Những lựa chọn nào sau đây là các nhiệm vụ chung trong xây dựng phần mềm? (Select one or more)\n*** A. Thiết kế một giao diện người dùng [ĐÁP ÁN ĐÚNG] ***\n*** B. Lập trình một thành phần phần mềm [ĐÁP ÁN ĐÚNG] ***\n*** C. Kiểm thử đơn vị cho một thành phần [ĐÁP ÁN ĐÚNG] ***\n*** D. Đánh giá chất lượng của thành phần [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Quy trình xây dựng phần mềm bao gồm thiết kế chi tiết, coding, unit test và đánh giá chất lượng.\n\n----------------------------------------------------------------------\nCâu 37: Mô hình phát triển phần mềm gia tăng là? (Select one)\n- A. Một hướng tốt nhất dùng cho những dự án có những nhóm phát triển lớn\n- B. Một mô hình cách mạng nhưng không được dùng cho sản phẩm thương mại\n*** C. Một hướng tốt khi cần tạo nhanh một sản phẩm lõi với những yêu cầu cơ bản nhất của hệ thống được phát triển [ĐÁP ÁN ĐÚNG] ***\n- D. Một hướng hợp lý khi yêu cầu được xác định rõ\nGiải thích: Đặc trưng của mô hình Incremental.\n\n----------------------------------------------------------------------\nCâu 38: Lựa chọn nào sau đây là một trong những cơ hội để kiểm tra và thích ứng trong phương pháp Scrum? (Select one)\n- A. Cuộc họp đánh giá vận tốc\n- B. Cuộc họp rủi ro Sprint\n*** C. Cuộc họp đứng hàng ngày [ĐÁP ÁN ĐÚNG] ***\n- D. Cuộc họp lập kế hoạch hồi cứu\nGiải thích: Daily Scrum là một trong các sự kiện kiểm tra và thích ứng trong Scrum.\n\n----------------------------------------------------------------------\nCâu 39: Lệnh để commit các thay đổi theo giai đoạn cho kho lưu trữ Git là gì? (Select one)\n- A. git com\n- B. git save\n- C. git snapshot\n*** D. git commit [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Lệnh lưu thay đổi từ staging area vào repository.\n\n----------------------------------------------------------------------\nCâu 40: Kiểm thử chấp nhận thường được thực hiện bởi? (Select one)\n*** A. Những người dùng cuối [ĐÁP ÁN ĐÚNG] ***\n- B. Kỹ sư hệ thống\n- C. Nhóm kiểm thử\n- D. Người phát triển\nGiải thích: End-users / khách hàng là người thực hiện kiểm thử chấp nhận.\n\n----------------------------------------------------------------------\nCâu 41: Điều nào sau đây không phải là một trong các giá trị của Agile? (Select one)\n- A. Hợp tác khách hàng\n- B. Cá nhân & Tương tác\n- C. Phần mềm làm việc\n*** D. Lập kế hoạch và Họp hành [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Không nằm trong 4 giá trị của Tuyên ngôn Agile.\n\n----------------------------------------------------------------------\nCâu 42: Quản lý cấu hình hỗ trợ Quản lý thay đổi bằng cách: (Select one)\n*** A. Đánh giá rủi ro và tác động liên quan đến thay đổi [ĐÁP ÁN ĐÚNG] ***\n- B. Đánh giá tác động của lỗi dịch vụ và tìm kiếm các thay đổi liên quan\n- C. Xác định xu hướng và nguyên nhân gốc rễ\n- D. Ánh xạ cơ sở hạ tầng tới các ứng dụng và quy trình kinh doanh\nGiải thích: Quản lý cấu hình giúp nắm rõ các thành phần liên quan để đánh giá tác động thay đổi.\n\n----------------------------------------------------------------------\nCâu 43: Vòng đời của một phần mềm có thể kéo dài trong bao lâu? (Select one)\n*** A. Tuỳ vào độ phức tạp của dự án [ĐÁP ÁN ĐÚNG] ***\n- B. Mãi mãi\n- C. Từ 3 đến 8 tháng\n- D. Từ 1 đến 4 tuần\nGiải thích: Thời gian vòng đời phần mềm không cố định.\n\n----------------------------------------------------------------------\nCâu 44: Ca sử dụng (usecase) chứa những mô tả về? (Select one)\n- A. Những công cụ CASE sẽ được dùng như thế nào để xây dựng hệ thống\n- B. Những testcases cho sản phẩm phần mềm\n- C. Kế hoạch xây dựng cho sản phẩm phần mềm\n*** D. Phần mềm thực hiện như thế nào khi được dùng trong một tình huống cho trước [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Kịch bản tương tác giữa actor và hệ thống.\n\n----------------------------------------------------------------------\nCâu 45: Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào? (Select one)\n[Hình ảnh: Class1 ◇-------> Class2 (hình thoi rỗng ở đầu Class1)]\n*** A. Aggregation (kết tập) [ĐÁP ÁN ĐÚNG] ***\n- B. Association (kết hợp)\n- C. Generalization (tổng quát hóa)\n- D. Composition (hợp thành)\nGiải thích: Hình thoi rỗng là ký hiệu chuẩn của quan hệ Aggregation.\n\n----------------------------------------------------------------------\nCâu 46: Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả hành vi của một số đối tượng. Nó rất tốt để mô tả hành vi liên quan đến một số đối tượng hợp tác với nhau không cần biểu diễn rõ trình tự thời gian\" (Select one)\n*** A. Biểu đồ giao tiếp (communication diagram) [ĐÁP ÁN ĐÚNG] ***\n- B. Biểu đồ trạng thái (state diagram)\n- C. Biểu đồ trình tự (sequence diagram)\n- D. Biểu đồ hoạt động (activity diagram)\nGiải thích: Biểu đồ giao tiếp nhấn mạnh cấu trúc cộng tác giữa các đối tượng.\n\n----------------------------------------------------------------------\nCâu 47: Đâu là ưu điểm của mô hình chữ V? (Select one)\n- A. Công việc liên quan chặt chẽ với nhau\n- B. Công việc đều có mức độ quan trọng như nhau\n*** C. Công việc được kiểm tra ở mỗi giai đoạn [ĐÁP ÁN ĐÚNG] ***\n- D. Tất cả các lựa chọn khác đều sai\nGiải thích: Mỗi pha phát triển đều gắn với một pha kiểm thử tương ứng.\n\n----------------------------------------------------------------------\nCâu 48: Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[Hình ảnh: 3 màn hình Page 1, Page 2, Page 3 có vị trí thanh nav và nút mũi tên thay đổi lộn xộn]\n- A. Không có hướng dẫn / giúp đỡ\n- B. Quá nhiều ghi nhớ\n*** C. Thiếu nhất quán [ĐÁP ÁN ĐÚNG] ***\n- D. Đáp ứng kém\nGiải thích: Vị trí, màu sắc và hướng của thanh Main Nav bar, Other nav và các nút bị thay đổi không đồng nhất qua từng trang.\n\n----------------------------------------------------------------------\nCâu 49: Mục đích của biểu đồ gói (package diagram) là? (Select one)\n- A. Biểu diễn các đối tượng cộng tác trong một usecase như thế nào\n- B. Cung cấp định nghĩa chặt chẽ mục đích các hành vi và trạng thái hợp lệ của lớp\n*** C. Biểu diễn cho nhóm các lớp và các phụ thuộc giữa chúng [ĐÁP ÁN ĐÚNG] ***\n- D. Cung cấp một vài kỹ thuật hữu ích cho phân tích, thiết kế và viết mã\nGiải thích: Mục đích chính của Package Diagram.\n\n----------------------------------------------------------------------\nCâu 50: Loại biểu đồ nhằm diễn tả một quá trình xử lý thông tin ở mức logic, nhằm trả lời câu hỏi \"Làm gì?\" mà bỏ qua câu hỏi là \"Làm như thế nào\"… là? (Select one)\n- A. Tất cả các lựa chọn còn lại\n*** B. Biểu đồ luồng dữ liệu [ĐÁP ÁN ĐÚNG] ***\n- C. Biểu đồ phân tích\n- D. Biểu đồ thực thể quan hệ\nGiải thích: DFD mức logic trả lời câu hỏi \"Làm gì?\" (What).\n\n----------------------------------------------------------------------\nCâu 51: Ưu tiên cao nhất của phát triển phần mềm Agile là gì? (Select one)\n- A. Sự tích hợp phần mềm liên tục\n- B. Bảo trì phần mềm liên tục\n*** C. Cung cấp / phân phối phần mềm liên tục [ĐÁP ÁN ĐÚNG] ***\n- D. Việc triển khai phần mềm liên tục\nGiải thích: Theo Tuyên ngôn Agile: ưu tiên cao nhất là làm hài lòng khách hàng thông qua chuyển giao phần mềm có giá trị sớm và liên tục.\n\n----------------------------------------------------------------------\nCâu 52: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ gồm các <<component>> kết nối qua Provided Interface và Required Interface]\n*** A. Component Diagram [ĐÁP ÁN ĐÚNG] ***\n- B. Package Diagram\n- C. Profile Diagram\n- D. Object Diagram\nGiải thích: Sơ đồ sử dụng các thành phần <<component>> và giao diện cung cấp/yêu cầu.\n\n----------------------------------------------------------------------\nCâu 53: Việc đo “độ mạnh” của sự kết nối giữa hai thành phần hệ thống được biết như là? (Select one)\n- A. Cohesion (gắn kết)\n*** B. Coupling (liên kết) [ĐÁP ÁN ĐÚNG] ***\n- C. Aggregation (kết tập)\n- D. Inheritance (kế thừa)\nGiải thích: Mức độ phụ thuộc giữa các module là Coupling.\n\n----------------------------------------------------------------------\nCâu 54: Mô hình mẫu thử tiến hóa (evolutionary prototype) thường thích được dùng hơn mô hình mẫu thử bỏ đi (throwaway prototype) bởi vì? (Select one)\n- A. Sự tin cậy cao hơn\n- B. Không đòi hỏi làm việc nhiều với khách hàng\n- C. Dễ dàng thực hiện nhanh\n*** D. Cho phép tái sử dụng nguyên mẫu đầu [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Nguyên mẫu được phát triển dần thành sản phẩm thật.\n\n----------------------------------------------------------------------\nCâu 55: Khám phá yêu cầu hay làm rõ yêu cầu (eliciting requirements) là? (Select one)\n*** A. Giao tiếp với khách hàng và người sử dụng để xác định các yêu cầu của họ [ĐÁP ÁN ĐÚNG] ***\n- B. Xem xét các yêu cầu không thực tế, không thể đạt được\n- C. Các yêu cầu được ghi nhận lại theo nhiều hình thức\n- D. Các yêu cầu được tổng hợp lại theo nhiều hình thức\nGiải thích: Định nghĩa của Requirement Elicitation.\n\n----------------------------------------------------------------------\nCâu 56: Mô hình phát triển phần mềm xoắn ốc có đặc điểm là? (Select one)\n- A. Nhiều hỗn độn hơn với mô hình gia tăng\n- B. Kết thúc với việc xuất xưởng sản phẩm phần mềm\n- C. Tất cả các lựa chọn còn lại\n*** D. Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Đặc trưng nổi bật nhất của Spiral Model.\n\n----------------------------------------------------------------------\nCâu 57: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ các lớp Customer, Order, OrderLine, Product với thuộc tính, Operation, Association, Generalization]\n- A. Component Diagram\n*** B. Class Diagram [ĐÁP ÁN ĐÚNG] ***\n- C. Deployment Diagram\n- D. Object Diagram\nGiải thích: Biểu diễn các lớp, thuộc tính, phương thức và mối quan hệ hướng đối tượng.\n\n----------------------------------------------------------------------\nCâu 58: Trong biểu đồ usecase, một tác nhân đại diện cho: (Select one)\n- A. Một hệ thống vật lý hoặc một thiết bị phần cứng cùng với các giao diện của nó\n- B. Cùng một người dùng thực hiện nhiều hành động khác nhau\n*** C. Một vai trò là một người, một thiết bị phần cứng hoặc hệ thống khác [ĐÁP ÁN ĐÚNG] ***\n- D. Một người dùng, khách hàng và không quan tâm đến vai trò của họ\nGiải thích: Định nghĩa chuẩn của Actor.\n\n----------------------------------------------------------------------\nCâu 59: Lệnh khởi tạo Git trên kho lưu trữ hiện tại là gì? (Select one)\n- A. git start\n- B. start git\n*** C. git init [ĐÁP ÁN ĐÚNG] ***\n- D. initialize git\nGiải thích: Lệnh khởi tạo kho Git mới.\n\n----------------------------------------------------------------------\nCâu 60: Lệnh để xem lịch sử commit cho kho lưu trữ là gì? (Select one)\n*** A. git log [ĐÁP ÁN ĐÚNG] ***\n- B. git history\n- C. git --full-log\n- D. git commits\nGiải thích: Lệnh xem lịch sử các commit.\n\n----------------------------------------------------------------------\nCâu 61: Mô hình quy trình phần mềm nào dùng công cụ mạnh và thành phần tái sử dụng nhiều nhất? (Select one)\n*** A. Mô hình RAD [ĐÁP ÁN ĐÚNG] ***\n- B. Mô hình xoắn ốc\n- C. Mô hình tăng dần\n- D. Mô hình thác nước\nGiải thích: Rapid Application Development sử dụng công cụ mạnh (CASE) và tái sử dụng thành phần.\n\n----------------------------------------------------------------------\nCâu 62: Phát biểu sai về kiểm thử phần mềm? (Select one)\n- A. Bộ dữ liệu kiểm thử không nên dư thừa và quá phức tạp\n- B. Bộ dữ liệu kiểm thử phải có khả năng tìm ra lỗi cao\n*** C. Bộ dữ liệu kiểm thử nhằm xác định phần mềm không có lỗi [ĐÁP ÁN ĐÚNG] ***\n- D. Bộ dữ liệu kiểm thử phải có tính chọn lọc\nGiải thích: Kiểm thử chỉ để tìm lỗi, không chứng minh được phần mềm không còn lỗi.\n\n----------------------------------------------------------------------\nCâu 63: Lựa chọn nào sau đây mô tả một yêu cầu chức năng? (Select one)\n- A. Hệ thống phải có khả năng trả lời tất cả các truy vấn trong 5 giây\n- B. Hàng tháng, báo cáo phải nộp lên giám đốc trước ngày 5 của tháng sau đó\n- C. Các người sử dụng của hệ thống sẽ gây ra ít lỗi hơn 50% so với hệ thống hiện tại\n*** D. Hệ thống phải cho phép chủ cửa hàng nhập vào các chi tiết của sản phẩm mới [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Mô tả một chức năng cụ thể hệ thống phải làm.\n\n----------------------------------------------------------------------\nCâu 64: Trong lập trình cấu trúc, nhân tố quan trọng cho việc xây dựng logic module trong khởi tạo chương trình? (Select one)\n- A. Nguyên tắc thụt cột giúp cho việc đọc chương trình dễ hơn\n- B. Kích thước chuẩn cho mỗi mô đun từ 100 đến 150 bước\n- C. Sử dụng chú giải hiệu quả để hiểu chương trình khi đọc mã\n*** D. Được mô tả với 3 cấu trúc điều khiển cơ bản: “tuần tự”, “rẽ nhánh” và “lặp” [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Định lý lập trình có cấu trúc.\n\n----------------------------------------------------------------------\nCâu 65: Những nguyên lý thiết kế giao diện cho phép người dùng ít phải ghi nhớ? (Select one or more)\n*** A. Xác định những lối tắt trực quan [ĐÁP ÁN ĐÚNG] ***\n*** B. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\n*** C. Biểu lộ thông tin theo cách diễn tiến (tăng dần) [ĐÁP ÁN ĐÚNG] ***\n*** D. Thiết lập những trường hợp mặc định có ý nghĩa [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Các nguyên lý giảm tải bộ nhớ trong thiết kế UI (Theo Pressman).\n\n----------------------------------------------------------------------\nCâu 66: Đặc điểm chung của các mô hình phát triển phần mềm tiến hóa (evolutionary models)? (Select one)\n- A. Bản chất lặp\n*** B. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\n- C. Nói chung không tạo ra những sản phẩm bỏ đi\n- D. Dễ dàng điều tiết những thay đổi yêu cầu sản phẩm\nGiải thích: Bản chất lặp, dễ thích nghi thay đổi và không bỏ đi sản phẩm trung gian.\n\n----------------------------------------------------------------------\nCâu 67: Git là gì? (Select one)\n- A. Một biệt danh cho GitHub\n- B. Một ngôn ngữ lập trình\n- C. Một nền tảng kho lưu trữ từ xa\n*** D. Một hệ thống kiểm soát phiên bản [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Git là hệ thống kiểm soát phiên bản phân tán.\n\n----------------------------------------------------------------------\nCâu 68: Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[Hình ảnh: Trang web LINGsCARS.com quá nhiều chữ, màu sắc, hình ảnh nhấp nháy rối mắt]\n- A. Không có hướng dẫn / giúp đỡ\n- B. Không nhạy cảm với ngữ cảnh\n*** C. Phức tạp / không thân thiện [ĐÁP ÁN ĐÚNG] ***\n- D. Thiếu nhất quán\nGiải thích: Giao diện quá dày đặc, rối mắt gây khó khăn cho người dùng.\n\n----------------------------------------------------------------------\nCâu 69: Phát biểu nào sau đây là đúng khi nói về sơ đồ luồng dữ liệu (DFD)? (Select one)\n- A. DFD chỉ ra các mối quan hệ giữa các thực thể\n- B. DFD có thể chứa tham số về thời gian\n- C. DFD không cho biết chi tiết về dữ liệu trong các dòng dữ liệu cũng như kho dữ liệu\n*** D. DFD là một trong những phương pháp thông dụng để cấu trúc các yêu cầu của một hệ thống [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Phát biểu đúng nhất về DFD.\n\n----------------------------------------------------------------------\nCâu 70: Trong biểu diễn lịch biểu dự án, \"critical path\" là đường? (Select one)\n- A. Là một đường duy nhất\n- B. Không tồn tại khái niệm về \"critical path\"\n*** C. Tập hợp các công việc có quan hệ với nhau và ảnh hưởng trực tiếp đến ngày kết thúc dự án [ĐÁP ÁN ĐÚNG] ***\n- D. Có thời gian ngắn nhất\nGiải thích: Định nghĩa đường găng (Critical Path).\n\n----------------------------------------------------------------------\nCâu 71: Tính hiệu quả của việc quản lý dự án phần mềm tập trung vào 4 yếu tố P nào? (Select one)\n- A. people, process, payoff, product\n- B. people, performance, payoff, product\n*** C. people, product, process, project [ĐÁP ÁN ĐÚNG] ***\n- D. people, product, performance, process\nGiải thích: 4 chữ P trong quản lý dự án phần mềm.\n\n----------------------------------------------------------------------\nCâu 72: Ba giai đoạn tổng quát của công nghệ phần mềm? (Select one)\n- A. Programming, Debugging, Maintenance\n- B. Analysis, Design, Testing\n*** C. Definition, Development, Support [ĐÁP ÁN ĐÚNG] ***\n- D. What, How, Where\nGiải thích: Định nghĩa, Phát triển, Hỗ trợ.\n\n----------------------------------------------------------------------\nCâu 73: Lựa chọn nào không phải là quy tắc được chú trọng khi thiết kế giao diện người dùng? (Select one)\n*** A. Cung cấp khả năng tương tác đa dạng cho người dùng [ĐÁP ÁN ĐÚNG] ***\n- B. Giảm tải bộ nhớ cho người dùng\n- C. Giao diện cần nhất quán\n- D. Đặt người dùng làm trung tâm\nGiải thích: 3 quy tắc vàng của Mandel: Đặt người dùng làm trung tâm, giảm tải bộ nhớ, nhất quán.\n\n----------------------------------------------------------------------\nCâu 74: Loại mô hình nào được tạo ra trong phân tích yêu cầu phần mềm? (Select one)\n- A. Giải thuật và cấu trúc dữ liệu\n*** B. Chức năng và hành vi [ĐÁP ÁN ĐÚNG] ***\n- C. Kiến trúc và cấu trúc\n- D. Tính tin cậy và tính sử dụng\nGiải thích: Hai mô hình cốt lõi trong giai đoạn phân tích yêu cầu.\n\n----------------------------------------------------------------------\nCâu 75: Phát biểu nào sau đây là không đúng khi nói đến kỹ nghệ yêu cầu phần mềm? (Select one)\n- A. Yêu cầu rất dễ bị thay đổi\n*** B. Yêu cầu luôn được biết một cách chính xác [ĐÁP ÁN ĐÚNG] ***\n- C. Yêu cầu rất khó phát hiện\n- D. Yêu cầu phải luôn thống nhất\nGiải thích: Trong thực tế, yêu cầu ban đầu thường mơ hồ, thiếu sót và dễ thay đổi.\n\n----------------------------------------------------------------------\nCâu 76: Trong thiết kế dữ liệu quan hệ khi gặp quan hệ nhiều - nhiều, giải pháp thường thực hiện là? (Select one)\n- A. Gộp hai tập thực thể thành một tập thực thể\n- B. Xoá đi một quan hệ\n- C. Giữ nguyên không cần thay đổi\n*** D. Tách thành hai quan hệ một - nhiều và nhiều - một [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Thông qua một bảng/thực thể trung gian.\n\n----------------------------------------------------------------------\nCâu 77: Trách nhiệm chính của Scrum Master là gì? (Select one or more)\n*** A. Tư vấn cho Development Team và Product Owner [ĐÁP ÁN ĐÚNG] ***\n- B. Thu hẹp khoảng cách giữa Team và Customer\n*** C. Loại bỏ các trở ngại [ĐÁP ÁN ĐÚNG] ***\n*** D. Tạo điều kiện cho cuộc họp khi và khi được yêu cầu [ĐÁP ÁN ĐÚNG] ***\n*** E. Giúp Product Owner đặt hàng Product Backlog [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Loại \"Thu hẹp khoảng cách giữa Team và Customer\" vì đây thiên về vai trò của Product Owner.\n\n----------------------------------------------------------------------\nCâu 78: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ gồm Initial, State (Dialing, Calling...), Transition (dial, receiveCall...), Final State]\n- A. Object Diagram\n- B. Activity Diagram\n*** C. State Machine Diagram [ĐÁP ÁN ĐÚNG] ***\n- D. Class Diagram\nGiải thích: Sơ đồ thể hiện các trạng thái và sự chuyển đổi trạng thái.\n\n----------------------------------------------------------------------\nCâu 79: Phát biểu đúng về biểu đồ trạng thái (State diagram)? (Select one)\n- A. Đưa ra hình ảnh chức năng biến đổi luồng dữ liệu\n- B. Đưa ra hình ảnh về các đối tượng dữ liệu\n- C. Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi hệ thống\n*** D. Chỉ ra những tương tác của hệ thống đối với sự kiện bên ngoài [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Chỉ ra sự chuyển trạng thái của đối tượng/hệ thống khi có sự kiện bên ngoài.\n\n----------------------------------------------------------------------\nCâu 80: Trong biểu đồ luồng dữ liệu (DFD), một chức năng / xử lý được biểu diễn bởi? (Select one)\n- A. Một hình bình hành\n- B. Một hình chữ nhật\n- C. Một hình thoi\n*** D. Một hình tròn hay một hình oval [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Ký hiệu Process trong DFD.\n\n----------------------------------------------------------------------\nCâu 81: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ các Package (GUI, Controller, Data Acquisition System, Storage Device) nối bằng mũi tên Dependency]\n- A. Deployment Diagram\n- B. Object Diagram\n- C. Use-Case Diagram\n*** D. Package Diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Biểu diễn các gói thư mục và mối quan hệ phụ thuộc giữa chúng.\n\n----------------------------------------------------------------------\nCâu 82: Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả luồng hoạt động trong một usecase và thường được dùng trong mô hình nghiệp vụ\" (Select one)\n- A. Biểu đồ cộng tác (collaboration diagram)\n- B. Biểu đồ lớp (class diagram)\n*** C. Biểu đồ hoạt động (activity diagram) [ĐÁP ÁN ĐÚNG] ***\n- D. Biểu đồ trạng thái (state diagram)\nGiải thích: Mô tả luồng công việc/luồng hoạt động trong use case.\n\n----------------------------------------------------------------------\nCâu 83: Thiết kế dữ liệu kiểm thử (testcase) cần theo ràng buộc? (Select one)\n*** A. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\n- B. Theo một cách thức đầy đủ\n- C. Nỗ lực và thời gian là tối thiểu\n- D. Mục tiêu nhằm khám phá lỗi\nGiải thích: Mục tiêu tìm lỗi, đầy đủ nhưng tối ưu nỗ lực và thời gian.\n\n----------------------------------------------------------------------\nCâu 84: Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one)\n[Hình ảnh: Mô hình xoắn ốc (Spiral Model)]\n- A. 0\n- B. 4\n- C. 1\n*** D. 2 [ĐÁP ÁN ĐÚNG] ***\nGiải thích: 2 chiều gồm chiều góc (mức độ hoàn thiện / tiến độ qua từng vòng quay) và chiều bán kính (chi phí / độ phức tạp tích lũy).\n\n----------------------------------------------------------------------\nCâu 85: Thuật ngữ nào sau đây thể hiện số liên kết của một đối tượng với một đối tượng khác? (Select one)\n- A. Tất cả các lựa chọn còn lại\n*** B. Cardinality [ĐÁP ÁN ĐÚNG] ***\n- C. Coupling\n- D. Linkness\nGiải thích: Lực lượng / bội số của mối quan hệ (Cardinality).\n\n----------------------------------------------------------------------\nCâu 86: Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dùng sơ đồ nào của UML? (Select one)\n- A. Sơ đồ hoạt động (Activity Diagram)\n- B. Sơ đồ trạng thái (State Diagram)\n*** C. Sơ đồ triển khai (Deployment Diagram) [ĐÁP ÁN ĐÚNG] ***\n- D. Sơ đồ lớp (Class Diagram)\nGiải thích: Deployment Diagram biểu diễn kiến trúc vật lý (node, thiết bị phần cứng) và các thành phần phần mềm triển khai trên đó.\n\n----------------------------------------------------------------------\nCâu 87: Liên kết (Coupling) là một chỉ báo chất lượng cho biết mức độ một module ... (Select one)\n*** A. Kết nối với module khác và môi trường bên ngoài [ĐÁP ÁN ĐÚNG] ***\n- B. Có thể được xây dựng một cách vững chắc\n- C. Có thể hoàn thành chức năng của nó trong một cách thức phù hợp về thời gian\n- D. Tập trung vào một nhiệm vụ duy nhất\nGiải thích: Định nghĩa của Coupling.\n\n----------------------------------------------------------------------\nCâu 88: Phần mềm dự báo thời tiết thu thập các số liệu về nhiệt độ, độ ẩm, … xử lý tính toán để cho ra các dự báo thời tiết là 1 ví dụ của loại phần mềm: (Select one)\n*** A. Phần mềm thời gian thực (Real time software) [ĐÁP ÁN ĐÚNG] ***\n- B. Phần mềm trí tuệ nhân tạo (Artificial Intelligence Software)\n- C. Phần mềm hệ thống (System software)\n- D. Phần mềm nghiệp vụ (Business software)\nGiải thích: Thu thập, phân tích và xử lý dữ liệu từ thế giới thực liên tục.\n\n----------------------------------------------------------------------\nCâu 89: Đối với các nhóm Agile, thước đo tiến độ chính là: (Select one)\n- A. Sự hài lòng của khách hàng\n- B. Biểu đồ Burndown\n*** C. Phần mềm làm việc [ĐÁP ÁN ĐÚNG] ***\n- D. Bảng Kanban\nGiải thích: Working software is the primary measure of progress.\n\n----------------------------------------------------------------------\nCâu 90: Trong biểu đồ ca sử dụng (usecase diagram) các loại quan hệ có thể sử dụng là? (Select one)\n- A. Quan hệ bao gồm (includes relationship)\n- B. Quan hệ tổng quát hoá (generalization relationship)\n- C. Quan hệ mở rộng (extends relationship)\n*** D. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Gồm include, extend và generalization.\n\n----------------------------------------------------------------------\nCâu 91: SRS là viết tắt của cụm từ nào? (Select one)\n*** A. Software Requirement Specification [ĐÁP ÁN ĐÚNG] ***\n- B. Solution Requirement Specification\n- C. Solve Requirement Specification\n- D. Studying Requirement Specification\nGiải thích: Tài liệu đặc tả yêu cầu phần mềm.\n\n----------------------------------------------------------------------\nCâu 92: Theo Tuyên ngôn Agile, cách truyền đạt thông tin hiệu quả nhất là: (Select one)\n- A. Qua tin nhắn riêng\n- B. Thông qua email an toàn\n*** C. Thông qua các cuộc trò chuyện trực tiếp [ĐÁP ÁN ĐÚNG] ***\n- D. Thông qua các cuộc họp công cộng\nGiải thích: Face-to-face conversation.\n\n----------------------------------------------------------------------\nCâu 93: Hướng tiếp cận nào để phân tích tác vụ của người dùng trong thiết kế giao diện người dùng? (Select one)\n- A. Dựa vào ý kiến của những lập trình viên có kinh nghiệm\n*** B. Quan sát thao tác người dùng [ĐÁP ÁN ĐÚNG] ***\n- C. Người dùng cho biết những ưa thích qua bảng câu hỏi\n- D. Nghiên cứu những hệ thống tự động liên quan\nGiải thích: Cách hiệu quả nhất để phân tích tác vụ thực tế.\n\n----------------------------------------------------------------------\nCâu 94: Quy trình nào sau đây liên quan đến việc phân tích chi phí và lợi ích của những thay đổi được đề xuất? (Select one)\n*** A. Quản lý thay đổi [ĐÁP ÁN ĐÚNG] ***\n- B. Quản lý phát hành\n- C. Quản lý phiên bản\n- D. Xây dựng hệ thống\nGiải thích: Change Management.\n\n----------------------------------------------------------------------\nCâu 95: Trong giai đoạn xây dựng phần mềm (software construction phase), mỗi lần lặp sẽ bao gồm? (Select one)\n*** A. Analyse requirements, Design solution, Validate design, Implement design, Test solution, Document solution [ĐÁP ÁN ĐÚNG] ***\n- B. Implement design, Validate design, Integration, Test solution, Document solution\n- C. Analyse requirements, Design solution, Integration, Document solution, Implement design, Test solution\n- D. Design solution, Test solution, Validate design, Test solution, Integration, Document solution\nGiải thích: Chu trình đầy đủ trong một lần lặp xây dựng.\n\n----------------------------------------------------------------------\nCâu 96: Các lựa chọn nào sau đây là hoạt động quản lý cấu hình phần mềm? (Select one or more)\n- A. Deployment management\n- B. Risk management\n*** C. Branch management [ĐÁP ÁN ĐÚNG] ***\n*** D. Configuration item identification [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Loại Deployment management và Risk management vì đây là các quy trình quản lý khác.\n\n----------------------------------------------------------------------\nCâu 97: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ gồm swimlane Author/Moderator, Initial Node, Action, Control Flow, Activity Final Node]\n- A. Deployment Diagram\n- B. Class Diagram\n- C. Package Diagram\n*** D. Activity Diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Sơ đồ hoạt động mô tả luồng công việc qua các làn bơi.\n\n----------------------------------------------------------------------\nCâu 98: Kỹ thuật kiểm thử nào sử dụng các đặc tả yêu cầu để xây dựng các ca kiểm thử? (Select one)\n- A. Kiểm thử hộp trắng\n*** B. Kiểm thử hộp đen [ĐÁP ÁN ĐÚNG] ***\n- C. Kiểm thử từ dưới lên\n- D. Kiểm thử từ trên xuống\nGiải thích: Black-box testing chỉ dựa vào đặc tả đầu vào/đầu ra.\n\n----------------------------------------------------------------------\nCâu 99: Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[Hình ảnh: Màn hình nhập Credit card Number nhưng hiện bàn phím chữ QWERTY]\n- A. Không có hướng dẫn / giúp đỡ\n- B. Quá nhiều ghi nhớ\n- C. Thiếu nhất quán\n*** D. Không nhạy cảm với ngữ cảnh [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trường nhập số thẻ tín dụng nhưng lại hiển thị bàn phím chữ thay vì bàn phím số.\n\n----------------------------------------------------------------------\nCâu 100: Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one)\n[Hình ảnh: Thanh đồng bộ ngang có 1 mũi tên đi vào và 3 mũi tên đi ra (Fork node)]\n- A. Biểu đồ ca sử dụng\n- B. Biểu đồ lớp\n*** C. Biểu đồ hoạt động [ĐÁP ÁN ĐÚNG] ***\n- D. Biểu đồ trình tự\nGiải thích: Đây là ký hiệu Fork node (rẽ nhánh song song) trong Activity Diagram.\n\n----------------------------------------------------------------------\nCâu 101: Vấn đề được phát hiện càng muộn trong quá trình phát triển phần mềm thì càng khó khắc phục. Giải thích ngắn gọn lý do? (Điền đáp án / Tự luận)\n*** Answer: Do hiệu ứng lan truyền (domino) và chi phí sửa đổi tăng theo cấp số nhân. [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n1. Hiệu ứng lan truyền (domino): Lỗi ở giai đoạn sớm (phân tích yêu cầu) bị kế thừa và khuếch đại qua các giai đoạn sau (thiết kế, cơ sở dữ liệu, mã nguồn, kiểm thử, tài liệu).\n2. Chi phí sửa đổi tăng theo cấp số nhân: Phát hiện muộn phải phân tích lại, sửa thiết kế, cập nhật tài liệu, viết lại mã nguồn và chạy lại kiểm thử hồi quy.\n\n----------------------------------------------------------------------\nCâu 102: Xem xét hai thành phần phần mềm A và B. Hai kỹ sư phần mềm, Linh và Hùng, đo lường sự phụ thuộc giữa A và B. Linh sử dụng những sự phụ thuộc này khi tính toán mức độ gắn kết (cohesion) và Hùng sử dụng những sự phụ thuộc này khi tính toán mức độ liên kết (coupling). Điều này có khả thi không? (Điền đáp án / Tự luận)\n*** Answer: Có thể khả thi, tùy thuộc vào mức độ trừu tượng (phạm vi hệ thống) mà mỗi người xét. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Hùng nhìn A và B như hai module độc lập nên sự phụ thuộc giữa chúng là coupling; Linh coi A và B là hai thành phần con nằm bên trong một module/subsystem lớn hơn C nên sự phụ thuộc giữa A và B chính là thước đo cohesion của C.\n\n----------------------------------------------------------------------\nCâu 103: Luật Hôn nhân và gia đình năm 2014 của Việt Nam quy định độ tuổi đăng ký kết hôn đối với nam là từ đủ 20 tuổi, nữ là từ đủ 18 tuổi. Xây dựng testcase kiểm thử hộp trắng (a. Bao phủ lệnh, b. Bao phủ nhánh) cho phương thức tính số năm chờ kết hôn. (Điền đáp án / Tự luận)\n*** Answer:\na) Bao phủ lệnh: TC1(15, 16) -> 5; TC2(18, 14) -> 4\nb) Bao phủ nhánh: TC1(15, 16) -> 5 (all True); TC2(22, 20) -> 0 (all False) [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\nGiả sử code:\nint waitYears(int maleAge, int femaleAge) {\n    int waitMale = 0, waitFemale = 0;\n    if (maleAge < 20) waitMale = 20 - maleAge;\n    if (femaleAge < 18) waitFemale = 18 - femaleAge;\n    if (waitMale > waitFemale) return waitMale;\n    else return waitFemale;\n}\n\n----------------------------------------------------------------------\nCâu 104: Vì sao nói kiểm nghiệm phần mềm không khẳng định được phần mềm không còn khiếm khuyết, chỉ khẳng định được phần mềm có lỗi và giảm thiểu lỗi? (Điền đáp án / Tự luận)\n*** Answer: Vì không thể kiểm thử vét cạn (Exhaustive testing is impossible) và đặc tả/test case luôn có giới hạn. [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n1. Không thể kiểm thử vét cạn vì số lượng đầu vào, trạng thái và đường đi thực thi là cực lớn hoặc vô hạn.\n2. Bộ test case chỉ phản ánh hiểu biết hiện tại và bản đặc tả có thể chưa đầy đủ. Khi tất cả test case pass, ta chỉ kết luận bộ test đó chưa phát hiện thêm lỗi.\n\n----------------------------------------------------------------------\nCâu 105: Có nhiều mô hình quy trình phần mềm, làm thế nào để biết được một mô hình có phù hợp với một dự án phần mềm cụ thể hay không? (Điền đáp án / Tự luận)\n*** Answer: Dựa vào độ rõ ràng của yêu cầu, mức độ rủi ro, quy mô dự án, sự tham gia của khách hàng và ràng buộc thời gian/ngân sách/công nghệ. [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n1. Độ rõ ràng và ổn định của yêu cầu (rõ ràng -> Thác nước/Chữ V; mơ hồ/hay đổi -> Agile/Scrum/Prototype).\n2. Mức độ rủi ro và quy mô dự án (rủi ro cao -> Spiral; cần giao nhanh -> RAD/Incremental/Agile).\n3. Sự tham gia của khách hàng (phản hồi liên tục -> Agile; chỉ chốt đầu kỳ -> Thác nước).\n4. Ràng buộc về thời gian, ngân sách và công nghệ sẵn có."
+      }
+    ],
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
     "id": "exam_software_engineering_se_final_20222",
     "ownerId": "project",
     "title": "SE Final 20222",
@@ -15379,6 +15459,3177 @@ export const GENERATED_QUESTIONS: Question[] = [
     "updatedAt": "2026-12-24T10:10:39.166Z"
   },
   {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q9",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 9,
+    "text": "Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q9.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q9_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q9",
+        "label": "A",
+        "text": "Một giáo viên chỉ dạy hai khóa học",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q9_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q9",
+        "label": "B",
+        "text": "Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q9_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q9",
+        "label": "C",
+        "text": "Một số giáo viên có thể dạy ba khóa học",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q9_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q9",
+        "label": "D",
+        "text": "Một số giáo viên có thể không dạy bất kỳ khóa học nào",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 11,
+    "text": "Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: \"A Person keeps animals as pets. An animal as a single person as its owner\". (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q11.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
+        "label": "A",
+        "text": "Option 1",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
+        "label": "B",
+        "text": "Option 2",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
+        "label": "C",
+        "text": "Option 3",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
+        "label": "D",
+        "text": "Option 4",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q12",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 12,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q12.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q12_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q12",
+        "label": "A",
+        "text": "Package Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q12_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q12",
+        "label": "B",
+        "text": "Object Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q12_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q12",
+        "label": "C",
+        "text": "Component Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q12_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q12",
+        "label": "D",
+        "text": "Deployment Diagram",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q14",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 14,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q14.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q14_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q14",
+        "label": "A",
+        "text": "Activity Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q14_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q14",
+        "label": "B",
+        "text": "Object Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q14_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q14",
+        "label": "C",
+        "text": "Communication Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q14_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q14",
+        "label": "D",
+        "text": "State Transition Diagram",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q15",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 15,
+    "text": "Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q15.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q15_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q15",
+        "label": "A",
+        "text": "Mỗi Student có thể liên kết với nhiều Instructor",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q15_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q15",
+        "label": "B",
+        "text": "Nhiều Student có thể được liên kết với mỗi Instructor",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q15_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q15",
+        "label": "C",
+        "text": "Tất cả các lựa chọn còn lại",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q15_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q15",
+        "label": "D",
+        "text": "Mỗi Instructor có một hoặc nhiều Student",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q45",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 45,
+    "text": "Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q45.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q45_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q45",
+        "label": "A",
+        "text": "Aggregation (kết tập)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q45_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q45",
+        "label": "B",
+        "text": "Association (kết hợp)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q45_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q45",
+        "label": "C",
+        "text": "Generalization (tổng quát hóa)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q45_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q45",
+        "label": "D",
+        "text": "Composition (hợp thành)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q48",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 48,
+    "text": "Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q48.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q48_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q48",
+        "label": "A",
+        "text": "Không có hướng dẫn / giúp đỡ",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q48_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q48",
+        "label": "B",
+        "text": "Quá nhiều ghi nhớ",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q48_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q48",
+        "label": "C",
+        "text": "Thiếu nhất quán",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q48_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q48",
+        "label": "D",
+        "text": "Đáp ứng kém",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q52",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 52,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q52.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q52_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q52",
+        "label": "A",
+        "text": "Component Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q52_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q52",
+        "label": "B",
+        "text": "Package Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q52_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q52",
+        "label": "C",
+        "text": "Profile Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q52_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q52",
+        "label": "D",
+        "text": "Object Diagram",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q57",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 57,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q57.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q57_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q57",
+        "label": "A",
+        "text": "Component Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q57_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q57",
+        "label": "B",
+        "text": "Class Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q57_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q57",
+        "label": "C",
+        "text": "Deployment Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q57_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q57",
+        "label": "D",
+        "text": "Object Diagram",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q68",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 68,
+    "text": "Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q68.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q68_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q68",
+        "label": "A",
+        "text": "Không có hướng dẫn / giúp đỡ",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q68_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q68",
+        "label": "B",
+        "text": "Không nhạy cảm với ngữ cảnh",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q68_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q68",
+        "label": "C",
+        "text": "Phức tạp / không thân thiện",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q68_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q68",
+        "label": "D",
+        "text": "Thiếu nhất quán",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q78",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 78,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q78.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q78_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q78",
+        "label": "A",
+        "text": "Object Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q78_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q78",
+        "label": "B",
+        "text": "Activity Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q78_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q78",
+        "label": "C",
+        "text": "State Machine Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q78_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q78",
+        "label": "D",
+        "text": "Class Diagram",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q81",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 81,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q81.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q81_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q81",
+        "label": "A",
+        "text": "Deployment Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q81_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q81",
+        "label": "B",
+        "text": "Object Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q81_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q81",
+        "label": "C",
+        "text": "Use-Case Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q81_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q81",
+        "label": "D",
+        "text": "Package Diagram",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q84",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 84,
+    "text": "Mô tả về quy trình xoắn ốc (spiral model): Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q84.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q84_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q84",
+        "label": "A",
+        "text": "0",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q84_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q84",
+        "label": "B",
+        "text": "4",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q84_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q84",
+        "label": "C",
+        "text": "1",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q84_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q84",
+        "label": "D",
+        "text": "2",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q97",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 97,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q97.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q97_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q97",
+        "label": "A",
+        "text": "Deployment Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q97_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q97",
+        "label": "B",
+        "text": "Class Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q97_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q97",
+        "label": "C",
+        "text": "Package Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q97_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q97",
+        "label": "D",
+        "text": "Activity Diagram",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q99",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 99,
+    "text": "Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q99.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q99_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q99",
+        "label": "A",
+        "text": "Không có hướng dẫn / giúp đỡ",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q99_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q99",
+        "label": "B",
+        "text": "Quá nhiều ghi nhớ",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q99_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q99",
+        "label": "C",
+        "text": "Thiếu nhất quán",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q99_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q99",
+        "label": "D",
+        "text": "Không nhạy cảm với ngữ cảnh",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q100",
+    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
+    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
+    "questionNumber": 100,
+    "text": "Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/cnpm2026_q100.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q100_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q100",
+        "label": "A",
+        "text": "Biểu đồ ca sử dụng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q100_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q100",
+        "label": "B",
+        "text": "Biểu đồ lớp",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q100_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q100",
+        "label": "C",
+        "text": "Biểu đồ hoạt động",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q100_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q100",
+        "label": "D",
+        "text": "Biểu đồ trình tự",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T09:09:53.393Z",
+    "updatedAt": "2026-12-26T09:09:53.393Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q1",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 1,
+    "text": "Điều nào sau đây là lý do để thực hiện xét duyệt mã (code review)? (Select one) - A. Huấn luyện thành viên mới",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q1_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q1",
+        "label": "B",
+        "text": "Mã có dễ hiểu không? - C. Sản xuất các trường hợp kiểm thử mới - D. Đánh giá lập trình viên để thăng chức",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q2",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 2,
+    "text": "Phát biểu \"Các danh sách dữ liệu cần hiển thị để thuận tiện cho việc quản lý với không quá 20 mục trên một trang màn hình và thời gian tải mỗi trang không quá 0.5 giây\" là? (Select one) - A. Tất cả các lựa chọn còn lại - B. Yêu cầu chức năng - C. Yêu cầu phần cứng",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q2_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q2",
+        "label": "D",
+        "text": "Yêu cầu phi chức năng",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q3",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 3,
+    "text": "Việc biên soạn tài liệu đi kèm với mã nguồn nhằm mục tiêu? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q3_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q3",
+        "label": "A",
+        "text": "Dễ dàng xác minh sự phù hợp giữa mã nguồn với bản đặc tả của nó - B. Giúp phần mềm có hiệu quả kinh tế cao - C. Các thủ tục xử lý chi tiết được thiết kế, mã hoá và hiệu chỉnh - D. Ước lượng thời gian truy nhập và dung lượng",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q4",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 4,
+    "text": "Sự quan trọng của thiết kế phần mềm thể hiện qua mối quan hệ của thiết kế với? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q4_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q4",
+        "label": "A",
+        "text": "Chất lượng - B. Sự phức tạp - C. Phạm vi - D. Sự chính xác",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q5",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 5,
+    "text": "Hoàn chỉnh phát biểu sau về mối quan hệ giữa các usecases: \"Sử dụng ...... khi chúng ta muốn tạo một use case mới bằng cách thêm một số bước vào một use case có sẵn.\" (Select one) - A. include - B. generalization",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q5_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q5",
+        "label": "C",
+        "text": "extend - D. delegation",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q6",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 6,
+    "text": "Chọn phát biểu đúng nhất trong các phát biểu sau? (Select one) - A. Mục tiêu chính của kiểm thử chấp nhận là kiểm tra hệ thống tương thích với các hệ thống khác",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q6_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q6",
+        "label": "B",
+        "text": "Mục tiêu chính của kiểm thử chấp nhận là đảm bảo rằng hệ thống có thể đáp ứng đúng nhu cầu, chấp nhận đối với người dùng - C. Mục tiêu chính của kiểm thử chấp nhận là kiểm tra việc đáp ứng yêu cầu phi chức năng - D. Mục tiêu chính của kiểm thử chấp nhận là tìm lỗi trong hệ thống",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q7",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 7,
+    "text": "Khái niệm về hệ thống (system) là? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q7_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q7",
+        "label": "A",
+        "text": "Một tập hợp các thành phần liên kết với nhau, thể hiện trong một phạm vi xác định, hoạt động liên kết với nhau nhằm tạo tới mục đích xác định - B. Một tập hợp của nhiều tổ chức - C. Một phần mềm hoàn chỉnh - D. Một tập hợp của nhiều thành phần độc lập",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q8",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 8,
+    "text": "Lệnh để xem phiên bản Git đã cài đặt là gì? (Select one) - A. getGitVersion",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q8_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q8",
+        "label": "B",
+        "text": "git --version - C. gitVersion - D. git help version",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q9",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 9,
+    "text": "Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây? (Select one) [Hình ảnh: Sơ đồ lớp Teacher (2) --- teaches > --- (0..3) Course]",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q9_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q9",
+        "label": "A",
+        "text": "Một giáo viên chỉ dạy hai khóa học - B. Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên - C. Một số giáo viên có thể dạy ba khóa học - D. Một số giáo viên có thể không dạy bất kỳ khóa học nào",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q10",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 10,
+    "text": "Kỹ thuật kiểm thử nào thường dùng cho mức kiểm thử đơn vị? (Select one) - A. Kỹ thuật kiểm thử hộp đen - B. Kỹ thuật kiểm thử hồi quy",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q10_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q10",
+        "label": "C",
+        "text": "Kỹ thuật kiểm thử hộp trắng - D. Kỹ thuật kiểm thử tích hợp",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q11",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 11,
+    "text": "Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: \"A Person keeps animals as pets. An animal has a single person as its owner\". (Select one) [Hình ảnh: 4 Option UML về Person và Animal] - A. Option 1 - B. Option 2",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q11_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q11",
+        "label": "C",
+        "text": "Option 4 - D. Option 3",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q12",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 12,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các khối hộp 3D <<device>> chứa <<artifact>>] - A. Package Diagram - B. Object Diagram - C. Component Diagram",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q12_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q12",
+        "label": "D",
+        "text": "Deployment Diagram",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q13",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 13,
+    "text": "Những lựa chọn nào sau đây là phát biểu thích hợp trong một tài liệu đặc tả yêu cầu? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q13_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q13",
+        "label": "A",
+        "text": "Nhiều người dùng sẽ có thể đăng nhập mà không gặp xung đột hoặc thời gian tải chậm - B. Hệ thống sẽ ngắt kết nối và trừng phạt người dùng nếu họ nhập giá trị không hợp lệ vào bất kỳ phần nào - C. Chương trình sẽ không có bất kỳ lỗi nào",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q13_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q13",
+        "label": "D",
+        "text": "Nếu hệ thống gặp phải một vấn đề nghiêm trọng, nó sẽ lưu trạng thái và khởi động lại",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q14",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 14,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ tương tác User, Account Page, Transaction có đánh số thứ tự thông điệp] - A. Activity Diagram - B. Object Diagram",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q14_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q14",
+        "label": "C",
+        "text": "Communication Diagram - D. State Transition Diagram",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q15",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 15,
+    "text": "Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one) [Hình ảnh: Sơ đồ lớp Student --- 1..* Instructor] - A. Mỗi Student có thể liên kết với nhiều Instructor - B. Nhiều Student có thể được liên kết với mỗi Instructor",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q15_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q15",
+        "label": "C",
+        "text": "Tất cả các lựa chọn còn lại - D. Mỗi Instructor có một hoặc nhiều Student",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q16",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 16,
+    "text": "Nếu muốn tổ chức các phần tử vào trong các nhóm được sử dụng lại với sự che dấu thông tin đầy đủ, có thể sử dụng một trong các cấu trúc nào của UML? (Select one) - A. Package - B. Class và interface",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q16_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q16",
+        "label": "C",
+        "text": "Subsystem hoặc Component - D. Class",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q17",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 17,
+    "text": "Đâu là mô tả chính xác nhất về kiểm thử tích hợp trong tiến trình phát triển hệ thống, ngay sau kiểm thử đơn vị (kiểm thử module) được hoàn tất? (Select one) - A. Xác nhận mục tiêu cần đạt được về thời gian xử lý và hồi đáp - B. Xác nhận về không có vấn đề về kiểu và số lượng các thiết bị vào/ra; các thiết bị truyền thông được ghép nối - C. Xác nhận hệ thống có thể thi hành một cách hoàn hảo tất cả các chức năng trong tài liệu thiết kế",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q17_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q17",
+        "label": "D",
+        "text": "Xác nhận không có vấn đề về giao diện giữa các module – các thành phần của chương trình",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q18",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 18,
+    "text": "Việc che dấu thông tin trong lập trình hướng đối tượng (OOP) được thực hiện theo khái niệm? (Select one) - A. Polymorphism",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q18_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q18",
+        "label": "B",
+        "text": "Encapsulation - C. Inheritance - D. Abstraction",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q19",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 19,
+    "text": "Loại biểu đồ nào thường dùng để nắm bắt các luồng sự kiện (flow of event) của một usecase? (Select one) - A. Deployment diagram - B. Class diagram - C. Relationship diagram",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q19_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q19",
+        "label": "D",
+        "text": "Activity diagram",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q20",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 20,
+    "text": "Trong biểu đồ trình tự (sequence diagram), dòng đời hoạt động (life line) là? (Select one) - A. Hình chữ nhật hẹp đứng để nhấn mạnh rằng một đối tượng chỉ hoạt động trong suốt phần kịch bản tương ứng",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q20_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q20",
+        "label": "B",
+        "text": "Đường thẳng đứng dưới một đối tượng chỉ rõ khoảng thời gian trôi qua của đối tượng - C. Thông điệp - D. Thông điệp phản hồi",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q21",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 21,
+    "text": "Trong Scrum, ai chịu trách nhiệm đo lường hiệu suất của dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q21_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q21",
+        "label": "A",
+        "text": "Development Team - B. Product Owner - C. Scrum Master - D. Delivery Manager",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q22",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 22,
+    "text": "Tính gắn kết (cohesion) là một chỉ số chất lượng để đánh giá thiết kế một module? (Select one) - A. Có thể được viết gọn hơn",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q22_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q22",
+        "label": "B",
+        "text": "Tập trung vào một nhiệm vụ đơn nhất - C. Được kết nối với các module khác và thế giới bên ngoài - D. Hoàn thành chức năng của nó một cách kịp thời",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q23",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 23,
+    "text": "Mô hình quy trình phần mềm dựa trên mẫu thử là? (Select one) - A. Một phương pháp thích hợp được sử dụng khi các yêu cầu đã được xác định rõ ràng",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q23_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q23",
+        "label": "B",
+        "text": "Một phương pháp hữu ích khi khách hàng không thể xác định yêu cầu một cách rõ ràng - C. Phương pháp tốt nhất được sử dụng trong các dự án có nhiều thành viên - D. Một mô hình rất rủi ro, khó đưa ra được một sản phẩm tốt",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q24",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 24,
+    "text": "Mẫu kiến trúc (kiểu kiến trúc) nhấn mạnh tới những nội dung? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q24_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q24",
+        "label": "A",
+        "text": "Tất cả các lựa chọn còn lại - B. Ràng buộc hay kết nối giữa các thành phần - C. Mô hình ngữ nghĩa - D. Tập hợp những thành phần",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q25",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 25,
+    "text": "Phát biểu nào sau đây là sai khi nói về thiết kế? (Select one) - A. Thiết kế phải chỉ ra được hệ thống thực thi như thế nào, các yêu cầu được hiện thực hóa ra sao - B. Thiết kế phải được đánh giá chất lượng khi nó đang được tạo không phải khi nó có vấn đề - C. Mô hình thiết kế cung cấp chi tiết về kiến trúc (architecture), giao diện (interfaces) và thành phần (component) cần thiết để cài đặt phần mềm",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q25_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q25",
+        "label": "D",
+        "text": "Thiết kế không là code, code không là thiết kế",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q26",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 26,
+    "text": "Trong nhận diện rủi ro dự án, việc không chắc chắn đáp ứng về lịch biểu thuộc loại rủi ro? (Select one) - A. Về hỗ trợ - B. Về hiệu năng - C. Về con người",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q26_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q26",
+        "label": "D",
+        "text": "Về tiến độ",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q27",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 27,
+    "text": "Burndown chart thể hiện thông tin gì? (Select one) - A. Biên bản của các cuộc họp đứng hàng ngày - B. Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành - C. Danh sách đầy đủ các yêu cầu — bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất — hiện không có trong bản phát hành sản phẩm",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q27_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q27",
+        "label": "D",
+        "text": "Biểu diễn trực quan của công việc còn tồn đọng lại phải làm theo thời gian",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q28",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 28,
+    "text": "Phiên bản được phê duyệt của sản phẩm công việc mà chỉ có thể được thay đổi thông qua các quy trình kiểm soát thay đổi chính thức và được sử dụng làm cơ sở để so sánh với kết quả thực tế là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q28_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q28",
+        "label": "A",
+        "text": "Mốc giới hay Đường cơ sở (baseline) - B. Bản phát hành (release) - C. Cơ sở dữ liệu dự án (project database) - D. Kho lưu trữ (repository)",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q29",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 29,
+    "text": "Phân chia các kết quả (sản phẩm) chính của dự án thành những thành phần nhỏ hơn, dễ quản lý hơn gọi là? (Select one) - A. Xác định phạm vi",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q29_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q29",
+        "label": "B",
+        "text": "Xây dựng cấu trúc phân chia công việc (WBS) - C. Kiểm tra phạm vi - D. Hoạch định phạm vi",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q30",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 30,
+    "text": "Mô hình xoắn ốc WINWIN khác với mô hình xoắn ốc như thế nào? (Select one) - A. Nó xác định các nhiệm vụ cần thiết để đánh giá cả rủi ro quản lý và kỹ thuật",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q30_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q30",
+        "label": "B",
+        "text": "Khi bắt đầu mỗi lần vượt qua vòng xoắn ốc, nó xác định một tập hợp các hoạt động liên quan đến đàm phán - C. Nó xác định các nhiệm vụ cần thiết để kiểm tra, cài đặt, xây dựng và cung cấp hỗ trợ người dùng - D. Nó xác định các nhiệm vụ cần thiết để xác định các mốc thời gian, tài nguyên và các thông tin liên quan đến dự án khác",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q31",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 31,
+    "text": "Phát biểu đúng về biểu đồ thực thể - quan hệ (ER diagram)? (Select one) - A. Đưa ra hình ảnh những chức năng biến đổi luồng dữ liệu",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q31_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q31",
+        "label": "B",
+        "text": "Đưa ra hình ảnh quan hệ giữa các đối tượng dữ liệu - C. Chỉ ra sự tương tác của hệ thống với sự kiện bên ngoài - D. Chỉ ra những quyết định logic chính khi chúng xuất hiện",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q32",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 32,
+    "text": "Hoạt động sau đây thuộc loại bảo trì nào: “Làm cho hệ thống tốt hơn, nhanh hơn, nhỏ hơn, tài liệu đầy đủ hơn”? (Select one) - A. Bảo trì sửa lỗi (Corrective maintenance) - B. Bảo trì phòng tránh (Preventive maintenance)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q32_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q32",
+        "label": "C",
+        "text": "Bảo trì hoàn chỉnh (Perfective maintenance) - D. Bảo trì thích nghi (Adaptive maintenance)",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q33",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 33,
+    "text": "Đâu là quy trình đúng của mô hình xoắn ốc (spiral)? (Select one) - A. Lập kế hoạch phát triển, Kỹ nghệ, Phân tích rủi ro, Xây dựng & Xuất xưởng, Đánh giá, Giao tiếp khách hàng - B. Phân tích rủi ro, Giao tiếp khách hàng, Lập kế hoạch phát triển, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q33_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q33",
+        "label": "C",
+        "text": "Giao tiếp khách hàng, Lập kế hoạch phát triển, Phân tích rủi ro, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá - D. Kỹ nghệ, Lập kế hoạch phát triển, Phân tích rủi ro, Đánh giá, Xây dựng & Xuất xưởng, Giao tiếp khách hàng",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q34",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 34,
+    "text": "Cách viết chú thích nào sau đây là phù hợp? (Select one) - A. Chú thích cho từng câu lệnh đơn trong chương trình - B. Chú thích mô tả phân công nhiệm vụ của người lập trình viên",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q34_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q34",
+        "label": "C",
+        "text": "Chú thích ở đầu các module / hàm, mô tả mục đích, chức năng của module, tham số, giá trị trả về - D. Chú thích cho tất cả các biến khai báo trong chương trình",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q35",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 35,
+    "text": "Giả sử ta đã thực thi/chạy bộ kiểm thử T trên chương trình P và thu được kết quả kiểm thử. Chọn kết luận đúng trong các kết luận sau: (Select one) - A. Nếu có 1 ca kiểm thử thất bại thì chương trình P chỉ có 1 lỗi - B. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì P không còn lỗi",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q35_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q35",
+        "label": "C",
+        "text": "Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T không phát hiện được lỗi của chương trình P - D. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T đã chứng minh rằng P không có lỗi",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 36,
+    "text": "Những lựa chọn nào sau đây là các nhiệm vụ chung trong xây dựng phần mềm? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36",
+        "label": "A",
+        "text": "Thiết kế một giao diện người dùng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36",
+        "label": "B",
+        "text": "Lập trình một thành phần phần mềm",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36",
+        "label": "C",
+        "text": "Kiểm thử đơn vị cho một thành phần",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36",
+        "label": "D",
+        "text": "Đánh giá chất lượng của thành phần",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q37",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 37,
+    "text": "Mô hình phát triển phần mềm gia tăng là? (Select one) - A. Một hướng tốt nhất dùng cho những dự án có những nhóm phát triển lớn - B. Một mô hình cách mạng nhưng không được dùng cho sản phẩm thương mại",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q37_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q37",
+        "label": "C",
+        "text": "Một hướng tốt khi cần tạo nhanh một sản phẩm lõi với những yêu cầu cơ bản nhất của hệ thống được phát triển - D. Một hướng hợp lý khi yêu cầu được xác định rõ",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q38",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 38,
+    "text": "Lựa chọn nào sau đây là một trong những cơ hội để kiểm tra và thích ứng trong phương pháp Scrum? (Select one) - A. Cuộc họp đánh giá vận tốc - B. Cuộc họp rủi ro Sprint",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q38_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q38",
+        "label": "C",
+        "text": "Cuộc họp đứng hàng ngày - D. Cuộc họp lập kế hoạch hồi cứu",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q39",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 39,
+    "text": "Lệnh để commit các thay đổi theo giai đoạn cho kho lưu trữ Git là gì? (Select one) - A. git com - B. git save - C. git snapshot",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q39_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q39",
+        "label": "D",
+        "text": "git commit",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q40",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 40,
+    "text": "Kiểm thử chấp nhận thường được thực hiện bởi? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q40_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q40",
+        "label": "A",
+        "text": "Những người dùng cuối - B. Kỹ sư hệ thống - C. Nhóm kiểm thử - D. Người phát triển",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q41",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 41,
+    "text": "Điều nào sau đây không phải là một trong các giá trị của Agile? (Select one) - A. Hợp tác khách hàng - B. Cá nhân & Tương tác - C. Phần mềm làm việc",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q41_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q41",
+        "label": "D",
+        "text": "Lập kế hoạch và Họp hành",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q42",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 42,
+    "text": "Quản lý cấu hình hỗ trợ Quản lý thay đổi bằng cách: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q42_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q42",
+        "label": "A",
+        "text": "Đánh giá rủi ro và tác động liên quan đến thay đổi - B. Đánh giá tác động của lỗi dịch vụ và tìm kiếm các thay đổi liên quan - C. Xác định xu hướng và nguyên nhân gốc rễ - D. Ánh xạ cơ sở hạ tầng tới các ứng dụng và quy trình kinh doanh",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q43",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 43,
+    "text": "Vòng đời của một phần mềm có thể kéo dài trong bao lâu? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q43_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q43",
+        "label": "A",
+        "text": "Tuỳ vào độ phức tạp của dự án - B. Mãi mãi - C. Từ 3 đến 8 tháng - D. Từ 1 đến 4 tuần",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q44",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 44,
+    "text": "Ca sử dụng (usecase) chứa những mô tả về? (Select one) - A. Những công cụ CASE sẽ được dùng như thế nào để xây dựng hệ thống - B. Những testcases cho sản phẩm phần mềm - C. Kế hoạch xây dựng cho sản phẩm phần mềm",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q44_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q44",
+        "label": "D",
+        "text": "Phần mềm thực hiện như thế nào khi được dùng trong một tình huống cho trước",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q45",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 45,
+    "text": "Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào? (Select one) [Hình ảnh: Class1 ◇-------> Class2 (hình thoi rỗng ở đầu Class1)]",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q45_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q45",
+        "label": "A",
+        "text": "Aggregation (kết tập) - B. Association (kết hợp) - C. Generalization (tổng quát hóa) - D. Composition (hợp thành)",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q46",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 46,
+    "text": "Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả hành vi của một số đối tượng. Nó rất tốt để mô tả hành vi liên quan đến một số đối tượng hợp tác với nhau không cần biểu diễn rõ trình tự thời gian\" (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q46_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q46",
+        "label": "A",
+        "text": "Biểu đồ giao tiếp (communication diagram) - B. Biểu đồ trạng thái (state diagram) - C. Biểu đồ trình tự (sequence diagram) - D. Biểu đồ hoạt động (activity diagram)",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q47",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 47,
+    "text": "Đâu là ưu điểm của mô hình chữ V? (Select one) - A. Công việc liên quan chặt chẽ với nhau - B. Công việc đều có mức độ quan trọng như nhau",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q47_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q47",
+        "label": "C",
+        "text": "Công việc được kiểm tra ở mỗi giai đoạn - D. Tất cả các lựa chọn khác đều sai",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q48",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 48,
+    "text": "Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: 3 màn hình Page 1, Page 2, Page 3 có vị trí thanh nav và nút mũi tên thay đổi lộn xộn] - A. Không có hướng dẫn / giúp đỡ - B. Quá nhiều ghi nhớ",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q48_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q48",
+        "label": "C",
+        "text": "Thiếu nhất quán - D. Đáp ứng kém",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q49",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 49,
+    "text": "Mục đích của biểu đồ gói (package diagram) là? (Select one) - A. Biểu diễn các đối tượng cộng tác trong một usecase như thế nào - B. Cung cấp định nghĩa chặt chẽ mục đích các hành vi và trạng thái hợp lệ của lớp",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q49_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q49",
+        "label": "C",
+        "text": "Biểu diễn cho nhóm các lớp và các phụ thuộc giữa chúng - D. Cung cấp một vài kỹ thuật hữu ích cho phân tích, thiết kế và viết mã",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q50",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 50,
+    "text": "Loại biểu đồ nhằm diễn tả một quá trình xử lý thông tin ở mức logic, nhằm trả lời câu hỏi \"Làm gì?\" mà bỏ qua câu hỏi là \"Làm như thế nào\"… là? (Select one) - A. Tất cả các lựa chọn còn lại",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q50_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q50",
+        "label": "B",
+        "text": "Biểu đồ luồng dữ liệu - C. Biểu đồ phân tích - D. Biểu đồ thực thể quan hệ",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q51",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 51,
+    "text": "Ưu tiên cao nhất của phát triển phần mềm Agile là gì? (Select one) - A. Sự tích hợp phần mềm liên tục - B. Bảo trì phần mềm liên tục",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q51_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q51",
+        "label": "C",
+        "text": "Cung cấp / phân phối phần mềm liên tục - D. Việc triển khai phần mềm liên tục",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q52",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 52,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ gồm các <<component>> kết nối qua Provided Interface và Required Interface]",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q52_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q52",
+        "label": "A",
+        "text": "Component Diagram - B. Package Diagram - C. Profile Diagram - D. Object Diagram",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q53",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 53,
+    "text": "Việc đo “độ mạnh” của sự kết nối giữa hai thành phần hệ thống được biết như là? (Select one) - A. Cohesion (gắn kết)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q53_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q53",
+        "label": "B",
+        "text": "Coupling (liên kết) - C. Aggregation (kết tập) - D. Inheritance (kế thừa)",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q54",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 54,
+    "text": "Mô hình mẫu thử tiến hóa (evolutionary prototype) thường thích được dùng hơn mô hình mẫu thử bỏ đi (throwaway prototype) bởi vì? (Select one) - A. Sự tin cậy cao hơn - B. Không đòi hỏi làm việc nhiều với khách hàng - C. Dễ dàng thực hiện nhanh",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q54_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q54",
+        "label": "D",
+        "text": "Cho phép tái sử dụng nguyên mẫu đầu",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q55",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 55,
+    "text": "Khám phá yêu cầu hay làm rõ yêu cầu (eliciting requirements) là? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q55_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q55",
+        "label": "A",
+        "text": "Giao tiếp với khách hàng và người sử dụng để xác định các yêu cầu của họ - B. Xem xét các yêu cầu không thực tế, không thể đạt được - C. Các yêu cầu được ghi nhận lại theo nhiều hình thức - D. Các yêu cầu được tổng hợp lại theo nhiều hình thức",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q56",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 56,
+    "text": "Mô hình phát triển phần mềm xoắn ốc có đặc điểm là? (Select one) - A. Nhiều hỗn độn hơn với mô hình gia tăng - B. Kết thúc với việc xuất xưởng sản phẩm phần mềm - C. Tất cả các lựa chọn còn lại",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q56_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q56",
+        "label": "D",
+        "text": "Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q57",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 57,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các lớp Customer, Order, OrderLine, Product với thuộc tính, Operation, Association, Generalization] - A. Component Diagram",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q57_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q57",
+        "label": "B",
+        "text": "Class Diagram - C. Deployment Diagram - D. Object Diagram",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q58",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 58,
+    "text": "Trong biểu đồ usecase, một tác nhân đại diện cho: (Select one) - A. Một hệ thống vật lý hoặc một thiết bị phần cứng cùng với các giao diện của nó - B. Cùng một người dùng thực hiện nhiều hành động khác nhau",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q58_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q58",
+        "label": "C",
+        "text": "Một vai trò là một người, một thiết bị phần cứng hoặc hệ thống khác - D. Một người dùng, khách hàng và không quan tâm đến vai trò của họ",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q59",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 59,
+    "text": "Lệnh khởi tạo Git trên kho lưu trữ hiện tại là gì? (Select one) - A. git start - B. start git",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q59_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q59",
+        "label": "C",
+        "text": "git init - D. initialize git",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q60",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 60,
+    "text": "Lệnh để xem lịch sử commit cho kho lưu trữ là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q60_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q60",
+        "label": "A",
+        "text": "git log - B. git history - C. git --full-log - D. git commits",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q61",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 61,
+    "text": "Mô hình quy trình phần mềm nào dùng công cụ mạnh và thành phần tái sử dụng nhiều nhất? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q61_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q61",
+        "label": "A",
+        "text": "Mô hình RAD - B. Mô hình xoắn ốc - C. Mô hình tăng dần - D. Mô hình thác nước",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q62",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 62,
+    "text": "Phát biểu sai về kiểm thử phần mềm? (Select one) - A. Bộ dữ liệu kiểm thử không nên dư thừa và quá phức tạp - B. Bộ dữ liệu kiểm thử phải có khả năng tìm ra lỗi cao",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q62_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q62",
+        "label": "C",
+        "text": "Bộ dữ liệu kiểm thử nhằm xác định phần mềm không có lỗi - D. Bộ dữ liệu kiểm thử phải có tính chọn lọc",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q63",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 63,
+    "text": "Lựa chọn nào sau đây mô tả một yêu cầu chức năng? (Select one) - A. Hệ thống phải có khả năng trả lời tất cả các truy vấn trong 5 giây - B. Hàng tháng, báo cáo phải nộp lên giám đốc trước ngày 5 của tháng sau đó - C. Các người sử dụng của hệ thống sẽ gây ra ít lỗi hơn 50% so với hệ thống hiện tại",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q63_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q63",
+        "label": "D",
+        "text": "Hệ thống phải cho phép chủ cửa hàng nhập vào các chi tiết của sản phẩm mới",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q64",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 64,
+    "text": "Trong lập trình cấu trúc, nhân tố quan trọng cho việc xây dựng logic module trong khởi tạo chương trình? (Select one) - A. Nguyên tắc thụt cột giúp cho việc đọc chương trình dễ hơn - B. Kích thước chuẩn cho mỗi mô đun từ 100 đến 150 bước - C. Sử dụng chú giải hiệu quả để hiểu chương trình khi đọc mã",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q64_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q64",
+        "label": "D",
+        "text": "Được mô tả với 3 cấu trúc điều khiển cơ bản: “tuần tự”, “rẽ nhánh” và “lặp”",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 65,
+    "text": "Những nguyên lý thiết kế giao diện cho phép người dùng ít phải ghi nhớ? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65",
+        "label": "A",
+        "text": "Xác định những lối tắt trực quan",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65",
+        "label": "B",
+        "text": "Tất cả các lựa chọn còn lại",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65",
+        "label": "C",
+        "text": "Biểu lộ thông tin theo cách diễn tiến (tăng dần)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65",
+        "label": "D",
+        "text": "Thiết lập những trường hợp mặc định có ý nghĩa",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q66",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 66,
+    "text": "Đặc điểm chung của các mô hình phát triển phần mềm tiến hóa (evolutionary models)? (Select one) - A. Bản chất lặp",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q66_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q66",
+        "label": "B",
+        "text": "Tất cả các lựa chọn còn lại - C. Nói chung không tạo ra những sản phẩm bỏ đi - D. Dễ dàng điều tiết những thay đổi yêu cầu sản phẩm",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q67",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 67,
+    "text": "Git là gì? (Select one) - A. Một biệt danh cho GitHub - B. Một ngôn ngữ lập trình - C. Một nền tảng kho lưu trữ từ xa",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q67_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q67",
+        "label": "D",
+        "text": "Một hệ thống kiểm soát phiên bản",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q68",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 68,
+    "text": "Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: Trang web LINGsCARS.com quá nhiều chữ, màu sắc, hình ảnh nhấp nháy rối mắt] - A. Không có hướng dẫn / giúp đỡ - B. Không nhạy cảm với ngữ cảnh",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q68_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q68",
+        "label": "C",
+        "text": "Phức tạp / không thân thiện - D. Thiếu nhất quán",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q69",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 69,
+    "text": "Phát biểu nào sau đây là đúng khi nói về sơ đồ luồng dữ liệu (DFD)? (Select one) - A. DFD chỉ ra các mối quan hệ giữa các thực thể - B. DFD có thể chứa tham số về thời gian - C. DFD không cho biết chi tiết về dữ liệu trong các dòng dữ liệu cũng như kho dữ liệu",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q69_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q69",
+        "label": "D",
+        "text": "DFD là một trong những phương pháp thông dụng để cấu trúc các yêu cầu của một hệ thống",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q70",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 70,
+    "text": "Trong biểu diễn lịch biểu dự án, \"critical path\" là đường? (Select one) - A. Là một đường duy nhất - B. Không tồn tại khái niệm về \"critical path\"",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q70_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q70",
+        "label": "C",
+        "text": "Tập hợp các công việc có quan hệ với nhau và ảnh hưởng trực tiếp đến ngày kết thúc dự án - D. Có thời gian ngắn nhất",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q71",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 71,
+    "text": "Tính hiệu quả của việc quản lý dự án phần mềm tập trung vào 4 yếu tố P nào? (Select one) - A. people, process, payoff, product - B. people, performance, payoff, product",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q71_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q71",
+        "label": "C",
+        "text": "people, product, process, project - D. people, product, performance, process",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q72",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 72,
+    "text": "Ba giai đoạn tổng quát của công nghệ phần mềm? (Select one) - A. Programming, Debugging, Maintenance - B. Analysis, Design, Testing",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q72_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q72",
+        "label": "C",
+        "text": "Definition, Development, Support - D. What, How, Where",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q73",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 73,
+    "text": "Lựa chọn nào không phải là quy tắc được chú trọng khi thiết kế giao diện người dùng? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q73_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q73",
+        "label": "A",
+        "text": "Cung cấp khả năng tương tác đa dạng cho người dùng - B. Giảm tải bộ nhớ cho người dùng - C. Giao diện cần nhất quán - D. Đặt người dùng làm trung tâm",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q74",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 74,
+    "text": "Loại mô hình nào được tạo ra trong phân tích yêu cầu phần mềm? (Select one) - A. Giải thuật và cấu trúc dữ liệu",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q74_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q74",
+        "label": "B",
+        "text": "Chức năng và hành vi - C. Kiến trúc và cấu trúc - D. Tính tin cậy và tính sử dụng",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q75",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 75,
+    "text": "Phát biểu nào sau đây là không đúng khi nói đến kỹ nghệ yêu cầu phần mềm? (Select one) - A. Yêu cầu rất dễ bị thay đổi",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q75_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q75",
+        "label": "B",
+        "text": "Yêu cầu luôn được biết một cách chính xác - C. Yêu cầu rất khó phát hiện - D. Yêu cầu phải luôn thống nhất",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q76",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 76,
+    "text": "Trong thiết kế dữ liệu quan hệ khi gặp quan hệ nhiều - nhiều, giải pháp thường thực hiện là? (Select one) - A. Gộp hai tập thực thể thành một tập thực thể - B. Xoá đi một quan hệ - C. Giữ nguyên không cần thay đổi",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q76_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q76",
+        "label": "D",
+        "text": "Tách thành hai quan hệ một - nhiều và nhiều - một",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 77,
+    "text": "Trách nhiệm chính của Scrum Master là gì? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77",
+        "label": "A",
+        "text": "Tư vấn cho Development Team và Product Owner - B. Thu hẹp khoảng cách giữa Team và Customer",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77",
+        "label": "C",
+        "text": "Loại bỏ các trở ngại",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77",
+        "label": "D",
+        "text": "Tạo điều kiện cho cuộc họp khi và khi được yêu cầu",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77_opt_e",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77",
+        "label": "E",
+        "text": "Giúp Product Owner đặt hàng Product Backlog",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q78",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 78,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ gồm Initial, State (Dialing, Calling...), Transition (dial, receiveCall...), Final State] - A. Object Diagram - B. Activity Diagram",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q78_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q78",
+        "label": "C",
+        "text": "State Machine Diagram - D. Class Diagram",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q79",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 79,
+    "text": "Phát biểu đúng về biểu đồ trạng thái (State diagram)? (Select one) - A. Đưa ra hình ảnh chức năng biến đổi luồng dữ liệu - B. Đưa ra hình ảnh về các đối tượng dữ liệu - C. Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi hệ thống",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q79_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q79",
+        "label": "D",
+        "text": "Chỉ ra những tương tác của hệ thống đối với sự kiện bên ngoài",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q80",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 80,
+    "text": "Trong biểu đồ luồng dữ liệu (DFD), một chức năng / xử lý được biểu diễn bởi? (Select one) - A. Một hình bình hành - B. Một hình chữ nhật - C. Một hình thoi",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q80_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q80",
+        "label": "D",
+        "text": "Một hình tròn hay một hình oval",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q81",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 81,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các Package (GUI, Controller, Data Acquisition System, Storage Device) nối bằng mũi tên Dependency] - A. Deployment Diagram - B. Object Diagram - C. Use-Case Diagram",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q81_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q81",
+        "label": "D",
+        "text": "Package Diagram",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q82",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 82,
+    "text": "Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả luồng hoạt động trong một usecase và thường được dùng trong mô hình nghiệp vụ\" (Select one) - A. Biểu đồ cộng tác (collaboration diagram) - B. Biểu đồ lớp (class diagram)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q82_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q82",
+        "label": "C",
+        "text": "Biểu đồ hoạt động (activity diagram) - D. Biểu đồ trạng thái (state diagram)",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q83",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 83,
+    "text": "Thiết kế dữ liệu kiểm thử (testcase) cần theo ràng buộc? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q83_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q83",
+        "label": "A",
+        "text": "Tất cả các lựa chọn còn lại - B. Theo một cách thức đầy đủ - C. Nỗ lực và thời gian là tối thiểu - D. Mục tiêu nhằm khám phá lỗi",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q84",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 84,
+    "text": "Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one) [Hình ảnh: Mô hình xoắn ốc (Spiral Model)] - A. 0 - B. 4 - C. 1",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q84_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q84",
+        "label": "D",
+        "text": "2",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q85",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 85,
+    "text": "Thuật ngữ nào sau đây thể hiện số liên kết của một đối tượng với một đối tượng khác? (Select one) - A. Tất cả các lựa chọn còn lại",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q85_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q85",
+        "label": "B",
+        "text": "Cardinality - C. Coupling - D. Linkness",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q86",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 86,
+    "text": "Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dùng sơ đồ nào của UML? (Select one) - A. Sơ đồ hoạt động (Activity Diagram) - B. Sơ đồ trạng thái (State Diagram)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q86_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q86",
+        "label": "C",
+        "text": "Sơ đồ triển khai (Deployment Diagram) - D. Sơ đồ lớp (Class Diagram)",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q87",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 87,
+    "text": "Liên kết (Coupling) là một chỉ báo chất lượng cho biết mức độ một module ... (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q87_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q87",
+        "label": "A",
+        "text": "Kết nối với module khác và môi trường bên ngoài - B. Có thể được xây dựng một cách vững chắc - C. Có thể hoàn thành chức năng của nó trong một cách thức phù hợp về thời gian - D. Tập trung vào một nhiệm vụ duy nhất",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q88",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 88,
+    "text": "Phần mềm dự báo thời tiết thu thập các số liệu về nhiệt độ, độ ẩm, … xử lý tính toán để cho ra các dự báo thời tiết là 1 ví dụ của loại phần mềm: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q88_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q88",
+        "label": "A",
+        "text": "Phần mềm thời gian thực (Real time software) - B. Phần mềm trí tuệ nhân tạo (Artificial Intelligence Software) - C. Phần mềm hệ thống (System software) - D. Phần mềm nghiệp vụ (Business software)",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q89",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 89,
+    "text": "Đối với các nhóm Agile, thước đo tiến độ chính là: (Select one) - A. Sự hài lòng của khách hàng - B. Biểu đồ Burndown",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q89_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q89",
+        "label": "C",
+        "text": "Phần mềm làm việc - D. Bảng Kanban",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q90",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 90,
+    "text": "Trong biểu đồ ca sử dụng (usecase diagram) các loại quan hệ có thể sử dụng là? (Select one) - A. Quan hệ bao gồm (includes relationship) - B. Quan hệ tổng quát hoá (generalization relationship) - C. Quan hệ mở rộng (extends relationship)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q90_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q90",
+        "label": "D",
+        "text": "Tất cả các lựa chọn còn lại",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q91",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 91,
+    "text": "SRS là viết tắt của cụm từ nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q91_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q91",
+        "label": "A",
+        "text": "Software Requirement Specification - B. Solution Requirement Specification - C. Solve Requirement Specification - D. Studying Requirement Specification",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q92",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 92,
+    "text": "Theo Tuyên ngôn Agile, cách truyền đạt thông tin hiệu quả nhất là: (Select one) - A. Qua tin nhắn riêng - B. Thông qua email an toàn",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q92_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q92",
+        "label": "C",
+        "text": "Thông qua các cuộc trò chuyện trực tiếp - D. Thông qua các cuộc họp công cộng",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q93",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 93,
+    "text": "Hướng tiếp cận nào để phân tích tác vụ của người dùng trong thiết kế giao diện người dùng? (Select one) - A. Dựa vào ý kiến của những lập trình viên có kinh nghiệm",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q93_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q93",
+        "label": "B",
+        "text": "Quan sát thao tác người dùng - C. Người dùng cho biết những ưa thích qua bảng câu hỏi - D. Nghiên cứu những hệ thống tự động liên quan",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q94",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 94,
+    "text": "Quy trình nào sau đây liên quan đến việc phân tích chi phí và lợi ích của những thay đổi được đề xuất? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q94_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q94",
+        "label": "A",
+        "text": "Quản lý thay đổi - B. Quản lý phát hành - C. Quản lý phiên bản - D. Xây dựng hệ thống",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q95",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 95,
+    "text": "Trong giai đoạn xây dựng phần mềm (software construction phase), mỗi lần lặp sẽ bao gồm? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q95_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q95",
+        "label": "A",
+        "text": "Analyse requirements, Design solution, Validate design, Implement design, Test solution, Document solution - B. Implement design, Validate design, Integration, Test solution, Document solution - C. Analyse requirements, Design solution, Integration, Document solution, Implement design, Test solution - D. Design solution, Test solution, Validate design, Test solution, Integration, Document solution",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q96",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 96,
+    "text": "Các lựa chọn nào sau đây là hoạt động quản lý cấu hình phần mềm? (Select one or more) - A. Deployment management - B. Risk management",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q96_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q96",
+        "label": "C",
+        "text": "Branch management",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q96_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q96",
+        "label": "D",
+        "text": "Configuration item identification",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q97",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 97,
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ gồm swimlane Author/Moderator, Initial Node, Action, Control Flow, Activity Final Node] - A. Deployment Diagram - B. Class Diagram - C. Package Diagram",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q97_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q97",
+        "label": "D",
+        "text": "Activity Diagram",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q98",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 98,
+    "text": "Kỹ thuật kiểm thử nào sử dụng các đặc tả yêu cầu để xây dựng các ca kiểm thử? (Select one) - A. Kiểm thử hộp trắng",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q98_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q98",
+        "label": "B",
+        "text": "Kiểm thử hộp đen - C. Kiểm thử từ dưới lên - D. Kiểm thử từ trên xuống",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q99",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 99,
+    "text": "Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: Màn hình nhập Credit card Number nhưng hiện bàn phím chữ QWERTY] - A. Không có hướng dẫn / giúp đỡ - B. Quá nhiều ghi nhớ - C. Thiếu nhất quán",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q99_opt_d",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q99",
+        "label": "D",
+        "text": "Không nhạy cảm với ngữ cảnh",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q100",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 100,
+    "text": "Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one) [Hình ảnh: Thanh đồng bộ ngang có 1 mũi tên đi vào và 3 mũi tên đi ra (Fork node)] - A. Biểu đồ ca sử dụng - B. Biểu đồ lớp",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q100_opt_c",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q100",
+        "label": "C",
+        "text": "Biểu đồ hoạt động - D. Biểu đồ trình tự",
+        "orderIndex": 0
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q101",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 101,
+    "text": "Vấn đề được phát hiện càng muộn trong quá trình phát triển phần mềm thì càng khó khắc phục. Giải thích ngắn gọn lý do? (Điền đáp án / Tự luận)",
+    "type": "fill_blank",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q102",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 102,
+    "text": "Xem xét hai thành phần phần mềm A và B. Hai kỹ sư phần mềm, Linh và Hùng, đo lường sự phụ thuộc giữa A và B. Linh sử dụng những sự phụ thuộc này khi tính toán mức độ gắn kết (cohesion) và Hùng sử dụng những sự phụ thuộc này khi tính toán mức độ liên kết (coupling). Điều này có khả thi không? (Điền đáp án / Tự luận)",
+    "type": "fill_blank",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q103",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 103,
+    "text": "Luật Hôn nhân và gia đình năm 2014 của Việt Nam quy định độ tuổi đăng ký kết hôn đối với nam là từ đủ 20 tuổi, nữ là từ đủ 18 tuổi. Xây dựng testcase kiểm thử hộp trắng (a. Bao phủ lệnh, b. Bao phủ nhánh) cho phương thức tính số năm chờ kết hôn. (Điền đáp án / Tự luận) *** Answer:",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q103_opt_a",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q103",
+        "label": "A",
+        "text": "Bao phủ lệnh: TC1(15, 16) -> 5; TC2(18, 14) -> 4",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q103_opt_b",
+        "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q103",
+        "label": "B",
+        "text": "Bao phủ nhánh: TC1(15, 16) -> 5 (all True); TC2(22, 20) -> 0 (all False)",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q104",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 104,
+    "text": "Vì sao nói kiểm nghiệm phần mềm không khẳng định được phần mềm không còn khiếm khuyết, chỉ khẳng định được phần mềm có lỗi và giảm thiểu lỗi? (Điền đáp án / Tự luận)",
+    "type": "fill_blank",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
+    "id": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q105",
+    "examId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "documentId": "doc_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua",
+    "questionNumber": 105,
+    "text": "Có nhiều mô hình quy trình phần mềm, làm thế nào để biết được một mô hình có phù hợp với một dự án phần mềm cụ thể hay không? (Điền đáp án / Tự luận)",
+    "type": "fill_blank",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T09:03:33.813Z",
+    "updatedAt": "2026-12-26T09:03:33.813Z"
+  },
+  {
     "id": "exam_software_engineering_se_final_20222_q1",
     "examId": "exam_software_engineering_se_final_20222",
     "documentId": "doc_software_engineering_se_final_20222",
@@ -24002,6 +27253,1281 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
     "verifiedAt": "2026-12-24T10:10:39.166Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q1": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q1",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q1",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q1_opt_b"
+    ],
+    "explanation": "Code review giúp phát hiện lỗi, đảm bảo chuẩn code và tính dễ đọc/dễ bảo trì.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q2": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q2",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q2",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q2_opt_d"
+    ],
+    "explanation": "Quy định về hiệu năng (0.5s) và trình bày (20 mục/trang) là ràng buộc chất lượng (yêu cầu phi chức năng).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q3": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q3",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q3",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q3_opt_a"
+    ],
+    "explanation": "Mục tiêu chính của tài liệu đi kèm mã nguồn là dễ hiểu, dễ bảo trì và kiểm chứng sự phù hợp với đặc tả.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q4": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q4",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q4",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q4_opt_a"
+    ],
+    "explanation": "Thiết kế là nền tảng quyết định trực tiếp đến chất lượng phần mềm.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q5": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q5",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q5",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q5_opt_c"
+    ],
+    "explanation": "Quan hệ extend dùng khi mở rộng thêm bước cho use case cơ sở trong một số tình huống.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q6": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q6",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q6",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q6_opt_b"
+    ],
+    "explanation": "Định nghĩa chuẩn của Acceptance Testing.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q7": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q7",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q7",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q7_opt_a"
+    ],
+    "explanation": "Định nghĩa chuẩn về hệ thống.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q8": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q8",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q8",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q8_opt_b"
+    ],
+    "explanation": "Lệnh kiểm tra phiên bản Git trên terminal.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q9": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q9",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q9",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q9_opt_a"
+    ],
+    "explanation": "Bội số 0..3 phía Course nghĩa là mỗi Teacher dạy từ 0 đến 3 khóa học; bội số 2 phía Teacher nghĩa là mỗi Course do chính xác 2 giáo viên giảng dạy.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q10": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q10",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q10",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q10_opt_c"
+    ],
+    "explanation": "Unit testing thường kiểm tra logic bên trong từng hàm/module nên dùng White-box testing.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q11": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q11",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q11",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q11_opt_c"
+    ],
+    "explanation": "Trong Option 4, phía Person là +Owner với bội số 1 (một con vật có 1 chủ), phía Animal là +pet với bội số 1..* (một người nuôi nhiều thú cưng).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q12": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q12",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q12",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q12_opt_d"
+    ],
+    "explanation": "Hình vẽ thể hiện các node thiết bị phần cứng (<<device>>) chứa các artifact phần mềm (<<artifact>>).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q13": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q13",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q13",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q13_opt_a",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q13_opt_d"
+    ],
+    "explanation": "Yêu cầu cần cụ thể, hợp lý và có thể kiểm chứng. Loại câu \"không có bất kỳ lỗi nào\" và \"trừng phạt người dùng\".",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q14": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q14",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q14",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q14_opt_c"
+    ],
+    "explanation": "Sơ đồ thể hiện tương tác giữa các đối tượng qua liên kết (Link) và thông điệp đánh số thứ tự (1: visit, 2: transfer...).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q15": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q15",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q15",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q15_opt_c"
+    ],
+    "explanation": "Phía Instructor có bội số 1..* và phía Student để trống (mặc định nhiều / không giới hạn).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q16": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q16",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q16",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q16_opt_c"
+    ],
+    "explanation": "Subsystem và Component là hai cấu trúc UML hỗ trợ đóng gói, tái sử dụng và che giấu thông tin đầy đủ.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q17": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q17",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q17",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q17_opt_d"
+    ],
+    "explanation": "Trọng tâm của kiểm thử tích hợp (Integration Testing) là kiểm tra giao tiếp giữa các module.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q18": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q18",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q18",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q18_opt_b"
+    ],
+    "explanation": "Tính đóng gói (Encapsulation) giúp che giấu thông tin bên trong đối tượng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q19": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q19",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q19",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q19_opt_d"
+    ],
+    "explanation": "Biểu đồ hoạt động thường dùng để mô tả luồng sự kiện (flow of events) của use case.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q20": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q20",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q20",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q20_opt_b"
+    ],
+    "explanation": "Đường đời (lifeline) là đường nét đứt thẳng đứng dưới đối tượng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q21": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q21",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q21",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q21_opt_a"
+    ],
+    "explanation": "Trong Scrum, đội phát triển tự quản lý và theo dõi tiến độ/hiệu suất qua Sprint Backlog & Burndown chart.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q22": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q22",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q22",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q22_opt_b"
+    ],
+    "explanation": "Cohesion cao nghĩa là module tập trung làm tốt một việc duy nhất.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q23": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q23",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q23",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q23_opt_b"
+    ],
+    "explanation": "Prototype giúp khách hàng hình dung và làm rõ yêu cầu.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q24": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q24",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q24",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q24_opt_a"
+    ],
+    "explanation": "Kiểu kiến trúc gồm thành phần, ràng buộc/kết nối và mô hình ngữ nghĩa.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q25": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q25",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q25",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q25_opt_d"
+    ],
+    "explanation": "Trong bộ đề này, đáp án D được chọn là phát biểu sai vì thiết kế và code có mối liên hệ chặt chẽ với nhau.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q26": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q26",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q26",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q26_opt_d"
+    ],
+    "explanation": "Rủi ro liên quan đến lịch biểu là Schedule risk (rủi ro về tiến độ).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q27": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q27",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q27",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q27_opt_d"
+    ],
+    "explanation": "Trục tung là khối lượng công việc còn lại, trục hoành là thời gian.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q28": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q28",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q28",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q28_opt_a"
+    ],
+    "explanation": "Định nghĩa chuẩn của Baseline trong quản lý cấu hình.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q29": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q29",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q29",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q29_opt_b"
+    ],
+    "explanation": "Work Breakdown Structure (WBS).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q30": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q30",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q30",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q30_opt_b"
+    ],
+    "explanation": "Đàm phán để cả hai bên cùng thắng (Win-Win).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q31": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q31",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q31",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q31_opt_b"
+    ],
+    "explanation": "Mục đích của ER Diagram.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q32": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q32",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q32",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q32_opt_c"
+    ],
+    "explanation": "Nâng cấp, tối ưu hiệu năng và tài liệu là Perfective maintenance.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q33": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q33",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q33",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q33_opt_c"
+    ],
+    "explanation": "6 vùng tác vụ theo chiều kim đồng hồ của mô hình xoắn ốc.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q34": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q34",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q34",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q34_opt_c"
+    ],
+    "explanation": "Thực hành tốt nhất khi comment code.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q35": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q35",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q35",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q35_opt_c"
+    ],
+    "explanation": "Không thể kết luận phần mềm hết lỗi, chỉ kết luận bộ test hiện tại chưa tìm ra lỗi.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36_opt_a",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36_opt_b",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36_opt_c",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q36_opt_d"
+    ],
+    "explanation": "Quy trình xây dựng phần mềm bao gồm thiết kế chi tiết, coding, unit test và đánh giá chất lượng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q37": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q37",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q37",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q37_opt_c"
+    ],
+    "explanation": "Đặc trưng của mô hình Incremental.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q38": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q38",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q38",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q38_opt_c"
+    ],
+    "explanation": "Daily Scrum là một trong các sự kiện kiểm tra và thích ứng trong Scrum.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q39": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q39",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q39",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q39_opt_d"
+    ],
+    "explanation": "Lệnh lưu thay đổi từ staging area vào repository.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q40": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q40",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q40",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q40_opt_a"
+    ],
+    "explanation": "End-users / khách hàng là người thực hiện kiểm thử chấp nhận.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q41": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q41",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q41",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q41_opt_d"
+    ],
+    "explanation": "Không nằm trong 4 giá trị của Tuyên ngôn Agile.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q42": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q42",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q42",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q42_opt_a"
+    ],
+    "explanation": "Quản lý cấu hình giúp nắm rõ các thành phần liên quan để đánh giá tác động thay đổi.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q43": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q43",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q43",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q43_opt_a"
+    ],
+    "explanation": "Thời gian vòng đời phần mềm không cố định.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q44": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q44",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q44",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q44_opt_d"
+    ],
+    "explanation": "Kịch bản tương tác giữa actor và hệ thống.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q45": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q45",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q45",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q45_opt_a"
+    ],
+    "explanation": "Hình thoi rỗng là ký hiệu chuẩn của quan hệ Aggregation.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q46": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q46",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q46",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q46_opt_a"
+    ],
+    "explanation": "Biểu đồ giao tiếp nhấn mạnh cấu trúc cộng tác giữa các đối tượng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q47": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q47",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q47",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q47_opt_c"
+    ],
+    "explanation": "Mỗi pha phát triển đều gắn với một pha kiểm thử tương ứng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q48": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q48",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q48",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q48_opt_c"
+    ],
+    "explanation": "Vị trí, màu sắc và hướng của thanh Main Nav bar, Other nav và các nút bị thay đổi không đồng nhất qua từng trang.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q49": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q49",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q49",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q49_opt_c"
+    ],
+    "explanation": "Mục đích chính của Package Diagram.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q50": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q50",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q50",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q50_opt_b"
+    ],
+    "explanation": "DFD mức logic trả lời câu hỏi \"Làm gì?\" (What).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q51": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q51",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q51",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q51_opt_c"
+    ],
+    "explanation": "Theo Tuyên ngôn Agile: ưu tiên cao nhất là làm hài lòng khách hàng thông qua chuyển giao phần mềm có giá trị sớm và liên tục.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q52": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q52",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q52",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q52_opt_a"
+    ],
+    "explanation": "Sơ đồ sử dụng các thành phần <<component>> và giao diện cung cấp/yêu cầu.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q53": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q53",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q53",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q53_opt_b"
+    ],
+    "explanation": "Mức độ phụ thuộc giữa các module là Coupling.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q54": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q54",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q54",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q54_opt_d"
+    ],
+    "explanation": "Nguyên mẫu được phát triển dần thành sản phẩm thật.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q55": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q55",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q55",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q55_opt_a"
+    ],
+    "explanation": "Định nghĩa của Requirement Elicitation.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q56": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q56",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q56",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q56_opt_d"
+    ],
+    "explanation": "Đặc trưng nổi bật nhất của Spiral Model.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q57": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q57",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q57",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q57_opt_b"
+    ],
+    "explanation": "Biểu diễn các lớp, thuộc tính, phương thức và mối quan hệ hướng đối tượng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q58": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q58",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q58",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q58_opt_c"
+    ],
+    "explanation": "Định nghĩa chuẩn của Actor.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q59": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q59",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q59",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q59_opt_c"
+    ],
+    "explanation": "Lệnh khởi tạo kho Git mới.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q60": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q60",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q60",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q60_opt_a"
+    ],
+    "explanation": "Lệnh xem lịch sử các commit.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q61": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q61",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q61",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q61_opt_a"
+    ],
+    "explanation": "Rapid Application Development sử dụng công cụ mạnh (CASE) và tái sử dụng thành phần.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q62": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q62",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q62",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q62_opt_c"
+    ],
+    "explanation": "Kiểm thử chỉ để tìm lỗi, không chứng minh được phần mềm không còn lỗi.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q63": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q63",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q63",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q63_opt_d"
+    ],
+    "explanation": "Mô tả một chức năng cụ thể hệ thống phải làm.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q64": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q64",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q64",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q64_opt_d"
+    ],
+    "explanation": "Định lý lập trình có cấu trúc.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65_opt_a",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65_opt_b",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65_opt_c",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q65_opt_d"
+    ],
+    "explanation": "Các nguyên lý giảm tải bộ nhớ trong thiết kế UI (Theo Pressman).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q66": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q66",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q66",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q66_opt_b"
+    ],
+    "explanation": "Bản chất lặp, dễ thích nghi thay đổi và không bỏ đi sản phẩm trung gian.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q67": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q67",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q67",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q67_opt_d"
+    ],
+    "explanation": "Git là hệ thống kiểm soát phiên bản phân tán.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q68": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q68",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q68",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q68_opt_c"
+    ],
+    "explanation": "Giao diện quá dày đặc, rối mắt gây khó khăn cho người dùng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q69": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q69",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q69",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q69_opt_d"
+    ],
+    "explanation": "Phát biểu đúng nhất về DFD.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q70": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q70",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q70",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q70_opt_c"
+    ],
+    "explanation": "Định nghĩa đường găng (Critical Path).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q71": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q71",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q71",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q71_opt_c"
+    ],
+    "explanation": "4 chữ P trong quản lý dự án phần mềm.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q72": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q72",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q72",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q72_opt_c"
+    ],
+    "explanation": "Định nghĩa, Phát triển, Hỗ trợ.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q73": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q73",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q73",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q73_opt_a"
+    ],
+    "explanation": "3 quy tắc vàng của Mandel: Đặt người dùng làm trung tâm, giảm tải bộ nhớ, nhất quán.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q74": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q74",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q74",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q74_opt_b"
+    ],
+    "explanation": "Hai mô hình cốt lõi trong giai đoạn phân tích yêu cầu.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q75": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q75",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q75",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q75_opt_b"
+    ],
+    "explanation": "Trong thực tế, yêu cầu ban đầu thường mơ hồ, thiếu sót và dễ thay đổi.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q76": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q76",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q76",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q76_opt_d"
+    ],
+    "explanation": "Thông qua một bảng/thực thể trung gian.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77_opt_a",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77_opt_c",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77_opt_d",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q77_opt_e"
+    ],
+    "explanation": "Loại \"Thu hẹp khoảng cách giữa Team và Customer\" vì đây thiên về vai trò của Product Owner.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q78": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q78",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q78",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q78_opt_c"
+    ],
+    "explanation": "Sơ đồ thể hiện các trạng thái và sự chuyển đổi trạng thái.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q79": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q79",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q79",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q79_opt_d"
+    ],
+    "explanation": "Chỉ ra sự chuyển trạng thái của đối tượng/hệ thống khi có sự kiện bên ngoài.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q80": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q80",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q80",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q80_opt_d"
+    ],
+    "explanation": "Ký hiệu Process trong DFD.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q81": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q81",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q81",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q81_opt_d"
+    ],
+    "explanation": "Biểu diễn các gói thư mục và mối quan hệ phụ thuộc giữa chúng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q82": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q82",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q82",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q82_opt_c"
+    ],
+    "explanation": "Mô tả luồng công việc/luồng hoạt động trong use case.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q83": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q83",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q83",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q83_opt_a"
+    ],
+    "explanation": "Mục tiêu tìm lỗi, đầy đủ nhưng tối ưu nỗ lực và thời gian.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q84": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q84",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q84",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q84_opt_d"
+    ],
+    "explanation": "2 chiều gồm chiều góc (mức độ hoàn thiện / tiến độ qua từng vòng quay) và chiều bán kính (chi phí / độ phức tạp tích lũy).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q85": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q85",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q85",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q85_opt_b"
+    ],
+    "explanation": "Lực lượng / bội số của mối quan hệ (Cardinality).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q86": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q86",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q86",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q86_opt_c"
+    ],
+    "explanation": "Deployment Diagram biểu diễn kiến trúc vật lý (node, thiết bị phần cứng) và các thành phần phần mềm triển khai trên đó.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q87": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q87",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q87",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q87_opt_a"
+    ],
+    "explanation": "Định nghĩa của Coupling.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q88": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q88",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q88",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q88_opt_a"
+    ],
+    "explanation": "Thu thập, phân tích và xử lý dữ liệu từ thế giới thực liên tục.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q89": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q89",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q89",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q89_opt_c"
+    ],
+    "explanation": "Working software is the primary measure of progress.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q90": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q90",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q90",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q90_opt_d"
+    ],
+    "explanation": "Gồm include, extend và generalization.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q91": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q91",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q91",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q91_opt_a"
+    ],
+    "explanation": "Tài liệu đặc tả yêu cầu phần mềm.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q92": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q92",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q92",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q92_opt_c"
+    ],
+    "explanation": "Face-to-face conversation.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q93": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q93",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q93",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q93_opt_b"
+    ],
+    "explanation": "Cách hiệu quả nhất để phân tích tác vụ thực tế.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q94": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q94",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q94",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q94_opt_a"
+    ],
+    "explanation": "Change Management.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q95": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q95",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q95",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q95_opt_a"
+    ],
+    "explanation": "Chu trình đầy đủ trong một lần lặp xây dựng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q96": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q96",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q96",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q96_opt_c",
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q96_opt_d"
+    ],
+    "explanation": "Loại Deployment management và Risk management vì đây là các quy trình quản lý khác.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q97": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q97",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q97",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q97_opt_d"
+    ],
+    "explanation": "Sơ đồ hoạt động mô tả luồng công việc qua các làn bơi.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q98": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q98",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q98",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q98_opt_b"
+    ],
+    "explanation": "Black-box testing chỉ dựa vào đặc tả đầu vào/đầu ra.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q99": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q99",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q99",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q99_opt_d"
+    ],
+    "explanation": "Trường nhập số thẻ tín dụng nhưng lại hiển thị bàn phím chữ thay vì bàn phím số.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q100": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q100",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q100",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q100_opt_c"
+    ],
+    "explanation": "Đây là ký hiệu Fork node (rẽ nhánh song song) trong Activity Diagram.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q101": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q101",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q101",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "Do hiệu ứng lan truyền (domino) và chi phí sửa đổi tăng theo cấp số nhân."
+    ],
+    "explanation": "1. Hiệu ứng lan truyền (domino): Lỗi ở giai đoạn sớm (phân tích yêu cầu) bị kế thừa và khuếch đại qua các giai đoạn sau (thiết kế, cơ sở dữ liệu, mã nguồn, kiểm thử, tài liệu).\n2. Chi phí sửa đổi tăng theo cấp số nhân: Phát hiện muộn phải phân tích lại, sửa thiết kế, cập nhật tài liệu, viết lại mã nguồn và chạy lại kiểm thử hồi quy.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q102": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q102",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q102",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "Có thể khả thi, tùy thuộc vào mức độ trừu tượng (phạm vi hệ thống) mà mỗi người xét."
+    ],
+    "explanation": "Hùng nhìn A và B như hai module độc lập nên sự phụ thuộc giữa chúng là coupling; Linh coi A và B là hai thành phần con nằm bên trong một module/subsystem lớn hơn C nên sự phụ thuộc giữa A và B chính là thước đo cohesion của C.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q103": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q103",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q103",
+    "correctOptionIds": [
+      "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q103_opt_b"
+    ],
+    "explanation": "Giả sử code:\nint waitYears(int maleAge, int femaleAge) {\nint waitMale = 0, waitFemale = 0;\nif (maleAge < 20) waitMale = 20 - maleAge;\nif (femaleAge < 18) waitFemale = 18 - femaleAge;\nif (waitMale > waitFemale) return waitMale;\nelse return waitFemale;\n}",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q104": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q104",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q104",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "Vì không thể kiểm thử vét cạn (Exhaustive testing is impossible) và đặc tả/test case luôn có giới hạn."
+    ],
+    "explanation": "1. Không thể kiểm thử vét cạn vì số lượng đầu vào, trạng thái và đường đi thực thi là cực lớn hoặc vô hạn.\n2. Bộ test case chỉ phản ánh hiểu biết hiện tại và bản đặc tả có thể chưa đầy đủ. Khi tất cả test case pass, ta chỉ kết luận bộ test đó chưa phát hiện thêm lỗi.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q105": {
+    "id": "sol_exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q105",
+    "questionId": "exam_software_engineering_nhap_mon_cong_nghe_phan_mem_105_cau_hoi_da_chinh_sua_q105",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "Dựa vào độ rõ ràng của yêu cầu, mức độ rủi ro, quy mô dự án, sự tham gia của khách hàng và ràng buộc thời gian/ngân sách/công nghệ."
+    ],
+    "explanation": "1. Độ rõ ràng và ổn định của yêu cầu (rõ ràng -> Thác nước/Chữ V; mơ hồ/hay đổi -> Agile/Scrum/Prototype).\n2. Mức độ rủi ro và quy mô dự án (rủi ro cao -> Spiral; cần giao nhanh -> RAD/Incremental/Agile).\n3. Sự tham gia của khách hàng (phản hồi liên tục -> Agile; chỉ chốt đầu kỳ -> Thác nước).\n4. Ràng buộc về thời gian, ngân sách và công nghệ sẵn có.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T09:03:33.813Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_20222_q1": {

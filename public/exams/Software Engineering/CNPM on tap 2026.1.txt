@@ -1,0 +1,111 @@
+Câu 9: Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây? (Select one)
+[img: images/cnpm2026_q9.png]
+a. Một giáo viên chỉ dạy hai khóa học
+b. Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên
+c. Một số giáo viên có thể dạy ba khóa học
+d. Một số giáo viên có thể không dạy bất kỳ khóa học nào
+
+Câu 11: Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: "A Person keeps animals as pets. An animal as a single person as its owner". (Select one)
+[img: images/cnpm2026_q11.png]
+a. Option 1
+b. Option 2
+c. Option 3
+d. Option 4
+
+Câu 12: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
+[img: images/cnpm2026_q12.png]
+a. Package Diagram
+b. Object Diagram
+c. Component Diagram
+d. Deployment Diagram
+
+Câu 14: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
+[img: images/cnpm2026_q14.png]
+a. Activity Diagram
+b. Object Diagram
+c. Communication Diagram
+d. State Transition Diagram
+
+Câu 15: Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one)
+[img: images/cnpm2026_q15.png]
+a. Mỗi Student có thể liên kết với nhiều Instructor
+b. Nhiều Student có thể được liên kết với mỗi Instructor
+c. Tất cả các lựa chọn còn lại
+d. Mỗi Instructor có một hoặc nhiều Student
+
+Câu 45: Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào? (Select one)
+[img: images/cnpm2026_q45.png]
+a. Aggregation (kết tập)
+b. Association (kết hợp)
+c. Generalization (tổng quát hóa)
+d. Composition (hợp thành)
+
+Câu 48: Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)
+[img: images/cnpm2026_q48.png]
+a. Không có hướng dẫn / giúp đỡ
+b. Quá nhiều ghi nhớ
+c. Thiếu nhất quán
+d. Đáp ứng kém
+
+Câu 52: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
+[img: images/cnpm2026_q52.png]
+a. Component Diagram
+b. Package Diagram
+c. Profile Diagram
+d. Object Diagram
+
+Câu 57: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
+[img: images/cnpm2026_q57.png]
+a. Component Diagram
+b. Class Diagram
+c. Deployment Diagram
+d. Object Diagram
+
+Câu 68: Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)
+[img: images/cnpm2026_q68.png]
+a. Không có hướng dẫn / giúp đỡ
+b. Không nhạy cảm với ngữ cảnh
+c. Phức tạp / không thân thiện
+d. Thiếu nhất quán
+
+Câu 78: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
+[img: images/cnpm2026_q78.png]
+a. Object Diagram
+b. Activity Diagram
+c. State Machine Diagram
+d. Class Diagram
+
+Câu 81: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
+[img: images/cnpm2026_q81.png]
+a. Deployment Diagram
+b. Object Diagram
+c. Use-Case Diagram
+d. Package Diagram
+
+Câu 84: Mô tả về quy trình xoắn ốc (spiral model): Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one)
+[img: images/cnpm2026_q84.png]
+a. 0
+b. 4
+c. 1
+d. 2
+
+Câu 97: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
+[img: images/cnpm2026_q97.png]
+a. Deployment Diagram
+b. Class Diagram
+c. Package Diagram
+d. Activity Diagram
+
+Câu 99: Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one)
+[img: images/cnpm2026_q99.png]
+a. Không có hướng dẫn / giúp đỡ
+b. Quá nhiều ghi nhớ
+c. Thiếu nhất quán
+d. Không nhạy cảm với ngữ cảnh
+
+Câu 100: Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one)
+[img: images/cnpm2026_q100.png]
+a. Biểu đồ ca sử dụng
+b. Biểu đồ lớp
+c. Biểu đồ hoạt động
+d. Biểu đồ trình tự
