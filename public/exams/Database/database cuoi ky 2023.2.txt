@@ -1,507 +1,213 @@
-ĐỀ THI CUỐI KỲ 20232 – CƠ SỞ DỮ LIỆU (IT3090)
-
-(Đã đối chiếu ảnh gốc, làm sạch OCR và xác minh đáp án đúng bằng *** [ĐÁP ÁN ĐÚNG] ***)
-
-
-
-======================================================================
-
-Câu hỏi #c1d642:
-
-Cho cơ sở dữ liệu gồm các bảng sau:
-
-- Acc(AccID, Password, AccID_parent)
-
-- Object(ObjectID, name, type, AccID)
-
-- Permission(AccID, ObjectID, type, expired_date)
-
-Trong đó:
-
-- Acc: lưu thông tin tài khoản; AccID_parent là khóa ngoài tham chiếu đến AccID của bảng Acc
-
-- Object: lưu thông tin về các đối tượng; DOM(type) = {'table', 'view'}
-
-- Permission: lưu thông tin về quyền hạn của các tài khoản trên các đối tượng; DOM(type) = {'r', 'w'}
-
-Cho biết kết quả của câu lệnh sau:
-
-DELETE FROM Acc WHERE NOT EXISTS (SELECT * FROM Permission p WHERE Acc.AccID = p.AccID);
-
+Câu 1: Cho cơ sở dữ liệu gồm các bảng: `Acc(AccID, Password, AccID_parent)`, `Object(ObjectID, name, type, AccID)`, `Permission(AccID, ObjectID, type, expired_date)`. Trong đó: `Acc` lưu thông tin tài khoản (`AccID_parent` là khóa ngoài tham chiếu `AccID`); `Object` có $DOM(type) = \{'table', 'view'\}$; `Permission` có $DOM(type) = \{'r', 'w'\}$. Cho biết kết quả của câu lệnh sau:
+```sql
+DELETE FROM Acc
+WHERE NOT EXISTS (
+  SELECT * FROM Permission p
+  WHERE Acc.AccID = p.AccID
+);
+```
+(Select one)
 *** a. Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào. [ĐÁP ÁN ĐÚNG] ***
-
-- b. Không bao giờ có bản ghi nào được xóa.
-
-- c. Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.
-
-- d. Lỗi cú pháp.
-
+b. Không bao giờ có bản ghi nào được xóa.
+c. Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.
+d. Lỗi cú pháp.
 Giải thích: Điều kiện `NOT EXISTS` đúng khi `Acc.AccID` không xuất hiện trong bất kỳ dòng nào của bảng `Permission`.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #a6647:
-
-Trong mô hình cơ sở dữ liệu 3 tầng (mức trong, mức khái niệm, mức ngoài). Điều khẳng định nào sau đây là đúng?
-
+Câu 2: Trong mô hình cơ sở dữ liệu 3 tầng (mức trong, mức khái niệm, mức ngoài). Điều khẳng định nào sau đây là đúng? (Select one)
 *** a. Hầu hết người dùng cơ sở dữ liệu không bao giờ xem sơ đồ trong (không cần). [ĐÁP ÁN ĐÚNG] ***
-
-- b. Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài.
-
-- c. Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong.
-
-- d. Người dùng cuối thông thường, không phải là chuyên gia CNTT thường chỉ xử lý ở mức khái niệm.
-
+b. Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài.
+c. Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong.
+d. Người dùng cuối thông thường, không phải là chuyên gia CNTT thường chỉ xử lý ở mức khái niệm.
 Giải thích: Nhờ tính độc lập dữ liệu vật lý, chi tiết lưu trữ ở mức trong được ẩn khỏi người dùng cuối.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #c9fb84:
-
-Khẳng định nào sau đây là đúng?
-
-- a. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa phụ thuộc vào tập con thực sự của khóa chính.
-
-- b. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa không phụ thuộc bắc cầu vào khóa chính.
-
-- c. Trong quan hệ ở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khóa chính.
-
+Câu 3: Khẳng định nào sau đây là đúng? (Select one)
+a. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa phụ thuộc vào tập con thực sự của khóa chính.
+b. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa không phụ thuộc bắc cầu vào khóa chính.
+c. Trong quan hệ ở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khóa chính.
 *** d. Trong quan hệ ở dạng chuẩn 2, tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính. [ĐÁP ÁN ĐÚNG] ***
-
 Giải thích: Định nghĩa 2NF yêu cầu đạt 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #071da1:
-
-Cho hai quan hệ R và S khả hợp, biểu thức nào dưới đây cho kết quả đúng bằng kết quả của phép giao $R \cap S$?
-
+Câu 4: Cho hai quan hệ $R$ và $S$ khả hợp, biểu thức nào dưới đây cho kết quả đúng bằng kết quả của phép giao $R \cap S$? (Select one)
 *** a. $R \setminus (R \setminus S)$ [ĐÁP ÁN ĐÚNG] ***
+b. $(R \cup S) \setminus (R \setminus S)$
+c. $R \setminus (S \setminus R)$
+d. $S \setminus (R \setminus S)$
 
-- b. $(R \cup S) \setminus (R \setminus S)$
-
-- c. $R \setminus (S \setminus R)$
-
-- d. $S \setminus (R \setminus S)$
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #4bc146 / #f6c441:
-
-Phát biểu nào dưới đây là ĐÚNG về khóa ngoài?
-
+Câu 5: Phát biểu nào dưới đây là ĐÚNG về khóa ngoài? (Select one)
 *** a. Khóa ngoài của một bảng có thể tham chiếu đến khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***
+b. Một bảng luôn có ít nhất 1 khóa ngoài.
+c. Một bảng chỉ có nhiều nhất 1 khóa ngoài.
+d. Khóa ngoài luôn tham gia vào khóa chính.
 
-- b. Một bảng luôn có ít nhất 1 khóa ngoài.
-
-- c. Một bảng chỉ có nhiều nhất 1 khóa ngoài.
-
-- d. Khóa ngoài luôn tham gia vào khóa chính.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #ccd3d9:
-
-Cho 3 quan hệ R1(A, B, E), R2(B, E, D), R3(A, E):
-
-- R1: (1, b2, 4), (9, b4, 5), (7, b7, 6)
-
-- R2: (b2, 4, 7), (b7, 6, 1), (b4, 5, 4), (b4, 8, 6)
-
-- R3: (1, 4), (3, 6), (7, 5), (7, 6)
-
-Cho biết kết quả của biểu thức đại số quan hệ sau: $\Pi_{AE}(\sigma_{A > D}(R1 * R2)) \setminus R3$
-
-- a. (A, E): (1, 4), (3, 6), (7, 5), (7, 6), (9, 5)
-
-- b. (A, E): (1, 4), (3, 6), (7, 5)
-
+Câu 6: Cho 3 quan hệ $R_1(A, B, E)$, $R_2(B, E, D)$, $R_3(A, E)$:
+Quan hệ $R_1$:
+R1.A | R1.B | R1.E
+1 | b2 | 4
+9 | b4 | 5
+7 | b7 | 6
+Quan hệ $R_2$:
+R2.B | R2.E | R2.D
+b2 | 4 | 7
+b7 | 6 | 1
+b4 | 5 | 4
+b4 | 8 | 6
+Quan hệ $R_3$:
+R3.A | R3.E
+1 | 4
+3 | 6
+7 | 5
+7 | 6
+Cho biết kết quả của biểu thức đại số quan hệ sau: $\Pi_{AE}(\sigma_{A > D}(R_1 * R_2)) \setminus R_3$ (Select one)
+a. (A, E): (1, 4), (3, 6), (7, 5), (7, 6), (9, 5)
+b. (A, E): (1, 4), (3, 6), (7, 5)
 *** c. (A, E): (9, 5) [ĐÁP ÁN ĐÚNG] ***
-
 Giải thích:
-
 1. $R_1 * R_2$ theo $(B, E)$ cho: $(1, b2, 4, 7)$, $(9, b4, 5, 4)$, $(7, b7, 6, 1)$.
-
 2. Lọc $\sigma_{A > D}$: giữ $(9, b4, 5, 4)$ ($9 > 4$) và $(7, b7, 6, 1)$ ($7 > 1$).
-
 3. Chiếu $\Pi_{AE}$ được $\{(9, 5), (7, 6)\}$.
+4. Trừ $R_3$: loại $(7, 6)$ vì có trong $R_3 \Rightarrow$ còn lại `(A, E): (9, 5)`.
 
-4. Trừ $R_3$: loại $(7, 6)$ vì có trong $R_3$ => còn lại `(A, E): (9, 5)`.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #88c6da / #10a:
-
-Đảm bảo tính không thể chia cắt là tính chất nào của một giao dịch?
-
-- a. Tính cách ly
-
+Câu 7: Đảm bảo tính không thể chia cắt là tính chất nào của một giao dịch? (Select one)
+a. Tính cách ly
 *** b. Tính nguyên tố [ĐÁP ÁN ĐÚNG] ***
+c. Tính bền vững
+d. Tính nhất quán
 
-- c. Tính bền vững
-
-- d. Tính nhất quán
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #f94815:
-
-Cho CSDL:
-
-- NhânViên (MaNV, TenNV, DiaChi, NamSinh, MaPh, MaCV)
-
-- Phòng (MaPh, TenPh, DiaChi, Tel)
-
-- CôngViệc (MaCV, TenCV, Cấp, KinhPhí)
-
-Chọn biểu diễn SQL: "Đưa ra tên của các công việc có ít nhất 2 nhân viên có địa chỉ ở 'Hà Nội' thực hiện."
-
+Câu 8: Cho CSDL: `NhânViên(MaNV, TenNV, DiaChi, NamSinh, MaPh, MaCV)`, `Phòng(MaPh, TenPh, DiaChi, Tel)`, `CôngViệc(MaCV, TenCV, Cấp, KinhPhí)`. Chọn biểu diễn SQL: "Đưa ra tên của các công việc có ít nhất 2 nhân viên có địa chỉ ở `'Hà Nội'` thực hiện." (Select one or more)
 *** a. SELECT TenCV FROM CôngViệc WHERE MaCV IN (SELECT MaCV FROM NhânViên WHERE DiaChi = 'Hà Nội' GROUP BY MaCV HAVING COUNT(MaNV) >= 2) [ĐÁP ÁN ĐÚNG] ***
-
-- b. SELECT TenCV FROM CôngViệc NATURAL JOIN NhânViên WHERE COUNT(MaNV) > 1
-
-- c. SELECT TenCV FROM CôngViệc, NhânViên WHERE NhânViên.MaCV = CôngViệc.MaCV AND COUNT(MaNV) > 1
-
+b. SELECT TenCV FROM CôngViệc NATURAL JOIN NhânViên WHERE COUNT(MaNV) > 1
+c. SELECT TenCV FROM CôngViệc, NhânViên WHERE NhânViên.MaCV = CôngViệc.MaCV AND COUNT(MaNV) > 1
 *** d. SELECT TenCV FROM CôngViệc WHERE MaCV IN (SELECT MaCV FROM NhânViên WHERE DiaChi = 'Hà Nội' GROUP BY MaCV HAVING COUNT(MaNV) > 1) [ĐÁP ÁN ĐÚNG] ***
-
 Giải thích: Cả hai điều kiện `HAVING COUNT(MaNV) >= 2` và `HAVING COUNT(MaNV) > 1` đều tương đương về mặt ngữ nghĩa vì `COUNT` là số nguyên.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #00bde7 / #4549:
-
-Cho bảng: Customers(ID, name, phone). Câu lệnh nào sau đây chắc chắn sai?
-
-- a. DELETE FROM Customers WHERE ID = '14168';
-
-- b. UPDATE Customers SET phone = '033 3456789' where ID = '14168';
-
-- c. SELECT name FROM Customers as TenKH;
-
+Câu 9: Cho bảng `Customers(ID, name, phone)`. Câu lệnh nào sau đây chắc chắn sai? (Select one)
+a. DELETE FROM Customers WHERE ID = '14168';
+b. UPDATE Customers SET phone = '033 3456789' where ID = '14168';
+c. SELECT name FROM Customers as TenKH;
 *** d. INSERT Customers (ID, name, phone) VALUES ('14288', 'Nguyen Van A', '0393456789'); [ĐÁP ÁN ĐÚNG] ***
-
 Giải thích: Theo SQL chuẩn, câu lệnh `INSERT` bắt buộc phải có từ khóa `INTO` (`INSERT INTO Customers ...`).
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #377574:
-
-Cho sơ đồ ER:
-
-- Thực thể TaiKhoan [TKID (khóa), MatKhau, Email (đa trị - viền đôi)]
-
-- Thực thể Doituong [DTuongID (khóa), Ten]
-
-- Liên kết Tạo [1-m, đệ quy trên TaiKhoan]
-
-- Liên kết Sở hữu [1-n, ThoiGianTao]
-
-- Liên kết Có quyền [n-m, ThoiHan]
-
-Khi chuyển đổi sơ đồ này sang sơ đồ CSDL quan hệ, số bảng tạo ra từ sơ đồ này là:
-
-- a. 2
-
-- b. 1
-
-- c. 3
-
+Câu 10: Cho sơ đồ ER sau. Khi chuyển đổi sơ đồ này sang sơ đồ CSDL quan hệ, số bảng tạo ra từ sơ đồ này là: (Select one)
+[img: images/erd_q31.svg]
+a. 2
+b. 1
+c. 3
 *** d. 4 [ĐÁP ÁN ĐÚNG] ***
-
 Giải thích:
-
-1. Thực thể mạnh `TaiKhoan` -> 1 bảng.
-
-2. Thuộc tính đa trị `Email` -> 1 bảng (`TK_Email`).
-
-3. Thực thể mạnh `Doituong` -> 1 bảng (nhận thêm khóa ngoại `TKID` và `ThoiGianTao` từ liên kết `1-n`).
-
-4. Liên kết nhiều-nhiều `Có quyền` -> 1 bảng (`Quyen`).
-
+1. Thực thể mạnh `TaiKhoan` $\rightarrow$ 1 bảng.
+2. Thuộc tính đa trị `Email` $\rightarrow$ 1 bảng (`TK_Email`).
+3. Thực thể mạnh `Doituong` $\rightarrow$ 1 bảng (nhận thêm khóa ngoại `TKID` và `ThoiGianTao` từ liên kết `1-n`).
+4. Liên kết nhiều–nhiều `Có quyền` $\rightarrow$ 1 bảng (`Quyen`).
 Tổng cộng tạo ra **4 bảng**.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #970422:
-
-Cho $U = \{A, B, C, D, E, G, H\}$ và tập phụ thuộc hàm $F = \{A \rightarrow D, AB \rightarrow DE, CE \rightarrow G, E \rightarrow H\}$.
-
-Phụ thuộc hàm nào không được dẫn xuất từ F?
-
-- a. $AB \rightarrow E$
-
-- b. $AB \rightarrow D$
-
+Câu 11: Cho $U = \{A, B, C, D, E, G, H\}$ và tập phụ thuộc hàm $F = \{A \rightarrow D, AB \rightarrow DE, CE \rightarrow G, E \rightarrow H\}$. Phụ thuộc hàm nào không được dẫn xuất từ $F$? (Select one)
+a. $AB \rightarrow E$
+b. $AB \rightarrow D$
 *** c. $AB \rightarrow G$ [ĐÁP ÁN ĐÚNG] ***
+d. $AB \rightarrow H$
+Giải thích: $(AB)^+ = ABDEH$ (không chứa $G$ do không có $C$ để áp dụng $CE \rightarrow G$).
 
-- d. $AB \rightarrow H$
+Câu 12: Cho sơ đồ quan hệ $S(U)$ với $U = \{A, B, C, D, E, F\}$ và $F = \{A \rightarrow B, C \rightarrow D, CD \rightarrow EF\}$. Phủ tối thiểu của $F$ là: (Select one)
+a. $F_C = \{A \rightarrow B, C \rightarrow E, C \rightarrow F\}$
+b. $F_C = \{A \rightarrow B, C \rightarrow D, CD \rightarrow E, CD \rightarrow F\}$
+*** c. $F_C = \{A \rightarrow B, C \rightarrow D, C \rightarrow E, C \rightarrow F\}$ [ĐÁP ÁN ĐÚNG] ***
+d. $F_C = \{A \rightarrow B, C \rightarrow D, C \rightarrow EF\}$
 
-Giải thích: $(AB)^+ = ABDEH$ (không chứa $G$ do không có $C$ để áp dụng $CE \to G$).
+Câu 13: Cho sơ đồ quan hệ $R(U)$ với $U = \{A, B, C, D, E, F\}$ và hai tập phụ thuộc hàm $F = \{AB \rightarrow CE, D \rightarrow EF, C \rightarrow D, E \rightarrow F\}$ và $G = \{AB \rightarrow CD, D \rightarrow EF, C \rightarrow DF\}$. Phát biểu nào đúng? (Select one)
+a. Bổ sung phụ thuộc hàm $C \rightarrow F$ vào tập $F$ thì $F$ tương đương $G$
+*** b. Bổ sung phụ thuộc hàm $E \rightarrow F$ vào tập $G$ thì $F$ tương đương $G$ [ĐÁP ÁN ĐÚNG] ***
+c. Bổ sung phụ thuộc hàm $AB \rightarrow E$ vào tập $G$ thì $F$ tương đương $G$
+d. Hai tập $F$ và $G$ tương đương nhau.
+Giải thích: Trên $G$, $(AB)_G^+ = ABCDEF$ (đã suy được $AB \rightarrow E$), nhưng $(E)_G^+ = E$ không suy ra được $E \rightarrow F$. Do đó cần bổ sung $E \rightarrow F$ vào $G$.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #2d566f / #d566ff:
-
-Cho sơ đồ quan hệ s(U) với $U = \{A, B, C, D, E, F\}$ và $F = \{A \rightarrow B, C \rightarrow D, CD \rightarrow EF\}$.
-
-Phủ tối thiểu của F là:
-
-- a. $FC = \{A \rightarrow B, C \rightarrow E, C \rightarrow F\}$
-
-- b. $FC = \{A \rightarrow B, C \rightarrow D, CD \rightarrow E, CD \rightarrow F\}$
-
-*** c. $FC = \{A \rightarrow B, C \rightarrow D, C \rightarrow E, C \rightarrow F\}$ [ĐÁP ÁN ĐÚNG] ***
-
-- d. $FC = \{A \rightarrow B, C \rightarrow D, C \rightarrow EF\}$
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #2 / #238740:
-
-Cho sơ đồ quan hệ R(U) với $U = \{A, B, C, D, E, F\}$ và hai tập phụ thuộc hàm:
-
-$F = \{AB \rightarrow CE, D \rightarrow EF, C \rightarrow D, E \rightarrow F\}$
-
-$G = \{AB \rightarrow CD, D \rightarrow EF, C \rightarrow DF\}$
-
-Phát biểu nào đúng?
-
-- a. Bổ sung phụ thuộc hàm $C \rightarrow F$ vào tập F thì F tương đương G
-
-*** b. Bổ sung phụ thuộc hàm $E \rightarrow F$ vào tập G thì F tương đương G [ĐÁP ÁN ĐÚNG] ***
-
-- c. Bổ sung phụ thuộc hàm $AB \rightarrow E$ vào tập G thì F tương đương G
-
-- d. Hai tập F và G tương đương nhau.
-
-Giải thích: Trên $G$, $(AB)_G^+ = ABCDEF$ (đã suy được $AB \to E$), nhưng $(E)_G^+ = E$ không suy ra được $E \to F$. Do đó cần bổ sung $E \to F$ vào $G$.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #e3874e:
-
-Kiến trúc của một Hệ quản trị cơ sở dữ liệu bao gồm:
-
+Câu 14: Kiến trúc của một Hệ quản trị cơ sở dữ liệu bao gồm: (Select one)
 *** a. Bộ xử lý câu hỏi, bộ quản trị giao dịch, bộ quản lý lưu trữ [ĐÁP ÁN ĐÚNG] ***
+b. Bộ xử lý câu hỏi, sơ đồ dữ liệu, bộ quản lý lưu trữ
+c. Bộ xử lý câu hỏi, các truy vấn, bộ quản lý lưu trữ
+d. Bộ xử lý câu hỏi, ngôn ngữ dữ liệu, bộ quản lý lưu trữ
 
-- b. Bộ xử lý câu hỏi, sơ đồ dữ liệu, bộ quản lý lưu trữ
-
-- c. Bộ xử lý câu hỏi, các truy vấn, bộ quản lý lưu trữ
-
-- d. Bộ xử lý câu hỏi, ngôn ngữ dữ liệu, bộ quản lý lưu trữ
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #13846d / #2463da:
-
-Khi cấp quyền READ, người sử dụng chỉ được quyền.......
-
-- a. sử dụng các câu truy vấn và cập nhật, lưu trữ dữ liệu.
-
-- b. sửa đổi, bổ sung và cập nhật dữ liệu.
-
+Câu 15: Khi cấp quyền `READ`, người sử dụng chỉ được quyền....... (Select one)
+a. sử dụng các câu truy vấn và cập nhật, lưu trữ dữ liệu.
+b. sửa đổi, bổ sung và cập nhật dữ liệu.
 *** c. truy vấn, không được phép sửa đổi, bổ sung. [ĐÁP ÁN ĐÚNG] ***
+d. đọc và ghi.
 
-- d. đọc và ghi.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #119a22:
-
-Cho 2 quan hệ R(A, B, C) và S(D, E, C):
-
-- R: (1, 5, 8), (9, 9, 9), (6, 5, 7), (2, 8, 7)
-
-- S: (2, 10, 8), (4, 5, 8), (6, 8, 7)
-
-Kết quả khi thực hiện biểu thức đại số quan hệ $\Pi_{AE}(R \bowtie_{R.B > S.E} S)$ là gì?
-
+Câu 16: Cho 2 quan hệ $R(A, B, C)$ và $S(D, E, C)$:
+Quan hệ $R$:
+R.A | R.B | R.C
+1 | 5 | 8
+9 | 9 | 9
+6 | 5 | 7
+2 | 8 | 7
+Quan hệ $S$:
+S.D | S.E | S.C
+2 | 10 | 8
+4 | 5 | 8
+6 | 8 | 7
+Kết quả khi thực hiện biểu thức đại số quan hệ $\Pi_{AE}(R \bowtie_{R.B > S.E} S)$ là gì? (Select one)
 *** a. (A, E): (9, 5), (9, 8), (2, 5) [ĐÁP ÁN ĐÚNG] ***
-
 Giải thích:
+- $(A=9, B=9)$: lớn hơn $S.E = 5$ và $S.E = 8 \Rightarrow (9, 5), (9, 8)$.
+- $(A=2, B=8)$: lớn hơn $S.E = 5 \Rightarrow (2, 5)$.
 
-- $(A=9, B=9)$: lớn hơn $S.E = 5$ và $S.E = 8$ => $(9, 5), (9, 8)$.
-
-- $(A=2, B=8)$: lớn hơn $S.E = 5$ => $(2, 5)$.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #3a18d6:
-
-Cho 2 quan hệ R (n bản ghi), S (m bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên $R * S$ là:
-
-- a. Nhỏ hơn hoặc bằng min(n, m)
-
-- b. Nhỏ hơn min(n, m)
-
-- c. n * m
-
+Câu 17: Cho 2 quan hệ $R$ ($n$ bản ghi), $S$ ($m$ bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên $R * S$ là: (Select one)
+a. Nhỏ hơn hoặc bằng $\min(n, m)$
+b. Nhỏ hơn $\min(n, m)$
+c. $n \cdot m$
 *** d. Đáp án khác [ĐÁP ÁN ĐÚNG] ***
-
 Giải thích: Số bản ghi nằm trong khoảng $[0, n \cdot m]$.
 
+Câu 18: Cho lược đồ quan hệ $R(U, F)$ với $U = \{A, B, C, D, E, G, H, I\}$ và tập phụ thuộc hàm $F = \{BG \rightarrow E; I \rightarrow H; BC \rightarrow H; A \rightarrow CD\}$. Hãy xác định một khóa tối thiểu của lược đồ quan hệ $R$: (Select one)
+a. $BGA$
+*** b. $BGIA$ [ĐÁP ÁN ĐÚNG] ***
+c. $ABC$
+d. $BGICA$
+Giải thích: Vì $I$ không xuất hiện ở vế phải nào của $F$, nên mọi khóa đều phải chứa $\{A, B, G, I\}$. Tính $(BGIA)^+ = ABCDEGHI = U$.
 
-
-----------------------------------------------------------------------
-
-Câu hỏi #12b8de:
-
-Cho lược đồ quan hệ R(U, F) với $U = \{A, B, C, D, E, G, H, I\}$ và tập phụ thuộc hàm $F = \{BG \rightarrow E; I \rightarrow H; BC \rightarrow H; A \rightarrow CD\}$.
-
-Hãy xác định một khóa tối thiểu của lược đồ quan hệ R:
-
-- a. BGA
-
-*** b. BGIA [ĐÁP ÁN ĐÚNG] ***
-
-- c. ABC
-
-- d. BGICA
-
-Giải thích: Vì `I` không xuất hiện ở vế phải nào của $F$, nên mọi khóa đều phải chứa `{A, B, G, I}`. Tính $(BGIA)^+ = ABCDEGHI = U$.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #ad191f:
-
-Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \{AB \rightarrow E, B \rightarrow C, ABC \rightarrow D, A \rightarrow C\}$.
-
-Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố?
-
-- a. Không đạt chuẩn 1
-
-- b. 2NF
-
+Câu 19: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \{AB \rightarrow E, B \rightarrow C, ABC \rightarrow D, A \rightarrow C\}$. Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố? (Select one)
+a. Không đạt chuẩn 1
+b. 2NF
 *** c. 1NF [ĐÁP ÁN ĐÚNG] ***
-
-- d. 3NF
-
+d. 3NF
 Giải thích: Khóa là $AB$; $C$ phụ thuộc bộ phận vào $A$ và $B$ nên vi phạm 2NF.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #5e105:
-
-Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F = \{A \rightarrow BC; BD \rightarrow E; B \rightarrow C\}$.
-
-Phép tách lược đồ R thành các lược đồ con $R1(ABD), R2(BC), R3(ADE)$ sẽ:
-
-- a. Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm
-
+Câu 20: Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F = \{A \rightarrow BC; BD \rightarrow E; B \rightarrow C\}$. Phép tách lược đồ $R$ thành các lược đồ con $R_1(ABD), R_2(BC), R_3(ADE)$ sẽ: (Select one)
+a. Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm
 *** b. Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***
+c. Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm
+d. Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.
+Giải thích: Thuật toán Chase đưa dòng $R_3$ về $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin; phụ thuộc $BD \rightarrow E$ bị mất nên không bảo toàn tập phụ thuộc hàm.
 
-- c. Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm
-
-- d. Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.
-
-Giải thích: Thuật toán Chase đưa dòng $R_3$ về $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin; phụ thuộc $BD \to E$ bị mất nên không bảo toàn tập phụ thuộc hàm.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #d39:
-
-Sử dụng khung nhìn (view) có ưu điểm nào? Chọn 1 phương án phù hợp nhất:
-
+Câu 21: Sử dụng khung nhìn (view) có ưu điểm nào? Chọn 1 phương án phù hợp nhất: (Select one)
 *** a. Bảo mật, đơn giản, nhất quán [ĐÁP ÁN ĐÚNG] ***
+b. Bảo mật, đơn giản, nhất quán, tăng hiệu năng
+c. Đơn giản, nhất quán
+d. Bảo mật, đơn giản
 
-- b. Bảo mật, đơn giản, nhất quán, tăng hiệu năng
-
-- c. Đơn giản, nhất quán
-
-- d. Bảo mật, đơn giản
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #2738e3:
-
-Cho quan hệ: ThueBao (MaTB, TenTB, SoTB, DiaChi).
-
-Biểu thức đại số quan hệ biểu diễn yêu cầu "Liệt kê thông tin thuê bao có mã thuê bao là 3590" là:
-
-- a. $\Pi_{SoTB}(\sigma_{MaTB=3590}(ThueBao))$
-
+Câu 22: Cho quan hệ `ThueBao(MaTB, TenTB, SoTB, DiaChi)`. Biểu thức đại số quan hệ biểu diễn yêu cầu "Liệt kê thông tin thuê bao có mã thuê bao là 3590" là: (Select one)
+a. $\Pi_{SoTB}(\sigma_{MaTB=3590}(ThueBao))$
 *** b. $\sigma_{MaTB=3590}(ThueBao)$ [ĐÁP ÁN ĐÚNG] ***
+c. $\Pi_{TenTB}(\sigma_{MaTB=3590}(ThueBao))$
+d. $\Pi_{COUNT(*)}(\sigma_{MaTB=3590}(ThueBao))$
 
-- c. $\Pi_{TenTB}(\sigma_{MaTB=3590}(ThueBao))$
-
-- d. $\Pi_{COUNT(*)}(\sigma_{MaTB=3590}(ThueBao))$
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #649fcf:
-
-Cho CSDL: NhanVien(NV, HoTen, NamSinh), DuAn(DA, TenDA, KinhPhi), ThamGia(NV, DA, MucLuong).
-
-SELECT NV, HoTen FROM NhanVien WHERE (SELECT count(DA) FROM DuAn) = (SELECT count(DA) FROM ThamGia WHERE NhanVien.NV = ThamGia.NV);
-
-Nhận định nào dưới đây là đúng?
-
+Câu 23: Cho CSDL `NhanVien(NV, HoTen, NamSinh)`, `DuAn(DA, TenDA, KinhPhi)`, `ThamGia(NV, DA, MucLuong)`.
+```sql
+SELECT NV, HoTen
+FROM NhanVien
+WHERE (SELECT count(DA) FROM DuAn) = (
+  SELECT count(DA) FROM ThamGia
+  WHERE NhanVien.NV = ThamGia.NV
+);
+```
+Nhận định nào dưới đây là đúng? (Select one)
 *** a. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia tất cả các dự án. [ĐÁP ÁN ĐÚNG] ***
+b. Câu truy vấn luôn cho kết quả rỗng.
+c. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia nhiều dự án nhất.
+d. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia ít nhất 1 dự án.
 
-- b. Câu truy vấn luôn cho kết quả rỗng.
-
-- c. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia nhiều dự án nhất.
-
-- d. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia ít nhất 1 dự án.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #b93e45:
-
-Cho CSDL: Sinhvien(MaSV, HotenSV, Gioitinh, QueQuan, Malop), Lop(Malop, Tenlop, Khoa), Dangky(MaSV, MaMH, Hocky, Diem), Monhoc(MaMH, TenMH, soTinChi).
-
-Yêu cầu: "Đưa ra danh sách sinh viên đã đăng ký môn 'He phan tan', sắp xếp theo học kỳ đăng ký."
-
+Câu 24: Cho CSDL `Sinhvien(MaSV, HotenSV, Gioitinh, QueQuan, Malop)`, `Lop(Malop, Tenlop, Khoa)`, `Dangky(MaSV, MaMH, Hocky, Diem)`, `Monhoc(MaMH, TenMH, soTinChi)`. Yêu cầu: "Đưa ra danh sách sinh viên đã đăng ký môn `'He phan tan'`, sắp xếp theo học kỳ đăng ký." (Select one)
 *** a. SELECT * FROM Sinhvien s, DangKy d, Monhoc m WHERE s.MaSV = d.MaSV AND m.MaMH = d.MaMH AND TenMH = 'He phan tan' ORDER BY Hocky; [ĐÁP ÁN ĐÚNG] ***
-
-- b. SELECT s.* FROM Sinhvien s, DangKy d WHERE s.MaSV = d.MaSV AND TenMH = 'He phan tan' ORDER BY Hocky;
-
-- c. SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE s.MaSV = d.MaSV AND TenMH = 'He phan tan' ORDER BY Hocky;
-
-- d. SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE m.MaMH = d.MaMH AND TenMH = 'He phan tan' ORDER BY Hocky;
-
+b. SELECT s.* FROM Sinhvien s, DangKy d WHERE s.MaSV = d.MaSV AND TenMH = 'He phan tan' ORDER BY Hocky;
+c. SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE s.MaSV = d.MaSV AND TenMH = 'He phan tan' ORDER BY Hocky;
+d. SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE m.MaMH = d.MaMH AND TenMH = 'He phan tan' ORDER BY Hocky;
 Giải thích: Phương án (a) là câu duy nhất kết nối đầy đủ cả 3 bảng (`s.MaSV = d.MaSV AND m.MaMH = d.MaMH`).

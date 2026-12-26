@@ -1,629 +1,296 @@
-ĐỀ THI CUỐI KỲ 20231 – CƠ SỞ DỮ LIỆU (IT3090)
+Câu 1: Cho sơ đồ quan hệ $S(U)$ với $U = \{A, B, C, D, E, F\}$, $F = \{A \rightarrow B, C \rightarrow D, CD \rightarrow EF\}$. Phủ tối thiểu của $F$ là: (Select one)
+a. $F_C = \{A \rightarrow B, C \rightarrow E, C \rightarrow F\}$
+b. $F_C = \{A \rightarrow B, C \rightarrow D, C \rightarrow EF\}$
+c. $F_C = \{A \rightarrow B, C \rightarrow D, CD \rightarrow E, CD \rightarrow F\}$
+*** d. $F_C = \{A \rightarrow B, C \rightarrow D, C \rightarrow E, C \rightarrow F\}$ [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Tách vế phải thành $\{A \rightarrow B, C \rightarrow D, CD \rightarrow E, CD \rightarrow F\}$. Do có $C \rightarrow D$, thuộc tính $D$ ở vế trái của $CD \rightarrow E$ và $CD \rightarrow F$ là dư thừa nên rút gọn thành $C \rightarrow E$ và $C \rightarrow F$.
 
-(Đã tổng hợp, làm sạch OCR từ 63 trang và kiểm tra đáp án đúng bằng *** [ĐÁP ÁN ĐÚNG] ***)
-
-
-
-======================================================================
-
-Câu hỏi #171196: Cho sơ đồ quan hệ s(U) với $U=\{A,B,C,D,E,F\}$, $F=\{A\rightarrow B, C\rightarrow D, CD\rightarrow EF\}$. Phủ tối thiểu của F là:
-
-- $FC = \{A\rightarrow B, C\rightarrow E, C\rightarrow F\}$
-
-- $FC = \{A\rightarrow B, C\rightarrow D, C\rightarrow EF\}$
-
-- $FC = \{A\rightarrow B, C\rightarrow D, CD\rightarrow E, CD\rightarrow F\}$
-
-*** $FC = \{A\rightarrow B, C\rightarrow D, C\rightarrow E, C\rightarrow F\}$ [ĐÁP ÁN ĐÚNG] ***
-
-Giải thích: Tách vế phải thành $\{A \to B, C \to D, CD \to E, CD \to F\}$. Do có $C \to D$, thuộc tính $D$ ở vế trái của $CD \to E$ và $CD \to F$ là dư thừa nên rút gọn thành $C \to E$ và $C \to F$.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #d033da: Cho một cơ sở dữ liệu gồm các quan hệ:
-
-- NhanVien(MaNV, TenNV, DiaChi, NamSinh, MaPh, MaCV)
-
-- Phong(MaPh, TenPh, DiaChi, Tel)
-
-- CongViec(MaCV, TenCV, Cap, KinhPhi)
-
-Chọn biểu diễn SQL của yêu cầu: "Đưa ra tên của các phòng mà không có một nhân viên nào có địa chỉ ở Hà Nội." (Select one)
-
+Câu 2: Cho một cơ sở dữ liệu gồm các quan hệ: `NhanVien(MaNV, TenNV, DiaChi, NamSinh, MaPh, MaCV)`; `Phong(MaPh, TenPh, DiaChi, Tel)`; `CongViec(MaCV, TenCV, Cap, KinhPhi)`. Chọn biểu diễn SQL của yêu cầu: "Đưa ra tên của các phòng mà không có một nhân viên nào có địa chỉ ở Hà Nội." (Select one)
 *** a. SELECT TenPh FROM Phong WHERE MaPh NOT IN (SELECT MaPh FROM NhanVien WHERE DiaChi = 'Hà Nội'); [ĐÁP ÁN ĐÚNG] ***
-
-- b. SELECT TenPh FROM Phong WHERE MaPh IN (SELECT MaPh FROM NhanVien WHERE DiaChi = 'Hà Nội');
-
-- c. SELECT TenPh FROM Phong NATURAL JOIN NhanVien WHERE DiaChi = 'Hà Nội';
-
-- d. SELECT TenPh FROM Phong WHERE MaPh NOT IN (SELECT MaPh FROM NhanVien WHERE DiaChi <> 'Hà Nội');
-
+b. SELECT TenPh FROM Phong WHERE MaPh IN (SELECT MaPh FROM NhanVien WHERE DiaChi = 'Hà Nội');
+c. SELECT TenPh FROM Phong NATURAL JOIN NhanVien WHERE DiaChi = 'Hà Nội';
+d. SELECT TenPh FROM Phong WHERE MaPh NOT IN (SELECT MaPh FROM NhanVien WHERE DiaChi <> 'Hà Nội');
 Giải thích: Lấy tất cả mã phòng không nằm trong tập các mã phòng có ít nhất một nhân viên ở `'Hà Nội'`.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #10eea6: X là một khóa tối thiểu của lược đồ quan hệ $S = <U, F>$ khi và chỉ khi:
-
-- $(X\rightarrow U)\in F^+, \forall Z\subset X : (Z\rightarrow U)\in F^+$
-
-*** $(X\rightarrow U)\in F^+, \forall Z\subset X : (Z\rightarrow U)\notin F^+$ [ĐÁP ÁN ĐÚNG] ***
-
-- $\forall Z\subset X : (Z\rightarrow U)\in F^+$
-
-- $(X\rightarrow U)\in F^+$
-
+Câu 3: $X$ là một khóa tối thiểu của lược đồ quan hệ $S = \langle U, F \rangle$ khi và chỉ khi: (Select one)
+a. $(X \rightarrow U) \in F^+, \forall Z \subset X : (Z \rightarrow U) \in F^+$
+*** b. $(X \rightarrow U) \in F^+, \forall Z \subset X : (Z \rightarrow U) \notin F^+$ [ĐÁP ÁN ĐÚNG] ***
+c. $\forall Z \subset X : (Z \rightarrow U) \in F^+$
+d. $(X \rightarrow U) \in F^+$
 Giải thích: $X$ xác định toàn bộ $U$ và không tồn tại tập con thực sự $Z \subset X$ nào làm được điều đó.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #a020d2: Cho biết phát biểu nào dưới đây là không chính xác về khóa chính (primary key) của 1 bảng:
-
-- Khóa chính có thể có nhiều hơn 1 thuộc tính
-
-*** Trong 1 bảng có thể có nhiều hơn 1 khóa chính [ĐÁP ÁN ĐÚNG] ***
-
-- Hai bản ghi bất kỳ không được có giá trị trên khóa chính trùng nhau
-
-- Bảng có thể không cần khóa chính.
-
+Câu 4: Cho biết phát biểu nào dưới đây là không chính xác về khóa chính (primary key) của 1 bảng: (Select one)
+a. Khóa chính có thể có nhiều hơn 1 thuộc tính
+*** b. Trong 1 bảng có thể có nhiều hơn 1 khóa chính [ĐÁP ÁN ĐÚNG] ***
+c. Hai bản ghi bất kỳ không được có giá trị trên khóa chính trùng nhau
+d. Bảng có thể không cần khóa chính.
 Giải thích: Một bảng chỉ có duy nhất 1 khóa chính (dù khóa chính có thể gồm nhiều thuộc tính).
 
+Câu 5: Câu lệnh phân quyền cho người sử dụng: `GRANT x ON y TO z WITH GRANT OPTION`. Phát biểu nào đúng về `x`, `y`, `z`? (Select one)
+*** a. x là một hoặc nhiều thao tác, y là một hoặc nhiều đối tượng, z là một hoặc một nhóm người sử dụng [ĐÁP ÁN ĐÚNG] ***
+b. x là một hoặc nhiều đối tượng, y là một hoặc nhiều thao tác, z là một hoặc một nhóm người sử dụng
+c. x là một hoặc nhiều thao tác, y là một hoặc một nhóm người sử dụng, z là một hoặc nhiều đối tượng
+d. x là một hoặc một nhóm người sử dụng, y là một hoặc nhiều thao tác, z là một hoặc nhiều đối tượng
 
+Câu 6: Cho lược đồ quan hệ $R(ABCDEGH)$ và tập phụ thuộc hàm $F = \{AB \rightarrow C; D \rightarrow EG; C \rightarrow A; BE \rightarrow C; ACD \rightarrow B; CE \rightarrow AG; BC \rightarrow D; CG \rightarrow BD; G \rightarrow H\}$. Tính $(BE)^+$: (Select one)
+a. $BDEGH$
+b. $ABCDEH$
+c. $ACDGH$
+*** d. $ABCDEGH$ [ĐÁP ÁN ĐÚNG] ***
+Giải thích: $\{B, E\} \xrightarrow{BE \rightarrow C} \{B, C, E\} \xrightarrow{C \rightarrow A} \{A, B, C, E\} \xrightarrow{CE \rightarrow AG} \{A, B, C, E, G\} \xrightarrow{BC \rightarrow D} \{A, B, C, D, E, G\} \xrightarrow{G \rightarrow H} \{A, B, C, D, E, G, H\}$.
 
-----------------------------------------------------------------------
+Câu 7: Trong mô hình thực thể liên kết, các thuộc tính có thể là (Select one or more)
+*** a. thuộc tính tổng hợp [ĐÁP ÁN ĐÚNG] ***
+*** b. thuộc tính suy diễn (tính toán được từ thuộc tính khác) [ĐÁP ÁN ĐÚNG] ***
+c. thuộc tính tham chiếu (đến thực thể khác)
+d. thuộc tính phức
 
-Câu hỏi #bcde7f: Câu lệnh phân quyền cho người sử dụng: GRANT x ON y TO z WITH GRANT OPTION. Phát biểu nào đúng về x, y, z?
-
-*** x là một hoặc nhiều thao tác, y là một hoặc nhiều đối tượng, z là một hoặc một nhóm người sử dụng [ĐÁP ÁN ĐÚNG] ***
-
-- x là một hoặc nhiều đối tượng, y là một hoặc nhiều thao tác, z là một hoặc một nhóm người sử dụng
-
-- x là một hoặc nhiều thao tác, y là một hoặc một nhóm người sử dụng, z là một hoặc nhiều đối tượng
-
-- x là một hoặc một nhóm người sử dụng, y là một hoặc nhiều thao tác, z là một hoặc nhiều đối tượng
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #bd3fc8: Cho lược đồ quan hệ $R(ABCDEGH)$ và tập phụ thuộc hàm $F=\{AB\rightarrow C; D\rightarrow EG; C\rightarrow A; BE\rightarrow C; ACD\rightarrow B; CE\rightarrow AG; BC\rightarrow D; CG\rightarrow BD; G\rightarrow H\}$. Tính $(BE)^+$:
-
-- BDEGH
-
-- ABCDEH
-
-- ACDGH
-
-*** ABCDEGH [ĐÁP ÁN ĐÚNG] ***
-
-Giải thích: $\{B, E\} \xrightarrow{BE \to C} \{B, C, E\} \xrightarrow{C \to A} \{A, B, C, E\} \xrightarrow{CE \to AG} \{A, B, C, E, G\} \xrightarrow{BC \to D} \{A, B, C, D, E, G\} \xrightarrow{G \to H} \{A, B, C, D, E, G, H\}$.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #bd: Trong mô hình thực thể liên kết, các thuộc tính có thể là (chọn tất cả các phương án có thể):
-
-*** thuộc tính tổng hợp [ĐÁP ÁN ĐÚNG] ***
-
-*** thuộc tính suy diễn (tính toán được từ thuộc tính khác) [ĐÁP ÁN ĐÚNG] ***
-
-- thuộc tính tham chiếu (đến thực thể khác)
-
-- thuộc tính phức
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #4: Cho CSDL Sinhvien, Lop, Dangky, Monhoc. Cho câu lệnh SQL:
-
-SELECT TenSV FROM Sinhvien WHERE MaSV IN (SELECT MaSV FROM Dangky GROUP BY MaSV HAVING COUNT(MaMH) >= 0);
-
-Nhận định nào dưới đây là đúng?
-
-*** Đưa ra TenSV đăng ký ít nhất 1 môn học [ĐÁP ÁN ĐÚNG] ***
-
-- Đưa ra TenSV không đăng ký môn học nào
-
-- Câu lệnh sai cú pháp
-
-- Câu lệnh đưa ra Danh sách TenSV của tất cả các sinh viên
-
+Câu 8: Cho CSDL `Sinhvien`, `Lop`, `Dangky`, `Monhoc`. Cho câu lệnh SQL:
+```sql
+SELECT TenSV
+FROM Sinhvien
+WHERE MaSV IN (
+  SELECT MaSV FROM Dangky
+  GROUP BY MaSV
+  HAVING COUNT(MaMH) >= 0
+);
+```
+Nhận định nào dưới đây là đúng? (Select one)
+*** a. Đưa ra TenSV đăng ký ít nhất 1 môn học [ĐÁP ÁN ĐÚNG] ***
+b. Đưa ra TenSV không đăng ký môn học nào
+c. Câu lệnh sai cú pháp
+d. Câu lệnh đưa ra Danh sách TenSV của tất cả các sinh viên
 Giải thích: `GROUP BY MaSV` trên bảng `Dangky` chỉ tạo nhóm cho các sinh viên có mặt trong `Dangky` (tức ít nhất 1 môn). Điều kiện `HAVING COUNT(MaMH) >= 0` luôn đúng với các nhóm đó nhưng vẫn loại sinh viên chưa đăng ký môn nào.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #af7e: Cho lược đồ quan hệ: Học (ma_sv, ma_lop, hoc_ky, diemthi). Cho biết tác động của lệnh sau:
-
-UPDATE Hoc SET diemthi = 0 WHERE NOT(NULL = 1);
-
-- Trường diemthi của bản ghi đầu tiên trong bảng bị cập nhật thành 0.
-
-- Trường diemthi của tất cả các bản ghi bị cập nhật thành 0.
-
-*** Không bản ghi nào bị thay đổi. [ĐÁP ÁN ĐÚNG] ***
-
-- Trường diemthi của bản ghi cuối cùng trong bảng bị cập nhật thành 0.
-
+Câu 9: Cho lược đồ quan hệ `Học(ma_sv, ma_lop, hoc_ky, diemthi)`. Cho biết tác động của lệnh sau:
+```sql
+UPDATE Hoc
+SET diemthi = 0
+WHERE NOT (NULL = 1);
+```
+(Select one)
+a. Trường diemthi của bản ghi đầu tiên trong bảng bị cập nhật thành 0.
+b. Trường diemthi của tất cả các bản ghi bị cập nhật thành 0.
+*** c. Không bản ghi nào bị thay đổi. [ĐÁP ÁN ĐÚNG] ***
+d. Trường diemthi của bản ghi cuối cùng trong bảng bị cập nhật thành 0.
 Giải thích: Trong logic 3 giá trị của SQL, `NULL = 1` trả về `UNKNOWN`, và `NOT(UNKNOWN)` vẫn là `UNKNOWN`, nên không có bản ghi nào thỏa mãn điều kiện `WHERE`.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #c3d: Cho 2 quan hệ $R(A, B, C)$ và $S(D, E, C)$:
-
-R(A, B, C): (1, 5, 8), (9, 9, 9), (6, 5, 7), (2, 8, 7)
-
-S(D, E, C): (2, 3, 8), (4, 6, 8), (6, 5, 7)
-
+Câu 10: Cho 2 quan hệ $R(A, B, C)$ và $S(D, E, C)$:
+Quan hệ $R$:
+R.A | R.B | R.C
+1 | 5 | 8
+9 | 9 | 9
+6 | 5 | 7
+2 | 8 | 7
+Quan hệ $S$:
+S.D | S.E | S.C
+2 | 3 | 8
+4 | 6 | 8
+6 | 5 | 7
 Kết quả khi thực hiện biểu thức đại số quan hệ $R * S$ (kết nối tự nhiên) là gì? (Select one)
-
-- a. (A, B, C, D, E): (1, 5, 8, 2, 3), (6, 5, 7, 6, 5)
-
-- b. (A, B, C, D, E): (1, 5, 8, 2, 3), (1, 5, 8, 4, 6), (6, 5, 7, 6, 5)
-
+a. (A, B, C, D, E): (1, 5, 8, 2, 3), (6, 5, 7, 6, 5)
+b. (A, B, C, D, E): (1, 5, 8, 2, 3), (1, 5, 8, 4, 6), (6, 5, 7, 6, 5)
 *** c. (A, B, C, D, E): (1, 5, 8, 2, 3), (1, 5, 8, 4, 6), (6, 5, 7, 6, 5), (2, 8, 7, 6, 5) [ĐÁP ÁN ĐÚNG] ***
+d. (A, B, C, D, E): (1, 5, 8, 2, 3), (1, 5, 8, 4, 6), (6, 5, 7, 6, 5), (2, 6, 7, 6, 5)
+Giải thích: Kết nối tự nhiên theo thuộc tính chung $C$:
+- $C = 8$: $(1, 5, 8)$ nối với $(2, 3, 8)$ và $(4, 6, 8) \rightarrow (1, 5, 8, 2, 3), (1, 5, 8, 4, 6)$.
+- $C = 9$: không có dòng nào trong $S$ có $C = 9$.
+- $C = 7$: $(6, 5, 7)$ và $(2, 8, 7)$ nối với $(6, 5, 7) \rightarrow (6, 5, 7, 6, 5), (2, 8, 7, 6, 5)$.
 
-- d. (A, B, C, D, E): (1, 5, 8, 2, 3), (1, 5, 8, 4, 6), (6, 5, 7, 6, 5), (2, 6, 7, 6, 5)
+Câu 11: Cho biết phát biểu nào dưới đây là đúng? (Select one)
+a. Trigger được thực thi ở phía ứng dụng (client).
+b. Các xử lý trong trigger không làm thay đổi dữ liệu ở các bảng.
+c. Trigger được gọi tường minh bởi người phát triển hệ thống.
+*** d. Trigger được tự động kích hoạt khi có sự kiện xảy ra. [ĐÁP ÁN ĐÚNG] ***
 
-Giải thích: Kết nối tự nhiên theo thuộc tính chung C:
-
-- C = 8: (1, 5, 8) nối với (2, 3, 8) và (4, 6, 8) -> (1, 5, 8, 2, 3), (1, 5, 8, 4, 6).
-
-- C = 9: không có dòng nào trong S có C = 9.
-
-- C = 7: (6, 5, 7) và (2, 8, 7) nối với (6, 5, 7) -> (6, 5, 7, 6, 5), (2, 8, 7, 6, 5).
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #35e4ea: Cho biết phát biểu nào dưới đây là đúng?
-
-- Trigger được thực thi ở phía ứng dụng (client).
-
-- Các xử lý trong trigger không làm thay đổi dữ liệu ở các bảng.
-
-- Trigger được gọi tường minh bởi người phát triển hệ thống.
-
-*** Trigger được tự động kích hoạt khi có sự kiện xảy ra. [ĐÁP ÁN ĐÚNG] ***
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #7110a: Giả sử một bảng được tạo với lệnh sau:
-
-CREATE TABLE sinhvien(
-
-    MSSV char(8) NOT NULL PRIMARY KEY,
-
-    Hoten varchar(50) NOT NULL,
-
-    Gioitinh boolean NOT NULL
-
+Câu 12: Giả sử một bảng được tạo với lệnh sau:
+```sql
+CREATE TABLE sinhvien (
+  MSSV char(8) NOT NULL PRIMARY KEY,
+  Hoten varchar(50) NOT NULL,
+  Gioitinh boolean NOT NULL
 );
-
+```
 Những câu lệnh nào dưới đây chắc chắn KHÔNG cho phép thêm thành công bản ghi vào bảng trên? (Select one or more)
-
-- a. INSERT INTO sinhvien VALUES ('20220101', 'Nguyen Van An', 1);
-
+a. INSERT INTO sinhvien VALUES ('20220101', 'Nguyen Van An', 1);
 *** b. INSERT INTO sinhvien(MSSV, Hoten) VALUES ('20220101', 'Nguyen Van An'); [ĐÁP ÁN ĐÚNG] ***
-
 *** c. INSERT INTO sinhvien(MSSV, Gioitinh, Hoten) VALUES ('20220101', 2, 'Nguyen Van An'); [ĐÁP ÁN ĐÚNG] ***
-
-- d. INSERT INTO sinhvien(Hoten, MSSV, Gioitinh) VALUES ('N.V.An', '20220101', true);
-
+d. INSERT INTO sinhvien(Hoten, MSSV, Gioitinh) VALUES ('N.V.An', '20220101', true);
 Giải thích:
-
 - (b) Thiếu cột `Gioitinh` có ràng buộc `NOT NULL`.
-
 - (c) Giá trị `2` không hợp lệ cho kiểu `boolean` (chỉ nhận TRUE/FALSE hoặc 1/0).
 
+Câu 13: Cho CSDL `NhanVien(NV, HoTen, NamSinh)`, `DuAn(DA, TenDA, KinhPhi)`, `ThamGia(NV, DA, MucLuong)`. Câu lệnh SQL nào sau đây đưa ra `HoTen` nhân viên và số dự án họ tham gia? (Select one)
+*** a. SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV [ĐÁP ÁN ĐÚNG] ***
+b. SELECT HoTen, SUM(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV
+c. SELECT HoTen, COUNT(NV) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.DA
+d. SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NV
 
+Câu 14: Thứ tự đúng khi viết câu lệnh truy vấn trong ngôn ngữ SQL là gì? (Select one)
+a. SELECT, GROUP BY, HAVING, FROM, ORDER BY
+b. SELECT, GROUP BY, HAVING, WHERE, ORDER BY
+*** c. SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY [ĐÁP ÁN ĐÚNG] ***
+d. SELECT, FROM, GROUP BY, HAVING, WHERE, ORDER BY
 
-----------------------------------------------------------------------
+Câu 15: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \{AB \rightarrow E, B \rightarrow C, ABC \rightarrow D, A \rightarrow C\}$. Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố? (Select one)
+a. 3NF
+b. AB
+c. 2NF
+d. Không đạt chuẩn 1
+*** e. 1NF [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Khóa duy nhất là $AB$. Thuộc tính không khóa $C$ phụ thuộc bộ phận vào khóa ($A \rightarrow C$, $B \rightarrow C$) nên vi phạm 2NF.
 
-Câu hỏi #db53ea: Cho CSDL: NhanVien(NV, HoTen, NamSinh), DuAn(DA, TenDA, KinhPhi), ThamGia(NV, DA, MucLuong). Câu lệnh SQL nào sau đây đưa ra HoTen nhân viên và Số dự án họ tham gia?
-
-*** SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV [ĐÁP ÁN ĐÚNG] ***
-
-- SELECT HoTen, SUM(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV
-
-- SELECT HoTen, COUNT(NV) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.DA
-
-- SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NV
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #fd9e34: Thứ tự đúng khi viết câu lệnh truy vấn trong ngôn ngữ SQL là gì?
-
-- SELECT, GROUP BY, HAVING, FROM, ORDER BY
-
-- SELECT, GROUP BY, HAVING, WHERE, ORDER BY
-
-*** SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY [ĐÁP ÁN ĐÚNG] ***
-
-- SELECT, FROM, GROUP BY, HAVING, WHERE, ORDER BY
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #1c0b2b: Cho quan hệ $R(A,B,C,D,E)$ với tập phụ thuộc hàm $F=\{AB\rightarrow E, B\rightarrow C, ABC\rightarrow D, A\rightarrow C\}$. Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố?
-
-- 3NF
-
-- AB
-
-- 2NF
-
-- Không đạt chuẩn 1
-
-*** 1NF [ĐÁP ÁN ĐÚNG] ***
-
-Giải thích: Khóa duy nhất là $AB$. Thuộc tính không khóa $C$ phụ thuộc bộ phận vào khóa ($A \to C$, $B \to C$) nên vi phạm 2NF.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #2303f3: Cho CSDL: KhachHang(IdKH, HoTen, DiaChi), MatHang(IdMH, TenHang, ChungLoai, GiaBan), DatHang(IDDonHang, IdKH, IdMH, NgayMua, SoLuong). Câu lệnh SQL nào sau đây đưa ra tổng số khách hàng khác nhau mua hàng trong ngày 31/05/2017?
-
-*** SELECT COUNT(IdKH) FROM KhachHang WHERE IdKH IN (SELECT IdKH FROM DatHang WHERE NgayMua = '31/05/2017'); [ĐÁP ÁN ĐÚNG] ***
-
-- SELECT COUNT(IdKH) FROM DatHang WHERE NgayMua = '31/05/2017';
-
-- SELECT MAX(IdKH) FROM DatHang WHERE NgayMua = '31/05/2017';
-
-- SELECT COUNT(IdMH) FROM DatHang WHERE NgayMua = '31/05/2017';
-
+Câu 16: Cho CSDL `KhachHang(IdKH, HoTen, DiaChi)`, `MatHang(IdMH, TenHang, ChungLoai, GiaBan)`, `DatHang(IDDonHang, IdKH, IdMH, NgayMua, SoLuong)`. Câu lệnh SQL nào sau đây đưa ra tổng số khách hàng khác nhau mua hàng trong ngày 31/05/2017? (Select one)
+*** a. SELECT COUNT(IdKH) FROM KhachHang WHERE IdKH IN (SELECT IdKH FROM DatHang WHERE NgayMua = '31/05/2017'); [ĐÁP ÁN ĐÚNG] ***
+b. SELECT COUNT(IdKH) FROM DatHang WHERE NgayMua = '31/05/2017';
+c. SELECT MAX(IdKH) FROM DatHang WHERE NgayMua = '31/05/2017';
+d. SELECT COUNT(IdMH) FROM DatHang WHERE NgayMua = '31/05/2017';
 Giải thích: Vì `IdKH` trong bảng `KhachHang` là khóa chính (duy nhất), nên `COUNT(IdKH)` tự động đếm số khách hàng khác nhau.
 
+Câu 17: Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F = \{AB \rightarrow D; C \rightarrow B; CB \rightarrow E; E \rightarrow DE\}$. Phép tách lược đồ $R$ thành các lược đồ con $R_1(ABC), R_2(CBE), R_3(DE)$ thỏa mãn các tiêu chí nào dưới đây? (Select one)
+a. Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.
+b. Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.
+c. Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm.
+*** d. Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***
+Giải thích: $AB \rightarrow D$ không nằm trọn trong bảng nào (không bảo toàn PTH). Áp dụng thuật toán Chase với $CB \rightarrow E$ rồi $E \rightarrow DE$, dòng $R_1$ thành $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin.
 
+Câu 18: Chọn câu truy vấn `SELECT` trả về tất cả các mặt hàng mà tên bắt đầu bởi chuỗi kí tự `'choco'`: (Select one)
+*** a. SELECT * FROM items WHERE name LIKE 'choco%' [ĐÁP ÁN ĐÚNG] ***
+b. SELECT * FROM items WHERE name LIKE 'choco'
+c. SELECT * FROM items WHERE name = 'choco%'
+d. SELECT * FROM items WHERE name LIKE '%choco%'
 
-----------------------------------------------------------------------
-
-Câu hỏi #964124: Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F=\{AB\rightarrow D; C\rightarrow B; CB\rightarrow E; E\rightarrow DE\}$. Phép tách lược đồ R thành các lược đồ con $R1(ABC), R2(CBE), R3(DE)$ thỏa mãn các tiêu chí nào dưới đây?
-
-- Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.
-
-- Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.
-
-- Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm.
-
-*** Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***
-
-Giải thích: $AB \to D$ không nằm trọn trong bảng nào (không bảo toàn PTH). Áp dụng thuật toán Chase với $CB \to E$ rồi $E \to DE$, dòng $R_1$ thành $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #d0457b: Chọn câu truy vấn SELECT trả về tất cả các mặt hàng mà tên bắt đầu bởi chuỗi kí tự 'choco':
-
-*** SELECT * FROM items WHERE name LIKE 'choco%' [ĐÁP ÁN ĐÚNG] ***
-
-- SELECT * FROM items WHERE name LIKE 'choco'
-
-- SELECT * FROM items WHERE name = 'choco%'
-
-- SELECT * FROM items WHERE name LIKE '%choco%'
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #61f0e8: Cho câu lệnh SQL:
-
+Câu 19: Cho câu lệnh SQL:
+```sql
 SELECT NV, HoTen FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DA = 'P01'
-
 INTERSECT
-
 SELECT NV, HoTen FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DA = 'P02';
+```
+Nhận định nào đúng? (Select one)
+a. Đưa ra danh sách nhân viên đã tham gia ít nhất 1 trong hai dự án P01, P02.
+b. Luôn cho kết quả rỗng.
+c. Lỗi cú pháp.
+*** d. Đưa ra danh sách nhân viên đã tham gia cả hai dự án P01 và P02. [ĐÁP ÁN ĐÚNG] ***
 
-Nhận định nào đúng?
-
-- Đưa ra danh sách nhân viên đã tham gia ít nhất 1 trong hai dự án P01, P02.
-
-- Luôn cho kết quả rỗng.
-
-- Lỗi cú pháp.
-
-*** Đưa ra danh sách nhân viên đã tham gia cả hai dự án P01 và P02. [ĐÁP ÁN ĐÚNG] ***
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #bcc87e: Cho CSDL:
-
-- DonHang(DonID, NgayMua, TenKhach, TongTien)
-
-- SanPham(SanphamID, TenSP, Gia)
-
-- ChitietDonHang(ChitietDonID, DonID, SanphamID, quantity, NgayMua)
-
-Hãy chọn các câu lệnh truy vấn đúng để thực hiện yêu cầu: "Đưa ra danh sách mã đơn hàng (DonID) mà có mua cả 2 sản phẩm có tên 'ADAPTATION SECRETS' và 'AFFAIR GENTLEMENT'." (Select one or more)
-
+Câu 20: Cho CSDL `DonHang(DonID, NgayMua, TenKhach, TongTien)`, `SanPham(SanphamID, TenSP, Gia)`, `ChitietDonHang(ChitietDonID, DonID, SanphamID, quantity, NgayMua)`. Hãy chọn các câu lệnh truy vấn đúng để thực hiện yêu cầu: "Đưa ra danh sách mã đơn hàng (`DonID`) mà có mua cả 2 sản phẩm có tên `'ADAPTATION SECRETS'` và `'AFFAIR GENTLEMENT'`." (Select one or more)
 *** a. SELECT ct.DonID FROM ChitietDonHang ct JOIN SanPham sp ON ct.SanphamID = sp.SanphamID WHERE sp.TenSP = 'ADAPTATION SECRETS' INTERSECT SELECT ct.DonID FROM ChitietDonHang ct JOIN SanPham sp ON ct.SanphamID = sp.SanphamID WHERE sp.TenSP = 'AFFAIR GENTLEMENT'; [ĐÁP ÁN ĐÚNG] ***
-
-- b. SELECT DonID FROM ChitietDonHang ctdh JOIN SanPham sp ON ctdh.SanphamID = sp.SanphamID WHERE sp.TenSP IN ('ADAPTATION SECRETS', 'AFFAIR GENTLEMENT');
-
+b. SELECT DonID FROM ChitietDonHang ctdh JOIN SanPham sp ON ctdh.SanphamID = sp.SanphamID WHERE sp.TenSP IN ('ADAPTATION SECRETS', 'AFFAIR GENTLEMENT');
 *** c. SELECT ctdh.DonID FROM ChitietDonHang ctdh JOIN SanPham sp ON ctdh.SanphamID = sp.SanphamID WHERE sp.TenSP = 'ADAPTATION SECRETS' AND EXISTS (SELECT 1 FROM ChitietDonHang ct2 JOIN SanPham sp2 ON sp2.SanphamID = ct2.SanphamID WHERE sp2.TenSP = 'AFFAIR GENTLEMENT' AND ct2.DonID = ctdh.DonID); [ĐÁP ÁN ĐÚNG] ***
-
 *** d. SELECT ct1.DonID FROM ChitietDonHang ct1 JOIN SanPham sp1 ON ct1.SanphamID = sp1.SanphamID JOIN ChitietDonHang ct2 ON ct1.DonID = ct2.DonID JOIN SanPham sp2 ON ct2.SanphamID = sp2.SanphamID WHERE sp1.TenSP = 'ADAPTATION SECRETS' AND sp2.TenSP = 'AFFAIR GENTLEMENT'; [ĐÁP ÁN ĐÚNG] ***
-
 Giải thích: Câu (b) sai vì `IN (...)` tương đương với `OR` (chỉ cần mua 1 trong 2 sản phẩm). Cả 3 cách (a) `INTERSECT`, (c) `EXISTS`, và (d) tự kết nối (self-join) đều trả về đúng các đơn hàng mua đủ cả 2 sản phẩm.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #8fb6ae: Cho lược đồ quan hệ $R(A, B, C, D, E, F, G)$ và tập phụ thuộc hàm $F = \{B \rightarrow A; D \rightarrow C; D \rightarrow E; DF \rightarrow G\}$. Phép tách về dạng chuẩn 3 (3NF) không mất mát thông tin và bảo toàn tập phụ thuộc hàm là: (Select one)
-
-- a. $R_1(BA), R_2(DC), R_3(DE), R_4(DFG)$
-
+Câu 21: Cho lược đồ quan hệ $R(A, B, C, D, E, F, G)$ và tập phụ thuộc hàm $F = \{B \rightarrow A; D \rightarrow C; D \rightarrow E; DF \rightarrow G\}$. Phép tách về dạng chuẩn 3 (3NF) không mất mát thông tin và bảo toàn tập phụ thuộc hàm là: (Select one)
+a. $R_1(BA), R_2(DC), R_3(DE), R_4(DFG)$
 *** b. $R_1(BA), R_2(DCE), R_3(DFG), R_4(BDF)$ [ĐÁP ÁN ĐÚNG] ***
+c. $R_1(BA), R_2(DBCE), R_3(DFG)$
+d. $R_1(BA), R_2(DBCFG)$
+Giải thích: Phủ tối thiểu gồm $\{B \rightarrow A, D \rightarrow C, D \rightarrow E, DF \rightarrow G\}$. Các thuộc tính không nằm ở vế phải là $\{B, D, F\}$, và $(BDF)^+ = ABCDEFG$ nên khóa duy nhất là $BDF$. Để đảm bảo không mất mát thông tin, cần thêm một lược đồ con chứa trọn khóa $BDF$.
 
-- c. $R_1(BA), R_2(DBCE), R_3(DFG)$
-
-- d. $R_1(BA), R_2(DBCFG)$
-
-Giải thích: Phủ tối thiểu gồm $\{B \to A, D \to C, D \to E, DF \to G\}$. Các thuộc tính không nằm ở vế phải là $\{B, D, F\}$, và $(BDF)^+ = ABCDEFG$ nên khóa duy nhất là $BDF$. Để đảm bảo không mất mát thông tin, cần thêm một lược đồ con chứa trọn khóa $BDF$.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #95836d: NhanVien(MaNV, HoTen, NamSinh), DuAn(MaDA, TenDA, KinhPhi), ThamGia(MaNV, MaDA, MucLuong). Phương án nào đảm bảo luôn xóa được nhân viên có tên là 'Nguyễn Văn A'?
-
-- DELETE FROM NhanVien WHERE HoTen = 'Nguyễn Văn A';
-
-*** DELETE FROM ThamGia WHERE MaNV IN (SELECT MaNV FROM NhanVien WHERE HoTen = 'Nguyễn Văn A'); DELETE FROM NhanVien WHERE HoTen = 'Nguyễn Văn A'; [ĐÁP ÁN ĐÚNG] ***
-
-- DELETE FROM NhanVien WHERE HoTen = 'Nguyễn Văn A'; DELETE FROM ThamGia WHERE MaNV IN (...);
-
+Câu 22: Cho `NhanVien(MaNV, HoTen, NamSinh)`, `DuAn(MaDA, TenDA, KinhPhi)`, `ThamGia(MaNV, MaDA, MucLuong)`. Phương án nào đảm bảo luôn xóa được nhân viên có tên là `'Nguyễn Văn A'`? (Select one)
+a. DELETE FROM NhanVien WHERE HoTen = 'Nguyễn Văn A';
+*** b. DELETE FROM ThamGia WHERE MaNV IN (SELECT MaNV FROM NhanVien WHERE HoTen = 'Nguyễn Văn A'); DELETE FROM NhanVien WHERE HoTen = 'Nguyễn Văn A'; [ĐÁP ÁN ĐÚNG] ***
+c. DELETE FROM NhanVien WHERE HoTen = 'Nguyễn Văn A'; DELETE FROM ThamGia WHERE MaNV IN (...);
 Giải thích: Phải xóa các bản ghi tham chiếu ở bảng con `ThamGia` trước khi xóa ở bảng cha `NhanVien`.
 
+Câu 23: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \{AB \rightarrow E, B \rightarrow C, ABC \rightarrow D, A \rightarrow C\}$. Tập phụ thuộc hàm tương đương với $F$ là: (Fill in the blank)
+Fill: {AB -> ED, B -> C, A -> C} | {AB -> E, AB -> D, B -> C, A -> C}
+Giải thích: Từ $AB \rightarrow E$, $B \rightarrow C$ suy ra $ABC$ có thể rút gọn thành $AB$ trong $ABC \rightarrow D \Rightarrow AB \rightarrow D$. Gộp lại với $AB \rightarrow E$ được $AB \rightarrow ED$.
 
+Câu 24: Cho 1 bảng `R(A1, A2, A3)`. Giả sử câu truy vấn sau được thực hiện thường xuyên trên `R` có số lượng bản ghi lớn:
+```sql
+SELECT *
+FROM R
+WHERE A3 >= 5 AND A3 <= 15;
+```
+Lựa chọn nào giúp cải tiến thời gian thực thi? (Select one)
+*** a. Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***
+b. Đánh chỉ mục trên A3 dùng hàm băm
+c. Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)
+d. Dùng tệp đống.
 
-----------------------------------------------------------------------
+Câu 25: Cho lược đồ quan hệ $R(ABCDEGH)$ (và $I$) với tập phụ thuộc hàm $F = \{BG \rightarrow E; I \rightarrow H; BC \rightarrow IH; A \rightarrow CD\}$. Các phụ thuộc hàm nào sau đây KHÔNG suy diễn được từ $F$? (Select one or more)
+a. $BG \rightarrow E$
+*** b. $B \rightarrow I$ [ĐÁP ÁN ĐÚNG] ***
+*** c. $C \rightarrow I$ [ĐÁP ÁN ĐÚNG] ***
+d. $BGC \rightarrow I$
 
-Câu hỏi #cef991: Cho quan hệ $R(A,B,C,D,E)$ với tập phụ thuộc hàm $F=\{AB\rightarrow E, B\rightarrow C, ABC\rightarrow D, A\rightarrow C\}$. Cho biết F tương đương với tập phụ thuộc hàm nào dưới đây?
-
-*** {AB -> ED, B -> C, A -> C} [ĐÁP ÁN ĐÚNG] ***
-
-Giải thích: Từ $AB \to E$, $B \to C$ suy ra $ABC$ có thể rút gọn thành $AB$ trong $ABC \to D \implies AB \to D$. Gộp lại với $AB \to E$ được $AB \to ED$.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #723dcd: Cho 1 bảng R(A1, A2, A3). Giả sử câu truy vấn SELECT * FROM R WHERE A3 >= 5 AND A3 <= 15 được thực hiện thường xuyên trên R có số lượng bản ghi lớn. Lựa chọn nào giúp cải tiến thời gian thực thi?
-
-*** Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***
-
-- Đánh chỉ mục trên A3 dùng hàm băm
-
-- Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)
-
-- Dùng tệp đống.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #ecb33c: Cho lược đồ quan hệ $r(ABCDEGH)$ (và I) với tập phụ thuộc hàm $F=\{BG\rightarrow E; I\rightarrow H; BC\rightarrow IH; A\rightarrow CD\}$. Các phụ thuộc hàm nào sau đây KHÔNG suy diễn được từ F?
-
-- $BG \to E$
-
-*** $B \to I$ [ĐÁP ÁN ĐÚNG] ***
-
-*** $C \to I$ [ĐÁP ÁN ĐÚNG] ***
-
-- $BGC \to I$ (có $BC \to I$ nên suy diễn được)
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #bb5e14: Cho CSDL Sinhvien, Lop, Dangky, Monhoc. Cho câu lệnh SQL:
-
-SELECT s.* FROM Sinhvien s, DangKy d WHERE s.MaSV = d.MaSV AND MaLop = 'NN01' AND TenMH = 'Database';
-
-Nhận định nào dưới đây là đúng?
-
-- Câu truy vấn đưa ra thông tin sinh viên thuộc lớp có mã số NN01 mà đã từng đăng ký môn Database.
-
-*** Câu truy vấn không thực thi được [ĐÁP ÁN ĐÚNG] ***
-
-- Câu truy vấn đưa ra thông tin sinh viên cũng như điểm số...
-
-- Câu lệnh vẫn được thực thi nhưng kết quả khác...
-
+Câu 26: Cho CSDL `Sinhvien`, `Lop`, `Dangky`, `Monhoc`. Cho câu lệnh SQL:
+```sql
+SELECT s.*
+FROM Sinhvien s, DangKy d
+WHERE s.MaSV = d.MaSV AND MaLop = 'NN01' AND TenMH = 'Database';
+```
+Nhận định nào dưới đây là đúng? (Select one)
+a. Câu truy vấn đưa ra thông tin sinh viên thuộc lớp có mã số NN01 mà đã từng đăng ký môn Database.
+*** b. Câu truy vấn không thực thi được [ĐÁP ÁN ĐÚNG] ***
+c. Câu truy vấn đưa ra thông tin sinh viên cũng như điểm số...
+d. Câu lệnh vẫn được thực thi nhưng kết quả khác...
 Giải thích: Cột `TenMH` thuộc bảng `Monhoc`, nhưng mệnh đề `FROM` lại không khai báo bảng `Monhoc`.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #df067c: Cho sơ đồ ER: TaiKhoan (TKID, MatKhau, Email đa trị), Tao (1-m đệ quy trên TaiKhoan), So huu (1-n, ThoiGianTao), Co quyen (n-m, ThoiHan), Doituong (DTuongID, Ten). Sơ đồ CSDL quan hệ tương ứng là:
-
-*** TaiKhoan(TKID, MatKhau, TKID_Cha)
-
-TK_Email(TKID, Email)
-
-Dtuong(DTuongID, Ten, TKID, ThoiGianTao)
-
-Quyen(TKID, DTuongID, ThoiHan) [ĐÁP ÁN ĐÚNG] ***
-
+Câu 27: Cho sơ đồ ER sau (`TaiKhoan`, `Doituong`, `Email` đa trị, `Tạo` 1–m đệ quy, `Sở hữu` 1–n, `Có quyền` n–m). Sơ đồ CSDL quan hệ tương ứng là: (Select one)
+[img: images/erd_q31.svg]
+*** a. TaiKhoan(TKID, MatKhau, TKID_Cha), TK_Email(TKID, Email), Dtuong(DTuongID, Ten, TKID, ThoiGianTao), Quyen(TKID, DTuongID, ThoiHan) [ĐÁP ÁN ĐÚNG] ***
 Giải thích: Thuộc tính đa trị `Email` tách thành bảng riêng `TK_Email`. Liên kết đệ quy `1-m` thêm khóa ngoại `TKID_Cha` vào `TaiKhoan`. Liên kết `1-n` (`Sở hữu`) chuyển khóa ngoại `TKID` và thuộc tính `ThoiGianTao` sang `Dtuong`. Liên kết `n-m` (`Có quyền`) tạo bảng riêng `Quyen`.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #4950d1: Tạo khung nhìn KH chứa Mã khách hàng, họ tên và số điện thoại của những khách hàng thuê nhà có giá thuê cao hơn 50 triệu đồng:
-
-*** CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) AS SELECT MaKH, HoTen, SoDienThoai FROM Kháchhàng WHERE MaKH IN (SELECT MaKH FROM Hợpđồng, Nhàchothuê WHERE Hợpđồng.MaN = Nhàchothuê.MaN AND Giáthuê > 50) [ĐÁP ÁN ĐÚNG] ***
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #e8da75: Cho CSDL NhanVien(NV, HoTen, NamSinh), DuAn(DA, TenDA, KinhPhi), ThamGia(NV, DA, MucLuong). Câu lệnh SQL nào đưa ra HoTen nhân viên làm việc tại dự án có tên là '007'?
-
-*** SELECT HoTen FROM NhanVien, DuAn, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DuAn.DA = ThamGia.DA AND TenDA = '007' [ĐÁP ÁN ĐÚNG] ***
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #a2b96d: Trong một trigger, nhận định nào sau đây là đúng về biến "NEW" và "OLD"?
-
-- "NEW" được sử dụng để chọn bản ghi, trong khi "OLD" được sử dụng để chèn bản ghi.
-
-*** "NEW" đại diện cho bản ghi sau sửa đổi dữ liệu, trong khi "OLD" là biến đại diện cho bản ghi trước sửa đổi. [ĐÁP ÁN ĐÚNG] ***
-
-- "NEW" chỉ áp dụng trong trigger "AFTER", trong khi "OLD" được sử dụng trong trigger "BEFORE".
-
-*** "NEW" và "OLD" là 2 biến có cùng cấu trúc với cấu trúc của bảng/view có sự kiện kích hoạt trigger. [ĐÁP ÁN ĐÚNG] ***
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #876508: Giả sử có chỉ mục được tạo trên thuộc tính A của quan hệ R. Phát biểu nào dưới đây đúng?
-
-*** Khi thực hiện câu lệnh truy vấn trên thuộc tính A, chỉ mục này có thể không được sử dụng. [ĐÁP ÁN ĐÚNG] ***
-
-- Mọi phép so sánh áp dụng trên thuộc tính A đều có thể sử dụng chỉ mục này.
-
-- Chỉ mục này không làm phát sinh không gian lưu trữ của hệ thống.
-
-- Không thể tạo thêm chỉ mục khác trên quan hệ R.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #cc5522: Trong mô hình cơ sở dữ liệu 3 tầng (mức trong, mức khái niệm, mức ngoài). Điều khẳng định nào sau đây là đúng?
-
-- Người dùng cuối thông thường, không phải là chuyên gia CNTT thường chỉ xử lý ở mức khái niệm.
-
-- Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài.
-
-*** Hầu hết người dùng cơ sở dữ liệu không bao giờ xem sơ đồ trong (không cần). [ĐÁP ÁN ĐÚNG] ***
-
-- Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #ea45b0: Khi một bảng đã được tạo, nếu muốn bổ sung thêm cột hoặc loại bỏ cột cho bảng này thì chúng ta sử dụng câu lệnh bắt đầu với từ khóa nào dưới đây?
-
-*** ALTER TABLE [ĐÁP ÁN ĐÚNG] ***
-
-- DROP COLUMN
-
-- ADD COLUMN
-
-- ALTER COLUMN
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #704b2a: Phát biểu nào dưới đây là SAI?
-
-- Định nghĩa tốt giao dịch cho phép đảm bảo tính nhất quán và đúng đắn của dữ liệu.
-
-*** Một giao dịch cụ thể do hệ quản trị cơ sở dữ liệu tự phát hiện và định nghĩa. [ĐÁP ÁN ĐÚNG] ***
-
-- Các tính chất của giao dịch (ACID) được đảm bảo bởi mô đun quản trị giao dịch của hệ quản trị cơ sở dữ liệu.
-
-- Giao dịch là một tập các thao tác được xử lý như một đơn vị không thể chia cắt được.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #1498b8: Một nhà máy sản xuất ô-tô sản xuất nhiều mẫu xe khác nhau... Mỗi mẫu xe lắp ráp từ nhiều linh kiện và 1 linh kiện dùng cho nhiều mẫu xe. Mỗi mẫu xe sản xuất tại 1 phân xưởng ở 1 thành phố (mỗi TP có 1 phân xưởng). Mỗi linh kiện chỉ sản xuất tại 1 phân xưởng. Sơ đồ ER phù hợp nhất là:
-
-*** Sơ đồ có 3 liên kết: FACTORY (1) — makes — (m) MODEL, MODEL (m) — Is-made-of — (m) PARTS, và FACTORY (1) — produces — (m) PARTS [ĐÁP ÁN ĐÚNG] ***
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #8b0736: Hãy cho biết nhận định đúng về khung nhìn (View):
-
-- Không thể cập nhật giá trị cho bản ghi trong khung nhìn.
-
-*** Có thể sử dụng trigger để cập nhật giá trị của các bản ghi trong khung nhìn. [ĐÁP ÁN ĐÚNG] ***
-
-- Không thể định nghĩa khung nhìn thông qua một khung nhìn khác.
-
-- Khung nhìn sẽ không còn tồn tại trong CSDL sau khi người dùng đóng kết nối.
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #acfaal: CongDan(CCCD, HoTen, Tuoi, DiaChi), Tiem(CCCD, MaV, NgayTiem, MuiTiem), Vaccine(MaV, TenVaccine). Biểu thức đại số quan hệ nào KHÔNG đúng khi liệt kê họ tên công dân dưới 11 tuổi đã tiêm vaccine Pfizer mũi thứ hai?
-
-*** Biểu thức chiếu $\pi_{HoTen}(\sigma_{Tuoi<11}(CongDan))$ rồi nối trực tiếp (thiếu khóa nối `CCCD` ở phép chiếu trung gian) hoặc chỉ chiếu $\pi_{MuiTiem}(\sigma_{MuiTiem=2}(Tiem))$ làm mất khóa nối `CCCD`, `MaV` [ĐÁP ÁN ĐÚNG] ***
-
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #bidb45: Cho các quan hệ $R_1(A, B, C, D)$, $R_2(D, C, E)$, $R_3(B, C)$. Hãy cho biết trong các biểu thức dưới đây, biểu thức nào cho quan hệ kết quả khả hợp với quan hệ $R(A, C, D, E)$? (Select one)
-
-- a. $\Pi_{ACDE}(R_1 * R_2) * R_3$
-
+Câu 28: Tạo khung nhìn `KH` chứa mã khách hàng, họ tên và số điện thoại của những khách hàng thuê nhà có giá thuê cao hơn 50 triệu đồng: (Select one)
+*** a. CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) AS SELECT MaKH, HoTen, SoDienThoai FROM Kháchhàng WHERE MaKH IN (SELECT MaKH FROM Hợpđồng, Nhàchothuê WHERE Hợpđồng.MaN = Nhàchothuê.MaN AND Giáthuê > 50); [ĐÁP ÁN ĐÚNG] ***
+
+Câu 29: Cho CSDL `NhanVien(NV, HoTen, NamSinh)`, `DuAn(DA, TenDA, KinhPhi)`, `ThamGia(NV, DA, MucLuong)`. Câu lệnh SQL nào đưa ra `HoTen` nhân viên làm việc tại dự án có tên là `'007'`? (Select one)
+*** a. SELECT HoTen FROM NhanVien, DuAn, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DuAn.DA = ThamGia.DA AND TenDA = '007' [ĐÁP ÁN ĐÚNG] ***
+
+Câu 30: Trong một trigger, nhận định nào sau đây là đúng về biến `"NEW"` và `"OLD"`? (Select one or more)
+a. "NEW" được sử dụng để chọn bản ghi, trong khi "OLD" được sử dụng để chèn bản ghi.
+*** b. "NEW" đại diện cho bản ghi sau sửa đổi dữ liệu, trong khi "OLD" là biến đại diện cho bản ghi trước sửa đổi. [ĐÁP ÁN ĐÚNG] ***
+c. "NEW" chỉ áp dụng trong trigger "AFTER", trong khi "OLD" được sử dụng trong trigger "BEFORE".
+*** d. "NEW" và "OLD" là 2 biến có cùng cấu trúc với cấu trúc của bảng/view có sự kiện kích hoạt trigger. [ĐÁP ÁN ĐÚNG] ***
+
+Câu 31: Giả sử có chỉ mục được tạo trên thuộc tính `A` của quan hệ `R`. Phát biểu nào dưới đây đúng? (Select one)
+*** a. Khi thực hiện câu lệnh truy vấn trên thuộc tính A, chỉ mục này có thể không được sử dụng. [ĐÁP ÁN ĐÚNG] ***
+b. Mọi phép so sánh áp dụng trên thuộc tính A đều có thể sử dụng chỉ mục này.
+c. Chỉ mục này không làm phát sinh không gian lưu trữ của hệ thống.
+d. Không thể tạo thêm chỉ mục khác trên quan hệ R.
+
+Câu 32: Trong mô hình cơ sở dữ liệu 3 tầng (mức trong, mức khái niệm, mức ngoài). Điều khẳng định nào sau đây là đúng? (Select one)
+a. Người dùng cuối thông thường, không phải là chuyên gia CNTT thường chỉ xử lý ở mức khái niệm.
+b. Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài.
+*** c. Hầu hết người dùng cơ sở dữ liệu không bao giờ xem sơ đồ trong (không cần). [ĐÁP ÁN ĐÚNG] ***
+d. Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong.
+
+Câu 33: Khi một bảng đã được tạo, nếu muốn bổ sung thêm cột hoặc loại bỏ cột cho bảng này thì chúng ta sử dụng câu lệnh bắt đầu với từ khóa nào dưới đây? (Select one)
+*** a. ALTER TABLE [ĐÁP ÁN ĐÚNG] ***
+b. DROP COLUMN
+c. ADD COLUMN
+d. ALTER COLUMN
+
+Câu 34: Phát biểu nào dưới đây là SAI? (Select one)
+a. Định nghĩa tốt giao dịch cho phép đảm bảo tính nhất quán và đúng đắn của dữ liệu.
+*** b. Một giao dịch cụ thể do hệ quản trị cơ sở dữ liệu tự phát hiện và định nghĩa. [ĐÁP ÁN ĐÚNG] ***
+c. Các tính chất của giao dịch (ACID) được đảm bảo bởi mô đun quản trị giao dịch của hệ quản trị cơ sở dữ liệu.
+d. Giao dịch là một tập các thao tác được xử lý như một đơn vị không thể chia cắt được.
+
+Câu 35: Một nhà máy sản xuất ô-tô sản xuất nhiều mẫu xe khác nhau. Mỗi mẫu xe lắp ráp từ nhiều linh kiện và 1 linh kiện dùng cho nhiều mẫu xe. Mỗi mẫu xe sản xuất tại 1 phân xưởng ở 1 thành phố (mỗi TP có 1 phân xưởng). Mỗi linh kiện chỉ sản xuất tại 1 phân xưởng. Sơ đồ ER phù hợp nhất là: (Select one)
+[img: images/erd_q6_opt1.svg]
+*** a. Sơ đồ có 3 liên kết: FACTORY (1) — makes — (m) MODEL, MODEL (m) — Is-made-of — (m) PARTS, và FACTORY (1) — produces — (m) PARTS [ĐÁP ÁN ĐÚNG] ***
+
+Câu 36: Hãy cho biết nhận định đúng về khung nhìn (View): (Select one)
+a. Không thể cập nhật giá trị cho bản ghi trong khung nhìn.
+*** b. Có thể sử dụng trigger để cập nhật giá trị của các bản ghi trong khung nhìn. [ĐÁP ÁN ĐÚNG] ***
+c. Không thể định nghĩa khung nhìn thông qua một khung nhìn khác.
+d. Khung nhìn sẽ không còn tồn tại trong CSDL sau khi người dùng đóng kết nối.
+
+Câu 37: Cho `CongDan(CCCD, HoTen, Tuoi, DiaChi)`, `Tiem(CCCD, MaV, NgayTiem, MuiTiem)`, `Vaccine(MaV, TenVaccine)`. Biểu thức đại số quan hệ nào KHÔNG đúng khi liệt kê họ tên công dân dưới 11 tuổi đã tiêm vaccine Pfizer mũi thứ hai? (Select one)
+*** a. Biểu thức chiếu $\Pi_{HoTen}(\sigma_{Tuoi<11}(CongDan))$ rồi nối trực tiếp (thiếu khóa nối `CCCD`) hoặc chỉ chiếu $\Pi_{MuiTiem}(\sigma_{MuiTiem=2}(Tiem))$ làm mất khóa nối `CCCD`, `MaV` [ĐÁP ÁN ĐÚNG] ***
+
+Câu 38: Cho các quan hệ $R_1(A, B, C, D)$, $R_2(D, C, E)$, $R_3(B, C)$. Hãy cho biết trong các biểu thức dưới đây, biểu thức nào cho quan hệ kết quả khả hợp với quan hệ $R(A, C, D, E)$? (Select one)
+a. $\Pi_{ACDE}(R_1 * R_2) * R_3$
 *** b. $\Pi_{ACDE}(R_1 * R_2)$ [ĐÁP ÁN ĐÚNG] ***
-
-- c. $(R_1 * R_3) * R_2$
-
-- d. $R_1 * \Pi_{CDE}(R_2 * R_3)$
-
+c. $(R_1 * R_3) * R_2$
+d. $R_1 * \Pi_{CDE}(R_2 * R_3)$
 Giải thích: Phép chiếu $\Pi_{ACDE}(R_1 * R_2)$ cho đúng tập thuộc tính $\{A, C, D, E\}$, khả hợp trực tiếp với $R(A, C, D, E)$. Các biểu thức khác đều thừa thuộc tính $B$.
 
-
-
-----------------------------------------------------------------------
-
-Câu hỏi #1ae15c: Cho CSDL gồm các quan hệ:
-
-- NhaHang(MaNH, TenNH, DiaChi, SoDienThoai)
-
-- NguoiDung(MaNSD, HoTen, SDT, Email)
-
-- DanhGia(MaNSD, MaNH, DiemSo, YeuThich)
-
-Biểu thức đại số quan hệ nào mô tả yêu cầu: "Liệt kê số điện thoại những nhà hàng được khách hàng có tên 'Monte Carlos' đánh giá từ 8 điểm trở lên (DiemSo >= 8)." (Select one)
-
+Câu 39: Cho CSDL gồm các quan hệ: `NhaHang(MaNH, TenNH, DiaChi, SoDienThoai)`, `NguoiDung(MaNSD, HoTen, SDT, Email)`, `DanhGia(MaNSD, MaNH, DiemSo, YeuThich)`. Biểu thức đại số quan hệ nào mô tả yêu cầu: "Liệt kê số điện thoại những nhà hàng được khách hàng có tên `'Monte Carlos'` đánh giá từ 8 điểm trở lên (`DiemSo >= 8`)." (Select one)
 *** a. $\Pi_{SoDienThoai}(NhaHang * \sigma_{DiemSo \ge 8}(DanhGia) * \Pi_{MaNSD}(\sigma_{HoTen='Monte\ Carlos'}(NguoiDung)))$ [ĐÁP ÁN ĐÚNG] ***
-
-- b. $\sigma_{SoDienThoai}(NhaHang * \sigma_{DiemSo \ge 8}(DanhGia) * \Pi_{MaNSD}(\sigma_{HoTen='Monte\ Carlos'}(NguoiDung)))$
-
-- c. $\Pi_{SoDienThoai}(\sigma_{DiemSo \ge 8}(DanhGia) * \Pi_{MaNSD}(\sigma_{HoTen='Monte\ Carlos'}(NguoiDung)))$
-
-- d. $\Pi_{SoDienThoai}(NhaHang * \sigma_{DiemSo \ge 8}(DanhGia) * \Pi_{HoTen}(\sigma_{HoTen='Monte\ Carlos'}(NguoiDung)))$
-
+b. $\sigma_{SoDienThoai}(NhaHang * \sigma_{DiemSo \ge 8}(DanhGia) * \Pi_{MaNSD}(\sigma_{HoTen='Monte\ Carlos'}(NguoiDung)))$
+c. $\Pi_{SoDienThoai}(\sigma_{DiemSo \ge 8}(DanhGia) * \Pi_{MaNSD}(\sigma_{HoTen='Monte\ Carlos'}(NguoiDung)))$
+d. $\Pi_{SoDienThoai}(NhaHang * \sigma_{DiemSo \ge 8}(DanhGia) * \Pi_{HoTen}(\sigma_{HoTen='Monte\ Carlos'}(NguoiDung)))$
 Giải thích: (b) sai vì dùng phép chọn $\sigma$ thay vì phép chiếu $\Pi$ ở ngoài cùng; (c) thiếu bảng `NhaHang`; (d) chiếu nhầm `HoTen` thay vì khóa nối `MaNSD`.
