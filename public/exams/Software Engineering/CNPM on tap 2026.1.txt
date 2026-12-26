@@ -20,7 +20,7 @@ d. Bộ dữ liệu kiểm thử phải có khả năng tìm ra lỗi cao
 Giải thích: Kiểm thử chỉ để tìm lỗi, không chứng minh được phần mềm không còn lỗi.
 
 Câu 4: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
-[img: images/q4.png]
+[img: images/cnpm2026_q81.png]
 a. Use-Case Diagram
 b. Deployment Diagram
 *** c. Package Diagram [ĐÁP ÁN ĐÚNG] ***
@@ -183,7 +183,7 @@ d. Một người dùng, khách hàng và không quan tâm đến vai trò của
 Giải thích: Định nghĩa chuẩn của Actor.
 
 Câu 27: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
-[img: images/q27.png]
+[img: images/cnpm2026_q52.png]
 a. Profile Diagram
 *** b. Component Diagram [ĐÁP ÁN ĐÚNG] ***
 c. Package Diagram
@@ -212,10 +212,11 @@ d. Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi
 Giải thích: Chỉ ra sự chuyển trạng thái của đối tượng/hệ thống khi có sự kiện bên ngoài.
 
 Câu 31: Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: "A Person keeps animals as pets. An animal as a single person as its owner". (Select one)
-a. Option 1: [img: images/q31_opt1.png]
-b. Option 2: [img: images/q31_opt2.png]
-c. Option 3: [img: images/q31_opt3.png]
-*** d. Option 4: [img: images/q31_opt4.png] [ĐÁP ÁN ĐÚNG] ***
+[img: images/cnpm2026_q11.png]
+a. Option 1
+b. Option 2
+c. Option 3
+*** d. Option 4 [ĐÁP ÁN ĐÚNG] ***
 Giải thích: Trong Option 4, phía Person là `+Owner` với bội số `1` (một con vật có 1 chủ), phía Animal là `+pet` với bội số `1..*` (một người nuôi nhiều thú cưng).
 
 Câu 32: Mô hình phát triển phần mềm gia tăng là? (Select one)
@@ -303,7 +304,7 @@ c. Giao diện cần nhất quán
 Giải thích: 3 quy tắc vàng của Mandel: Đặt người dùng làm trung tâm, giảm tải bộ nhớ, nhất quán.
 
 Câu 44: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
-[img: images/q44.png]
+[img: images/cnpm2026_q78.png]
 a. Activity Diagram
 b. Class Diagram
 c. Object Diagram
@@ -325,7 +326,7 @@ d. Một hình chữ nhật
 Giải thích: Ký hiệu Process trong DFD.
 
 Câu 47: Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây? (Select one)
-[img: images/q47.png]
+[img: images/cnpm2026_q9.png]
 *** a. Một giáo viên chỉ dạy hai khóa học [ĐÁP ÁN ĐÚNG] ***
 b. Một số giáo viên có thể dạy ba khóa học
 c. Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên
@@ -354,7 +355,7 @@ d. Kiểm thử hộp trắng
 Giải thích: Black-box testing chỉ dựa vào đặc tả đầu vào/đầu ra.
 
 Câu 51: Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one)
-[img: images/q51.png]
+[img: images/cnpm2026_q15.png]
 a. Nhiều Student có thể được liên kết với mỗi Instructor
 *** b. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***
 c. Mỗi Student có thể liên kết với nhiều Instructor
@@ -369,7 +370,7 @@ c. Dễ dàng thực hiện nhanh
 Giải thích: Nguyên mẫu được phát triển dần thành sản phẩm thật.
 
 Câu 53: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
-[img: images/q53.png]
+[img: images/cnpm2026_q12.png]
 *** a. Deployment Diagram [ĐÁP ÁN ĐÚNG] ***
 b. Component Diagram
 c. Package Diagram
@@ -440,7 +441,7 @@ c. Các thủ tục xử lý chi tiết được thiết kế, mã hoá và hi�
 Giải thích: Mục tiêu chính của tài liệu đi kèm mã nguồn là dễ hiểu, dễ bảo trì và kiểm chứng sự phù hợp với đặc tả.
 
 Câu 63: Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one)
-[img: images/q63.png]
+[img: images/cnpm2026_q99.png]
 *** a. Không nhạy cảm với ngữ cảnh [ĐÁP ÁN ĐÚNG] ***
 b. Thiếu nhất quán
 c. Không có hướng dẫn / giúp đỡ
@@ -448,7 +449,7 @@ d. Quá nhiều ghi nhớ
 Giải thích: Trường nhập số thẻ tín dụng nhưng lại hiển thị bàn phím chữ thay vì bàn phím số.
 
 Câu 64: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
-[img: images/q64.png]
+[img: images/cnpm2026_q57.png]
 a. Component Diagram
 *** b. Class Diagram [ĐÁP ÁN ĐÚNG] ***
 c. Deployment Diagram
@@ -498,7 +499,7 @@ d. Kỹ sư hệ thống
 Giải thích: End-users / khách hàng là người thực hiện kiểm thử chấp nhận.
 
 Câu 71: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
-[img: images/q71.png]
+[img: images/cnpm2026_q97.png]
 *** a. Activity Diagram [ĐÁP ÁN ĐÚNG] ***
 b. Class Diagram
 c. Deployment Diagram
@@ -527,7 +528,7 @@ d. Studying Requirement Specification
 Giải thích: Tài liệu đặc tả yêu cầu phần mềm.
 
 Câu 75: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)
-[img: images/q75.png]
+[img: images/cnpm2026_q14.png]
 a. Object Diagram
 b. Activity Diagram
 *** c. Communication Diagram [ĐÁP ÁN ĐÚNG] ***
@@ -549,7 +550,7 @@ d. Đánh giá lập trình viên để thăng chức
 Giải thích: Code review giúp phát hiện lỗi, đảm bảo chuẩn code và tính dễ đọc/dễ bảo trì.
 
 Câu 78: Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)
-[img: images/q78.png]
+[img: images/cnpm2026_q68.png]
 a. Thiếu nhất quán
 *** b. Phức tạp / không thân thiện [ĐÁP ÁN ĐÚNG] ***
 c. Không nhạy cảm với ngữ cảnh
@@ -564,7 +565,7 @@ d. Analyse requirements, Design solution, Integration, Document solution, Implem
 Giải thích: Chu trình đầy đủ trong một lần lặp xây dựng.
 
 Câu 80: Mô tả về quy trình xoắn ốc (spriral model): "Khi quá trình tiến hóa này bắt đầu, nhóm công nghệ phần mềm di chuyển xung quanh hình xoắn ốc theo chiều kim đồng hồ, bắt đầu từ trung tâm. Vòng đầu tiên xung quanh hình xoắn ốc có thể dẫn đến sự phát triển của đặc điểm kỹ thuật sản phẩm; các lần đi tiếp theo vòng xoắn ốc có thể được sử dụng để phát triển một nguyên mẫu và sau đó là các phiên bản phần mềm phức tạp hơn. Mỗi lần đi qua khu vực lập kế hoạch dẫn đến điều chỉnh kế hoạch dự án. Chi phí và lịch trình được điều chỉnh dựa trên phản hồi thu được từ đánh giá của khách hàng." Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one)
-[img: images/q80.png]
+[img: images/cnpm2026_q84.png]
 a. 0
 *** b. 2 [ĐÁP ÁN ĐÚNG] ***
 c. 1
@@ -628,7 +629,7 @@ c. gitVersion
 Giải thích: Lệnh kiểm tra phiên bản Git trên terminal.
 
 Câu 89: Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào? (Select one)
-[img: images/q89.png]
+[img: images/cnpm2026_q45.png]
 a. Composition (hợp thành)
 b. Generalization (tổng quát hóa)
 *** c. Aggregation (kết tập) [ĐÁP ÁN ĐÚNG] ***
@@ -636,7 +637,7 @@ d. Association (kết hợp)
 Giải thích: Hình thoi rỗng là ký hiệu chuẩn của quan hệ Aggregation.
 
 Câu 90: Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one)
-[img: images/q90.png]
+[img: images/cnpm2026_q100.png]
 a. Biểu đồ trình tự
 *** b. Biểu đồ hoạt động [ĐÁP ÁN ĐÚNG] ***
 c. Biểu đồ ca sử dụng
@@ -693,7 +694,7 @@ d. Gộp hai tập thực thể thành một tập thực thể
 Giải thích: Thông qua một bảng/thực thể trung gian.
 
 Câu 98: Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)
-[img: images/q98.png]
+[img: images/cnpm2026_q48.png]
 a. Đáp ứng kém
 *** b. Thiếu nhất quán [ĐÁP ÁN ĐÚNG] ***
 c. Quá nhiều ghi nhớ
