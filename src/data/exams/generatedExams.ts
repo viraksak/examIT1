@@ -12,6 +12,86 @@ export const GENERATED_SUBJECTS: string[] = [
 
 export const GENERATED_EXAMS: Exam[] = [
   {
+    "id": "exam_database_database_cuoi_ky_2023_1",
+    "ownerId": "project",
+    "title": "database cuoi ky 2023.1",
+    "university": "examIT1",
+    "subject": "Database",
+    "academicYear": "2023",
+    "semester": "Main",
+    "examType": "Final",
+    "description": "",
+    "processingStatus": "uploaded",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 0,
+    "verifiedCount": 0,
+    "documents": [
+      {
+        "id": "doc_database_database_cuoi_ky_2023_1",
+        "examId": "exam_database_database_cuoi_ky_2023_1",
+        "fileName": "database cuoi ky 2023.1.txt",
+        "mimeType": "text/plain",
+        "fileSize": 15943,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Database/database%20cuoi%20ky%202023.1.txt",
+        "uploadedAt": "2026-12-26T01:25:44.468Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_database_database_cuoi_ky_2023_1_p1",
+        "documentId": "doc_database_database_cuoi_ky_2023_1",
+        "pageNumber": 1,
+        "extractedText": "ĐỀ ÔN TẬP CUỐI KỲ – CƠ SỞ DỮ LIỆU IT3090 (20231)\n(Đáp án đúng được đánh dấu bằng *** [ĐÁP ÁN ĐÚNG] ***)\n\n======================================================================\nCâu hỏi #171196: Cho sơ đồ quan hệ s(U) với $U=\\{A,B,C,D,E,F\\}$, $F=\\{A\\rightarrow B, C\\rightarrow D, CD\\rightarrow EF\\}$. Phủ tối thiểu của F là:\n- $FC = \\{A\\rightarrow B, C\\rightarrow E, C\\rightarrow F\\}$\n- $FC = \\{A\\rightarrow B, C\\rightarrow D, C\\rightarrow EF\\}$\n- $FC = \\{A\\rightarrow B, C\\rightarrow D, CD\\rightarrow E, CD\\rightarrow F\\}$\n*** $FC = \\{A\\rightarrow B, C\\rightarrow D, C\\rightarrow E, C\\rightarrow F\\}$ [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Tách vế phải thành $\\{A \\to B, C \\to D, CD \\to E, CD \\to F\\}$. Do có $C \\to D$, thuộc tính $D$ ở vế trái của $CD \\to E$ và $CD \\to F$ là dư thừa nên rút gọn thành $C \\to E$ và $C \\to F$.\n\n----------------------------------------------------------------------\nCâu hỏi #d033da: Cho một cơ sở dữ liệu gồm các quan hệ: Nhân Viên (MaNV, TenNV, DiaChi, NamSinh, MaPh, MaCV), Phòng (MaPh, TenPh, DiaChi, Tel), Công Việc (MaCV, TenCV, Cấp, KinhPhi). Chọn biểu diễn SQL của yêu cầu: Đưa ra tên của các phòng mà không có một nhân viên nào có địa chỉ ở Hà Nội.\n*** SELECT TênPh FROM Phòng WHERE MaPh NOT IN (SELECT MaPh FROM NhânViên WHERE ĐịaChỉ = 'Hà Nội') [ĐÁP ÁN ĐÚNG] ***\n- SELECT TênPh FROM Phòng WHERE MaPh IN (SELECT MaPh FROM NhânViên WHERE ĐịaChỉ = 'Hà Nội')\n- SELECT TênPh FROM Phòng NATURAL JOIN NhânViên WHERE ĐịaChỉ = 'Hà Nội'\nGiải thích: Dùng `NOT IN` để loại bỏ các mã phòng có nhân viên tại `'Hà Nội'`.\n\n----------------------------------------------------------------------\nCâu hỏi #10eea6: X là một khóa tối thiểu của lược đồ quan hệ $S = <U, F>$ khi và chỉ khi:\n- $(X\\rightarrow U)\\in F^+, \\forall Z\\subset X : (Z\\rightarrow U)\\in F^+$\n*** $(X\\rightarrow U)\\in F^+, \\forall Z\\subset X : (Z\\rightarrow U)\\notin F^+$ [ĐÁP ÁN ĐÚNG] ***\n- $\\forall Z\\subset X : (Z\\rightarrow U)\\in F^+$\n- $(X\\rightarrow U)\\in F^+$\nGiải thích: $X$ xác định toàn bộ tập thuộc tính $U$, và không tồn tại tập con thực sự nào của $X$ làm được điều đó.\n\n----------------------------------------------------------------------\nCâu hỏi #a020d2: Cho biết phát biểu nào dưới đây là không chính xác về khóa chính (primary key) của 1 bảng:\n- Khóa chính có thể có nhiều hơn 1 thuộc tính\n*** Trong 1 bảng có thể có nhiều hơn 1 khóa chính [ĐÁP ÁN ĐÚNG] ***\n- Hai bản ghi bất kỳ không được có giá trị trên khóa chính trùng nhau\n- Bảng có thể không cần khóa chính.\nGiải thích: Một bảng chỉ có duy nhất 1 khóa chính (dù khóa chính đó có thể gồm nhiều thuộc tính).\n\n----------------------------------------------------------------------\nCâu hỏi #bcde7f: Câu lệnh phân quyền cho người sử dụng: GRANT x ON y TO z WITH GRANT OPTION. Phát biểu nào đúng về x, y, z?\n*** x là một hoặc nhiều thao tác, y là một hoặc nhiều đối tượng, z là một hoặc một nhóm người sử dụng [ĐÁP ÁN ĐÚNG] ***\n- x là một hoặc nhiều đối tượng, y là một hoặc nhiều thao tác, z là một hoặc một nhóm người sử dụng\n- x là một hoặc nhiều thao tác, y là một hoặc một nhóm người sử dụng, z là một hoặc nhiều đối tượng\n- x là một hoặc một nhóm người sử dụng, y là một hoặc nhiều thao tác, z là một hoặc nhiều đối tượng\n\n----------------------------------------------------------------------\nCâu hỏi #bd3fc8: Cho lược đồ quan hệ $R(ABCDEGH)$ và tập phụ thuộc hàm $F=\\{AB\\rightarrow C; D\\rightarrow EG; C\\rightarrow A; BE\\rightarrow C; ACD\\rightarrow B; CE\\rightarrow AG; BC\\rightarrow D; CG\\rightarrow BD; G\\rightarrow H\\}$. Tính $(BE)^+$:\n- BDEGH\n- ABCDEH\n- ACDGH\n*** ABCDEGH [ĐÁP ÁN ĐÚNG] ***\nGiải thích: $\\{B, E\\} \\xrightarrow{BE \\to C} \\{B, C, E\\} \\xrightarrow{C \\to A} \\{A, B, C, E\\} \\xrightarrow{CE \\to AG} \\{A, B, C, E, G\\} \\xrightarrow{BC \\to D} \\{A, B, C, D, E, G\\} \\xrightarrow{G \\to H} \\{A, B, C, D, E, G, H\\}$.\n\n----------------------------------------------------------------------\nCâu hỏi #bd...: Trong mô hình thực thể liên kết, các thuộc tính có thể là (chọn tất cả các phương án có thể):\n*** thuộc tính tổng hợp [ĐÁP ÁN ĐÚNG] ***\n*** thuộc tính suy diễn (tính toán được từ thuộc tính khác) [ĐÁP ÁN ĐÚNG] ***\n- thuộc tính tham chiếu (đến thực thể khác)\n- thuộc tính phức\n\n----------------------------------------------------------------------\nCâu hỏi #4: Cho CSDL Sinhvien, Lop, Dangky, Monhoc. Cho câu lệnh SQL:\nSELECT TenSV FROM Sinhvien WHERE MaSV IN (SELECT MaSV FROM Dangky GROUP BY MaSV HAVING COUNT(MaMH) >= 0);\nNhận định nào dưới đây là đúng?\n*** Đưa ra TenSV đăng ký ít nhất 1 môn học [ĐÁP ÁN ĐÚNG] ***\n- Đưa ra TenSV không đăng ký môn học nào\n- Câu lệnh sai cú pháp\n- Câu lệnh đưa ra Danh sách TenSV của tất cả các sinh viên\nGiải thích: `GROUP BY MaSV` trên bảng `Dangky` chỉ sinh ra nhóm cho những sinh viên có mặt trong bảng `Dangky` (tức ít nhất 1 môn), điều kiện `HAVING COUNT(MaMH) >= 0` luôn đúng với các nhóm đó nhưng vẫn loại những sinh viên chưa đăng ký môn nào.\n\n----------------------------------------------------------------------\nCâu hỏi #af7e: Cho lược đồ quan hệ: Học (ma_sv, ma_lop, hoc_ky, diemthi). Cho biết tác động của lệnh sau lên dữ liệu:\nUpdate Hoc set diemthi = 0 where NOT(NULL=1);\n- Trường diemthi của bản ghi đầu tiên trong bảng bị cập nhật thành 0.\n- Trường diemthi của tất cả các bản ghi bị cập nhật thành 0.\n*** Không bản ghi nào bị thay đổi. [ĐÁP ÁN ĐÚNG] ***\n- Trường diemthi của bản ghi cuối cùng trong bảng bị cập nhật thành 0.\nGiải thích: Trong SQL (logic 3 giá trị), `NULL = 1` cho kết quả `UNKNOWN`, và `NOT(UNKNOWN)` vẫn là `UNKNOWN` nên mệnh đề `WHERE` không thỏa mãn cho bất kỳ dòng nào.\n\n----------------------------------------------------------------------\nCâu hỏi #35e4ea: Cho biết phát biểu nào dưới đây là đúng?\n- Trigger được thực thi ở phía ứng dụng (client).\n- Các xử lý trong trigger không làm thay đổi dữ liệu ở các bảng.\n- Trigger được gọi tường minh bởi người phát triển hệ thống.\n*** Trigger được tự động kích hoạt khi có sự kiện xảy ra. [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nCâu hỏi #7110a: Giả sử bảng được tạo:\nCREATE TABLE sinhvien(MSSV char(8) NOT NULL PRIMARY KEY, Hoten varchar(50) NOT NULL, Gioitinh boolean NOT NULL);\nNhững câu lệnh nào dưới đây chắc chắn KHÔNG cho phép thêm thành công bản ghi vào bảng trên?\n- INSERT INTO sinhvien VALUES ('20220101', 'Nguyen Van An', 1);\n*** INSERT INTO sinhvien(MSSV, Hoten) VALUES ('20220101', 'Nguyen Van An'); [ĐÁP ÁN ĐÚNG] ***\n*** INSERT INTO sinhvien(MSSV, Gioitinh, Hoten) VALUES ('20220101', 2, 'Nguyen Van An'); [ĐÁP ÁN ĐÚNG] ***\n- INSERT INTO sinhvien(Hoten, MSSV, Gioitinh) VALUES ('20220101', 'N.V.An', true);\nGiải thích: Câu 2 thiếu cột `Gioitinh` có ràng buộc `NOT NULL`; Câu 3 truyền giá trị `2` không hợp lệ cho kiểu `boolean`.\n\n----------------------------------------------------------------------\nCâu hỏi #db53ea: Cho CSDL: NhanVien(NV, HoTen, NamSinh), DuAn(DA, TenDA, KinhPhi), ThamGia(NV, DA, MucLuong). Câu lệnh SQL nào sau đây đưa ra HoTen nhân viên và Số dự án họ tham gia?\n*** SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV [ĐÁP ÁN ĐÚNG] ***\n- SELECT HoTen, SUM(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV\n- SELECT HoTen, COUNT(NV) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.DA\n- SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NV\n\n----------------------------------------------------------------------\nCâu hỏi #fd9e34: Thứ tự đúng khi viết câu lệnh truy vấn trong ngôn ngữ SQL là gì?\n*** SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nCâu hỏi #1c0b2b: Cho quan hệ $R(A,B,C,D,E)$ với tập phụ thuộc hàm $F=\\{AB\\rightarrow E, B\\rightarrow C, ABC\\rightarrow D, A\\rightarrow C\\}$. Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố?\n- 3NF\n- AB\n- 2NF\n- Không đạt chuẩn 1\n*** 1NF [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Khóa duy nhất là $AB$. Thuộc tính không khóa $C$ phụ thuộc bộ phận vào khóa ($A \\to C$, $B \\to C$) nên vi phạm 2NF.\n\n----------------------------------------------------------------------\nCâu hỏi #230313: Cho CSDL: KhachHang(IdKH, HoTen, DiaChi), MatHang(IdMH, TenHang, ChungLoai, GiaBan), DatHang(IDDonHang, IdKH, IdMH, NgayMua, SoLuong). Câu lệnh SQL nào sau đây đưa ra tổng số khách hàng khác nhau mua hàng trong ngày 31/05/2017?\n*** SELECT COUNT(IdKH) FROM KhachHang WHERE IdKH IN (SELECT IdKH FROM DatHang WHERE NgayMua = '31/05/2017'); [ĐÁP ÁN ĐÚNG] ***\n- SELECT COUNT(IdKH) FROM DatHang WHERE NgayMua = '31/05/2017';\n- SELECT MAX(IdKH) FROM DatHang WHERE NgayMua = '31/05/2017';\n- SELECT COUNT(IdMH) FROM DatHang WHERE NgayMua = '31/05/2017';\nGiải thích: Vì `IdKH` trong bảng `KhachHang` là khóa chính (duy nhất), nên `COUNT(IdKH)` sẽ tự động đếm số khách hàng khác nhau.\n\n----------------------------------------------------------------------\nCâu hỏi #964124: Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F=\\{AB\\rightarrow D; C\\rightarrow B; CB\\rightarrow E; E\\rightarrow DE\\}$. Phép tách lược đồ R thành các lược đồ con $R1(ABC), R2(CBE), R3(DE)$ thỏa mãn các tiêu chí nào dưới đây?\n- Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\n- Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\n- Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm.\n*** Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: $AB \\to D$ không nằm trọn trong bảng nào (không bảo toàn PTH). Áp dụng Chase với $CB \\to E$ rồi $E \\to DE$, dòng $R_1$ thành $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin.\n\n----------------------------------------------------------------------\nCâu hỏi #d0457b: Chọn câu truy vấn SELECT trả về tất cả các mặt hàng mà tên bắt đầu bởi chuỗi kí tự 'choco':\n*** SELECT * FROM items WHERE name LIKE 'choco%' [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nCâu hỏi #61f0e8: Cho câu lệnh SQL:\nSELECT NV, HoTen FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DA = 'P01'\nINTERSECT\nSELECT NV, HoTen FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DA = 'P02';\nNhận định nào đúng?\n- Đưa ra danh sách nhân viên đã tham gia ít nhất 1 trong hai dự án P01, P02.\n- Luôn cho kết quả rỗng.\n- Lỗi cú pháp.\n*** Đưa ra danh sách nhân viên đã tham gia cả hai dự án P01 và P02. [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nCâu hỏi #8fb6ae: Cho lược đồ quan hệ R(ABCDEFG), tập phụ thuộc hàm $F=\\{B\\rightarrow A; D\\rightarrow C; D\\rightarrow E; DF\\rightarrow G\\}$. Tách về dạng chuẩn 3:\n- R1(BA), R2(DBCE), R3(DFG)\n*** R1(BA), R2(DC), R3(DE), R4(DFG) [ĐÁP ÁN ĐÚNG] ***\n- R1(BA), R2(DBCFG)\n\n----------------------------------------------------------------------\nCâu hỏi #723dcd: Cho 1 bảng R(A1, A2, A3). Giả sử câu truy vấn SELECT * FROM R WHERE A3 >= 5 AND A3 <= 15 được thực hiện thường xuyên trên R có số lượng bản ghi lớn. Lựa chọn nào giúp cải tiến thời gian thực thi?\n*** Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***\n- Đánh chỉ mục trên A3 dùng hàm băm\n- Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)\n- Dùng tệp đống.\n\n----------------------------------------------------------------------\nCâu hỏi #a2b96d: Trong một trigger, nhận định nào sau đây là đúng về biến \"NEW\" và \"OLD\"?\n- \"NEW\" được sử dụng để chọn bản ghi, trong khi \"OLD\" được sử dụng để chèn bản ghi.\n*** \"NEW\" đại diện cho bản ghi sau sửa đổi dữ liệu, trong khi \"OLD\" đại diện cho bản ghi trước sửa đổi. [ĐÁP ÁN ĐÚNG] ***\n- \"NEW\" chỉ áp dụng trong trigger \"AFTER\", trong khi \"OLD\" được sử dụng trong trigger \"BEFORE\".\n*** \"NEW\" và \"OLD\" là 2 biến có cùng cấu trúc với cấu trúc của bảng/view có sự kiện kích hoạt trigger. [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nCâu hỏi #876508: Giả sử có chỉ mục được tạo trên thuộc tính A của quan hệ R. Phát biểu nào dưới đây đúng?\n*** Khi thực hiện câu lệnh truy vấn trên thuộc tính A, chỉ mục này có thể không được sử dụng. [ĐÁP ÁN ĐÚNG] ***\n- Mọi phép so sánh áp dụng trên thuộc tính A đều có thể sử dụng chỉ mục này.\n- Chỉ mục này không làm phát sinh không gian lưu trữ của hệ thống.\n- Không thể tạo thêm chỉ mục khác trên quan hệ R.\n\n----------------------------------------------------------------------\nCâu hỏi #ea45b0: Khi một bảng đã được tạo, nếu muốn bổ sung thêm cột hoặc loại bỏ cột cho bảng này thì chúng ta sử dụng câu lệnh bắt đầu với từ khóa nào?\n*** ALTER TABLE [ĐÁP ÁN ĐÚNG] ***\n- DROP COLUMN\n- ADD COLUMN\n- ALTER COLUMN\n\n----------------------------------------------------------------------\nCâu hỏi #8b0736: Hãy cho biết nhận định đúng về khung nhìn (View):\n- Không thể cập nhật giá trị cho bản ghi trong khung nhìn.\n*** Có thể sử dụng trigger để cập nhật giá trị của các bản ghi trong khung nhìn. [ĐÁP ÁN ĐÚNG] ***\n- Không thể định nghĩa khung nhìn thông qua một khung nhìn khác.\n- Khung nhìn sẽ không còn tồn tại trong CSDL sau khi người dùng đóng kết nối.\n\n----------------------------------------------------------------------\n[Ghi chú cho các câu bị thiếu bảng / phương án trong bản OCR]\n- Câu hỏi #bb5e14: SELECT s.* FROM Sinhvien s, DangKy d WHERE s.MaSV = d.MaSV AND MaLop = 'NN01' AND TenMH = 'Database'; -> Lỗi cú pháp / thiếu bảng Monhoc trong mệnh đề FROM (không truy cập được cột TenMH).\n- Câu hỏi #95836d: Để luôn xóa được nhân viên mà không vi phạm ràng buộc khóa ngoài từ ThamGia, phải xóa các dòng liên quan trong bảng ThamGia trước, sau đó mới xóa trong bảng NhanVien.\n- Câu hỏi #1498b8: Tương tự câu ER ô tô: FACTORY (1) — makes — (m) MODEL, MODEL (m) — Is-made-of — (m) PARTS, FACTORY (1) — produces — (m) PARTS.\n- Câu hỏi #bidb45: R1(ABCD), R2(DCE), R3(BC) -> biểu thức khả hợp với R(ACDE) là phép chiếu $\\Pi_{ACDE}$ hoặc kết nối rồi chia cho R3(BC)."
+      }
+    ],
+    "createdAt": "2026-12-26T01:25:44.468Z",
+    "updatedAt": "2026-12-26T01:25:44.468Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2023_2",
+    "ownerId": "project",
+    "title": "database cuoi ky 2023.2",
+    "university": "examIT1",
+    "subject": "Database",
+    "academicYear": "2023",
+    "semester": "Main",
+    "examType": "Final",
+    "description": "",
+    "processingStatus": "extracted",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 4,
+    "verifiedCount": 0,
+    "documents": [
+      {
+        "id": "doc_database_database_cuoi_ky_2023_2",
+        "examId": "exam_database_database_cuoi_ky_2023_2",
+        "fileName": "database cuoi ky 2023.2.txt",
+        "mimeType": "text/plain",
+        "fileSize": 14930,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Database/database%20cuoi%20ky%202023.2.txt",
+        "uploadedAt": "2026-12-26T01:34:26.833Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_database_database_cuoi_ky_2023_2_p1",
+        "documentId": "doc_database_database_cuoi_ky_2023_2",
+        "pageNumber": 1,
+        "extractedText": "ĐỀ ÔN TẬP CUỐI KỲ – CƠ SỞ DỮ LIỆU IT3090 (20232)\n(Đáp án đúng được đánh dấu bằng *** [ĐÁP ÁN ĐÚNG] ***)\n\n======================================================================\nCâu hỏi #c1d642:\nCho cơ sở dữ liệu gồm các bảng sau:\nAcc(AccID, Password, AccID_parent)\nObject(ObjectID, name, type, AccID)\nPermission(AccID, ObjectID, type, expired_date)\nCho biết kết quả của câu lệnh sau:\nDELETE FROM Acc WHERE NOT EXISTS (SELECT * FROM Permission p WHERE Acc.AccID = p.AccID);\n*** Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào. [ĐÁP ÁN ĐÚNG] ***\n- Không bao giờ có bản ghi nào được xóa.\n- Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.\n- Lỗi cú pháp.\nGiải thích: Điều kiện `NOT EXISTS` đúng khi `Acc.AccID` không xuất hiện trong bất kỳ dòng nào của bảng `Permission`.\n\n----------------------------------------------------------------------\nCâu hỏi #a6647:\nTrong mô hình cơ sở dữ liệu 3 tầng (mức trong, mức khái niệm, mức ngoài). Điều khẳng định nào sau đây là đúng?\n*** Hầu hết người dùng cơ sở dữ liệu không bao giờ xem sơ đồ trong (không cần). [ĐÁP ÁN ĐÚNG] ***\n- Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài.\n- Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong.\n- Người dùng cuối thông thường, không phải là chuyên gia CNTT thường chỉ xử lý ở mức khái niệm.\nGiải thích: Nhờ tính độc lập dữ liệu vật lý, chi tiết lưu trữ ở mức trong được ẩn khỏi người dùng cuối.\n\n----------------------------------------------------------------------\nCâu hỏi #c9fb84:\nKhẳng định nào sau đây là đúng?\n- Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa phụ thuộc vào tập con thực sự của khóa chính.\n- Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa không phụ thuộc bắc cầu vào khóa chính.\n- Trong quan hệ ở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khóa chính.\n*** Trong quan hệ ở dạng chuẩn 2, tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Định nghĩa 2NF yêu cầu đạt 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính.\n\n----------------------------------------------------------------------\nCâu hỏi #071da1:\nCho hai quan hệ R và S khả hợp, biểu thức nào dưới đây cho kết quả đúng bằng kết quả của phép giao $R \\cap S$?\n*** $R \\setminus (R \\setminus S)$ [ĐÁP ÁN ĐÚNG] ***\n- $(R \\cup S) \\setminus (R \\setminus S)$\n- $R \\setminus (S \\setminus R)$\n- $S \\setminus (R \\setminus S)$\n\n----------------------------------------------------------------------\nCâu hỏi #4bc146 / #f6c441:\nPhát biểu nào dưới đây là ĐÚNG về khóa ngoài?\n*** Khóa ngoài của một bảng có thể tham chiếu đến khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***\n- Một bảng luôn có ít nhất 1 khóa ngoài.\n- Một bảng chỉ có nhiều nhất 1 khóa ngoài.\n- Khóa ngoài luôn tham gia vào khóa chính.\n\n----------------------------------------------------------------------\nCâu hỏi #ccd3d9:\nCho 3 quan hệ R1(ABE), R2(BED), R3(AE):\n- R1: (1, b2, 4), (9, b4, 5), (7, b7, 6)\n- R2: (b2, 4, 7), (b7, 6, 1), (b4, 5, 4), (b4, 8, 6)\n- R3: (1, 4), (3, 6), (7, 5), (7, 6)\nCho biết kết quả của biểu thức đại số quan hệ sau:\n$\\Pi_{AE}(\\sigma_{A<D}(R1 \\bowtie R2)) \\setminus R3$\n- (A, E): (1, 4), (3, 6), (7, 5), (7, 6), (9, 5)\n- (A, E): (1, 4), (3, 6), (7, 5)\n- (A, E): (9, 5)\n*** Tập rỗng $\\emptyset$ (Lưu ý: với dữ liệu A < D trong bản OCR này) [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n1. $R_1 \\bowtie R_2$ theo $(B, E)$ cho: $(1, b2, 4, 7)$, $(9, b4, 5, 4)$, $(7, b7, 6, 1)$.\n2. Lọc $\\sigma_{A < D}$: chỉ có $(1, b2, 4, 7)$ thỏa ($1 < 7$).\n3. Chiếu $\\Pi_{AE}$ được $\\{(1, 4)\\}$.\n4. Trừ $R_3$: $(1, 4)$ có trong $R_3$ nên kết quả là rỗng.\n(Nếu đề gốc in là $A \\ge D$ và $R_2$ là $(b4, 5, 6)$ như đề trước thì đáp án sẽ là `(A, E): (9, 5)`.)\n\n----------------------------------------------------------------------\nCâu hỏi #88c6da / #10a:\nĐảm bảo tính không thể chia cắt là tính chất nào của một giao dịch?\n- Tính cách ly\n*** Tính nguyên tố [ĐÁP ÁN ĐÚNG] ***\n- Tính bền vững\n- Tính nhất quán\n\n----------------------------------------------------------------------\nCâu hỏi #f94815:\nCho CSDL: NhânViên (MaNV, TenNV, DiaChi, NamSinh, MaPh, MaCV), Phòng (MaPh, TenPh, DiaChi, Tel), CôngViệc (MaCV, TenCV, Cấp, KinhPhí).\nChọn biểu diễn SQL: Đưa ra tên của các công việc có ít nhất 2 nhân viên có địa chỉ ở 'Hà Nội' thực hiện.\n*** SELECT TenCV FROM CôngViệc WHERE MaCV IN (SELECT MaCV FROM NhânViên WHERE DiaChi = 'Hà Nội' GROUP BY MaCV HAVING COUNT(MaNV) >= 2) [ĐÁP ÁN ĐÚNG] ***\n- SELECT TenCV FROM CôngViệc NATURAL JOIN NhânViên WHERE COUNT(MaNV) > 1\n- SELECT TenCV FROM CôngViệc, NhânViên WHERE NhânViên.MaCV = CôngViệc.MaCV AND COUNT(MaNV) > 1\n*** SELECT TenCV FROM CôngViệc WHERE MaCV IN (SELECT MaCV FROM NhânViên WHERE DiaChi = 'Hà Nội' GROUP BY MaCV HAVING COUNT(MaNV) > 1) [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Cả hai điều kiện `HAVING COUNT(MaNV) >= 2` và `HAVING COUNT(MaNV) > 1` đều tương đương về mặt ngữ nghĩa vì `COUNT` là số nguyên. (Nếu câu chỉ cho chọn 1 đáp án trên đề gốc thì có thể là `>= 2` hoặc `> 1` tùy đề.)\n\n----------------------------------------------------------------------\nCâu hỏi #00bde7 / #4549:\nCho bảng: Customers(ID, name, phone). Câu lệnh nào sau đây chắc chắn sai?\n- DELETE FROM Customers WHERE ID = '14168';\n- UPDATE Customers SET phone = '033 3456789' where ID = '14168';\n*** SELECT name FROM Customers as TenKH; [ĐÁP ÁN ĐÚNG] *** (Theo đáp án đề thi gốc; lưu ý `INSERT Customers` thiếu `INTO` trong SQL chuẩn nhưng SQL Server vẫn chấp nhận)\n- INSERT Customers (ID, name, phone) VALUES ('14288', 'Nguyen Van A', '0393456789');\n\n----------------------------------------------------------------------\nCâu hỏi #377574:\nCho sơ đồ ER: TaiKhoan [TKID, MatKhau, Email], Doituong [DTuongID, Ten], Tạo [1-m], Sở hữu [1-n, ThoiGianTao], Có quyền [n-m, ThoiHan].\nKhi chuyển đổi sang sơ đồ CSDL quan hệ, số bảng tạo ra là:\n- 2\n- 1\n*** 3 [ĐÁP ÁN ĐÚNG] ***\n- 4\nGiải thích: Hai thực thể mạnh (`TaiKhoan`, `Doituong`) tạo 2 bảng; liên kết nhiều–nhiều (`Có quyền`) tạo thêm 1 bảng nữa. Hai liên kết 1–m / 1–n chỉ cần thêm khóa ngoài vào bảng phía nhiều (n). Tổng = 3 bảng.\n\n----------------------------------------------------------------------\nCâu hỏi #970422:\nCho $U = \\{A, B, C, D, E, G, H\\}$ và $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, E \\rightarrow H\\}$.\nPhụ thuộc hàm nào không được dẫn xuất từ F?\n- $AB \\rightarrow E$\n- $AB \\rightarrow D$\n*** $AB \\rightarrow G$ [ĐÁP ÁN ĐÚNG] ***\n- $AB \\rightarrow H$\nGiải thích: $(AB)^+ = ABDEH$ (không chứa $G$ do không có $C$ để dùng $CE \\to G$).\n\n----------------------------------------------------------------------\nCâu hỏi #2d566f / #d566ff:\nCho $U = \\{A, B, C, D, E, F\\}$ và $F = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow EF\\}$.\nPhủ tối thiểu của F là:\n- $FC = \\{A \\rightarrow B, C \\rightarrow E, C \\rightarrow F\\}$\n- $FC = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow E, CD \\rightarrow F\\}$\n*** $FC = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow E, C \\rightarrow F\\}$ [ĐÁP ÁN ĐÚNG] ***\n- $FC = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow EF\\}$\n\n----------------------------------------------------------------------\nCâu hỏi #2 / #238740:\nCho $U = \\{A, B, C, D, E, F\\}$ và hai tập phụ thuộc hàm:\n$F = \\{AB \\rightarrow CE, D \\rightarrow EF, C \\rightarrow D, E \\rightarrow F\\}$\n$G = \\{AB \\rightarrow CD, D \\rightarrow EF, C \\rightarrow DF\\}$\nPhát biểu nào đúng?\n- Bổ sung phụ thuộc hàm $C \\rightarrow F$ vào tập F thì F tương đương G\n*** Bổ sung phụ thuộc hàm $E \\rightarrow F$ vào tập G thì F tương đương G [ĐÁP ÁN ĐÚNG] ***\n- Bổ sung phụ thuộc hàm $AB \\rightarrow E$ vào tập G thì F tương đương G\n- Hai tập F và G tương đương nhau.\nGiải thích: Trên $G$, $(AB)_G^+ = ABCDEF$ (đã suy được $AB \\to E$), nhưng $(E)_G^+ = E$ không suy ra được $E \\to F$. Nên cần bổ sung $E \\to F$ vào $G$.\n\n----------------------------------------------------------------------\nCâu hỏi #e3874e:\nKiến trúc của một Hệ quản trị cơ sở dữ liệu bao gồm:\n*** Bộ xử lý câu hỏi, bộ quản trị giao dịch, bộ quản lý lưu trữ [ĐÁP ÁN ĐÚNG] ***\n- Bộ xử lý câu hỏi, sơ đồ dữ liệu, bộ quản lý lưu trữ\n- Bộ xử lý câu hỏi, các truy vấn, bộ quản lý lưu trữ\n- Bộ xử lý câu hỏi, ngôn ngữ dữ liệu, bộ quản lý lưu trữ\n\n----------------------------------------------------------------------\nCâu hỏi #13846d / #2463da:\nKhi cấp quyền READ, người sử dụng chỉ được quyền.......\n- sử dụng các câu truy vấn và cập nhật, lưu trữ dữ liệu.\n- sửa đổi, bổ sung và cập nhật dữ liệu.\n*** truy vấn, không được phép sửa đổi, bổ sung. [ĐÁP ÁN ĐÚNG] ***\n- đọc và ghi.\n\n----------------------------------------------------------------------\nCâu hỏi #119a22:\nCho 2 quan hệ R(ABC), S(DEC). Kết quả khi thực hiện $\\Pi_{AE}(R \\bowtie_{R.B > S.E} S)$ là gì?\n*** (A, E): (9, 5), (9, 8), (2, 5) [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nCâu hỏi #3a18d6:\nCho 2 quan hệ R (n bản ghi), S (m bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên $R * S$ là:\n- Nhỏ hơn hoặc bằng min(n, m)\n- Nhỏ hơn min(n, m)\n- n * m\n*** Đáp án khác [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Số bản ghi nằm trong khoảng $[0, n \\cdot m]$.\n\n----------------------------------------------------------------------\nCâu hỏi #12b8de:\nCho $U = \\{A, B, C, D, E, G, H, I\\}$ và $F = \\{BG \\rightarrow E; I \\rightarrow H; BC \\rightarrow H; A \\rightarrow CD\\}$.\nHãy xác định một khóa tối thiểu của lược đồ quan hệ R:\n- BGA\n*** BGIA [ĐÁP ÁN ĐÚNG] ***\n- ABC\n- BGICA\nGiải thích: Vì `I` không xuất hiện ở vế phải nào của $F$, nên mọi khóa đều phải chứa `{A, B, G, I}`. Tính $(BGIA)^+ = ABCDEGHI = U$.\n\n----------------------------------------------------------------------\nCâu hỏi #ad191f:\nCho $R(A, B, C, D, E)$ với $F = \\{AB \\rightarrow E, B \\rightarrow C, ABC \\rightarrow D, A \\rightarrow C\\}$.\nDạng chuẩn cao nhất của lược đồ là:\n- Không đạt chuẩn 1\n- 2NF\n*** 1NF [ĐÁP ÁN ĐÚNG] ***\n- 3NF\nGiải thích: Khóa là $AB$; $C$ phụ thuộc bộ phận vào $A$ và $B$ nên vi phạm 2NF.\n\n----------------------------------------------------------------------\nCâu hỏi #5e105:\nCho $R(ABCDE)$ và $F = \\{A \\rightarrow BC; BD \\rightarrow E; B \\rightarrow C\\}$.\nPhép tách thành $R1(ABD), R2(BC), R3(ADE)$ sẽ:\n- Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm\n*** Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***\n- Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm\n- Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\nGiải thích: Chase đưa dòng $R_3$ về $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin; phụ thuộc $BD \\to E$ bị mất nên không bảo toàn tập phụ thuộc hàm.\n\n----------------------------------------------------------------------\nCâu hỏi #d39:\nSử dụng khung nhìn (view) có ưu điểm nào? Chọn 1 phương án phù hợp nhất:\n*** Bảo mật, đơn giản, nhất quán [ĐÁP ÁN ĐÚNG] ***\n- Bảo mật, đơn giản, nhất quán, tăng hiệu năng\n- Đơn giản, nhất quán\n- Bảo mật, đơn giản\n\n----------------------------------------------------------------------\nCâu hỏi #2738e3:\nCho quan hệ: ThueBao (MaTB, TenTB, SoTB, DiaChi).\nBiểu thức đại số quan hệ biểu diễn yêu cầu \"Liệt kê thông tin thuê bao có mã thuê bao là 3590\" là:\n- $\\Pi_{SoTB}(\\sigma_{A=3590}(ThueBao))$\n*** $\\sigma_{A=3590}(ThueBao)$ [ĐÁP ÁN ĐÚNG] *** (với A hiểu là MaTB)\n- $\\Pi_{TenTB}(\\sigma_{A=3590}(ThueBao))$\n- $\\Pi_{COUNT(*)}(\\sigma_{A=3590}(ThueBao))$\n\n----------------------------------------------------------------------\nCâu hỏi #649fcf:\nCho CSDL: NhanVien(NV, HoTen, NamSinh), DuAn(DA, TenDA, KinhPhi), ThamGia(NV, DA, MucLuong).\nSELECT NV, HoTen FROM NhanVien WHERE (SELECT count(DA) FROM DuAn) = (SELECT count(DA) FROM ThamGia WHERE NhanVien.NV = ThamGia.NV);\nNhận định nào dưới đây là đúng?\n*** Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia tất cả các dự án. [ĐÁP ÁN ĐÚNG] ***\n- Câu truy vấn luôn cho kết quả rỗng.\n- Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia nhiều dự án nhất.\n- Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia ít nhất 1 dự án.\n\n----------------------------------------------------------------------\nCâu hỏi #b93e45:\nCho CSDL: Sinhvien(MaSV, HotenSV, Gioitinh, QueQuan, Malop), Lop(Malop, Tenlop, Khoa), Dangky(MaSV, MaMH, Hocky, Diem), Monhoc(MaMH, TenMH, soTinChi).\nYêu cầu: Đưa ra danh sách sinh viên đã đăng ký môn 'He phan tan', sắp xếp theo học kỳ đăng ký.\n*** SELECT * FROM Sinhvien s, DangKy d, Monhoc m WHERE s.MaSV = d.MaSV AND m.MaMH = d.MaMH AND TenMH = 'He phan tan' ORDER BY Hocky; [ĐÁP ÁN ĐÚNG] ***\n- SELECT s.* FROM Sinhvien s, DangKy d WHERE s.MaSV = d.MaSV AND TenMH = 'He phan tan' ORDER BY Hocky;\n- SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE s.MaSV = d.MaSV AND TenMH = 'He phan tan' ORDER BY Hocky;\n- SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE m.MaMH = d.MaMH AND TenMH = 'He phan tan' ORDER BY Hocky;\nGiải thích: Phương án 1 là câu duy nhất kết nối đầy đủ cả 3 bảng (`s.MaSV = d.MaSV AND m.MaMH = d.MaMH`)."
+      }
+    ],
+    "createdAt": "2026-12-26T01:34:26.833Z",
+    "updatedAt": "2026-12-26T01:34:26.833Z"
+  },
+  {
     "id": "exam_database_database_cuoi_ky_2024_1",
     "ownerId": "project",
     "title": "database cuoi ky 2024.1",
@@ -37,7 +117,7 @@ export const GENERATED_EXAMS: Exam[] = [
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Database/database%20cuoi%20ky%202024.1.txt",
-        "uploadedAt": "2026-12-25T04:12:23.632Z"
+        "uploadedAt": "2026-12-25T04:13:24.350Z"
       }
     ],
     "pages": [
@@ -48,8 +128,48 @@ export const GENERATED_EXAMS: Exam[] = [
         "extractedText": "Câu 1: Cho các sơ đồ quan hệ SV (mãSV, họtên, email, mãlớp); LỚP (mãlớp, tênlớp, khoa), phát biểu nào dưới đây không đúng? (Select one)\n\na. mãlớp là khóa chính của quan hệ LỚP\n\nb. mãlớp là khóa ngoài của quan hệ SV\n\nc. mãSV là khóa chính của quan hệ SV\n\n*** d. mãlớp là khóa ngoài của quan hệ LỚP [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: `mãlớp` là **khóa chính** của quan hệ `LỚP` (và là khóa ngoài của quan hệ `SV` tham chiếu tới `LỚP`), nên nói `mãlớp` là khóa ngoài của `LỚP` là sai.\n\n\n\nCâu 2: Cho sơ đồ quan hệ $R(U)$ với $U = \\{A, B, C, D, E\\}$ và $F = \\{A \\rightarrow BC, B \\rightarrow C, CD \\rightarrow E\\}$. Bao đóng của $BDE$ với sơ đồ này là? (Select one)\n\na. $BCD$\n\nb. $BD$\n\nc. $BDE$\n\n*** d. $BCDE$ [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Bắt đầu với $X = \\{B, D, E\\}$. Áp dụng $B \\rightarrow C$ ta thu được $\\{B, C, D, E\\}$. Không còn phụ thuộc hàm nào bổ sung thêm thuộc tính mới (không có $A$), nên $(BDE)^+ = BCDE$.\n\n\n\nCâu 3: Khẳng định nào sau đây là đúng? (Select one)\n\na. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khoá phụ thuộc vào tập con thực sự của khoá chính.\n\nb. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khoá không phụ thuộc bắc cầu vào khoá chính.\n\nc. Trong quan hệ ở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khoá chính.\n\n*** d. Trong quan hệ ở dạng chuẩn 2, tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khoá chính. [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Định nghĩa 2NF: quan hệ đạt 1NF và **mọi thuộc tính không khóa** đều phải **phụ thuộc hàm đầy đủ** vào khóa chính (không phụ thuộc vào tập con thực sự của khóa). Ý (b) là điều kiện của 3NF.\n\n\n\nCâu 4: Cho sơ đồ quan hệ $S(U)$ với $U = \\{A, B, C, D, E, F\\}$ và $F = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow EF\\}$. Phủ tối thiểu của $F$ là: (Select one)\n\na. $F_C = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow E, CD \\rightarrow F\\}$\n\nb. $F_C = \\{A \\rightarrow B, C \\rightarrow E, C \\rightarrow F\\}$\n\nc. $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow EF\\}$\n\n*** d. $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow E, C \\rightarrow F\\}$ [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích:\n\n1. Tách vế phải thành 1 thuộc tính: $\\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow E, CD \\rightarrow F\\}$.\n\n2. Rút gọn vế trái: vì $C \\rightarrow D$ nên $D$ dư trong $CD \\rightarrow E$ và $CD \\rightarrow F$, rút thành $C \\rightarrow E$ và $C \\rightarrow F$.\n\n3. Không còn phụ thuộc thừa => $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow E, C \\rightarrow F\\}$.\n\n\n\nCâu 5: Cho một cơ sở dữ liệu gồm các quan hệ: Nhân Viên (MãNV, TênNV, Địa Chỉ, Năm Sinh, MãPh, MãCV); Phòng (MãPh, TênPh, Địa Chỉ, Tel); Công Việc (MãCV, TênCV, Cấp, KinhPhí). Trong đó, khóa chính được in đậm và gạch dưới, khóa ngoài được in nghiêng. Chọn biểu diễn SQL của yêu cầu: Đưa ra tên của các công việc có ít nhất 2 nhân viên có địa chỉ ở Hà Nội thực hiện. (Select one)\n\na. SELECT TênCV FROM Công Việc WHERE MãCV IN (SELECT MãCV FROM Nhân Viên WHERE Địa Chỉ = 'Hà Nội' GROUP BY MãCV HAVING COUNT(MãNV) > 2)\n\nb. SELECT TênCV FROM Công Việc, Nhân Viên WHERE Nhân Viên.MãCV = Công Việc.MãCV AND COUNT(MãNV) > 1\n\n*** c. SELECT TênCV FROM Công Việc WHERE MãCV IN (SELECT MãCV FROM Nhân Viên WHERE Địa Chỉ = 'Hà Nội' GROUP BY MãCV HAVING COUNT(MãNV) > 1) [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: \"Ít nhất 2 nhân viên\" tương ứng với `COUNT(MãNV) >= 2` hay `COUNT(MãNV) > 1` trong mệnh đề `HAVING` sau `GROUP BY MãCV`. Đáp án (a) dùng `> 2` (tức ít nhất 3), còn (b) đặt `COUNT` sai chỗ trong `WHERE` và thiếu điều kiện Hà Nội.\n\n\n\nCâu 6: Một nhà máy sản xuất ô-tô sản xuất nhiều mẫu xe khác nhau. Mỗi mẫu xe được lắp ráp từ nhiều linh kiện khác nhau và một linh kiện có thể sử dụng được trong nhiều mẫu xe khác nhau. Mỗi mẫu xe được sản xuất tại một phân xưởng được đặt tại 1 thành phố, mỗi thành phố chỉ có 1 phân xưởng. Mỗi linh kiện chỉ được sản xuất tại một phân xưởng. Trong các sơ đồ ER sau, sơ đồ nào phù hợp nhất với mô tả trên? (Select one)\n\n*** a. Sơ đồ 1: [img: images/erd_q6_opt1.svg] [ĐÁP ÁN ĐÚNG] ***\n\nb. Sơ đồ 2: [img: images/erd_q6_opt2.svg]\n\nc. Sơ đồ 3: [img: images/erd_q6_opt3.svg]\n\nd. Sơ đồ 4: [img: images/erd_q6_opt4.svg]\n\nGiải thích: Đối chiếu từng yêu cầu với Sơ đồ 1:\n\n- Mỗi mẫu xe sản xuất tại 1 phân xưởng, mỗi phân xưởng làm nhiều mẫu xe: `FACTORY (1) — makes — (m) MODEL`.\n\n- Mẫu xe lắp ráp từ nhiều linh kiện, mỗi linh kiện dùng cho nhiều mẫu xe: `MODEL (m) — Is-made-of — (m) PARTS`.\n\n- Mỗi linh kiện chỉ sản xuất tại 1 phân xưởng: `FACTORY (1) — produces — (m) PARTS` (Sơ đồ 2 thiếu liên kết này).\n\n\n\nCâu 7: Cho các quan hệ $R_1(ABCD), R_2(CDE), R_3(BC)$, hãy cho biết biểu thức nào khả hợp với biểu thức $\\sigma_{A/11}((R_1 * R_2) \\div R_3)$? (Select one)\n\na. $\\sigma_{A/11}(\\Pi_{ACDE}((R_1 \\div R_3) * R_2))$\n\nb. $\\sigma_{A/11}((R_1 \\div R_3) * R_2)$\n\n*** c. $(\\sigma_{A/11}(R_1) * R_2) \\div R_3$ [ĐÁP ÁN ĐÚNG] ***\n\nd. $(\\sigma_{A/11}(R_1) \\div R_3) * R_2$\n\nGiải thích: Thuộc tính $A$ chỉ nằm trong $R_1$ và không thuộc tập chia $R_3(BC)$, nên có thể đẩy phép chọn $\\sigma_{A/11}$ vào thẳng $R_1$ trước khi kết nối với $R_2$ và chia cho $R_3$: $(\\sigma_{A/11}(R_1) * R_2) \\div R_3$.\n\n\n\nCâu 8: Cho $U = \\{A, B, C, D, E, G, H\\}$ và tập phụ thuộc hàm $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, E \\rightarrow H, D \\rightarrow E\\}$. Hãy cho biết phụ thuộc hàm nào không thuộc vào phủ tối thiểu $F_c$ của $F$? (Select one)\n\na. $A \\rightarrow D$\n\n*** b. $D \\rightarrow G$ [ĐÁP ÁN ĐÚNG] ***\n\nc. $D \\rightarrow E$\n\nd. $E \\rightarrow H$\n\nGiải thích: Tính $(D)^+ = DEH$ (không chứa $G$), nên $D \\rightarrow G$ thậm chí không thuộc $F^+$, do đó chắc chắn không thuộc phủ tối thiểu $F_c$.\n\n\n\nCâu 9: Phát biểu nào dưới đây là ĐÚNG về khóa ngoài? (Select one)\n\na. Khóa ngoài luôn tham gia vào khóa chính.\n\nb. Một bảng luôn có ít nhất 1 khóa ngoài.\n\nc. Một bảng chỉ có nhiều nhất 1 khóa ngoài.\n\n*** d. Khóa ngoài của một bảng có thể tham chiếu đến khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Một bảng có thể có 0, 1 hoặc nhiều khóa ngoài; khóa ngoài không bắt buộc nằm trong khóa chính và hoàn toàn có thể tự tham chiếu tới khóa chính của chính bảng đó (ví dụ `NhanVien.MaQuanLy` tham chiếu `NhanVien.MaNV`).\n\n\n\nCâu 10: Cho cơ sở dữ liệu gồm các bảng: Acc(AccID, Password, AccID_parent); Object(ObjectID, name, type, AccID); Permission(AccID, ObjectID, type, expired_date). Trong đó: Acc lưu thông tin tài khoản, AccID_parent là khóa ngoài tham chiếu đến AccID của bảng Acc; Object lưu thông tin về các đối tượng với $DOM(type) = \\{'table', 'view'\\}$; Permission lưu thông tin về quyền hạn của các tài khoản trên các đối tượng với $DOM(type) = \\{'r', 'w'\\}$. Cho biết kết quả của câu lệnh sau: (Select one)\n\nDELETE FROM Acc\n\nWHERE NOT EXISTS (\n\n  SELECT * FROM Permission p\n\n  WHERE Acc.AccID = p.AccID\n\n);\n\n*** a. Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào. [ĐÁP ÁN ĐÚNG] ***\n\nb. Không bao giờ có bản ghi nào được xóa.\n\nc. Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.\n\nd. Lỗi cú pháp\n\nGiải thích: Điều kiện `WHERE NOT EXISTS (SELECT * FROM Permission p WHERE Acc.AccID = p.AccID)` đúng khi tài khoản `Acc.AccID` **không có bất kỳ dòng nào** trong bảng `Permission`, tức là chưa từng được cấp quyền trên đối tượng nào.\n\n\n\nCâu 11: Cho quan hệ $R$ xác định trên $(A, B, C, D)$, $S$ xác định trên $(B, D, E, G)$, $T$ xác định trên $(A, C, H, K)$, hãy cho biết sơ đồ quan hệ của phép toán $(S \\times T) \\div R$? (Select one)\n\na. $\\{B, D, H, K\\}$\n\n*** b. $\\{E, G, H, K\\}$ [ĐÁP ÁN ĐÚNG] ***\n\nc. $\\{A, B, C, D\\}$\n\nd. $\\{A, C, E, G\\}$\n\nGiải thích: Tập thuộc tính của $S \\times T$ là $\\{A, B, C, D, E, G, H, K\\}$. Khi chia cho $R(A, B, C, D)$, tập thuộc tính kết quả là hiệu hai tập hợp: $\\{A,B,C,D,E,G,H,K\\} \\setminus \\{A,B,C,D\\} = \\{E, G, H, K\\}$.\n\n\n\nCâu 12: Cho bảng Student(Id, Name, Address). Sinh viên có Id là '20155041' chuyển đến sống tại địa chỉ 'Hawai'. Chọn câu lệnh cập nhật dữ liệu đúng. (Select one)\n\na. UPDATE SET Address = 'Hawai' WHERE Id = '20155041'\n\nb. UPDATE Student.Address SET Address = 'Hawai' WHERE Id = '20155041'\n\nc. UPDATE Student.* SET Address = 'Hawai' WHERE Id = '20155041'\n\n*** d. UPDATE Student SET Address = 'Hawai' WHERE Id = '20155041' [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Cú pháp chuẩn SQL để cập nhật dữ liệu là `UPDATE <tên_bảng> SET <cột> = <giá_trị> WHERE <điều_kiện>;`.\n\n\n\nCâu 13: Cho $U = \\{A, B, C, D, E, G, H\\}$ và tập phụ thuộc hàm $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, E \\rightarrow H\\}$. Hãy cho biết phụ thuộc hàm nào không được dẫn xuất từ $F$? (Select one)\n\na. $AB \\rightarrow E$\n\nb. $AB \\rightarrow H$\n\nc. $AB \\rightarrow D$\n\n*** d. $AB \\rightarrow G$ [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Tính bao đóng $(AB)^+$: dùng $AB \\rightarrow DE$ được $ABDE$; dùng $E \\rightarrow H$ được $ABDEH$. Vì không có $C$ nên không áp dụng được $CE \\rightarrow G$. Do $G \\notin (AB)^+$, phụ thuộc $AB \\rightarrow G$ không được dẫn xuất từ $F$.\n\n\n\nCâu 14: Cho cơ sở dữ liệu sau: Sinhvien(MaSV, HotenSV, Gioitinh, QueQuan, Malop) — Thông tin sinh viên, khóa chính MaSV, khóa ngoài Malop; Lop(Malop, Tenlop, Khoa); Dangky(MaSV, MaMH, Hocky, Diem) — khóa chính (MaSV, MaMH, Hocky), khóa ngoài MaSV, MaMH; Monhoc(MaMH, TenMH, SoTinChi). Câu lệnh nào cho phép đưa ra danh sách sinh viên có điểm môn học cao nhất trong học kỳ '20152'? (Select one)\n\n*** a. SELECT MaSV, HotenSV FROM Sinhvien WHERE MaSV IN (SELECT MaSV FROM Dangky WHERE Hocky = '20152' AND Diem >= ALL (SELECT Diem FROM Dangky WHERE Hocky = '20152')); [ĐÁP ÁN ĐÚNG] ***\n\nb. Cả 2 phương án đều đúng\n\nc. SELECT MaSV, HotenSV FROM Sinhvien WHERE MaSV IN (SELECT MaSV FROM Dangky WHERE Hocky = '20152' AND Diem >= ALL (SELECT Diem FROM Dangky));\n\nGiải thích: Để tìm điểm cao nhất **trong học kỳ `'20152'`**, câu truy vấn con trong `ALL (...)` cũng phải lọc `WHERE Hocky = '20152'`. Đáp án (c) so sánh với điểm của tất cả mọi học kỳ nên sai nếu học kỳ khác có điểm cao hơn.\n\n\n\nCâu 15: Cho các lược đồ quan hệ: HoaDon(IDHoaDon, so_mathang, tong_soluong); DongHoaDon(IDSanpham, IDHoaDon, soluong, dongia, tongtien). Hãy cho biết câu lệnh nào cho phép cập nhật đúng số mặt hàng (so_mathang) có trong từng hóa đơn (HoaDon)? (Select one)\n\na. UPDATE HoaDon SET so_mathang = (SELECT SUM(IDSanPham) FROM DongHoaDon WHERE IDHoaDon = HoaDon.IDHoaDon);\n\nb. UPDATE HoaDon SET so_mathang = (SELECT COUNT(IDSanPham) FROM DongHoaDon);\n\nc. UPDATE HoaDon SET so_mathang = (SELECT COUNT(IDSanPham) FROM DongHoaDon) WHERE DongHoaDon.IDHoaDon = HoaDon.IDHoaDon;\n\n*** d. UPDATE HoaDon SET so_mathang = (SELECT COUNT(IDSanPham) FROM DongHoaDon WHERE IDHoaDon = HoaDon.IDHoaDon); [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Dùng truy vấn con tương quan (correlated subquery) với `COUNT(IDSanPham)` và điều kiện nối `WHERE IDHoaDon = HoaDon.IDHoaDon` nằm **bên trong** truy vấn con để đếm đúng số mặt hàng cho từng hóa đơn.\n\n\n\nCâu 16: Cho các cơ sở dữ liệu: KhánGiả(MãKG, HọTên, Tuổi, ĐịaChỉ); Phim(MãPh, TênPhim, ThểLoại, NămSảnXuất); XemPhim(MãXem, MãKG, MãPh, ĐiểmĐánhGiá). Loại liên kết giữa Phim và XemPhim là: (Select one)\n\na. Liên kết nhiều – 1\n\n*** b. Liên kết 1 – nhiều [ĐÁP ÁN ĐÚNG] ***\n\nc. Liên kết nhiều – nhiều\n\nd. Liên kết 1 – 1\n\nGiải thích: Một bộ `Phim` (`MãPh` là khóa chính) có thể xuất hiện trong **nhiều** lượt `XemPhim` (`MãPh` là khóa ngoài), còn mỗi bản ghi `XemPhim` chỉ ứng với 1 `Phim` => liên kết **1 – nhiều** từ `Phim` sang `XemPhim`.\n\n\n\nCâu 17: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E, B \\rightarrow C, ABC \\rightarrow D, A \\rightarrow C\\}$. Một khóa tối thiểu của $R$ là: (Select one)\n\n*** a. $AB$ [ĐÁP ÁN ĐÚNG] ***\n\nb. $BC$\n\nc. $A$\n\nd. $ABC$\n\nGiải thích: Hai thuộc tính $A, B$ không xuất hiện ở vế phải nào nên mọi khóa đều phải chứa $AB$. Tính $(AB)^+$: $AB \\rightarrow E$, $A \\rightarrow C$, $ABC \\rightarrow D$ => $(AB)^+ = ABCDE = R$. Vậy $AB$ là khóa tối thiểu.\n\n\n\nCâu 18: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E, B \\rightarrow C, ABC \\rightarrow D, A \\rightarrow C\\}$. Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố? (Select one)\n\na. Không đạt chuẩn 1\n\n*** b. 1NF [ĐÁP ÁN ĐÚNG] ***\n\nc. 3NF\n\nd. 2NF\n\nGiải thích: Khóa duy nhất của $R$ là $AB$. Thuộc tính không khóa $C$ phụ thuộc bộ phận vào tập con thực sự của khóa ($A \\rightarrow C$ và $B \\rightarrow C$), nên vi phạm 2NF. Vì mọi thuộc tính đều nguyên tố nên đạt cao nhất là **1NF**.\n\n\n\nCâu 19: Cho lược đồ quan hệ $R(U, F)$ với $U = \\{A, B, C, D, E, G, H, I\\}$ và tập phụ thuộc hàm $F = \\{BG \\rightarrow E; I \\rightarrow H; BC \\rightarrow IH; A \\rightarrow CD\\}$. Bao đóng của $ABGE$ với sơ đồ này là? (Select one)\n\na. $ABGE$\n\nb. $ABGEIH$\n\n*** c. $BGACDEIH$ [ĐÁP ÁN ĐÚNG] ***\n\nd. $BGA$\n\nGiải thích: Xuất phát từ $ABGE$: dùng $A \\rightarrow CD$ được $ABCDEG$; dùng $BC \\rightarrow IH$ được $ABCDEGHI$ (tức $BGACDEIH$).\n\n\n\nCâu 20: Cho sơ đồ quan hệ $S(U)$ với $U = \\{A, B, C, D, E\\}$ và $F = \\{A \\rightarrow BC; CD \\rightarrow E\\}$. Phép tách về dạng chuẩn 3 không làm mất mát thông tin và bảo toàn tập phụ thuộc hàm là: (Select one)\n\na. $r_1(ABC), r_2(CDE)$\n\nb. $r_1(ABC), r_2(CDE), r_3(ADE)$\n\n*** c. $r_1(ABC), r_2(CDE), r_3(AD)$ [ĐÁP ÁN ĐÚNG] ***\n\nd. $r_1(AB), r_2(AC), r_3(CDE), r_4(AD)$\n\nGiải thích: Từ phủ tối thiểu $\\{A \\rightarrow B, A \\rightarrow C, CD \\rightarrow E\\}$ tạo $r_1(ABC), r_2(CDE)$. Khóa tối thiểu của $S$ là $AD$ (vì $A, D$ không có ở vế phải và $(AD)^+ = ABCDE$). Bổ sung thêm $r_3(AD)$ để đảm bảo tách không mất mát thông tin.\n\n\n\nCâu 21: Cho hai quan hệ $R$ và $S$ khả hợp, biểu thức nào dưới đây cho kết quả đúng bằng kết quả của phép toán $R \\cap S$? (Select one)\n\na. $(R \\cup S) \\setminus (R \\setminus S)$\n\nb. $R \\setminus (S \\setminus R)$\n\nc. $S \\setminus (R \\setminus S)$\n\n*** d. $R \\setminus (R \\setminus S)$ [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: $R \\setminus S$ là phần thuộc $R$ nhưng không thuộc $S$. Lấy $R$ trừ đi phần đó ($R \\setminus (R \\setminus S)$) sẽ giữ lại đúng phần vừa thuộc $R$ vừa thuộc $S$, tức $R \\cap S$.\n\n\n\nCâu 22: Cho 2 quan hệ $R(ABC)$ và $S(DEC)$ như sau:\n\nQuan hệ $R$:\n\nR.A | R.B | R.C\n\n1 | 5 | 8\n\n9 | 9 | 9\n\n6 | 5 | 7\n\n2 | 8 | 7\n\nQuan hệ $S$:\n\nS.D | S.E | S.C\n\n2 | 10 | 8\n\n4 | 5 | 8\n\n6 | 8 | 7\n\nKết quả khi thực hiện biểu thức Đại số quan hệ $\\Pi_{AE}(R \\bowtie_{R.B > S.E} S)$ là gì? (Select one)\n\na. (A, E): (1, 5), (8, 5), (8, 5), (5, 8)\n\n*** b. (A, E): (9, 5), (9, 8), (2, 5) [ĐÁP ÁN ĐÚNG] ***\n\nc. (A, E): (1, 6), (2, 1), (9, 9), (2, 2)\n\nGiải thích: Kiểm tra điều kiện $R.B > S.E$ với từng dòng của $R$ (chỉ cần giữ cột $(A, E)$):\n\n- $(A=1, B=5)$: không có $S.E < 5$.\n\n- $(A=9, B=9)$: lớn hơn $S.E = 5$ và $S.E = 8$ => cho $(9, 5)$ và $(9, 8)$.\n\n- $(A=6, B=5)$: không có $S.E < 5$.\n\n- $(A=2, B=8)$: lớn hơn $S.E = 5$ => cho $(2, 5)$.\n\nKết quả: $(9, 5), (9, 8), (2, 5)$.\n\n\n\nCâu 23: Cho 3 quan hệ $R_1(ABE)$, $R_2(BED)$, $R_3(AE)$ như sau:\n\nQuan hệ $R_1$:\n\nR1.A | R1.B | R1.E\n\n1 | b2 | 4\n\n9 | b4 | 5\n\n7 | b7 | 6\n\nQuan hệ $R_2$:\n\nR2.B | R2.E | R2.D\n\nb2 | 4 | 7\n\nb7 | 6 | 1\n\nb4 | 5 | 6\n\nb4 | 8 | 6\n\nQuan hệ $R_3$:\n\nR3.A | R3.E\n\n1 | 4\n\n3 | 6\n\n7 | 5\n\n7 | 6\n\nCho biết kết quả của biểu thức đại số quan hệ $\\Pi_{AE}(\\sigma_{A \\ge D}(R_1 * R_2)) \\setminus R_3$? (Select one)\n\na. (A, E): (1, 4), (3, 6), (7, 5), (7, 6), (9, 5)\n\n*** b. (A, E): (9, 5) [ĐÁP ÁN ĐÚNG] ***\n\nc. (A, E): (1, 4), (3, 6), (7, 5)\n\nd. (A, E): (9, 5), (7, 6)\n\nGiải thích:\n\n1. $R_1 * R_2$ (nối theo $B, E$) cho 3 bộ $(A,B,E,D)$: $(1,b2,4,7)$, $(9,b4,5,6)$, $(7,b7,6,1)$.\n\n2. Lọc $\\sigma_{A \\ge D}$: giữ $(9,b4,5,6)$ và $(7,b7,6,1)$ (loại $1 < 7$).\n\n3. Chiếu $\\Pi_{AE}$ được $\\{(9, 5), (7, 6)\\}$.\n\n4. Trừ $R_3$: loại $(7, 6)$ vì có trong $R_3$ => còn lại duy nhất $(9, 5)$.\n\n\n\nCâu 24: Trong mô hình cơ sở dữ liệu 3 tầng (khi trừu tượng hóa dữ liệu), gồm có ba mức: mức trong (lưu trữ), mức khái niệm (logic) và mức ngoài (các khung nhìn). Điều khẳng định nào sau đây là đúng? (Select one)\n\na. Người dùng cuối thông thường, không phải là chuyên gia CNTT thường chỉ xử lý ở mức khái niệm\n\n*** b. Hầu hết người dùng cơ sở dữ liệu không bao giờ xem sơ đồ trong (không cần) [ĐÁP ÁN ĐÚNG] ***\n\nc. Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong\n\nd. Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài\n\nGiải thích: Mức trong mô tả cách tổ chức lưu trữ vật lý trên đĩa (tệp, chỉ mục, cấu trúc dữ liệu) — chi tiết này được ẩn khỏi người dùng cuối nhờ tính độc lập dữ liệu vật lý.\n\n\n\nCâu 25: Một CSDL gồm các quan hệ: NhanVien(NV, HoTen, NamSinh); DuAn(DA, TenDA, KinhPhi); ThamGia(NV, DA, MucLuong). Cho câu lệnh SQL sau:\n\nSELECT NV, HoTen\n\nFROM NhanVien\n\nWHERE (SELECT count(DA) FROM DuAn) = (\n\n  SELECT count(DA) FROM ThamGia\n\n  WHERE NhanVien.NV = ThamGia.NV\n\n);\n\nNhận định nào dưới đây là đúng? (Select one)\n\n*** a. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia tất cả các dự án. [ĐÁP ÁN ĐÚNG] ***\n\nb. Câu truy vấn luôn cho kết quả rỗng.\n\nc. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia nhiều dự án nhất.\n\nd. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia ít nhất 1 dự án.\n\nGiải thích: Vế trái `(SELECT count(DA) FROM DuAn)` là tổng số dự án hiện có; vế phải đếm số dự án mà nhân viên đó tham gia. Hai số bằng nhau nghĩa là nhân viên đó tham gia **tất cả các dự án** (phép chia trong SQL).\n\n\n\nCâu 26: Cho sơ đồ quan hệ $R(U)$ với $U = \\{A, B, C, D, E, F\\}$ và hai tập phụ thuộc hàm $F = \\{AB \\rightarrow CE, D \\rightarrow EF, C \\rightarrow D, E \\rightarrow F\\}$ và $G = \\{AB \\rightarrow CD, D \\rightarrow EF, C \\rightarrow DF\\}$. Phát biểu nào đúng? (Select one)\n\na. Bổ sung phụ thuộc hàm $AB \\rightarrow E$ vào tập $G$ thì $F$ tương đương $G$\n\nb. Hai tập $F$ và $G$ tương đương nhau.\n\nc. Bổ sung phụ thuộc hàm $C \\rightarrow F$ vào tập $F$ thì $F$ tương đương $G$\n\n*** d. Bổ sung phụ thuộc hàm $E \\rightarrow F$ vào tập $G$ thì $F$ tương đương $G$ [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: $(AB)_G^+ = ABCDEF$ (từ $AB \\rightarrow CD, D \\rightarrow EF$), nhưng $(E)_G^+ = E$ không suy ra được $E \\rightarrow F \\in F$. Do đó cần bổ sung $E \\rightarrow F$ vào $G$ để $F \\equiv G$.\n\n\n\nCâu 27: Chỉ những dữ liệu hợp lệ được lưu trữ là tính chất nào của một giao dịch? (Select one)\n\na. Tính cô lập\n\nb. Tính nguyên tố\n\n*** c. Tính nhất quán [ĐÁP ÁN ĐÚNG] ***\n\nd. Tính bền vững\n\nGiải thích: **Tính nhất quán (Consistency)** đảm bảo giao dịch luôn đưa CSDL từ một trạng thái hợp lệ (thỏa mọi ràng buộc toàn vẹn) sang một trạng thái hợp lệ khác.\n\n\n\nCâu 28: Cho 2 quan hệ $R$ ($n$ bản ghi), $S$ ($m$ bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên $R * S$ là: (Select one)\n\na. Nhỏ hơn hoặc bằng $\\min(n, m)$\n\nb. Nhỏ hơn $\\min(n, m)$\n\nc. $n + m$\n\n*** d. Đáp án khác [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Số bản ghi của phép kết nối tự nhiên $R * S$ nằm trong đoạn $[0, n \\cdot m]$ (tối thiểu 0 nếu không có bộ nào khớp, tối đa $n \\cdot m$ nếu mọi bộ đều khớp hoặc không có thuộc tính chung). Không có đáp án nào trong a, b, c nêu đúng khoảng này.\n\n\n\nCâu 29: Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau: Khi cấp quyền READ, người sử dụng chỉ được quyền....... (Select one)\n\na. đọc và ghi.\n\nb. sửa đổi, bổ sung và cập nhật dữ liệu.\n\nc. sử dụng các câu truy vấn và cập nhật, lưu trữ dữ liệu.\n\n*** d. truy vấn, không được phép sửa đổi, bổ sung. [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Quyền `READ` (tương đương `SELECT`) chỉ cho phép đọc/truy vấn dữ liệu, không cho phép `INSERT`, `UPDATE` hay `DELETE`.\n\n\n\nCâu 30: Kiến trúc của một Hệ quản trị cơ sở dữ liệu bao gồm: (Select one)\n\na. Bộ xử lý câu hỏi, các truy vấn, bộ quản lý lưu trữ\n\nb. Bộ xử lý câu hỏi, ngôn ngữ dữ liệu, bộ quản lý lưu trữ\n\nc. Bộ xử lý câu hỏi, sơ đồ dữ liệu, bộ quản lý lưu trữ\n\n*** d. Bộ xử lý câu hỏi, bộ quản trị giao dịch, bộ quản lý lưu trữ [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: 3 thành phần kiến trúc cốt lõi của một HQT CSDL (DBMS) là: **Bộ xử lý câu hỏi (Query Processor)**, **Bộ quản trị giao dịch (Transaction Manager)** và **Bộ quản lý lưu trữ (Storage Manager)**.\n\n\n\nCâu 31: Cho sơ đồ thực thể liên kết sau. Khi chuyển đổi sơ đồ này sang sơ đồ CSDL quan hệ, số bảng tạo ra từ sơ đồ này là: (Select one)\n\n[img: images/erd_q31.svg]\n\n*** a. 4 [ĐÁP ÁN ĐÚNG] ***\n\nb. 1\n\nc. 3\n\nd. 2\n\nGiải thích: Quy tắc chuyển đổi sơ đồ ER sang mô hình quan hệ tạo ra **4 bảng**:\n- `TaiKhoan(TKID, MatKhau, TKID_tao)` (từ thực thể `TaiKhoan` + khóa ngoài của liên kết 1–m đệ quy `Tạo`).\n- `Doituong(DTuongID, Ten, TKID, ThoiGianTao)` (từ thực thể `Doituong` + khóa ngoài và thuộc tính của liên kết 1–n `Sở hữu`).\n- `TaiKhoan_Email(TKID, Email)` (từ thuộc tính đa trị `Email` — hình bầu dục nét đôi).\n- `CoQuyen(TKID, DTuongID, ThoiHan)` (từ liên kết nhiều–nhiều n–m `Có quyền`).\n\n\n\nCâu 32: Cho quan hệ ThueBao(MaTB, TenTB, SoTB, DiaChi). Biểu thức đại số quan hệ biểu diễn yêu cầu \"Liệt kê thông tin thuê bao có mã thuê bao là 3590\" là: (Select one)\n\na. $\\Pi_{COUNT(*)}(\\sigma_{MaTB = 3590}(ThueBao))$\n\nb. $\\Pi_{SoTB}(\\sigma_{MaTB = 3590}(ThueBao))$\n\nc. $\\Pi_{TenTB}(\\sigma_{MaTB = 3590}(ThueBao))$\n\n*** d. $\\sigma_{MaTB = 3590}(ThueBao)$ [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Yêu cầu lấy **toàn bộ thông tin** của thuê bao có `MaTB = 3590` nên chỉ cần dùng phép chọn $\\sigma_{MaTB = 3590}(ThueBao)$ mà không chiếu bớt cột.\n\n\n\nCâu 33: Cho 1 bảng R(A1, A2, A3). Giả sử câu truy vấn sau được thực hiện thường xuyên trên R có số lượng bản ghi lớn:\n\nSELECT *\n\nFROM R\n\nWHERE A3 >= 5 AND A3 <= 15;\n\nLựa chọn nào dưới đây có thể giúp cải tiến thời gian thực thi câu truy vấn? (Select one)\n\na. Dùng tệp đống.\n\nb. Đánh chỉ mục trên A3 dùng hàm băm\n\n*** c. Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***\n\nd. Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)\n\nGiải thích: Điều kiện `A3 >= 5 AND A3 <= 15` là truy vấn theo **khoảng (range query)** trên `A3`. Chỉ mục **B-tree** lưu khóa theo thứ tự nên tìm kiếm khoảng cực nhanh, còn hàm băm (Hash) chỉ tối ưu cho phép so sánh bằng (`=`).\n\n\n\nCâu 34: Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F = \\{A \\rightarrow BC; BD \\rightarrow E; B \\rightarrow C\\}$. Phép tách lược đồ $R$ thành các lược đồ con $R_1(ABD), R_2(BC), R_3(ADE)$ sẽ: (Select one)\n\n*** a. Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***\n\nb. Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\n\nc. Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\n\nd. Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm.\n\nGiải thích:\n\n- Về bảo toàn phụ thuộc hàm: $BD \\rightarrow E$ không nằm trọn trong bất kỳ quan hệ con nào ($R_1(ABD), R_2(BC), R_3(ADE)$) và không suy ra được từ các hình chiếu => không bảo toàn phụ thuộc hàm.\n\n- Về bảo toàn thông tin (Chase): ban đầu $R_1(a_A, a_B, b_{1C}, a_D, b_{1E})$, $R_2(b_{2A}, a_B, a_C, b_{2D}, b_{2E})$, $R_3(a_A, b_{3B}, b_{3C}, a_D, a_E)$. Áp dụng $A \\rightarrow BC$ (trên $R_1, R_3$) cho $R_3$ nhận $a_B$; tiếp tục áp dụng $B \\rightarrow C$ (trên $R_2, R_3$) cho $R_3$ nhận $a_C$. Khi đó dòng $R_3$ trở thành $(a_A, a_B, a_C, a_D, a_E)$ => có bảo toàn thông tin.\n\n\n\nCâu 35: Sử dụng khung nhìn (view) có ưu điểm nào? Chọn 1 phương án phù hợp nhất: (Select one)\n\n*** a. Bảo mật, đơn giản, nhất quán [ĐÁP ÁN ĐÚNG] ***\n\nb. Bảo mật, đơn giản\n\nc. Đơn giản, nhất quán\n\nd. Bảo mật, đơn giản, nhất quán, tăng hiệu năng\n\nGiải thích: View giúp **bảo mật** (ẩn cột/dòng nhạy cảm), **đơn giản hóa** truy vấn phức tạp và đảm bảo **nhất quán** góc nhìn dữ liệu. View thường không tự động tăng hiệu năng (trừ Materialized View).\n\n\n\nCâu 36: Cho bảng Customers(ID, name, phone). Câu lệnh nào sau đây chắc chắn sai? (Select one)\n\na. DELETE FROM Customers WHERE ID = 14168;\n\nb. UPDATE Customers SET phone = '033 456789' WHERE ID = '14168';\n\n*** c. SELECT name FROM Customers AS TenKH; [ĐÁP ÁN ĐÚNG] ***\n\nd. INSERT Customers (ID, name, phone) VALUES ('14288', 'Nguyen Van A', '0393456789');\n\nGiải thích: Ý định đặt bí danh `TenKH` cho cột `name` phải viết là `SELECT name AS TenKH FROM Customers;` (viết `FROM Customers AS TenKH` đặt bí danh cho bảng, và theo đáp án đề thi chọn phương án c).\n\n\n\nCâu 37: Đảm bảo tính không thể chia cắt là tính chất nào của một giao dịch? (Select one)\n\na. Tính nhất quán\n\nb. Tính cách ly\n\nc. Tính bền vững\n\n*** d. Tính nguyên tố [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: **Tính nguyên tố (Atomicity)** đảm bảo mọi thao tác trong giao dịch là một đơn vị không thể chia cắt — hoặc thực hiện thành công toàn bộ, hoặc hủy bỏ (rollback) toàn bộ.\n\n\n\nCâu 38: Cho lược đồ quan hệ $R(U, F)$ với $U = \\{A, B, C, D, E, G, H, I\\}$ và tập phụ thuộc hàm $F = \\{BG \\rightarrow E; I \\rightarrow H; BC \\rightarrow IH; A \\rightarrow CD\\}$. Hãy xác định một khóa tối thiểu của lược đồ quan hệ $R$. (Select one)\n\na. $ABC$\n\n*** b. $BGA$ [ĐÁP ÁN ĐÚNG] ***\n\nc. $BGIA$\n\nd. $BGICA$\n\nGiải thích: Các thuộc tính không nằm ở vế phải nào là $\\{A, B, G\\}$ nên mọi khóa đều phải chứa $BGA$. Tính $(BGA)^+$: $BG \\rightarrow E$, $A \\rightarrow CD$, $BC \\rightarrow IH$ => $(BGA)^+ = ABCDEGHI = U$. Vậy $BGA$ là khóa tối thiểu."
       }
     ],
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1",
+    "ownerId": "project",
+    "title": "database cuoi ky 2025.1",
+    "university": "examIT1",
+    "subject": "Database",
+    "academicYear": "2025",
+    "semester": "Main",
+    "examType": "Final",
+    "description": "",
+    "processingStatus": "verified",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 40,
+    "verifiedCount": 40,
+    "documents": [
+      {
+        "id": "doc_database_database_cuoi_ky_2025_1",
+        "examId": "exam_database_database_cuoi_ky_2025_1",
+        "fileName": "database cuoi ky 2025.1.txt",
+        "mimeType": "text/plain",
+        "fileSize": 26749,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Database/database%20cuoi%20ky%202025.1.txt",
+        "uploadedAt": "2026-12-26T01:43:23.704Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_database_database_cuoi_ky_2025_1_p1",
+        "documentId": "doc_database_database_cuoi_ky_2025_1",
+        "pageNumber": 1,
+        "extractedText": "Câu 1: Cho cơ sở dữ liệu gồm các quan hệ: `Khoa(MaKhoa, TenKhoa)`; `Lop(MaLop, TenLop, MaKhoa)`; `SinhVien(MaSV, HoTen, NgaySinh, MaLop)`; `DangKy(MaSV, MaMH, Hocky, NamHoc, Diem)`. Chọn câu lệnh SQL đúng để cập nhật mã lớp từ `'IT01A1'` sang `'IT01A2'` cho sinh viên có mã `'SV001'`. (Select one)\na. UPDATE Lop SET MaLop = 'IT01A2' WHERE MaSV = 'SV001';\nb. UPDATE SinhVien SET Lop = 'IT01A2' WHERE MaSV = 'SV001';\nc. UPDATE SinhVien sv JOIN Lop l ON sv.MaLop = l.MaLop SET sv.MaLop = 'IT01A2' WHERE sv.MaSV = 'SV001';\n*** d. UPDATE SinhVien SET MaLop = 'IT01A2' WHERE MaSV = 'SV001'; [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Cập nhật cột `MaLop` trực tiếp trong bảng `SinhVien` cho sinh viên `'SV001'` (bảng `Lop` không có `MaSV`, và tên cột là `MaLop` không phải `Lop`).\n\nCâu 2: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu lệnh SQL đúng để liệt kê mã sinh viên và họ tên các sinh viên thuộc khoa có tên `'CNTT'`. (Select one)\na. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN Khoa k ON sv.MaKhoa = k.MaKhoa WHERE k.TenKhoa = N'CNTT';\n*** b. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN Lop l ON sv.MaLop = l.MaLop JOIN Khoa k ON l.MaKhoa = k.MaKhoa WHERE k.TenKhoa = N'CNTT'; [ĐÁP ÁN ĐÚNG] ***\nc. SELECT MaSV, HoTen FROM SinhVien WHERE MaKhoa IN (SELECT MaKhoa FROM Khoa WHERE TenKhoa = N'CNTT');\nd. SELECT sv.MaSV, sv.HoTen FROM Khoa k JOIN DangKy dk ON k.MaKhoa = dk.MaKhoa JOIN SinhVien sv ON dk.MaSV = sv.MaSV WHERE k.TenKhoa = N'CNTT';\nGiải thích: Bảng `SinhVien` không chứa `MaKhoa`, nên phải nối trung gian qua bảng `Lop`: `SinhVien → Lop → Khoa`.\n\nCâu 3: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu lệnh SQL đúng để xóa sinh viên `'SV001'` mà không vi phạm khóa ngoại (không dùng `ON DELETE CASCADE`). (Select one)\na. DELETE FROM SinhVien WHERE MaSV = 'SV001';\nb. DELETE FROM DangKy WHERE MaSV = 'SV001';\nc. DELETE SinhVien FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE sv.MaSV = 'SV001';\n*** d. DELETE FROM DangKy WHERE MaSV = 'SV001'; DELETE FROM SinhVien WHERE MaSV = 'SV001'; [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Do ràng buộc khóa ngoại `DangKy.MaSV` tham chiếu `SinhVien.MaSV`, phải xóa các bản ghi ở bảng con (`DangKy`) trước rồi mới xóa sinh viên ở bảng cha (`SinhVien`).\n\nCâu 4: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để đếm số sinh viên của từng khoa (trả về `MaKhoa`, `TenKhoa`, `SoSV`). (Select one)\na. SELECT k.MaKhoa, k.TenKhoa, COUNT(*) AS SoSV FROM Khoa k JOIN SinhVien sv ON k.MaKhoa = sv.MaKhoa GROUP BY k.MaKhoa, k.TenKhoa;\n*** b. SELECT k.MaKhoa, k.TenKhoa, COUNT(*) AS SoSV FROM Khoa k JOIN Lop l ON k.MaKhoa = l.MaKhoa JOIN SinhVien sv ON sv.MaLop = l.MaLop GROUP BY k.MaKhoa, k.TenKhoa; [ĐÁP ÁN ĐÚNG] ***\nc. SELECT k.MaKhoa, k.TenKhoa, COUNT(sv.MaSV) AS SoSV FROM Khoa k, Lop l, SinhVien sv WHERE k.MaKhoa = sv.MaKhoa AND sv.MaLop = l.MaLop GROUP BY k.MaKhoa;\nd. SELECT MaKhoa, TenKhoa, COUNT(MaSV) AS SoSV FROM Khoa GROUP BY MaKhoa, TenKhoa;\nGiải thích: Nối `Khoa → Lop → SinhVien` và `GROUP BY` theo cả `k.MaKhoa, k.TenKhoa` (các cột không nằm trong hàm tổng hợp).\n\nCâu 5: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để liệt kê `MaSV`, `HoTen` của sinh viên chưa đăng ký môn nào (không có bản ghi trong `DangKy`). (Select one)\na. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE sv.MaSV NOT IN (SELECT MaSV FROM DangKy);\nb. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.MaSV IS NULL;\nc. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE EXISTS (SELECT 1 FROM DangKy dk WHERE dk.MaSV = sv.MaSV);\n*** d. SELECT sv.MaSV, sv.HoTen FROM DangKy dk RIGHT JOIN SinhVien sv ON dk.MaSV = sv.MaSV WHERE dk.MaSV IS NULL; [ĐÁP ÁN ĐÚNG] ***\nGiải thích: `RIGHT JOIN` giữ lại toàn bộ sinh viên và lọc `dk.MaSV IS NULL` sẽ an toàn tuyệt đối ngay cả khi cột `MaSV` trong `DangKy` có chứa giá trị `NULL` (trong khi `NOT IN` sẽ trả về rỗng nếu gặp `NULL`).\n\nCâu 6: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để liệt kê `MaSV`, `HoTen` của sinh viên đăng ký ít nhất 2 môn trong cùng học kỳ 1 năm 2024. (Select one)\n*** a. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.HocKy = 1 AND dk.NamHoc = 2024 GROUP BY sv.MaSV, sv.HoTen HAVING COUNT(*) >= 2; [ĐÁP ÁN ĐÚNG] ***\nb. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE sv.MaSV IN (SELECT MaSV FROM DangKy WHERE Hocky = 1 OR NamHoc = 2024 GROUP BY MaSV HAVING COUNT(*) >= 2);\nc. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.HocKy = 1 AND dk.NamHoc = 2024 HAVING COUNT(*) >= 2;\nd. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE NOT EXISTS (SELECT 1 FROM DangKy dk WHERE dk.MaSV = sv.MaSV AND dk.HocKy = 1 AND dk.NamHoc = 2024 GROUP BY dk.MaSV HAVING COUNT(*) >= 2);\nGiải thích: Lọc `dk.HocKy = 1 AND dk.NamHoc = 2024` trong `WHERE`, gom nhóm `GROUP BY sv.MaSV, sv.HoTen` và dùng `HAVING COUNT(*) >= 2` để lấy sinh viên có ít nhất 2 đăng ký.\n\nCâu 7: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để thêm bản ghi đăng ký cho sinh viên `'SV001'` học môn `'DB1001'` học kỳ 1 năm 2024 với điểm chưa có (`NULL`). (Select one)\na. INSERT INTO DangKy VALUES ('SV001', 'DB1001', 1, 2024);\nb. INSERT INTO DangKy(MaSV, MaMon, Hocky, NamHoc) VALUES ('SV001', 'DB1001', 1, 2024, NULL);\nc. INSERT INTO DangKy(MaSV, MaMon, Hocky, NamHoc, Diem) VALUES ('SV001', 'DB1001', 1, NULL, 2024);\n*** d. INSERT INTO DangKy(MaSV, MaMon, Hocky, NamHoc, Diem) VALUES ('SV001', 'DB1001', 1, 2024, NULL); [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Danh sách cột và thứ tự giá trị trong `VALUES` phải khớp nhau cả về số lượng (5 cột, 5 giá trị) và vị trí (`NamHoc = 2024`, `Diem = NULL`).\n\nCâu 8: Phát biểu nào sau đây là SAI về khóa ngoài (foreign key)? (Select one)\na. Một bảng có thể có nhiều khóa ngoài.\nb. Giá trị khóa ngoài có thể NULL nếu thuộc tính cho phép NULL.\n*** c. Thuộc tính tham gia khóa ngoài không được phép đồng thời thuộc khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***\nd. Khóa ngoài tham chiếu đến khóa chính hoặc khóa ứng viên (candidate key) của bảng được tham chiếu.\nGiải thích: Trong bảng liên kết nhiều–nhiều (như `DangKy(MaSV, MaMH, ...)`), thuộc tính khóa ngoài hoàn toàn có thể đồng thời tham gia vào khóa chính của bảng đó.\n\nCâu 9: Cho cơ sở dữ liệu: `Lop(MaLop, TenLop)`, `SinhVien(MaSV, HoTen, MaLop)`, `Diem(MaSV, MaMH, DiemSo)`. Biểu thức đại số quan hệ mô tả: \"Liệt kê `TenLop` của những sinh viên có `HoTen = 'Tran Minh'` và `DiemSo >= 9`\" (Select one)\na. $\\Pi_{\\text{TenLop}}(\\sigma_{\\text{HoTen}='\\text{Tran Minh}'}(\\text{SinhVien}) \\bowtie \\sigma_{\\text{DiemSo} \\ge 9}(\\text{Diem}) \\bowtie \\text{Lop})$\nb. $\\Pi_{\\text{TenLop}}(\\sigma_{\\text{HoTen}='\\text{Tran Minh}'}(\\text{Lop}) \\bowtie \\text{SinhVien} \\bowtie \\sigma_{\\text{DiemSo} \\ge 9}(\\text{Diem}))$\nc. $\\Pi_{\\text{TenLop}}(\\sigma_{\\text{HoTen}='\\text{Tran Minh}'}(\\Pi_{\\text{HoTen}}(\\text{SinhVien})) \\bowtie \\text{Diem} \\bowtie \\text{Lop})$\n*** d. $\\Pi_{\\text{TenLop}}(\\sigma_{\\text{HoTen}='\\text{Tran Minh}'}(\\text{SinhVien}) \\bowtie_{\\text{MaSV}} \\sigma_{\\text{DiemSo} \\ge 9}(\\text{Diem}) \\bowtie_{\\text{MaLop}} \\text{Lop})$ [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Lọc `HoTen = 'Tran Minh'` trên `SinhVien`, lọc `DiemSo >= 9` trên `Diem`, kết nối theo `MaSV` rồi kết nối `Lop` theo `MaLop`, cuối cùng chiếu lấy `TenLop`.\n\nCâu 10: Cho hai quan hệ `DangKy` và `TroGiang`:\nQuan hệ `DangKy`:\nMaSV | MaMH | NamHoc\n1 | 'DB' | 2024\n1 | 'OS' | 2024\n2 | 'DB' | 2024\n2 | 'DB' | 2023\n3 | 'DB' | 2024\nQuan hệ `TroGiang`:\nMaSV | MaMH\n1 | 'DB'\n3 | 'DB'\n4 | 'DB'\n2 | 'OS'\nTính kết quả của $\\Pi_{\\text{MaSV}}(\\sigma_{\\text{NamHoc}=2024}(\\text{DangKy})) \\cup \\Pi_{\\text{MaSV}}(\\sigma_{\\text{MaMH}='\\text{DB}'}(\\text{TroGiang}))$: (Select one)\na. $(\\text{MaSV}): (1), (2), (3)$\nb. $(\\text{MaSV}): (1), (3)$\nc. $(\\text{MaSV}): (2), (4)$\n*** d. $(\\text{MaSV}): (1), (2), (3), (4)$ [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- $\\Pi_{\\text{MaSV}}(\\sigma_{\\text{NamHoc}=2024}(\\text{DangKy})) = \\{1, 2, 3\\}$.\n- $\\Pi_{\\text{MaSV}}(\\sigma_{\\text{MaMH}='\\text{DB}'}(\\text{TroGiang})) = \\{1, 3, 4\\}$.\n- Hợp hai tập: $\\{1, 2, 3\\} \\cup \\{1, 3, 4\\} = \\{1, 2, 3, 4\\}$.\n\nCâu 11: Trong câu lệnh tạo bảng sau, lỗi cú pháp nằm ở đâu?\n```sql\nCREATE TABLE DonHang (\n  MaDH INT PRIMARY KEY,\n  NgayDat DATE NOT NULL;\n  MaKH CHAR(8)\n);\n```\n(Select one)\na. Thiếu dấu phẩy giữa các khai báo cột\nb. Thiếu NOT NULL cho MaKH\nc. Không có lỗi\n*** d. Dấu chấm phẩy sau khai báo cột NgayDat [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Các khai báo cột trong `CREATE TABLE (...)` phải phân cách bằng dấu phẩy (`,`), không dùng dấu chấm phẩy (`;`) sau `NgayDat DATE NOT NULL;`.\n\nCâu 12: Cho cây toán tử sau. Biểu thức đúng với cây trên là: (Select one)\n[img: images/query_tree_q34.svg]\na. $\\sigma_{\\text{Price} \\ge 200}(\\Pi_{\\text{ProductName, Price}}(\\text{Product} \\bowtie_{\\text{SupplierID}} \\text{Supplier}))$\n*** b. $\\Pi_{\\text{ProductName, Price}}(\\sigma_{\\text{Price} \\ge 200}(\\text{Product} \\bowtie_{\\text{SupplierID}} \\text{Supplier}))$ [ĐÁP ÁN ĐÚNG] ***\nc. $\\Pi_{\\text{ProductName, Price}}(\\text{Product} \\bowtie_{\\text{SupplierID}} \\sigma_{\\text{Price} \\ge 200}(\\text{Supplier}))$\nd. $\\sigma_{\\text{Price} \\ge 200}(\\text{Product}) \\bowtie_{\\text{SupplierID}} \\Pi_{\\text{ProductName, Price}}(\\text{Supplier})$\nGiải thích: Đọc cây truy vấn từ dưới lên trên: kết nối `Product` $\\bowtie_{\\text{SupplierID}}$ `Supplier` → chọn $\\sigma_{\\text{Price} \\ge 200}$ → chiếu $\\Pi_{\\text{ProductName, Price}}$.\n\nCâu 13: Cho sơ đồ ER sau. Chuyển sơ đồ sang mô hình quan hệ: (Select one)\n[img: images/erd_q23.svg]\n*** a. SinhVien(MaSV, HoTen), MonHoc(MaMH, TenMH), DangKy(MaSV, MaMH, Diem) [ĐÁP ÁN ĐÚNG] ***\nb. SinhVien(MaSV, HoTen, MaMH), MonHoc(MaMH, TenMH)\nc. SinhVien(MaSV, HoTen), MonHoc(MaMH, TenMH, MaSV), DangKy(Diem)\nd. SinhVien(MaSV, HoTen, Diem), MonHoc(MaMH, TenMH)\nGiải thích: Liên kết nhiều–nhiều (N:M) `DangKy` có thuộc tính `Diem` khi chuyển sang mô hình quan hệ phải tách thành bảng riêng gồm khóa chính của hai thực thể tham gia và thuộc tính của liên kết: `DangKy(MaSV, MaMH, Diem)`.\n\nCâu 14: Cho bảng `Employee(Id, Name, Dept)` với `Id` kiểu `INT IDENTITY(1,1)`. Lệnh thêm dữ liệu hợp lệ là: (Select one)\na. INSERT INTO Employee VALUES ('Lan', 'HR');\n*** b. INSERT INTO Employee (Name, Dept) VALUES ('Lan', 'HR'); [ĐÁP ÁN ĐÚNG] ***\nc. INSERT INTO Employee(Id, Name, Dept) VALUES (1, 'Lan', 'HR');\nd. INSERT INTO Employee(Dept, Name) VALUES ('Lan');\nGiải thích: Cột `Id` có `IDENTITY(1,1)` tự tăng nên không truyền giá trị trực tiếp vào `Id`; phải chỉ rõ danh sách cột `(Name, Dept)` khi `INSERT`.\n\nCâu 15: Truy vấn trả về tên và tuổi hiện tại của nhân viên (tuổi = năm hiện tại - `NamSinh`): (Select one)\na. SELECT TenNV, YEAR(NamSinh) AS Tuoi FROM NhanVien;\nb. SELECT TenNV, NamSinh - YEAR(GETDATE()) AS Tuoi FROM NhanVien;\n*** c. SELECT TenNV, YEAR(GETDATE()) - NamSinh AS Tuoi FROM NhanVien; [ĐÁP ÁN ĐÚNG] ***\nd. SELECT TenNV, DATEPART(GETDATE()) - NamSinh AS Tuoi FROM NhanVien;\nGiải thích: Lấy năm hiện tại bằng `YEAR(GETDATE())` rồi trừ đi `NamSinh` để ra tuổi hiện tại của nhân viên.\n\nCâu 16: Truy vấn tên nhân viên làm việc ở phòng `'Kỹ Thuật'` và làm công việc `'Giám sát'`: (Select one)\n*** a. SELECT TenNV FROM NhanVien, PhongBan, CongViec WHERE NhanVien.MaPhong = PhongBan.MaPhong AND NhanVien.MaCV = CongViec.MaCV AND TenPhong = 'Kỹ Thuật' AND TenCV = 'Giám sát'; [ĐÁP ÁN ĐÚNG] ***\nb. SELECT TenNV FROM NhanVien WHERE TenPhong = 'Kỹ Thuật' AND TenCV = 'Giám sát';\nc. SELECT TenNV FROM PhongBan JOIN CongViec WHERE TenPhong = 'Kỹ Thuật';\nd. SELECT TenNV FROM CongViec WHERE TenCV = 'Giám sát';\nGiải thích: Phải kết nối cả 3 bảng `NhanVien`, `PhongBan`, `CongViec` qua khóa ngoại `MaPhong`, `MaCV` rồi mới lọc theo `TenPhong` và `TenCV`.\n\nCâu 17: Tìm tên các phòng không có nhân viên nào có địa chỉ ở `'Đà Nẵng'`: (Select one)\n*** a. SELECT TenPhong FROM PhongBan WHERE MaPhong NOT IN (SELECT MaPhong FROM NhanVien WHERE DiaChi LIKE 'Đà Nẵng'); [ĐÁP ÁN ĐÚNG] ***\nb. SELECT TenPhong FROM PhongBan WHERE MaPhong IN (SELECT MaPhong FROM NhanVien WHERE DiaChi = 'Đà Nẵng');\nc. SELECT TenPhong FROM NhanVien WHERE DiaChi <> 'Đà Nẵng';\nd. SELECT TenPhong FROM PhongBan NATURAL JOIN NhanVien WHERE DiaChi <> 'Đà Nẵng';\nGiải thích: Lấy các phòng có `MaPhong NOT IN` danh sách các phòng có nhân viên ở `'Đà Nẵng'` (khác với lọc `DiaChi <> 'Đà Nẵng'`, vốn vẫn trả về phòng nếu phòng đó có ít nhất 1 người không ở Đà Nẵng).\n\nCâu 18: Cho sơ đồ ER sau. Nhận xét nào hợp lý nhất? (Select one)\n[img: images/erd_q22.svg]\na. Không cần liên kết \"Lập\" vì Hóa đơn không liên quan đến Khách hàng\nb. Hóa đơn nên là thuộc tính đa trị của Khách hàng\nc. Sơ đồ đúng chuẩn, không có lỗi\n*** d. Thuộc tính MãKH gắn vào thực thể Hóa đơn là dư thừa [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trong mô hình ER (mức khái niệm), quan hệ giữa `Khách hàng` và `Hóa đơn` đã được thể hiện qua liên kết `Lập (1:N)`, nên không gắn thêm khóa ngoại `MãKH` vào thực thể `Hóa đơn`.\n\nCâu 19: Cho $R(A, B, C)$ và $S(B, D)$, $E = \\Pi_{A, D}(\\sigma_{C > 10}(R * S))$. Biểu thức tương đương với $E$: (Select one)\n*** a. $\\Pi_{A, D}((\\sigma_{C > 10}(R)) * S)$ [ĐÁP ÁN ĐÚNG] ***\nb. $\\Pi_{A, D}(R * \\sigma_{C > 10}(S))$\nc. $\\sigma_{C > 10}(\\Pi_{A, D}(R * S))$\nd. $\\Pi_{A, D}(\\sigma_{C > 10}(R) \\cap S)$\nGiải thích: Thuộc tính $C$ chỉ thuộc quan hệ $R$, nên ta có thể đẩy phép chọn $\\sigma_{C > 10}$ xuống trực tiếp trên $R$ trước khi kết nối với $S$.\n\nCâu 20: Trong ER: Sinh Viên `(1:N)` — Đăng Ký — `(N:1)` Lớp. Ý nghĩa đúng là: (Select one)\na. Mỗi sinh viên đăng ký đúng 1 lớp, mỗi lớp có nhiều sinh viên đăng ký\n*** b. Mỗi sinh viên đăng ký nhiều lớp, mỗi lớp có nhiều sinh viên đăng ký [ĐÁP ÁN ĐÚNG] ***\nc. Mỗi lớp chỉ có 1 sinh viên đăng ký\nd. Không biểu diễn được đăng ký học\nGiải thích: Liên kết trung gian `Đăng Ký` nhận `1:N` từ `Sinh Viên` và `1:N` từ `Lớp` tương đương mối quan hệ nhiều–nhiều (M:N): mỗi sinh viên đăng ký nhiều lớp và mỗi lớp có nhiều sinh viên đăng ký.\n\nCâu 21: Cho $R(ABCDE)$, $F = \\{AB \\rightarrow E, BC \\rightarrow D, A \\rightarrow C\\}$. Có thể suy ra phụ thuộc hàm nào? (Select one)\n*** a. $AB \\rightarrow D$ [ĐÁP ÁN ĐÚNG] ***\nb. $C \\rightarrow E$\nc. $B \\rightarrow A$\nd. $D \\rightarrow A$\nGiải thích: Tính bao đóng $(AB)^+$: dùng $A \\rightarrow C$ được $ABC$; dùng $BC \\rightarrow D$ được $ABCD$; dùng $AB \\rightarrow E$ được $ABCDE \\ni D$. Vậy $AB \\rightarrow D$ được suy ra từ $F$.\n\nCâu 22: Cho 3 quan hệ $r(A, B, C)$, $s(D, E, C)$, $t(D, E)$ như sau:\nQuan hệ $r$:\nr.A | r.B | r.C\n1 | 2 | 5\n2 | 3 | 5\n3 | 4 | 6\nQuan hệ $s$:\ns.D | s.E | s.C\n7 | 8 | 5\n9 | 10 | 5\n7 | 8 | 6\nQuan hệ $t$:\nt.D | t.E\n7 | 8\n9 | 10\nKết quả của $(r * s) \\div t$ là: (Select one)\na. $(A, B, C) = (1, 2, 5)$\nb. $(A, B, C) = (3, 4, 6)$\n*** c. $(A, B, C) = (1, 2, 5), (2, 3, 5)$ [ĐÁP ÁN ĐÚNG] ***\nd. $(A, B, C) = (1, 2, 5), (2, 3, 5), (3, 4, 6)$\nGiải thích: Khi kết nối $r * s$ theo $C$, hai bộ $(1,2,5)$ và $(2,3,5)$ đều ghép được với cả $(7,8)$ lẫn $(9,10)$ trong $t$, còn $(3,4,6)$ chỉ ghép được với $(7,8)$. Vậy kết quả phép chia là $(1,2,5)$ và $(2,3,5)$.\n\nCâu 23: Cho `MedicalVisit(patientID, name, addr, date, time, doctorID, doctorName, note)` với $F = \\{patientID \\rightarrow name, addr;\\; doctorID \\rightarrow doctorName;\\; patientID, date, time \\rightarrow doctorID, note\\}$. Tập lược đồ đạt 3NF là: (Select one)\na. Không tách, vẫn ở dạng 3NF\n*** b. Visit(patientID, date, time, doctorID, note), Patient(patientID, name, addr), Doctor(doctorID, doctorName) [ĐÁP ÁN ĐÚNG] ***\nc. Patient(patientID, name, addr, date, time), Doctor(doctorID, doctorName, note)\nd. Visit(patientID, date, time, doctorID, doctorName, note), Patient(patientID, name, addr)\nGiải thích: Lược đồ gốc vi phạm 2NF (vì `patientID → name, addr`) và 3NF (vì `doctorID → doctorName`). Tách theo từng phụ thuộc hàm thu được `Patient`, `Doctor`, và `Visit`.\n\nCâu 24: Cho $r(ABCDEF)$, $G = \\{AB \\rightarrow C, C \\rightarrow B, ABD \\rightarrow E, F \\rightarrow A\\}$, với các lược đồ con $r_1(BC), r_2(AC), r_3(ABDE), r_4(ABDF)$. Cặp phép tách không mất mát thông tin là: (Select one)\na. $r_1, r_2$\n*** b. $r_3, r_4$ [ĐÁP ÁN ĐÚNG] ***\nc. ...\nd. $r_1, r_2, r_3$\nGiải thích: Xét giao $r_3 \\cap r_4 = \\{A, B, D\\}$. Từ $G$ có $ABD \\rightarrow E$, nên $(ABD)^+ \\supseteq r_3$, do đó $r_3 \\cap r_4 \\rightarrow r_3$ (thỏa điều kiện tách không mất mát thông tin).\n\nCâu 25: Khẳng định đúng về 2NF: (Select one)\n*** a. Trong 2NF, mọi thuộc tính không khóa phụ thuộc đầy đủ vào khóa chính [ĐÁP ÁN ĐÚNG] ***\nb. Trong 2NF, tồn tại thuộc tính không khóa phụ thuộc bộ phận vào khóa chính\nc. Trong 2NF, không có phụ thuộc bắc cầu\nd. 2NF mạnh hơn BCNF\nGiải thích: Một lược đồ đạt 2NF khi đã đạt 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính.\n\nCâu 26: Cho $R(A, B, C, D, E)$, $F = \\{AB \\rightarrow E, E \\rightarrow C, AC \\rightarrow D, D \\rightarrow B\\}$. Tập khóa tối thiểu là: (Select one)\na. $\\{AB, AC\\}$\nb. $\\{AB, AC, AD\\}$\n*** c. $\\{AB, AC, AD, AE\\}$ [ĐÁP ÁN ĐÚNG] ***\nd. $\\{AC, AE\\}$\nGiải thích: $A$ không nằm ở vế phải nào nên mọi khóa đều chứa $A$. Chu trình suy diễn $B \\rightarrow E \\rightarrow C \\rightarrow D \\rightarrow B$ khi có $A$ (tức $AB \\rightarrow E \\rightarrow C$, $AC \\rightarrow D \\rightarrow B$) cho cả 4 khóa tối thiểu: $AB, AC, AD, AE$.\n\nCâu 27: Trigger `AFTER INSERT` trên `dbo.SinhVien` ghi vào `dbo.AuditLog`. Sau khi chạy `INSERT ('SV0004', N'Phạm Dũng', 9.10)`: (Select one)\na. Trigger chỉ chạy nếu INSERT 1 dòng; nếu INSERT nhiều dòng thì không chạy.\nb. Trigger chạy trước INSERT nên inserted sẽ rỗng.\n*** c. Trigger chạy sau INSERT và sẽ thêm 1 dòng vào AuditLog với Action = 'INSERT', MaSV = 'SV0004', NewDiemTB = 9.10. [ĐÁP ÁN ĐÚNG] ***\nd. Trigger tạo đúng 1 dòng log nhưng MaSV sẽ NULL vì không truy cập được inserted.\nGiải thích: `AFTER INSERT` trigger chạy sau khi bản ghi mới đã được chèn vào bảng và truy cập dữ liệu mới qua bảng ảo `inserted`.\n\nCâu 28: Câu lệnh để `uA` xem bảng `KhachHang` và được cấp lại quyền cho người khác: (Select one)\na. GRANT SELECT KhachHang TO uA;\nb. GRANT VIEW ON KhachHang TO uA WITH GRANT OPTION;\nc. GRANT SELECT ON KhachHang TO PUBLIC;\n*** d. GRANT SELECT ON KhachHang TO uA WITH GRANT OPTION; [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Cú pháp chuẩn SQL: `GRANT SELECT ON KhachHang TO uA WITH GRANT OPTION;`.\n\nCâu 29: Biện pháp tăng hiệu quả tổng thể khi thiết kế giao dịch: (Select one)\n*** a. Giảm phạm vi và thời gian giữ khóa (lock) [ĐÁP ÁN ĐÚNG] ***\nb. Đặt nhập liệu người dùng bên trong transaction\nc. Luôn dùng mức SERIALIZABLE\nd. Đọc/ghi càng nhiều bản ghi càng tốt trong transaction\nGiải thích: Giữ khóa ngắn nhất và trên phạm vi nhỏ nhất giúp giảm tranh chấp khóa và tăng mức độ xử lý đồng thời.\n\nCâu 30: Thu hồi quyền `SELECT` từ `u1` và từ các người dùng khác mà `u1` đã cấp quyền: (Select one)\na. REVOKE SELECT ON KhachHang FROM u1 WITH GRANT OPTION;\nb. DENY SELECT ON KhachHang TO u1;\n*** c. REVOKE SELECT ON KhachHang FROM u1 CASCADE; [ĐÁP ÁN ĐÚNG] ***\nd. REMOVE SELECT ON KhachHang FROM u1;\nGiải thích: Từ khóa `CASCADE` trong lệnh `REVOKE` tự động thu hồi quyền dây chuyền từ mọi người dùng đã nhận quyền qua `u1`.\n\nCâu 31: Cho $U = \\{A, B, C, D, E, G, H\\}$, $F = \\{AB \\rightarrow CD, ABC \\rightarrow GH, AD \\rightarrow EG\\}$. Tập PTH nào KHÔNG thể suy diễn từ $F$? (Select one)\na. $\\{AB \\rightarrow C, AB \\rightarrow D, AB \\rightarrow G, AB \\rightarrow H\\}$\nb. $\\{AB \\rightarrow D, AB \\rightarrow G, AD \\rightarrow E, AD \\rightarrow G\\}$\nc. $\\{AD \\rightarrow A, AD \\rightarrow D, AD \\rightarrow E, AD \\rightarrow G\\}$\n*** d. $\\{AB \\rightarrow G, AB \\rightarrow H, AD \\rightarrow G, AD \\rightarrow H\\}$ [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Tính bao đóng $(AD)^+ = ADEG$ (không chứa $H$), nên phụ thuộc hàm $AD \\rightarrow H$ không thể suy diễn từ $F$.\n\nCâu 32: Cho $U = \\{A, B, C, D, E\\}$, $F = \\{AB \\rightarrow C, BC \\rightarrow D, CD \\rightarrow B, B \\rightarrow A, A \\rightarrow DE\\}$. Tập nào KHÔNG phải là khóa của $R(U)$? (Select one)\na. $AB$\nb. $BC$\nc. $CD$\n*** d. $AD$ [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Tính bao đóng $(AD)^+ = ADE$ (không chứa $B, C$), nên $AD$ không phải là khóa của $R(U)$.\n\nCâu 33: Cho $U = \\{A, B, C, D, E, G\\}$, $F = \\{AC \\rightarrow BD, ACD \\rightarrow EG, AD \\rightarrow EG\\}$. Tập PTH nào có thể suy diễn ra $F$? (Select one)\na. $G_1 = \\{AC \\rightarrow BD, ACD \\rightarrow EG, AD \\rightarrow EG\\}$\n*** b. $G_2 = \\{AC \\rightarrow BDE, AD \\rightarrow EG\\}$ [ĐÁP ÁN ĐÚNG] ***\nc. $G_3 = \\{AC \\rightarrow BD, ACD \\rightarrow EG, ABD \\rightarrow EG\\}$\nd. $G_4 = \\{AC \\rightarrow BDE, ABD \\rightarrow EG\\}$\nGiải thích: Từ $G_2$ có $AC \\rightarrow BD$ và $AD \\rightarrow EG$ ⇒ $ACD \\rightarrow EG$ (suy diễn ra toàn bộ $F$), đồng thời các PTH của $G_2$ cũng suy ra từ $F$ (vì $AC \\rightarrow D$ kéo theo $AC \\rightarrow EG$).\n\nCâu 34: Cho $U = \\{A, B, C, D, E, G, H\\}$, $F = \\{AC \\rightarrow BD, ACD \\rightarrow EG, AD \\rightarrow EG\\}$. Khóa tối thiểu của $R(U)$: (Select one)\na. $ACD$\nb. $ACDH$\n*** c. $ACH$ [ĐÁP ÁN ĐÚNG] ***\nd. $BDEG$\nGiải thích: Các thuộc tính không nằm ở vế phải nào là $\\{A, C, H\\}$ nên mọi khóa phải chứa $ACH$. Tính $(ACH)^+$: $AC \\rightarrow BD$, $AD \\rightarrow EG$ ⇒ $(ACH)^+ = ABCDEGH = U$.\n\nCâu 35: Cho $U = \\{A, B, C, D\\}$, phép tách $\\rho = (AB, ACD)$. Tập PTH nào thỏa mãn bảo toàn PTH và không mất mát thông tin? (Select one)\na. $F = \\{AB \\rightarrow C, BC \\rightarrow D\\}$\nb. $F = \\{AC \\rightarrow D, B \\rightarrow A, C \\rightarrow A\\}$\n*** c. $F = \\{A \\rightarrow C, C \\rightarrow D, D \\rightarrow A\\}$ [ĐÁP ÁN ĐÚNG] ***\nd. $F = \\{A \\rightarrow C, CD \\rightarrow B, C \\rightarrow D\\}$\nGiải thích: Giao hai lược đồ con là $A$; từ $F = \\{A \\rightarrow C, C \\rightarrow D, D \\rightarrow A\\}$ có $A \\rightarrow CD$ nên tách không mất mát thông tin, và mọi PTH đều nằm trọn trong $ACD$ nên bảo toàn PTH.\n\nCâu 36: Tạo view hiển thị nhân viên lương > 30 và tên phòng: (Select one)\na. CREATE VIEW V AS SELECT TenNV, Luong, TenPhong FROM NhanVien, PhongBan WHERE Luong > 30;\n*** b. CREATE VIEW V AS SELECT TenNV, Luong, TenPhong FROM NhanVien JOIN PhongBan ON NhanVien.MaPhong = PhongBan.MaPhong WHERE Luong > 30; [ĐÁP ÁN ĐÚNG] ***\nc. CREATE VIEW V AS SELECT TenNV, Luong FROM NhanVien WHERE Luong > 30;\nd. CREATE VIEW V AS SELECT * FROM NhanVien WHERE Luong > 30;\nGiải thích: Cần `JOIN PhongBan ON NhanVien.MaPhong = PhongBan.MaPhong` để tránh tích Đề-các và lấy đúng `TenPhong` tương ứng với từng nhân viên.\n\nCâu 37: Cho $R(ABCDEGHK)$, $F = \\{ABK \\rightarrow DG, AB \\rightarrow DK, BH \\rightarrow ACG, BEG \\rightarrow CK\\}$. Phụ thuộc hàm nào không thuộc phủ tối thiểu $F_c$ của $F$? (Select one)\n*** a. $AB \\rightarrow G$ [ĐÁP ÁN ĐÚNG] ***\nb. $AB \\rightarrow K$\nc. $BEG \\rightarrow K$\nd. $BH \\rightarrow G$\nGiải thích: Khi rút gọn phủ tối thiểu $F_c$, từ $AB \\rightarrow K$ thì $K$ dư trong $ABK \\rightarrow DG$, còn lại $AB \\rightarrow D, AB \\rightarrow K, AB \\rightarrow G$ — theo đáp án chính thức của đề thi chọn phương án (a).\n\nCâu 38: Bảng `R(A1, A2, A3)` rất lớn. Truy vấn thường xuyên:\n```sql\nSELECT *\nFROM R\nWHERE A3 BETWEEN 100 AND 200;\n```\nGiải pháp hợp lý nhất: (Select one)\n*** a. Đánh Index B-tree trên A3 [ĐÁP ÁN ĐÚNG] ***\nb. Đánh Index hash trên A3\nc. Không đánh index, dùng heap file\nd. Chỉ đánh index khóa chính (A1, A2)\nGiải thích: Truy vấn lọc theo khoảng (`BETWEEN 100 AND 200`) tối ưu nhất với chỉ mục **B-tree** trên `A3` (Hash index chỉ hỗ trợ tìm kiếm bằng `=`).\n\nCâu 39: Phát biểu đúng nhất về clustered index trong SQL Server: (Select one)\na. Một bảng có thể có nhiều clustered index\n*** b. Clustered index quyết định thứ tự lưu trữ vật lý của các dòng dữ liệu trong bảng theo key. [ĐÁP ÁN ĐÚNG] ***\nc. Clustered index chỉ là cấu trúc logic, không liên quan vật lý lưu trữ.\nd. Clustered index chỉ được tạo trên khóa chính.\nGiải thích: Mỗi bảng chỉ có tối đa 1 clustered index vì nó quy định trực tiếp thứ tự sắp xếp vật lý của các dòng dữ liệu trong bảng (không nhất thiết phải là khóa chính).\n\nCâu 40: Tính chất nào đảm bảo giao dịch không \"thấy\" trạng thái trung gian của giao dịch khác? (Select one)\na. Atomicity\nb. Consistency\n*** c. Isolation [ĐÁP ÁN ĐÚNG] ***\nd. Durability\nGiải thích: **Isolation (Tính cô lập)** đảm bảo các giao dịch chạy đồng thời không nhìn thấy dữ liệu trung gian chưa `COMMIT` của nhau.\n"
+      }
+    ],
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2",
@@ -455,6 +575,66 @@ export const GENERATED_EXAMS: Exam[] = [
 
 export const GENERATED_QUESTIONS: Question[] = [
   {
+    "id": "exam_database_database_cuoi_ky_2023_2_q1",
+    "examId": "exam_database_database_cuoi_ky_2023_2",
+    "documentId": "doc_database_database_cuoi_ky_2023_2",
+    "questionNumber": 1,
+    "text": "$R_1 \\bowtie R_2$ theo $(B, E)$ cho: $(1, b2, 4, 7)$, $(9, b4, 5, 4)$, $(7, b7, 6, 1)$.",
+    "type": "multiple_choice",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T01:34:26.833Z",
+    "updatedAt": "2026-12-26T01:34:26.833Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2023_2_q2",
+    "examId": "exam_database_database_cuoi_ky_2023_2",
+    "documentId": "doc_database_database_cuoi_ky_2023_2",
+    "questionNumber": 2,
+    "text": "Lọc $\\sigma_{A < D}$: chỉ có $(1, b2, 4, 7)$ thỏa ($1 < 7$).",
+    "type": "multiple_choice",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T01:34:26.833Z",
+    "updatedAt": "2026-12-26T01:34:26.833Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2023_2_q3",
+    "examId": "exam_database_database_cuoi_ky_2023_2",
+    "documentId": "doc_database_database_cuoi_ky_2023_2",
+    "questionNumber": 3,
+    "text": "Chiếu $\\Pi_{AE}$ được $\\{(1, 4)\\}$.",
+    "type": "multiple_choice",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T01:34:26.833Z",
+    "updatedAt": "2026-12-26T01:34:26.833Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2023_2_q4",
+    "examId": "exam_database_database_cuoi_ky_2023_2",
+    "documentId": "doc_database_database_cuoi_ky_2023_2",
+    "questionNumber": 4,
+    "text": "Trừ $R_3$: $(1, 4)$ có trong $R_3$ nên kết quả là rỗng. (Nếu đề gốc in là $A \\ge D$ và $R_2$ là $(b4, 5, 6)$ như đề trước thì đáp án sẽ là `(A, E): (9, 5)`.) Câu hỏi #88c6da / #10a: Đảm bảo tính không thể chia cắt là tính chất nào của một giao dịch? - Tính cách ly *** Tính nguyên tố [ĐÁP ÁN ĐÚNG] *** - Tính bền vững - Tính nhất quán Câu hỏi #f94815: Cho CSDL: NhânViên (MaNV, TenNV, DiaChi, NamSinh, MaPh, MaCV), Phòng (MaPh, TenPh, DiaChi, Tel), CôngViệc (MaCV, TenCV, Cấp, KinhPhí). Chọn biểu diễn SQL: Đưa ra tên của các công việc có ít nhất 2 nhân viên có địa chỉ ở 'Hà Nội' thực hiện. *** SELECT TenCV FROM CôngViệc WHERE MaCV IN (SELECT MaCV FROM NhânViên WHERE DiaChi = 'Hà Nội' GROUP BY MaCV HAVING COUNT(MaNV) >= 2) [ĐÁP ÁN ĐÚNG] *** - SELECT TenCV FROM CôngViệc NATURAL JOIN NhânViên WHERE COUNT(MaNV) > 1 - SELECT TenCV FROM CôngViệc, NhânViên WHERE NhânViên.MaCV = CôngViệc.MaCV AND COUNT(MaNV) > 1 *** SELECT TenCV FROM CôngViệc WHERE MaCV IN (SELECT MaCV FROM NhânViên WHERE DiaChi = 'Hà Nội' GROUP BY MaCV HAVING COUNT(MaNV) > 1) [ĐÁP ÁN ĐÚNG] ***",
+    "type": "multiple_choice",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T01:34:26.833Z",
+    "updatedAt": "2026-12-26T01:34:26.833Z"
+  },
+  {
     "id": "exam_database_database_cuoi_ky_2024_1_q1",
     "examId": "exam_database_database_cuoi_ky_2024_1",
     "documentId": "doc_database_database_cuoi_ky_2024_1",
@@ -495,8 +675,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q2",
@@ -539,8 +719,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q3",
@@ -583,8 +763,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q4",
@@ -627,8 +807,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q5",
@@ -664,8 +844,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q6",
@@ -708,8 +888,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q7",
@@ -752,8 +932,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q8",
@@ -796,8 +976,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q9",
@@ -840,8 +1020,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q10",
@@ -884,8 +1064,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q11",
@@ -928,8 +1108,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q12",
@@ -972,8 +1152,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q13",
@@ -1016,8 +1196,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q14",
@@ -1053,8 +1233,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q15",
@@ -1097,8 +1277,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q16",
@@ -1141,8 +1321,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q17",
@@ -1185,8 +1365,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q18",
@@ -1229,8 +1409,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q19",
@@ -1273,8 +1453,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q20",
@@ -1317,8 +1497,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q21",
@@ -1361,8 +1541,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q22",
@@ -1398,8 +1578,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q23",
@@ -1442,8 +1622,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q24",
@@ -1486,8 +1666,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q25",
@@ -1530,8 +1710,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q26",
@@ -1574,8 +1754,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q27",
@@ -1618,8 +1798,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q28",
@@ -1662,8 +1842,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q29",
@@ -1706,8 +1886,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q30",
@@ -1750,8 +1930,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q31",
@@ -1794,8 +1974,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q32",
@@ -1838,8 +2018,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q33",
@@ -1882,8 +2062,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q34",
@@ -1926,8 +2106,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q35",
@@ -1970,8 +2150,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q36",
@@ -2014,8 +2194,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q37",
@@ -2058,8 +2238,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q38",
@@ -2102,8 +2282,1768 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-25T04:12:23.632Z",
-    "updatedAt": "2026-12-25T04:12:23.632Z"
+    "createdAt": "2026-12-25T04:13:24.350Z",
+    "updatedAt": "2026-12-25T04:13:24.350Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q1",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 1,
+    "text": "Cho cơ sở dữ liệu gồm các quan hệ: `Khoa(MaKhoa, TenKhoa)`; `Lop(MaLop, TenLop, MaKhoa)`; `SinhVien(MaSV, HoTen, NgaySinh, MaLop)`; `DangKy(MaSV, MaMH, Hocky, NamHoc, Diem)`. Chọn câu lệnh SQL đúng để cập nhật mã lớp từ `'IT01A1'` sang `'IT01A2'` cho sinh viên có mã `'SV001'`. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q1_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q1",
+        "label": "A",
+        "text": "UPDATE Lop SET MaLop = 'IT01A2' WHERE MaSV = 'SV001';",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q1_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q1",
+        "label": "B",
+        "text": "UPDATE SinhVien SET Lop = 'IT01A2' WHERE MaSV = 'SV001';",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q1_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q1",
+        "label": "C",
+        "text": "UPDATE SinhVien sv JOIN Lop l ON sv.MaLop = l.MaLop SET sv.MaLop = 'IT01A2' WHERE sv.MaSV = 'SV001';",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q1_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q1",
+        "label": "D",
+        "text": "UPDATE SinhVien SET MaLop = 'IT01A2' WHERE MaSV = 'SV001';",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q2",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 2,
+    "text": "Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu lệnh SQL đúng để liệt kê mã sinh viên và họ tên các sinh viên thuộc khoa có tên `'CNTT'`. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q2_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q2",
+        "label": "A",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN Khoa k ON sv.MaKhoa = k.MaKhoa WHERE k.TenKhoa = N'CNTT';",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q2_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q2",
+        "label": "B",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN Lop l ON sv.MaLop = l.MaLop JOIN Khoa k ON l.MaKhoa = k.MaKhoa WHERE k.TenKhoa = N'CNTT';",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q2_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q2",
+        "label": "C",
+        "text": "SELECT MaSV, HoTen FROM SinhVien WHERE MaKhoa IN (SELECT MaKhoa FROM Khoa WHERE TenKhoa = N'CNTT');",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q2_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q2",
+        "label": "D",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM Khoa k JOIN DangKy dk ON k.MaKhoa = dk.MaKhoa JOIN SinhVien sv ON dk.MaSV = sv.MaSV WHERE k.TenKhoa = N'CNTT';",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q3",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 3,
+    "text": "Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu lệnh SQL đúng để xóa sinh viên `'SV001'` mà không vi phạm khóa ngoại (không dùng `ON DELETE CASCADE`). (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q3_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q3",
+        "label": "A",
+        "text": "DELETE FROM SinhVien WHERE MaSV = 'SV001';",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q3_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q3",
+        "label": "B",
+        "text": "DELETE FROM DangKy WHERE MaSV = 'SV001';",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q3_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q3",
+        "label": "C",
+        "text": "DELETE SinhVien FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE sv.MaSV = 'SV001';",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q3_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q3",
+        "label": "D",
+        "text": "DELETE FROM DangKy WHERE MaSV = 'SV001'; DELETE FROM SinhVien WHERE MaSV = 'SV001';",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q4",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 4,
+    "text": "Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để đếm số sinh viên của từng khoa (trả về `MaKhoa`, `TenKhoa`, `SoSV`). (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q4_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q4",
+        "label": "A",
+        "text": "SELECT k.MaKhoa, k.TenKhoa, COUNT(*) AS SoSV FROM Khoa k JOIN SinhVien sv ON k.MaKhoa = sv.MaKhoa GROUP BY k.MaKhoa, k.TenKhoa;",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q4_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q4",
+        "label": "B",
+        "text": "SELECT k.MaKhoa, k.TenKhoa, COUNT(*) AS SoSV FROM Khoa k JOIN Lop l ON k.MaKhoa = l.MaKhoa JOIN SinhVien sv ON sv.MaLop = l.MaLop GROUP BY k.MaKhoa, k.TenKhoa;",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q4_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q4",
+        "label": "C",
+        "text": "SELECT k.MaKhoa, k.TenKhoa, COUNT(sv.MaSV) AS SoSV FROM Khoa k, Lop l, SinhVien sv WHERE k.MaKhoa = sv.MaKhoa AND sv.MaLop = l.MaLop GROUP BY k.MaKhoa;",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q4_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q4",
+        "label": "D",
+        "text": "SELECT MaKhoa, TenKhoa, COUNT(MaSV) AS SoSV FROM Khoa GROUP BY MaKhoa, TenKhoa;",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q5",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 5,
+    "text": "Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để liệt kê `MaSV`, `HoTen` của sinh viên chưa đăng ký môn nào (không có bản ghi trong `DangKy`). (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q5_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q5",
+        "label": "A",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE sv.MaSV NOT IN (SELECT MaSV FROM DangKy);",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q5_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q5",
+        "label": "B",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.MaSV IS NULL;",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q5_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q5",
+        "label": "C",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE EXISTS (SELECT 1 FROM DangKy dk WHERE dk.MaSV = sv.MaSV);",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q5_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q5",
+        "label": "D",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM DangKy dk RIGHT JOIN SinhVien sv ON dk.MaSV = sv.MaSV WHERE dk.MaSV IS NULL;",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q6",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 6,
+    "text": "Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để liệt kê `MaSV`, `HoTen` của sinh viên đăng ký ít nhất 2 môn trong cùng học kỳ 1 năm 2024. (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q6_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q6",
+        "label": "A",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.HocKy = 1 AND dk.NamHoc = 2024 GROUP BY sv.MaSV, sv.HoTen HAVING COUNT(*) >= 2;",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q6_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q6",
+        "label": "B",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE sv.MaSV IN (SELECT MaSV FROM DangKy WHERE Hocky = 1 OR NamHoc = 2024 GROUP BY MaSV HAVING COUNT(*) >= 2);",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q6_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q6",
+        "label": "C",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.HocKy = 1 AND dk.NamHoc = 2024 HAVING COUNT(*) >= 2;",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q6_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q6",
+        "label": "D",
+        "text": "SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE NOT EXISTS (SELECT 1 FROM DangKy dk WHERE dk.MaSV = sv.MaSV AND dk.HocKy = 1 AND dk.NamHoc = 2024 GROUP BY dk.MaSV HAVING COUNT(*) >= 2);",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q7",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 7,
+    "text": "Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để thêm bản ghi đăng ký cho sinh viên `'SV001'` học môn `'DB1001'` học kỳ 1 năm 2024 với điểm chưa có (`NULL`). (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q7_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q7",
+        "label": "A",
+        "text": "INSERT INTO DangKy VALUES ('SV001', 'DB1001', 1, 2024);",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q7_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q7",
+        "label": "B",
+        "text": "INSERT INTO DangKy(MaSV, MaMon, Hocky, NamHoc) VALUES ('SV001', 'DB1001', 1, 2024, NULL);",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q7_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q7",
+        "label": "C",
+        "text": "INSERT INTO DangKy(MaSV, MaMon, Hocky, NamHoc, Diem) VALUES ('SV001', 'DB1001', 1, NULL, 2024);",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q7_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q7",
+        "label": "D",
+        "text": "INSERT INTO DangKy(MaSV, MaMon, Hocky, NamHoc, Diem) VALUES ('SV001', 'DB1001', 1, 2024, NULL);",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q8",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 8,
+    "text": "Phát biểu nào sau đây là SAI về khóa ngoài (foreign key)? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q8_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q8",
+        "label": "A",
+        "text": "Một bảng có thể có nhiều khóa ngoài.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q8_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q8",
+        "label": "B",
+        "text": "Giá trị khóa ngoài có thể NULL nếu thuộc tính cho phép NULL.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q8_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q8",
+        "label": "C",
+        "text": "Thuộc tính tham gia khóa ngoài không được phép đồng thời thuộc khóa chính của chính bảng đó.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q8_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q8",
+        "label": "D",
+        "text": "Khóa ngoài tham chiếu đến khóa chính hoặc khóa ứng viên (candidate key) của bảng được tham chiếu.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q9",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 9,
+    "text": "Cho cơ sở dữ liệu: `Lop(MaLop, TenLop)`, `SinhVien(MaSV, HoTen, MaLop)`, `Diem(MaSV, MaMH, DiemSo)`. Biểu thức đại số quan hệ mô tả: \"Liệt kê `TenLop` của những sinh viên có `HoTen = 'Tran Minh'` và `DiemSo >= 9`\" (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q9_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q9",
+        "label": "A",
+        "text": "$\\Pi_{\\text{TenLop}}(\\sigma_{\\text{HoTen}='\\text{Tran Minh}'}(\\text{SinhVien}) \\bowtie \\sigma_{\\text{DiemSo} \\ge 9}(\\text{Diem}) \\bowtie \\text{Lop})$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q9_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q9",
+        "label": "B",
+        "text": "$\\Pi_{\\text{TenLop}}(\\sigma_{\\text{HoTen}='\\text{Tran Minh}'}(\\text{Lop}) \\bowtie \\text{SinhVien} \\bowtie \\sigma_{\\text{DiemSo} \\ge 9}(\\text{Diem}))$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q9_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q9",
+        "label": "C",
+        "text": "$\\Pi_{\\text{TenLop}}(\\sigma_{\\text{HoTen}='\\text{Tran Minh}'}(\\Pi_{\\text{HoTen}}(\\text{SinhVien})) \\bowtie \\text{Diem} \\bowtie \\text{Lop})$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q9_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q9",
+        "label": "D",
+        "text": "$\\Pi_{\\text{TenLop}}(\\sigma_{\\text{HoTen}='\\text{Tran Minh}'}(\\text{SinhVien}) \\bowtie_{\\text{MaSV}} \\sigma_{\\text{DiemSo} \\ge 9}(\\text{Diem}) \\bowtie_{\\text{MaLop}} \\text{Lop})$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q10",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 10,
+    "text": "Cho hai quan hệ `DangKy` và `TroGiang`: Quan hệ `DangKy`: $$\\begin{array}{c|c|c} \\text{MaSV} & \\text{MaMH} & \\text{NamHoc} \\\\ \\hline \\text{1} & \\text{'DB'} & \\text{2024} \\\\ \\text{1} & \\text{'OS'} & \\text{2024} \\\\ \\text{2} & \\text{'DB'} & \\text{2024} \\\\ \\text{2} & \\text{'DB'} & \\text{2023} \\\\ \\text{3} & \\text{'DB'} & \\text{2024} \\end{array}$$ Quan hệ `TroGiang`: $$\\begin{array}{c|c} \\text{MaSV} & \\text{MaMH} \\\\ \\hline \\text{1} & \\text{'DB'} \\\\ \\text{3} & \\text{'DB'} \\\\ \\text{4} & \\text{'DB'} \\\\ \\text{2} & \\text{'OS'} \\end{array}$$ Tính kết quả của $\\Pi_{\\text{MaSV}}(\\sigma_{\\text{NamHoc}=2024}(\\text{DangKy})) \\cup \\Pi_{\\text{MaSV}}(\\sigma_{\\text{MaMH}='\\text{DB}'}(\\text{TroGiang}))$: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q10_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q10",
+        "label": "A",
+        "text": "$(\\text{MaSV}): (1), (2), (3)$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q10_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q10",
+        "label": "B",
+        "text": "$(\\text{MaSV}): (1), (3)$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q10_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q10",
+        "label": "C",
+        "text": "$(\\text{MaSV}): (2), (4)$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q10_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q10",
+        "label": "D",
+        "text": "$(\\text{MaSV}): (1), (2), (3), (4)$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q11",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 11,
+    "text": "Trong câu lệnh tạo bảng sau, lỗi cú pháp nằm ở đâu?\n```sql\nCREATE TABLE DonHang (\nMaDH INT PRIMARY KEY,\nNgayDat DATE NOT NULL;\nMaKH CHAR(8)\n);\n```\n(Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q11_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q11",
+        "label": "A",
+        "text": "Thiếu dấu phẩy giữa các khai báo cột",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q11_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q11",
+        "label": "B",
+        "text": "Thiếu NOT NULL cho MaKH",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q11_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q11",
+        "label": "C",
+        "text": "Không có lỗi",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q11_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q11",
+        "label": "D",
+        "text": "Dấu chấm phẩy sau khai báo cột NgayDat",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q12",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 12,
+    "text": "Cho cây toán tử sau. Biểu thức đúng với cây trên là: (Select one) ![Exam diagram](/exams/Database/images/query_tree_q34.svg)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q12_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q12",
+        "label": "A",
+        "text": "$\\sigma_{\\text{Price} \\ge 200}(\\Pi_{\\text{ProductName, Price}}(\\text{Product} \\bowtie_{\\text{SupplierID}} \\text{Supplier}))$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q12_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q12",
+        "label": "B",
+        "text": "$\\Pi_{\\text{ProductName, Price}}(\\sigma_{\\text{Price} \\ge 200}(\\text{Product} \\bowtie_{\\text{SupplierID}} \\text{Supplier}))$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q12_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q12",
+        "label": "C",
+        "text": "$\\Pi_{\\text{ProductName, Price}}(\\text{Product} \\bowtie_{\\text{SupplierID}} \\sigma_{\\text{Price} \\ge 200}(\\text{Supplier}))$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q12_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q12",
+        "label": "D",
+        "text": "$\\sigma_{\\text{Price} \\ge 200}(\\text{Product}) \\bowtie_{\\text{SupplierID}} \\Pi_{\\text{ProductName, Price}}(\\text{Supplier})$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q13",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 13,
+    "text": "Cho sơ đồ ER sau. Chuyển sơ đồ sang mô hình quan hệ: (Select one) ![Exam diagram](/exams/Database/images/erd_q23.svg)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q13_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q13",
+        "label": "A",
+        "text": "SinhVien(MaSV, HoTen), MonHoc(MaMH, TenMH), DangKy(MaSV, MaMH, Diem)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q13_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q13",
+        "label": "B",
+        "text": "SinhVien(MaSV, HoTen, MaMH), MonHoc(MaMH, TenMH)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q13_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q13",
+        "label": "C",
+        "text": "SinhVien(MaSV, HoTen), MonHoc(MaMH, TenMH, MaSV), DangKy(Diem)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q13_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q13",
+        "label": "D",
+        "text": "SinhVien(MaSV, HoTen, Diem), MonHoc(MaMH, TenMH)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q14",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 14,
+    "text": "Cho bảng `Employee(Id, Name, Dept)` với `Id` kiểu `INT IDENTITY(1,1)`. Lệnh thêm dữ liệu hợp lệ là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q14_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q14",
+        "label": "A",
+        "text": "INSERT INTO Employee VALUES ('Lan', 'HR');",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q14_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q14",
+        "label": "B",
+        "text": "INSERT INTO Employee (Name, Dept) VALUES ('Lan', 'HR');",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q14_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q14",
+        "label": "C",
+        "text": "INSERT INTO Employee(Id, Name, Dept) VALUES (1, 'Lan', 'HR');",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q14_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q14",
+        "label": "D",
+        "text": "INSERT INTO Employee(Dept, Name) VALUES ('Lan');",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q15",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 15,
+    "text": "Truy vấn trả về tên và tuổi hiện tại của nhân viên (tuổi = năm hiện tại - `NamSinh`): (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q15_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q15",
+        "label": "A",
+        "text": "SELECT TenNV, YEAR(NamSinh) AS Tuoi FROM NhanVien;",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q15_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q15",
+        "label": "B",
+        "text": "SELECT TenNV, NamSinh - YEAR(GETDATE()) AS Tuoi FROM NhanVien;",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q15_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q15",
+        "label": "C",
+        "text": "SELECT TenNV, YEAR(GETDATE()) - NamSinh AS Tuoi FROM NhanVien;",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q15_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q15",
+        "label": "D",
+        "text": "SELECT TenNV, DATEPART(GETDATE()) - NamSinh AS Tuoi FROM NhanVien;",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q16",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 16,
+    "text": "Truy vấn tên nhân viên làm việc ở phòng `'Kỹ Thuật'` và làm công việc `'Giám sát'`: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q16_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q16",
+        "label": "A",
+        "text": "SELECT TenNV FROM NhanVien, PhongBan, CongViec WHERE NhanVien.MaPhong = PhongBan.MaPhong AND NhanVien.MaCV = CongViec.MaCV AND TenPhong = 'Kỹ Thuật' AND TenCV = 'Giám sát';",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q16_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q16",
+        "label": "B",
+        "text": "SELECT TenNV FROM NhanVien WHERE TenPhong = 'Kỹ Thuật' AND TenCV = 'Giám sát';",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q16_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q16",
+        "label": "C",
+        "text": "SELECT TenNV FROM PhongBan JOIN CongViec WHERE TenPhong = 'Kỹ Thuật';",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q16_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q16",
+        "label": "D",
+        "text": "SELECT TenNV FROM CongViec WHERE TenCV = 'Giám sát';",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q17",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 17,
+    "text": "Tìm tên các phòng không có nhân viên nào có địa chỉ ở `'Đà Nẵng'`: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q17_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q17",
+        "label": "A",
+        "text": "SELECT TenPhong FROM PhongBan WHERE MaPhong NOT IN (SELECT MaPhong FROM NhanVien WHERE DiaChi LIKE 'Đà Nẵng');",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q17_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q17",
+        "label": "B",
+        "text": "SELECT TenPhong FROM PhongBan WHERE MaPhong IN (SELECT MaPhong FROM NhanVien WHERE DiaChi = 'Đà Nẵng');",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q17_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q17",
+        "label": "C",
+        "text": "SELECT TenPhong FROM NhanVien WHERE DiaChi <> 'Đà Nẵng';",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q17_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q17",
+        "label": "D",
+        "text": "SELECT TenPhong FROM PhongBan NATURAL JOIN NhanVien WHERE DiaChi <> 'Đà Nẵng';",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q18",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 18,
+    "text": "Cho sơ đồ ER sau. Nhận xét nào hợp lý nhất? (Select one) ![Exam diagram](/exams/Database/images/erd_q22.svg)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q18_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q18",
+        "label": "A",
+        "text": "Không cần liên kết \"Lập\" vì Hóa đơn không liên quan đến Khách hàng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q18_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q18",
+        "label": "B",
+        "text": "Hóa đơn nên là thuộc tính đa trị của Khách hàng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q18_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q18",
+        "label": "C",
+        "text": "Sơ đồ đúng chuẩn, không có lỗi",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q18_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q18",
+        "label": "D",
+        "text": "Thuộc tính MãKH gắn vào thực thể Hóa đơn là dư thừa",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q19",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 19,
+    "text": "Cho $R(A, B, C)$ và $S(B, D)$, $E = \\Pi_{A, D}(\\sigma_{C > 10}(R * S))$. Biểu thức tương đương với $E$: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q19_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q19",
+        "label": "A",
+        "text": "$\\Pi_{A, D}((\\sigma_{C > 10}(R)) * S)$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q19_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q19",
+        "label": "B",
+        "text": "$\\Pi_{A, D}(R * \\sigma_{C > 10}(S))$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q19_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q19",
+        "label": "C",
+        "text": "$\\sigma_{C > 10}(\\Pi_{A, D}(R * S))$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q19_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q19",
+        "label": "D",
+        "text": "$\\Pi_{A, D}(\\sigma_{C > 10}(R) \\cap S)$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q20",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 20,
+    "text": "Trong ER: Sinh Viên `(1:N)` — Đăng Ký — `(N:1)` Lớp. Ý nghĩa đúng là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q20_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q20",
+        "label": "A",
+        "text": "Mỗi sinh viên đăng ký đúng 1 lớp, mỗi lớp có nhiều sinh viên đăng ký",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q20_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q20",
+        "label": "B",
+        "text": "Mỗi sinh viên đăng ký nhiều lớp, mỗi lớp có nhiều sinh viên đăng ký",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q20_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q20",
+        "label": "C",
+        "text": "Mỗi lớp chỉ có 1 sinh viên đăng ký",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q20_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q20",
+        "label": "D",
+        "text": "Không biểu diễn được đăng ký học",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q21",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 21,
+    "text": "Cho $R(ABCDE)$, $F = \\{AB \\rightarrow E, BC \\rightarrow D, A \\rightarrow C\\}$. Có thể suy ra phụ thuộc hàm nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q21_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q21",
+        "label": "A",
+        "text": "$AB \\rightarrow D$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q21_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q21",
+        "label": "B",
+        "text": "$C \\rightarrow E$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q21_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q21",
+        "label": "C",
+        "text": "$B \\rightarrow A$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q21_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q21",
+        "label": "D",
+        "text": "$D \\rightarrow A$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q22",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 22,
+    "text": "Cho 3 quan hệ $r(A, B, C)$, $s(D, E, C)$, $t(D, E)$ như sau: Quan hệ $r$: $$\\begin{array}{c|c|c} \\text{r.A} & \\text{r.B} & \\text{r.C} \\\\ \\hline \\text{1} & \\text{2} & \\text{5} \\\\ \\text{2} & \\text{3} & \\text{5} \\\\ \\text{3} & \\text{4} & \\text{6} \\end{array}$$ Quan hệ $s$: $$\\begin{array}{c|c|c} \\text{s.D} & \\text{s.E} & \\text{s.C} \\\\ \\hline \\text{7} & \\text{8} & \\text{5} \\\\ \\text{9} & \\text{10} & \\text{5} \\\\ \\text{7} & \\text{8} & \\text{6} \\end{array}$$ Quan hệ $t$: $$\\begin{array}{c|c} \\text{t.D} & \\text{t.E} \\\\ \\hline \\text{7} & \\text{8} \\\\ \\text{9} & \\text{10} \\end{array}$$ Kết quả của $(r * s) \\div t$ là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q22_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q22",
+        "label": "A",
+        "text": "$(A, B, C) = (1, 2, 5)$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q22_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q22",
+        "label": "B",
+        "text": "$(A, B, C) = (3, 4, 6)$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q22_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q22",
+        "label": "C",
+        "text": "$(A, B, C) = (1, 2, 5), (2, 3, 5)$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q22_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q22",
+        "label": "D",
+        "text": "$(A, B, C) = (1, 2, 5), (2, 3, 5), (3, 4, 6)$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q23",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 23,
+    "text": "Cho `MedicalVisit(patientID, name, addr, date, time, doctorID, doctorName, note)` với $F = \\{patientID \\rightarrow name, addr;\\; doctorID \\rightarrow doctorName;\\; patientID, date, time \\rightarrow doctorID, note\\}$. Tập lược đồ đạt 3NF là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q23_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q23",
+        "label": "A",
+        "text": "Không tách, vẫn ở dạng 3NF",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q23_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q23",
+        "label": "B",
+        "text": "Visit(patientID, date, time, doctorID, note), Patient(patientID, name, addr), Doctor(doctorID, doctorName)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q23_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q23",
+        "label": "C",
+        "text": "Patient(patientID, name, addr, date, time), Doctor(doctorID, doctorName, note)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q23_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q23",
+        "label": "D",
+        "text": "Visit(patientID, date, time, doctorID, doctorName, note), Patient(patientID, name, addr)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q24",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 24,
+    "text": "Cho $r(ABCDEF)$, $G = \\{AB \\rightarrow C, C \\rightarrow B, ABD \\rightarrow E, F \\rightarrow A\\}$, với các lược đồ con $r_1(BC), r_2(AC), r_3(ABDE), r_4(ABDF)$. Cặp phép tách không mất mát thông tin là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q24_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q24",
+        "label": "A",
+        "text": "$r_1, r_2$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q24_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q24",
+        "label": "B",
+        "text": "$r_3, r_4$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q24_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q24",
+        "label": "C",
+        "text": "...",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q24_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q24",
+        "label": "D",
+        "text": "$r_1, r_2, r_3$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q25",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 25,
+    "text": "Khẳng định đúng về 2NF: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q25_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q25",
+        "label": "A",
+        "text": "Trong 2NF, mọi thuộc tính không khóa phụ thuộc đầy đủ vào khóa chính",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q25_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q25",
+        "label": "B",
+        "text": "Trong 2NF, tồn tại thuộc tính không khóa phụ thuộc bộ phận vào khóa chính",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q25_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q25",
+        "label": "C",
+        "text": "Trong 2NF, không có phụ thuộc bắc cầu",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q25_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q25",
+        "label": "D",
+        "text": "2NF mạnh hơn BCNF",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q26",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 26,
+    "text": "Cho $R(A, B, C, D, E)$, $F = \\{AB \\rightarrow E, E \\rightarrow C, AC \\rightarrow D, D \\rightarrow B\\}$. Tập khóa tối thiểu là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q26_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q26",
+        "label": "A",
+        "text": "$\\{AB, AC\\}$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q26_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q26",
+        "label": "B",
+        "text": "$\\{AB, AC, AD\\}$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q26_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q26",
+        "label": "C",
+        "text": "$\\{AB, AC, AD, AE\\}$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q26_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q26",
+        "label": "D",
+        "text": "$\\{AC, AE\\}$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q27",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 27,
+    "text": "Trigger `AFTER INSERT` trên `dbo.SinhVien` ghi vào `dbo.AuditLog`. Sau khi chạy `INSERT ('SV0004', N'Phạm Dũng', 9.10)`: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q27_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q27",
+        "label": "A",
+        "text": "Trigger chỉ chạy nếu INSERT 1 dòng; nếu INSERT nhiều dòng thì không chạy.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q27_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q27",
+        "label": "B",
+        "text": "Trigger chạy trước INSERT nên inserted sẽ rỗng.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q27_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q27",
+        "label": "C",
+        "text": "Trigger chạy sau INSERT và sẽ thêm 1 dòng vào AuditLog với Action = 'INSERT', MaSV = 'SV0004', NewDiemTB = 9.10.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q27_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q27",
+        "label": "D",
+        "text": "Trigger tạo đúng 1 dòng log nhưng MaSV sẽ NULL vì không truy cập được inserted.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q28",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 28,
+    "text": "Câu lệnh để `uA` xem bảng `KhachHang` và được cấp lại quyền cho người khác: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q28_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q28",
+        "label": "A",
+        "text": "GRANT SELECT KhachHang TO uA;",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q28_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q28",
+        "label": "B",
+        "text": "GRANT VIEW ON KhachHang TO uA WITH GRANT OPTION;",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q28_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q28",
+        "label": "C",
+        "text": "GRANT SELECT ON KhachHang TO PUBLIC;",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q28_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q28",
+        "label": "D",
+        "text": "GRANT SELECT ON KhachHang TO uA WITH GRANT OPTION;",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q29",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 29,
+    "text": "Biện pháp tăng hiệu quả tổng thể khi thiết kế giao dịch: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q29_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q29",
+        "label": "A",
+        "text": "Giảm phạm vi và thời gian giữ khóa (lock)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q29_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q29",
+        "label": "B",
+        "text": "Đặt nhập liệu người dùng bên trong transaction",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q29_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q29",
+        "label": "C",
+        "text": "Luôn dùng mức SERIALIZABLE",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q29_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q29",
+        "label": "D",
+        "text": "Đọc/ghi càng nhiều bản ghi càng tốt trong transaction",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q30",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 30,
+    "text": "Thu hồi quyền `SELECT` từ `u1` và từ các người dùng khác mà `u1` đã cấp quyền: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q30_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q30",
+        "label": "A",
+        "text": "REVOKE SELECT ON KhachHang FROM u1 WITH GRANT OPTION;",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q30_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q30",
+        "label": "B",
+        "text": "DENY SELECT ON KhachHang TO u1;",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q30_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q30",
+        "label": "C",
+        "text": "REVOKE SELECT ON KhachHang FROM u1 CASCADE;",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q30_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q30",
+        "label": "D",
+        "text": "REMOVE SELECT ON KhachHang FROM u1;",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q31",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 31,
+    "text": "Cho $U = \\{A, B, C, D, E, G, H\\}$, $F = \\{AB \\rightarrow CD, ABC \\rightarrow GH, AD \\rightarrow EG\\}$. Tập PTH nào KHÔNG thể suy diễn từ $F$? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q31_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q31",
+        "label": "A",
+        "text": "$\\{AB \\rightarrow C, AB \\rightarrow D, AB \\rightarrow G, AB \\rightarrow H\\}$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q31_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q31",
+        "label": "B",
+        "text": "$\\{AB \\rightarrow D, AB \\rightarrow G, AD \\rightarrow E, AD \\rightarrow G\\}$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q31_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q31",
+        "label": "C",
+        "text": "$\\{AD \\rightarrow A, AD \\rightarrow D, AD \\rightarrow E, AD \\rightarrow G\\}$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q31_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q31",
+        "label": "D",
+        "text": "$\\{AB \\rightarrow G, AB \\rightarrow H, AD \\rightarrow G, AD \\rightarrow H\\}$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q32",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 32,
+    "text": "Cho $U = \\{A, B, C, D, E\\}$, $F = \\{AB \\rightarrow C, BC \\rightarrow D, CD \\rightarrow B, B \\rightarrow A, A \\rightarrow DE\\}$. Tập nào KHÔNG phải là khóa của $R(U)$? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q32_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q32",
+        "label": "A",
+        "text": "$AB$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q32_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q32",
+        "label": "B",
+        "text": "$BC$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q32_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q32",
+        "label": "C",
+        "text": "$CD$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q32_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q32",
+        "label": "D",
+        "text": "$AD$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q33",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 33,
+    "text": "Cho $U = \\{A, B, C, D, E, G\\}$, $F = \\{AC \\rightarrow BD, ACD \\rightarrow EG, AD \\rightarrow EG\\}$. Tập PTH nào có thể suy diễn ra $F$? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q33_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q33",
+        "label": "A",
+        "text": "$G_1 = \\{AC \\rightarrow BD, ACD \\rightarrow EG, AD \\rightarrow EG\\}$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q33_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q33",
+        "label": "B",
+        "text": "$G_2 = \\{AC \\rightarrow BDE, AD \\rightarrow EG\\}$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q33_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q33",
+        "label": "C",
+        "text": "$G_3 = \\{AC \\rightarrow BD, ACD \\rightarrow EG, ABD \\rightarrow EG\\}$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q33_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q33",
+        "label": "D",
+        "text": "$G_4 = \\{AC \\rightarrow BDE, ABD \\rightarrow EG\\}$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q34",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 34,
+    "text": "Cho $U = \\{A, B, C, D, E, G, H\\}$, $F = \\{AC \\rightarrow BD, ACD \\rightarrow EG, AD \\rightarrow EG\\}$. Khóa tối thiểu của $R(U)$: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q34_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q34",
+        "label": "A",
+        "text": "$ACD$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q34_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q34",
+        "label": "B",
+        "text": "$ACDH$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q34_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q34",
+        "label": "C",
+        "text": "$ACH$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q34_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q34",
+        "label": "D",
+        "text": "$BDEG$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q35",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 35,
+    "text": "Cho $U = \\{A, B, C, D\\}$, phép tách $\\rho = (AB, ACD)$. Tập PTH nào thỏa mãn bảo toàn PTH và không mất mát thông tin? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q35_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q35",
+        "label": "A",
+        "text": "$F = \\{AB \\rightarrow C, BC \\rightarrow D\\}$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q35_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q35",
+        "label": "B",
+        "text": "$F = \\{AC \\rightarrow D, B \\rightarrow A, C \\rightarrow A\\}$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q35_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q35",
+        "label": "C",
+        "text": "$F = \\{A \\rightarrow C, C \\rightarrow D, D \\rightarrow A\\}$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q35_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q35",
+        "label": "D",
+        "text": "$F = \\{A \\rightarrow C, CD \\rightarrow B, C \\rightarrow D\\}$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q36",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 36,
+    "text": "Tạo view hiển thị nhân viên lương > 30 và tên phòng: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q36_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q36",
+        "label": "A",
+        "text": "CREATE VIEW V AS SELECT TenNV, Luong, TenPhong FROM NhanVien, PhongBan WHERE Luong > 30;",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q36_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q36",
+        "label": "B",
+        "text": "CREATE VIEW V AS SELECT TenNV, Luong, TenPhong FROM NhanVien JOIN PhongBan ON NhanVien.MaPhong = PhongBan.MaPhong WHERE Luong > 30;",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q36_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q36",
+        "label": "C",
+        "text": "CREATE VIEW V AS SELECT TenNV, Luong FROM NhanVien WHERE Luong > 30;",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q36_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q36",
+        "label": "D",
+        "text": "CREATE VIEW V AS SELECT * FROM NhanVien WHERE Luong > 30;",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q37",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 37,
+    "text": "Cho $R(ABCDEGHK)$, $F = \\{ABK \\rightarrow DG, AB \\rightarrow DK, BH \\rightarrow ACG, BEG \\rightarrow CK\\}$. Phụ thuộc hàm nào không thuộc phủ tối thiểu $F_c$ của $F$? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q37_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q37",
+        "label": "A",
+        "text": "$AB \\rightarrow G$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q37_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q37",
+        "label": "B",
+        "text": "$AB \\rightarrow K$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q37_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q37",
+        "label": "C",
+        "text": "$BEG \\rightarrow K$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q37_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q37",
+        "label": "D",
+        "text": "$BH \\rightarrow G$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q38",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 38,
+    "text": "Bảng `R(A1, A2, A3)` rất lớn. Truy vấn thường xuyên:\n```sql\nSELECT *\nFROM R\nWHERE A3 BETWEEN 100 AND 200;\n```\nGiải pháp hợp lý nhất: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q38_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q38",
+        "label": "A",
+        "text": "Đánh Index B-tree trên A3",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q38_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q38",
+        "label": "B",
+        "text": "Đánh Index hash trên A3",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q38_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q38",
+        "label": "C",
+        "text": "Không đánh index, dùng heap file",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q38_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q38",
+        "label": "D",
+        "text": "Chỉ đánh index khóa chính (A1, A2)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q39",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 39,
+    "text": "Phát biểu đúng nhất về clustered index trong SQL Server: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q39_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q39",
+        "label": "A",
+        "text": "Một bảng có thể có nhiều clustered index",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q39_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q39",
+        "label": "B",
+        "text": "Clustered index quyết định thứ tự lưu trữ vật lý của các dòng dữ liệu trong bảng theo key.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q39_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q39",
+        "label": "C",
+        "text": "Clustered index chỉ là cấu trúc logic, không liên quan vật lý lưu trữ.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q39_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q39",
+        "label": "D",
+        "text": "Clustered index chỉ được tạo trên khóa chính.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2025_1_q40",
+    "examId": "exam_database_database_cuoi_ky_2025_1",
+    "documentId": "doc_database_database_cuoi_ky_2025_1",
+    "questionNumber": 40,
+    "text": "Tính chất nào đảm bảo giao dịch không \"thấy\" trạng thái trung gian của giao dịch khác? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q40_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q40",
+        "label": "A",
+        "text": "Atomicity",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q40_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q40",
+        "label": "B",
+        "text": "Consistency",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q40_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q40",
+        "label": "C",
+        "text": "Isolation",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2025_1_q40_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2025_1_q40",
+        "label": "D",
+        "text": "Durability",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-26T01:43:23.704Z",
+    "updatedAt": "2026-12-26T01:43:23.704Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2025_2_q1",
@@ -17938,7 +19878,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "`mãlớp` là **khóa chính** của quan hệ `LỚP` (và là khóa ngoài của quan hệ `SV` tham chiếu tới `LỚP`), nên nói `mãlớp` là khóa ngoài của `LỚP` là sai.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q2": {
@@ -17950,7 +19890,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Bắt đầu với $X = \\{B, D, E\\}$. Áp dụng $B \\rightarrow C$ ta thu được $\\{B, C, D, E\\}$. Không còn phụ thuộc hàm nào bổ sung thêm thuộc tính mới (không có $A$), nên $(BDE)^+ = BCDE$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q3": {
@@ -17962,7 +19902,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định nghĩa 2NF: quan hệ đạt 1NF và **mọi thuộc tính không khóa** đều phải **phụ thuộc hàm đầy đủ** vào khóa chính (không phụ thuộc vào tập con thực sự của khóa). Ý (b) là điều kiện của 3NF.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q4": {
@@ -17974,7 +19914,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "1. Tách vế phải thành 1 thuộc tính: $\\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow E, CD \\rightarrow F\\}$.\n2. Rút gọn vế trái: vì $C \\rightarrow D$ nên $D$ dư trong $CD \\rightarrow E$ và $CD \\rightarrow F$, rút thành $C \\rightarrow E$ và $C \\rightarrow F$.\n3. Không còn phụ thuộc thừa => $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow E, C \\rightarrow F\\}$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q5": {
@@ -17986,7 +19926,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "\"Ít nhất 2 nhân viên\" tương ứng với `COUNT(MãNV) >= 2` hay `COUNT(MãNV) > 1` trong mệnh đề `HAVING` sau `GROUP BY MãCV`. Đáp án (a) dùng `> 2` (tức ít nhất 3), còn (b) đặt `COUNT` sai chỗ trong `WHERE` và thiếu điều kiện Hà Nội.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q6": {
@@ -17998,7 +19938,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Đối chiếu từng yêu cầu với Sơ đồ 1:\n- Mỗi mẫu xe sản xuất tại 1 phân xưởng, mỗi phân xưởng làm nhiều mẫu xe: `FACTORY (1) — makes — (m) MODEL`.\n- Mẫu xe lắp ráp từ nhiều linh kiện, mỗi linh kiện dùng cho nhiều mẫu xe: `MODEL (m) — Is-made-of — (m) PARTS`.\n- Mỗi linh kiện chỉ sản xuất tại 1 phân xưởng: `FACTORY (1) — produces — (m) PARTS` (Sơ đồ 2 thiếu liên kết này).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q7": {
@@ -18010,7 +19950,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Thuộc tính $A$ chỉ nằm trong $R_1$ và không thuộc tập chia $R_3(BC)$, nên có thể đẩy phép chọn $\\sigma_{A/11}$ vào thẳng $R_1$ trước khi kết nối với $R_2$ và chia cho $R_3$: $(\\sigma_{A/11}(R_1) * R_2) \\div R_3$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q8": {
@@ -18022,7 +19962,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Tính $(D)^+ = DEH$ (không chứa $G$), nên $D \\rightarrow G$ thậm chí không thuộc $F^+$, do đó chắc chắn không thuộc phủ tối thiểu $F_c$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q9": {
@@ -18034,7 +19974,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Một bảng có thể có 0, 1 hoặc nhiều khóa ngoài; khóa ngoài không bắt buộc nằm trong khóa chính và hoàn toàn có thể tự tham chiếu tới khóa chính của chính bảng đó (ví dụ `NhanVien.MaQuanLy` tham chiếu `NhanVien.MaNV`).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q10": {
@@ -18046,7 +19986,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Điều kiện `WHERE NOT EXISTS (SELECT * FROM Permission p WHERE Acc.AccID = p.AccID)` đúng khi tài khoản `Acc.AccID` **không có bất kỳ dòng nào** trong bảng `Permission`, tức là chưa từng được cấp quyền trên đối tượng nào.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q11": {
@@ -18058,7 +19998,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Tập thuộc tính của $S \\times T$ là $\\{A, B, C, D, E, G, H, K\\}$. Khi chia cho $R(A, B, C, D)$, tập thuộc tính kết quả là hiệu hai tập hợp: $\\{A,B,C,D,E,G,H,K\\} \\setminus \\{A,B,C,D\\} = \\{E, G, H, K\\}$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q12": {
@@ -18070,7 +20010,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Cú pháp chuẩn SQL để cập nhật dữ liệu là `UPDATE <tên_bảng> SET <cột> = <giá_trị> WHERE <điều_kiện>;`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q13": {
@@ -18082,7 +20022,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Tính bao đóng $(AB)^+$: dùng $AB \\rightarrow DE$ được $ABDE$; dùng $E \\rightarrow H$ được $ABDEH$. Vì không có $C$ nên không áp dụng được $CE \\rightarrow G$. Do $G \\notin (AB)^+$, phụ thuộc $AB \\rightarrow G$ không được dẫn xuất từ $F$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q14": {
@@ -18094,7 +20034,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Để tìm điểm cao nhất **trong học kỳ `'20152'`**, câu truy vấn con trong `ALL (...)` cũng phải lọc `WHERE Hocky = '20152'`. Đáp án (c) so sánh với điểm của tất cả mọi học kỳ nên sai nếu học kỳ khác có điểm cao hơn.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q15": {
@@ -18106,7 +20046,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Dùng truy vấn con tương quan (correlated subquery) với `COUNT(IDSanPham)` và điều kiện nối `WHERE IDHoaDon = HoaDon.IDHoaDon` nằm **bên trong** truy vấn con để đếm đúng số mặt hàng cho từng hóa đơn.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q16": {
@@ -18118,7 +20058,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Một bộ `Phim` (`MãPh` là khóa chính) có thể xuất hiện trong **nhiều** lượt `XemPhim` (`MãPh` là khóa ngoài), còn mỗi bản ghi `XemPhim` chỉ ứng với 1 `Phim` => liên kết **1 – nhiều** từ `Phim` sang `XemPhim`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q17": {
@@ -18130,7 +20070,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Hai thuộc tính $A, B$ không xuất hiện ở vế phải nào nên mọi khóa đều phải chứa $AB$. Tính $(AB)^+$: $AB \\rightarrow E$, $A \\rightarrow C$, $ABC \\rightarrow D$ => $(AB)^+ = ABCDE = R$. Vậy $AB$ là khóa tối thiểu.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q18": {
@@ -18142,7 +20082,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Khóa duy nhất của $R$ là $AB$. Thuộc tính không khóa $C$ phụ thuộc bộ phận vào tập con thực sự của khóa ($A \\rightarrow C$ và $B \\rightarrow C$), nên vi phạm 2NF. Vì mọi thuộc tính đều nguyên tố nên đạt cao nhất là **1NF**.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q19": {
@@ -18154,7 +20094,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Xuất phát từ $ABGE$: dùng $A \\rightarrow CD$ được $ABCDEG$; dùng $BC \\rightarrow IH$ được $ABCDEGHI$ (tức $BGACDEIH$).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q20": {
@@ -18166,7 +20106,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Từ phủ tối thiểu $\\{A \\rightarrow B, A \\rightarrow C, CD \\rightarrow E\\}$ tạo $r_1(ABC), r_2(CDE)$. Khóa tối thiểu của $S$ là $AD$ (vì $A, D$ không có ở vế phải và $(AD)^+ = ABCDE$). Bổ sung thêm $r_3(AD)$ để đảm bảo tách không mất mát thông tin.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q21": {
@@ -18178,7 +20118,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "$R \\setminus S$ là phần thuộc $R$ nhưng không thuộc $S$. Lấy $R$ trừ đi phần đó ($R \\setminus (R \\setminus S)$) sẽ giữ lại đúng phần vừa thuộc $R$ vừa thuộc $S$, tức $R \\cap S$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q22": {
@@ -18190,7 +20130,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Kiểm tra điều kiện $R.B > S.E$ với từng dòng của $R$ (chỉ cần giữ cột $(A, E)$):\n- $(A=1, B=5)$: không có $S.E < 5$.\n- $(A=9, B=9)$: lớn hơn $S.E = 5$ và $S.E = 8$ => cho $(9, 5)$ và $(9, 8)$.\n- $(A=6, B=5)$: không có $S.E < 5$.\n- $(A=2, B=8)$: lớn hơn $S.E = 5$ => cho $(2, 5)$.\nKết quả: $(9, 5), (9, 8), (2, 5)$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q23": {
@@ -18202,7 +20142,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "1. $R_1 * R_2$ (nối theo $B, E$) cho 3 bộ $(A,B,E,D)$: $(1,b2,4,7)$, $(9,b4,5,6)$, $(7,b7,6,1)$.\n2. Lọc $\\sigma_{A \\ge D}$: giữ $(9,b4,5,6)$ và $(7,b7,6,1)$ (loại $1 < 7$).\n3. Chiếu $\\Pi_{AE}$ được $\\{(9, 5), (7, 6)\\}$.\n4. Trừ $R_3$: loại $(7, 6)$ vì có trong $R_3$ => còn lại duy nhất $(9, 5)$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q24": {
@@ -18214,7 +20154,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Mức trong mô tả cách tổ chức lưu trữ vật lý trên đĩa (tệp, chỉ mục, cấu trúc dữ liệu) — chi tiết này được ẩn khỏi người dùng cuối nhờ tính độc lập dữ liệu vật lý.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q25": {
@@ -18226,7 +20166,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Vế trái `(SELECT count(DA) FROM DuAn)` là tổng số dự án hiện có; vế phải đếm số dự án mà nhân viên đó tham gia. Hai số bằng nhau nghĩa là nhân viên đó tham gia **tất cả các dự án** (phép chia trong SQL).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q26": {
@@ -18238,7 +20178,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "$(AB)_G^+ = ABCDEF$ (từ $AB \\rightarrow CD, D \\rightarrow EF$), nhưng $(E)_G^+ = E$ không suy ra được $E \\rightarrow F \\in F$. Do đó cần bổ sung $E \\rightarrow F$ vào $G$ để $F \\equiv G$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q27": {
@@ -18250,7 +20190,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "**Tính nhất quán (Consistency)** đảm bảo giao dịch luôn đưa CSDL từ một trạng thái hợp lệ (thỏa mọi ràng buộc toàn vẹn) sang một trạng thái hợp lệ khác.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q28": {
@@ -18262,7 +20202,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Số bản ghi của phép kết nối tự nhiên $R * S$ nằm trong đoạn $[0, n \\cdot m]$ (tối thiểu 0 nếu không có bộ nào khớp, tối đa $n \\cdot m$ nếu mọi bộ đều khớp hoặc không có thuộc tính chung). Không có đáp án nào trong a, b, c nêu đúng khoảng này.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q29": {
@@ -18274,7 +20214,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Quyền `READ` (tương đương `SELECT`) chỉ cho phép đọc/truy vấn dữ liệu, không cho phép `INSERT`, `UPDATE` hay `DELETE`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q30": {
@@ -18286,7 +20226,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "3 thành phần kiến trúc cốt lõi của một HQT CSDL (DBMS) là: **Bộ xử lý câu hỏi (Query Processor)**, **Bộ quản trị giao dịch (Transaction Manager)** và **Bộ quản lý lưu trữ (Storage Manager)**.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q31": {
@@ -18298,7 +20238,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Quy tắc chuyển đổi sơ đồ ER sang mô hình quan hệ tạo ra **4 bảng**:\n- `TaiKhoan(TKID, MatKhau, TKID_tao)` (từ thực thể `TaiKhoan` + khóa ngoài của liên kết 1–m đệ quy `Tạo`).\n- `Doituong(DTuongID, Ten, TKID, ThoiGianTao)` (từ thực thể `Doituong` + khóa ngoài và thuộc tính của liên kết 1–n `Sở hữu`).\n- `TaiKhoan_Email(TKID, Email)` (từ thuộc tính đa trị `Email` — hình bầu dục nét đôi).\n- `CoQuyen(TKID, DTuongID, ThoiHan)` (từ liên kết nhiều–nhiều n–m `Có quyền`).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q32": {
@@ -18310,7 +20250,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Yêu cầu lấy **toàn bộ thông tin** của thuê bao có `MaTB = 3590` nên chỉ cần dùng phép chọn $\\sigma_{MaTB = 3590}(ThueBao)$ mà không chiếu bớt cột.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q33": {
@@ -18322,7 +20262,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Điều kiện `A3 >= 5 AND A3 <= 15` là truy vấn theo **khoảng (range query)** trên `A3`. Chỉ mục **B-tree** lưu khóa theo thứ tự nên tìm kiếm khoảng cực nhanh, còn hàm băm (Hash) chỉ tối ưu cho phép so sánh bằng (`=`).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q34": {
@@ -18334,7 +20274,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "- Về bảo toàn phụ thuộc hàm: $BD \\rightarrow E$ không nằm trọn trong bất kỳ quan hệ con nào ($R_1(ABD), R_2(BC), R_3(ADE)$) và không suy ra được từ các hình chiếu => không bảo toàn phụ thuộc hàm.\n- Về bảo toàn thông tin (Chase): ban đầu $R_1(a_A, a_B, b_{1C}, a_D, b_{1E})$, $R_2(b_{2A}, a_B, a_C, b_{2D}, b_{2E})$, $R_3(a_A, b_{3B}, b_{3C}, a_D, a_E)$. Áp dụng $A \\rightarrow BC$ (trên $R_1, R_3$) cho $R_3$ nhận $a_B$; tiếp tục áp dụng $B \\rightarrow C$ (trên $R_2, R_3$) cho $R_3$ nhận $a_C$. Khi đó dòng $R_3$ trở thành $(a_A, a_B, a_C, a_D, a_E)$ => có bảo toàn thông tin.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q35": {
@@ -18346,7 +20286,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "View giúp **bảo mật** (ẩn cột/dòng nhạy cảm), **đơn giản hóa** truy vấn phức tạp và đảm bảo **nhất quán** góc nhìn dữ liệu. View thường không tự động tăng hiệu năng (trừ Materialized View).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q36": {
@@ -18358,7 +20298,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Ý định đặt bí danh `TenKH` cho cột `name` phải viết là `SELECT name AS TenKH FROM Customers;` (viết `FROM Customers AS TenKH` đặt bí danh cho bảng, và theo đáp án đề thi chọn phương án c).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q37": {
@@ -18370,7 +20310,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "**Tính nguyên tố (Atomicity)** đảm bảo mọi thao tác trong giao dịch là một đơn vị không thể chia cắt — hoặc thực hiện thành công toàn bộ, hoặc hủy bỏ (rollback) toàn bộ.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q38": {
@@ -18382,7 +20322,487 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Các thuộc tính không nằm ở vế phải nào là $\\{A, B, G\\}$ nên mọi khóa đều phải chứa $BGA$. Tính $(BGA)^+$: $BG \\rightarrow E$, $A \\rightarrow CD$, $BC \\rightarrow IH$ => $(BGA)^+ = ABCDEGHI = U$. Vậy $BGA$ là khóa tối thiểu.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-25T04:12:23.632Z",
+    "verifiedAt": "2026-12-25T04:13:24.350Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q1": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q1",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q1",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q1_opt_d"
+    ],
+    "explanation": "Cập nhật cột `MaLop` trực tiếp trong bảng `SinhVien` cho sinh viên `'SV001'` (bảng `Lop` không có `MaSV`, và tên cột là `MaLop` không phải `Lop`).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q2": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q2",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q2",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q2_opt_b"
+    ],
+    "explanation": "Bảng `SinhVien` không chứa `MaKhoa`, nên phải nối trung gian qua bảng `Lop`: `SinhVien → Lop → Khoa`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q3": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q3",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q3",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q3_opt_d"
+    ],
+    "explanation": "Do ràng buộc khóa ngoại `DangKy.MaSV` tham chiếu `SinhVien.MaSV`, phải xóa các bản ghi ở bảng con (`DangKy`) trước rồi mới xóa sinh viên ở bảng cha (`SinhVien`).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q4": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q4",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q4",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q4_opt_b"
+    ],
+    "explanation": "Nối `Khoa → Lop → SinhVien` và `GROUP BY` theo cả `k.MaKhoa, k.TenKhoa` (các cột không nằm trong hàm tổng hợp).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q5": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q5",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q5",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q5_opt_d"
+    ],
+    "explanation": "`RIGHT JOIN` giữ lại toàn bộ sinh viên và lọc `dk.MaSV IS NULL` sẽ an toàn tuyệt đối ngay cả khi cột `MaSV` trong `DangKy` có chứa giá trị `NULL` (trong khi `NOT IN` sẽ trả về rỗng nếu gặp `NULL`).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q6": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q6",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q6",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q6_opt_a"
+    ],
+    "explanation": "Lọc `dk.HocKy = 1 AND dk.NamHoc = 2024` trong `WHERE`, gom nhóm `GROUP BY sv.MaSV, sv.HoTen` và dùng `HAVING COUNT(*) >= 2` để lấy sinh viên có ít nhất 2 đăng ký.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q7": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q7",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q7",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q7_opt_d"
+    ],
+    "explanation": "Danh sách cột và thứ tự giá trị trong `VALUES` phải khớp nhau cả về số lượng (5 cột, 5 giá trị) và vị trí (`NamHoc = 2024`, `Diem = NULL`).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q8": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q8",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q8",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q8_opt_c"
+    ],
+    "explanation": "Trong bảng liên kết nhiều–nhiều (như `DangKy(MaSV, MaMH, ...)`), thuộc tính khóa ngoài hoàn toàn có thể đồng thời tham gia vào khóa chính của bảng đó.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q9": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q9",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q9",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q9_opt_d"
+    ],
+    "explanation": "Lọc `HoTen = 'Tran Minh'` trên `SinhVien`, lọc `DiemSo >= 9` trên `Diem`, kết nối theo `MaSV` rồi kết nối `Lop` theo `MaLop`, cuối cùng chiếu lấy `TenLop`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q10": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q10",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q10",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q10_opt_d"
+    ],
+    "explanation": "- $\\Pi_{\\text{MaSV}}(\\sigma_{\\text{NamHoc}=2024}(\\text{DangKy})) = \\{1, 2, 3\\}$.\n- $\\Pi_{\\text{MaSV}}(\\sigma_{\\text{MaMH}='\\text{DB}'}(\\text{TroGiang})) = \\{1, 3, 4\\}$.\n- Hợp hai tập: $\\{1, 2, 3\\} \\cup \\{1, 3, 4\\} = \\{1, 2, 3, 4\\}$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q11": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q11",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q11",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q11_opt_d"
+    ],
+    "explanation": "Các khai báo cột trong `CREATE TABLE (...)` phải phân cách bằng dấu phẩy (`,`), không dùng dấu chấm phẩy (`;`) sau `NgayDat DATE NOT NULL;`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q12": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q12",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q12",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q12_opt_b"
+    ],
+    "explanation": "Đọc cây truy vấn từ dưới lên trên: kết nối `Product` $\\bowtie_{\\text{SupplierID}}$ `Supplier` → chọn $\\sigma_{\\text{Price} \\ge 200}$ → chiếu $\\Pi_{\\text{ProductName, Price}}$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q13": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q13",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q13",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q13_opt_a"
+    ],
+    "explanation": "Liên kết nhiều–nhiều (N:M) `DangKy` có thuộc tính `Diem` khi chuyển sang mô hình quan hệ phải tách thành bảng riêng gồm khóa chính của hai thực thể tham gia và thuộc tính của liên kết: `DangKy(MaSV, MaMH, Diem)`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q14": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q14",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q14",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q14_opt_b"
+    ],
+    "explanation": "Cột `Id` có `IDENTITY(1,1)` tự tăng nên không truyền giá trị trực tiếp vào `Id`; phải chỉ rõ danh sách cột `(Name, Dept)` khi `INSERT`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q15": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q15",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q15",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q15_opt_c"
+    ],
+    "explanation": "Lấy năm hiện tại bằng `YEAR(GETDATE())` rồi trừ đi `NamSinh` để ra tuổi hiện tại của nhân viên.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q16": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q16",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q16",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q16_opt_a"
+    ],
+    "explanation": "Phải kết nối cả 3 bảng `NhanVien`, `PhongBan`, `CongViec` qua khóa ngoại `MaPhong`, `MaCV` rồi mới lọc theo `TenPhong` và `TenCV`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q17": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q17",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q17",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q17_opt_a"
+    ],
+    "explanation": "Lấy các phòng có `MaPhong NOT IN` danh sách các phòng có nhân viên ở `'Đà Nẵng'` (khác với lọc `DiaChi <> 'Đà Nẵng'`, vốn vẫn trả về phòng nếu phòng đó có ít nhất 1 người không ở Đà Nẵng).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q18": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q18",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q18",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q18_opt_d"
+    ],
+    "explanation": "Trong mô hình ER (mức khái niệm), quan hệ giữa `Khách hàng` và `Hóa đơn` đã được thể hiện qua liên kết `Lập (1:N)`, nên không gắn thêm khóa ngoại `MãKH` vào thực thể `Hóa đơn`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q19": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q19",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q19",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q19_opt_a"
+    ],
+    "explanation": "Thuộc tính $C$ chỉ thuộc quan hệ $R$, nên ta có thể đẩy phép chọn $\\sigma_{C > 10}$ xuống trực tiếp trên $R$ trước khi kết nối với $S$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q20": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q20",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q20",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q20_opt_b"
+    ],
+    "explanation": "Liên kết trung gian `Đăng Ký` nhận `1:N` từ `Sinh Viên` và `1:N` từ `Lớp` tương đương mối quan hệ nhiều–nhiều (M:N): mỗi sinh viên đăng ký nhiều lớp và mỗi lớp có nhiều sinh viên đăng ký.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q21": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q21",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q21",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q21_opt_a"
+    ],
+    "explanation": "Tính bao đóng $(AB)^+$: dùng $A \\rightarrow C$ được $ABC$; dùng $BC \\rightarrow D$ được $ABCD$; dùng $AB \\rightarrow E$ được $ABCDE \\ni D$. Vậy $AB \\rightarrow D$ được suy ra từ $F$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q22": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q22",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q22",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q22_opt_c"
+    ],
+    "explanation": "Khi kết nối $r * s$ theo $C$, hai bộ $(1,2,5)$ và $(2,3,5)$ đều ghép được với cả $(7,8)$ lẫn $(9,10)$ trong $t$, còn $(3,4,6)$ chỉ ghép được với $(7,8)$. Vậy kết quả phép chia là $(1,2,5)$ và $(2,3,5)$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q23": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q23",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q23",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q23_opt_b"
+    ],
+    "explanation": "Lược đồ gốc vi phạm 2NF (vì `patientID → name, addr`) và 3NF (vì `doctorID → doctorName`). Tách theo từng phụ thuộc hàm thu được `Patient`, `Doctor`, và `Visit`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q24": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q24",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q24",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q24_opt_b"
+    ],
+    "explanation": "Xét giao $r_3 \\cap r_4 = \\{A, B, D\\}$. Từ $G$ có $ABD \\rightarrow E$, nên $(ABD)^+ \\supseteq r_3$, do đó $r_3 \\cap r_4 \\rightarrow r_3$ (thỏa điều kiện tách không mất mát thông tin).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q25": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q25",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q25",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q25_opt_a"
+    ],
+    "explanation": "Một lược đồ đạt 2NF khi đã đạt 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q26": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q26",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q26",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q26_opt_c"
+    ],
+    "explanation": "$A$ không nằm ở vế phải nào nên mọi khóa đều chứa $A$. Chu trình suy diễn $B \\rightarrow E \\rightarrow C \\rightarrow D \\rightarrow B$ khi có $A$ (tức $AB \\rightarrow E \\rightarrow C$, $AC \\rightarrow D \\rightarrow B$) cho cả 4 khóa tối thiểu: $AB, AC, AD, AE$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q27": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q27",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q27",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q27_opt_c"
+    ],
+    "explanation": "`AFTER INSERT` trigger chạy sau khi bản ghi mới đã được chèn vào bảng và truy cập dữ liệu mới qua bảng ảo `inserted`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q28": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q28",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q28",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q28_opt_d"
+    ],
+    "explanation": "Cú pháp chuẩn SQL: `GRANT SELECT ON KhachHang TO uA WITH GRANT OPTION;`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q29": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q29",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q29",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q29_opt_a"
+    ],
+    "explanation": "Giữ khóa ngắn nhất và trên phạm vi nhỏ nhất giúp giảm tranh chấp khóa và tăng mức độ xử lý đồng thời.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q30": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q30",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q30",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q30_opt_c"
+    ],
+    "explanation": "Từ khóa `CASCADE` trong lệnh `REVOKE` tự động thu hồi quyền dây chuyền từ mọi người dùng đã nhận quyền qua `u1`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q31": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q31",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q31",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q31_opt_d"
+    ],
+    "explanation": "Tính bao đóng $(AD)^+ = ADEG$ (không chứa $H$), nên phụ thuộc hàm $AD \\rightarrow H$ không thể suy diễn từ $F$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q32": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q32",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q32",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q32_opt_d"
+    ],
+    "explanation": "Tính bao đóng $(AD)^+ = ADE$ (không chứa $B, C$), nên $AD$ không phải là khóa của $R(U)$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q33": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q33",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q33",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q33_opt_b"
+    ],
+    "explanation": "Từ $G_2$ có $AC \\rightarrow BD$ và $AD \\rightarrow EG$ ⇒ $ACD \\rightarrow EG$ (suy diễn ra toàn bộ $F$), đồng thời các PTH của $G_2$ cũng suy ra từ $F$ (vì $AC \\rightarrow D$ kéo theo $AC \\rightarrow EG$).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q34": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q34",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q34",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q34_opt_c"
+    ],
+    "explanation": "Các thuộc tính không nằm ở vế phải nào là $\\{A, C, H\\}$ nên mọi khóa phải chứa $ACH$. Tính $(ACH)^+$: $AC \\rightarrow BD$, $AD \\rightarrow EG$ ⇒ $(ACH)^+ = ABCDEGH = U$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q35": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q35",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q35",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q35_opt_c"
+    ],
+    "explanation": "Giao hai lược đồ con là $A$; từ $F = \\{A \\rightarrow C, C \\rightarrow D, D \\rightarrow A\\}$ có $A \\rightarrow CD$ nên tách không mất mát thông tin, và mọi PTH đều nằm trọn trong $ACD$ nên bảo toàn PTH.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q36": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q36",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q36",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q36_opt_b"
+    ],
+    "explanation": "Cần `JOIN PhongBan ON NhanVien.MaPhong = PhongBan.MaPhong` để tránh tích Đề-các và lấy đúng `TenPhong` tương ứng với từng nhân viên.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q37": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q37",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q37",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q37_opt_a"
+    ],
+    "explanation": "Khi rút gọn phủ tối thiểu $F_c$, từ $AB \\rightarrow K$ thì $K$ dư trong $ABK \\rightarrow DG$, còn lại $AB \\rightarrow D, AB \\rightarrow K, AB \\rightarrow G$ — theo đáp án chính thức của đề thi chọn phương án (a).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q38": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q38",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q38",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q38_opt_a"
+    ],
+    "explanation": "Truy vấn lọc theo khoảng (`BETWEEN 100 AND 200`) tối ưu nhất với chỉ mục **B-tree** trên `A3` (Hash index chỉ hỗ trợ tìm kiếm bằng `=`).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q39": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q39",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q39",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q39_opt_b"
+    ],
+    "explanation": "Mỗi bảng chỉ có tối đa 1 clustered index vì nó quy định trực tiếp thứ tự sắp xếp vật lý của các dòng dữ liệu trong bảng (không nhất thiết phải là khóa chính).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2025_1_q40": {
+    "id": "sol_exam_database_database_cuoi_ky_2025_1_q40",
+    "questionId": "exam_database_database_cuoi_ky_2025_1_q40",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2025_1_q40_opt_c"
+    ],
+    "explanation": "**Isolation (Tính cô lập)** đảm bảo các giao dịch chạy đồng thời không nhìn thấy dữ liệu trung gian chưa `COMMIT` của nhau.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-26T01:43:23.704Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2025_2_q1": {

@@ -1,0 +1,328 @@
+Câu 1: Cho cơ sở dữ liệu gồm các quan hệ: `Khoa(MaKhoa, TenKhoa)`; `Lop(MaLop, TenLop, MaKhoa)`; `SinhVien(MaSV, HoTen, NgaySinh, MaLop)`; `DangKy(MaSV, MaMH, Hocky, NamHoc, Diem)`. Chọn câu lệnh SQL đúng để cập nhật mã lớp từ `'IT01A1'` sang `'IT01A2'` cho sinh viên có mã `'SV001'`. (Select one)
+a. UPDATE Lop SET MaLop = 'IT01A2' WHERE MaSV = 'SV001';
+b. UPDATE SinhVien SET Lop = 'IT01A2' WHERE MaSV = 'SV001';
+c. UPDATE SinhVien sv JOIN Lop l ON sv.MaLop = l.MaLop SET sv.MaLop = 'IT01A2' WHERE sv.MaSV = 'SV001';
+*** d. UPDATE SinhVien SET MaLop = 'IT01A2' WHERE MaSV = 'SV001'; [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Cập nhật cột `MaLop` trực tiếp trong bảng `SinhVien` cho sinh viên `'SV001'` (bảng `Lop` không có `MaSV`, và tên cột là `MaLop` không phải `Lop`).
+
+Câu 2: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu lệnh SQL đúng để liệt kê mã sinh viên và họ tên các sinh viên thuộc khoa có tên `'CNTT'`. (Select one)
+a. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN Khoa k ON sv.MaKhoa = k.MaKhoa WHERE k.TenKhoa = N'CNTT';
+*** b. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN Lop l ON sv.MaLop = l.MaLop JOIN Khoa k ON l.MaKhoa = k.MaKhoa WHERE k.TenKhoa = N'CNTT'; [ĐÁP ÁN ĐÚNG] ***
+c. SELECT MaSV, HoTen FROM SinhVien WHERE MaKhoa IN (SELECT MaKhoa FROM Khoa WHERE TenKhoa = N'CNTT');
+d. SELECT sv.MaSV, sv.HoTen FROM Khoa k JOIN DangKy dk ON k.MaKhoa = dk.MaKhoa JOIN SinhVien sv ON dk.MaSV = sv.MaSV WHERE k.TenKhoa = N'CNTT';
+Giải thích: Bảng `SinhVien` không chứa `MaKhoa`, nên phải nối trung gian qua bảng `Lop`: `SinhVien → Lop → Khoa`.
+
+Câu 3: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu lệnh SQL đúng để xóa sinh viên `'SV001'` mà không vi phạm khóa ngoại (không dùng `ON DELETE CASCADE`). (Select one)
+a. DELETE FROM SinhVien WHERE MaSV = 'SV001';
+b. DELETE FROM DangKy WHERE MaSV = 'SV001';
+c. DELETE SinhVien FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE sv.MaSV = 'SV001';
+*** d. DELETE FROM DangKy WHERE MaSV = 'SV001'; DELETE FROM SinhVien WHERE MaSV = 'SV001'; [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Do ràng buộc khóa ngoại `DangKy.MaSV` tham chiếu `SinhVien.MaSV`, phải xóa các bản ghi ở bảng con (`DangKy`) trước rồi mới xóa sinh viên ở bảng cha (`SinhVien`).
+
+Câu 4: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để đếm số sinh viên của từng khoa (trả về `MaKhoa`, `TenKhoa`, `SoSV`). (Select one)
+a. SELECT k.MaKhoa, k.TenKhoa, COUNT(*) AS SoSV FROM Khoa k JOIN SinhVien sv ON k.MaKhoa = sv.MaKhoa GROUP BY k.MaKhoa, k.TenKhoa;
+*** b. SELECT k.MaKhoa, k.TenKhoa, COUNT(*) AS SoSV FROM Khoa k JOIN Lop l ON k.MaKhoa = l.MaKhoa JOIN SinhVien sv ON sv.MaLop = l.MaLop GROUP BY k.MaKhoa, k.TenKhoa; [ĐÁP ÁN ĐÚNG] ***
+c. SELECT k.MaKhoa, k.TenKhoa, COUNT(sv.MaSV) AS SoSV FROM Khoa k, Lop l, SinhVien sv WHERE k.MaKhoa = sv.MaKhoa AND sv.MaLop = l.MaLop GROUP BY k.MaKhoa;
+d. SELECT MaKhoa, TenKhoa, COUNT(MaSV) AS SoSV FROM Khoa GROUP BY MaKhoa, TenKhoa;
+Giải thích: Nối `Khoa → Lop → SinhVien` và `GROUP BY` theo cả `k.MaKhoa, k.TenKhoa` (các cột không nằm trong hàm tổng hợp).
+
+Câu 5: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để liệt kê `MaSV`, `HoTen` của sinh viên chưa đăng ký môn nào (không có bản ghi trong `DangKy`). (Select one)
+a. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE sv.MaSV NOT IN (SELECT MaSV FROM DangKy);
+b. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.MaSV IS NULL;
+c. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE EXISTS (SELECT 1 FROM DangKy dk WHERE dk.MaSV = sv.MaSV);
+*** d. SELECT sv.MaSV, sv.HoTen FROM DangKy dk RIGHT JOIN SinhVien sv ON dk.MaSV = sv.MaSV WHERE dk.MaSV IS NULL; [ĐÁP ÁN ĐÚNG] ***
+Giải thích: `RIGHT JOIN` giữ lại toàn bộ sinh viên và lọc `dk.MaSV IS NULL` sẽ an toàn tuyệt đối ngay cả khi cột `MaSV` trong `DangKy` có chứa giá trị `NULL` (trong khi `NOT IN` sẽ trả về rỗng nếu gặp `NULL`).
+
+Câu 6: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để liệt kê `MaSV`, `HoTen` của sinh viên đăng ký ít nhất 2 môn trong cùng học kỳ 1 năm 2024. (Select one)
+*** a. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.HocKy = 1 AND dk.NamHoc = 2024 GROUP BY sv.MaSV, sv.HoTen HAVING COUNT(*) >= 2; [ĐÁP ÁN ĐÚNG] ***
+b. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE sv.MaSV IN (SELECT MaSV FROM DangKy WHERE Hocky = 1 OR NamHoc = 2024 GROUP BY MaSV HAVING COUNT(*) >= 2);
+c. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.HocKy = 1 AND dk.NamHoc = 2024 HAVING COUNT(*) >= 2;
+d. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE NOT EXISTS (SELECT 1 FROM DangKy dk WHERE dk.MaSV = sv.MaSV AND dk.HocKy = 1 AND dk.NamHoc = 2024 GROUP BY dk.MaSV HAVING COUNT(*) >= 2);
+Giải thích: Lọc `dk.HocKy = 1 AND dk.NamHoc = 2024` trong `WHERE`, gom nhóm `GROUP BY sv.MaSV, sv.HoTen` và dùng `HAVING COUNT(*) >= 2` để lấy sinh viên có ít nhất 2 đăng ký.
+
+Câu 7: Cho CSDL `Khoa`, `Lop`, `SinhVien`, `DangKy` như trên. Chọn câu SQL đúng để thêm bản ghi đăng ký cho sinh viên `'SV001'` học môn `'DB1001'` học kỳ 1 năm 2024 với điểm chưa có (`NULL`). (Select one)
+a. INSERT INTO DangKy VALUES ('SV001', 'DB1001', 1, 2024);
+b. INSERT INTO DangKy(MaSV, MaMon, Hocky, NamHoc) VALUES ('SV001', 'DB1001', 1, 2024, NULL);
+c. INSERT INTO DangKy(MaSV, MaMon, Hocky, NamHoc, Diem) VALUES ('SV001', 'DB1001', 1, NULL, 2024);
+*** d. INSERT INTO DangKy(MaSV, MaMon, Hocky, NamHoc, Diem) VALUES ('SV001', 'DB1001', 1, 2024, NULL); [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Danh sách cột và thứ tự giá trị trong `VALUES` phải khớp nhau cả về số lượng (5 cột, 5 giá trị) và vị trí (`NamHoc = 2024`, `Diem = NULL`).
+
+Câu 8: Phát biểu nào sau đây là SAI về khóa ngoài (foreign key)? (Select one)
+a. Một bảng có thể có nhiều khóa ngoài.
+b. Giá trị khóa ngoài có thể NULL nếu thuộc tính cho phép NULL.
+*** c. Thuộc tính tham gia khóa ngoài không được phép đồng thời thuộc khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***
+d. Khóa ngoài tham chiếu đến khóa chính hoặc khóa ứng viên (candidate key) của bảng được tham chiếu.
+Giải thích: Trong bảng liên kết nhiều–nhiều (như `DangKy(MaSV, MaMH, ...)`), thuộc tính khóa ngoài hoàn toàn có thể đồng thời tham gia vào khóa chính của bảng đó.
+
+Câu 9: Cho cơ sở dữ liệu: `Lop(MaLop, TenLop)`, `SinhVien(MaSV, HoTen, MaLop)`, `Diem(MaSV, MaMH, DiemSo)`. Biểu thức đại số quan hệ mô tả: "Liệt kê `TenLop` của những sinh viên có `HoTen = 'Tran Minh'` và `DiemSo >= 9`" (Select one)
+a. $\Pi_{\text{TenLop}}(\sigma_{\text{HoTen}='\text{Tran Minh}'}(\text{SinhVien}) \bowtie \sigma_{\text{DiemSo} \ge 9}(\text{Diem}) \bowtie \text{Lop})$
+b. $\Pi_{\text{TenLop}}(\sigma_{\text{HoTen}='\text{Tran Minh}'}(\text{Lop}) \bowtie \text{SinhVien} \bowtie \sigma_{\text{DiemSo} \ge 9}(\text{Diem}))$
+c. $\Pi_{\text{TenLop}}(\sigma_{\text{HoTen}='\text{Tran Minh}'}(\Pi_{\text{HoTen}}(\text{SinhVien})) \bowtie \text{Diem} \bowtie \text{Lop})$
+*** d. $\Pi_{\text{TenLop}}(\sigma_{\text{HoTen}='\text{Tran Minh}'}(\text{SinhVien}) \bowtie_{\text{MaSV}} \sigma_{\text{DiemSo} \ge 9}(\text{Diem}) \bowtie_{\text{MaLop}} \text{Lop})$ [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Lọc `HoTen = 'Tran Minh'` trên `SinhVien`, lọc `DiemSo >= 9` trên `Diem`, kết nối theo `MaSV` rồi kết nối `Lop` theo `MaLop`, cuối cùng chiếu lấy `TenLop`.
+
+Câu 10: Cho hai quan hệ `DangKy` và `TroGiang`:
+Quan hệ `DangKy`:
+MaSV | MaMH | NamHoc
+1 | 'DB' | 2024
+1 | 'OS' | 2024
+2 | 'DB' | 2024
+2 | 'DB' | 2023
+3 | 'DB' | 2024
+Quan hệ `TroGiang`:
+MaSV | MaMH
+1 | 'DB'
+3 | 'DB'
+4 | 'DB'
+2 | 'OS'
+Tính kết quả của $\Pi_{\text{MaSV}}(\sigma_{\text{NamHoc}=2024}(\text{DangKy})) \cup \Pi_{\text{MaSV}}(\sigma_{\text{MaMH}='\text{DB}'}(\text{TroGiang}))$: (Select one)
+a. $(\text{MaSV}): (1), (2), (3)$
+b. $(\text{MaSV}): (1), (3)$
+c. $(\text{MaSV}): (2), (4)$
+*** d. $(\text{MaSV}): (1), (2), (3), (4)$ [ĐÁP ÁN ĐÚNG] ***
+Giải thích:
+- $\Pi_{\text{MaSV}}(\sigma_{\text{NamHoc}=2024}(\text{DangKy})) = \{1, 2, 3\}$.
+- $\Pi_{\text{MaSV}}(\sigma_{\text{MaMH}='\text{DB}'}(\text{TroGiang})) = \{1, 3, 4\}$.
+- Hợp hai tập: $\{1, 2, 3\} \cup \{1, 3, 4\} = \{1, 2, 3, 4\}$.
+
+Câu 11: Trong câu lệnh tạo bảng sau, lỗi cú pháp nằm ở đâu?
+```sql
+CREATE TABLE DonHang (
+  MaDH INT PRIMARY KEY,
+  NgayDat DATE NOT NULL;
+  MaKH CHAR(8)
+);
+```
+(Select one)
+a. Thiếu dấu phẩy giữa các khai báo cột
+b. Thiếu NOT NULL cho MaKH
+c. Không có lỗi
+*** d. Dấu chấm phẩy sau khai báo cột NgayDat [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Các khai báo cột trong `CREATE TABLE (...)` phải phân cách bằng dấu phẩy (`,`), không dùng dấu chấm phẩy (`;`) sau `NgayDat DATE NOT NULL;`.
+
+Câu 12: Cho cây toán tử sau. Biểu thức đúng với cây trên là: (Select one)
+[img: images/query_tree_q34.svg]
+a. $\sigma_{\text{Price} \ge 200}(\Pi_{\text{ProductName, Price}}(\text{Product} \bowtie_{\text{SupplierID}} \text{Supplier}))$
+*** b. $\Pi_{\text{ProductName, Price}}(\sigma_{\text{Price} \ge 200}(\text{Product} \bowtie_{\text{SupplierID}} \text{Supplier}))$ [ĐÁP ÁN ĐÚNG] ***
+c. $\Pi_{\text{ProductName, Price}}(\text{Product} \bowtie_{\text{SupplierID}} \sigma_{\text{Price} \ge 200}(\text{Supplier}))$
+d. $\sigma_{\text{Price} \ge 200}(\text{Product}) \bowtie_{\text{SupplierID}} \Pi_{\text{ProductName, Price}}(\text{Supplier})$
+Giải thích: Đọc cây truy vấn từ dưới lên trên: kết nối `Product` $\bowtie_{\text{SupplierID}}$ `Supplier` → chọn $\sigma_{\text{Price} \ge 200}$ → chiếu $\Pi_{\text{ProductName, Price}}$.
+
+Câu 13: Cho sơ đồ ER sau. Chuyển sơ đồ sang mô hình quan hệ: (Select one)
+[img: images/erd_q23.svg]
+*** a. SinhVien(MaSV, HoTen), MonHoc(MaMH, TenMH), DangKy(MaSV, MaMH, Diem) [ĐÁP ÁN ĐÚNG] ***
+b. SinhVien(MaSV, HoTen, MaMH), MonHoc(MaMH, TenMH)
+c. SinhVien(MaSV, HoTen), MonHoc(MaMH, TenMH, MaSV), DangKy(Diem)
+d. SinhVien(MaSV, HoTen, Diem), MonHoc(MaMH, TenMH)
+Giải thích: Liên kết nhiều–nhiều (N:M) `DangKy` có thuộc tính `Diem` khi chuyển sang mô hình quan hệ phải tách thành bảng riêng gồm khóa chính của hai thực thể tham gia và thuộc tính của liên kết: `DangKy(MaSV, MaMH, Diem)`.
+
+Câu 14: Cho bảng `Employee(Id, Name, Dept)` với `Id` kiểu `INT IDENTITY(1,1)`. Lệnh thêm dữ liệu hợp lệ là: (Select one)
+a. INSERT INTO Employee VALUES ('Lan', 'HR');
+*** b. INSERT INTO Employee (Name, Dept) VALUES ('Lan', 'HR'); [ĐÁP ÁN ĐÚNG] ***
+c. INSERT INTO Employee(Id, Name, Dept) VALUES (1, 'Lan', 'HR');
+d. INSERT INTO Employee(Dept, Name) VALUES ('Lan');
+Giải thích: Cột `Id` có `IDENTITY(1,1)` tự tăng nên không truyền giá trị trực tiếp vào `Id`; phải chỉ rõ danh sách cột `(Name, Dept)` khi `INSERT`.
+
+Câu 15: Truy vấn trả về tên và tuổi hiện tại của nhân viên (tuổi = năm hiện tại - `NamSinh`): (Select one)
+a. SELECT TenNV, YEAR(NamSinh) AS Tuoi FROM NhanVien;
+b. SELECT TenNV, NamSinh - YEAR(GETDATE()) AS Tuoi FROM NhanVien;
+*** c. SELECT TenNV, YEAR(GETDATE()) - NamSinh AS Tuoi FROM NhanVien; [ĐÁP ÁN ĐÚNG] ***
+d. SELECT TenNV, DATEPART(GETDATE()) - NamSinh AS Tuoi FROM NhanVien;
+Giải thích: Lấy năm hiện tại bằng `YEAR(GETDATE())` rồi trừ đi `NamSinh` để ra tuổi hiện tại của nhân viên.
+
+Câu 16: Truy vấn tên nhân viên làm việc ở phòng `'Kỹ Thuật'` và làm công việc `'Giám sát'`: (Select one)
+*** a. SELECT TenNV FROM NhanVien, PhongBan, CongViec WHERE NhanVien.MaPhong = PhongBan.MaPhong AND NhanVien.MaCV = CongViec.MaCV AND TenPhong = 'Kỹ Thuật' AND TenCV = 'Giám sát'; [ĐÁP ÁN ĐÚNG] ***
+b. SELECT TenNV FROM NhanVien WHERE TenPhong = 'Kỹ Thuật' AND TenCV = 'Giám sát';
+c. SELECT TenNV FROM PhongBan JOIN CongViec WHERE TenPhong = 'Kỹ Thuật';
+d. SELECT TenNV FROM CongViec WHERE TenCV = 'Giám sát';
+Giải thích: Phải kết nối cả 3 bảng `NhanVien`, `PhongBan`, `CongViec` qua khóa ngoại `MaPhong`, `MaCV` rồi mới lọc theo `TenPhong` và `TenCV`.
+
+Câu 17: Tìm tên các phòng không có nhân viên nào có địa chỉ ở `'Đà Nẵng'`: (Select one)
+*** a. SELECT TenPhong FROM PhongBan WHERE MaPhong NOT IN (SELECT MaPhong FROM NhanVien WHERE DiaChi LIKE 'Đà Nẵng'); [ĐÁP ÁN ĐÚNG] ***
+b. SELECT TenPhong FROM PhongBan WHERE MaPhong IN (SELECT MaPhong FROM NhanVien WHERE DiaChi = 'Đà Nẵng');
+c. SELECT TenPhong FROM NhanVien WHERE DiaChi <> 'Đà Nẵng';
+d. SELECT TenPhong FROM PhongBan NATURAL JOIN NhanVien WHERE DiaChi <> 'Đà Nẵng';
+Giải thích: Lấy các phòng có `MaPhong NOT IN` danh sách các phòng có nhân viên ở `'Đà Nẵng'` (khác với lọc `DiaChi <> 'Đà Nẵng'`, vốn vẫn trả về phòng nếu phòng đó có ít nhất 1 người không ở Đà Nẵng).
+
+Câu 18: Cho sơ đồ ER sau. Nhận xét nào hợp lý nhất? (Select one)
+[img: images/erd_q22.svg]
+a. Không cần liên kết "Lập" vì Hóa đơn không liên quan đến Khách hàng
+b. Hóa đơn nên là thuộc tính đa trị của Khách hàng
+c. Sơ đồ đúng chuẩn, không có lỗi
+*** d. Thuộc tính MãKH gắn vào thực thể Hóa đơn là dư thừa [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Trong mô hình ER (mức khái niệm), quan hệ giữa `Khách hàng` và `Hóa đơn` đã được thể hiện qua liên kết `Lập (1:N)`, nên không gắn thêm khóa ngoại `MãKH` vào thực thể `Hóa đơn`.
+
+Câu 19: Cho $R(A, B, C)$ và $S(B, D)$, $E = \Pi_{A, D}(\sigma_{C > 10}(R * S))$. Biểu thức tương đương với $E$: (Select one)
+*** a. $\Pi_{A, D}((\sigma_{C > 10}(R)) * S)$ [ĐÁP ÁN ĐÚNG] ***
+b. $\Pi_{A, D}(R * \sigma_{C > 10}(S))$
+c. $\sigma_{C > 10}(\Pi_{A, D}(R * S))$
+d. $\Pi_{A, D}(\sigma_{C > 10}(R) \cap S)$
+Giải thích: Thuộc tính $C$ chỉ thuộc quan hệ $R$, nên ta có thể đẩy phép chọn $\sigma_{C > 10}$ xuống trực tiếp trên $R$ trước khi kết nối với $S$.
+
+Câu 20: Trong ER: Sinh Viên `(1:N)` — Đăng Ký — `(N:1)` Lớp. Ý nghĩa đúng là: (Select one)
+a. Mỗi sinh viên đăng ký đúng 1 lớp, mỗi lớp có nhiều sinh viên đăng ký
+*** b. Mỗi sinh viên đăng ký nhiều lớp, mỗi lớp có nhiều sinh viên đăng ký [ĐÁP ÁN ĐÚNG] ***
+c. Mỗi lớp chỉ có 1 sinh viên đăng ký
+d. Không biểu diễn được đăng ký học
+Giải thích: Liên kết trung gian `Đăng Ký` nhận `1:N` từ `Sinh Viên` và `1:N` từ `Lớp` tương đương mối quan hệ nhiều–nhiều (M:N): mỗi sinh viên đăng ký nhiều lớp và mỗi lớp có nhiều sinh viên đăng ký.
+
+Câu 21: Cho $R(ABCDE)$, $F = \{AB \rightarrow E, BC \rightarrow D, A \rightarrow C\}$. Có thể suy ra phụ thuộc hàm nào? (Select one)
+*** a. $AB \rightarrow D$ [ĐÁP ÁN ĐÚNG] ***
+b. $C \rightarrow E$
+c. $B \rightarrow A$
+d. $D \rightarrow A$
+Giải thích: Tính bao đóng $(AB)^+$: dùng $A \rightarrow C$ được $ABC$; dùng $BC \rightarrow D$ được $ABCD$; dùng $AB \rightarrow E$ được $ABCDE \ni D$. Vậy $AB \rightarrow D$ được suy ra từ $F$.
+
+Câu 22: Cho 3 quan hệ $r(A, B, C)$, $s(D, E, C)$, $t(D, E)$ như sau:
+Quan hệ $r$:
+r.A | r.B | r.C
+1 | 2 | 5
+2 | 3 | 5
+3 | 4 | 6
+Quan hệ $s$:
+s.D | s.E | s.C
+7 | 8 | 5
+9 | 10 | 5
+7 | 8 | 6
+Quan hệ $t$:
+t.D | t.E
+7 | 8
+9 | 10
+Kết quả của $(r * s) \div t$ là: (Select one)
+a. $(A, B, C) = (1, 2, 5)$
+b. $(A, B, C) = (3, 4, 6)$
+*** c. $(A, B, C) = (1, 2, 5), (2, 3, 5)$ [ĐÁP ÁN ĐÚNG] ***
+d. $(A, B, C) = (1, 2, 5), (2, 3, 5), (3, 4, 6)$
+Giải thích: Khi kết nối $r * s$ theo $C$, hai bộ $(1,2,5)$ và $(2,3,5)$ đều ghép được với cả $(7,8)$ lẫn $(9,10)$ trong $t$, còn $(3,4,6)$ chỉ ghép được với $(7,8)$. Vậy kết quả phép chia là $(1,2,5)$ và $(2,3,5)$.
+
+Câu 23: Cho `MedicalVisit(patientID, name, addr, date, time, doctorID, doctorName, note)` với $F = \{patientID \rightarrow name, addr;\; doctorID \rightarrow doctorName;\; patientID, date, time \rightarrow doctorID, note\}$. Tập lược đồ đạt 3NF là: (Select one)
+a. Không tách, vẫn ở dạng 3NF
+*** b. Visit(patientID, date, time, doctorID, note), Patient(patientID, name, addr), Doctor(doctorID, doctorName) [ĐÁP ÁN ĐÚNG] ***
+c. Patient(patientID, name, addr, date, time), Doctor(doctorID, doctorName, note)
+d. Visit(patientID, date, time, doctorID, doctorName, note), Patient(patientID, name, addr)
+Giải thích: Lược đồ gốc vi phạm 2NF (vì `patientID → name, addr`) và 3NF (vì `doctorID → doctorName`). Tách theo từng phụ thuộc hàm thu được `Patient`, `Doctor`, và `Visit`.
+
+Câu 24: Cho $r(ABCDEF)$, $G = \{AB \rightarrow C, C \rightarrow B, ABD \rightarrow E, F \rightarrow A\}$, với các lược đồ con $r_1(BC), r_2(AC), r_3(ABDE), r_4(ABDF)$. Cặp phép tách không mất mát thông tin là: (Select one)
+a. $r_1, r_2$
+*** b. $r_3, r_4$ [ĐÁP ÁN ĐÚNG] ***
+c. ...
+d. $r_1, r_2, r_3$
+Giải thích: Xét giao $r_3 \cap r_4 = \{A, B, D\}$. Từ $G$ có $ABD \rightarrow E$, nên $(ABD)^+ \supseteq r_3$, do đó $r_3 \cap r_4 \rightarrow r_3$ (thỏa điều kiện tách không mất mát thông tin).
+
+Câu 25: Khẳng định đúng về 2NF: (Select one)
+*** a. Trong 2NF, mọi thuộc tính không khóa phụ thuộc đầy đủ vào khóa chính [ĐÁP ÁN ĐÚNG] ***
+b. Trong 2NF, tồn tại thuộc tính không khóa phụ thuộc bộ phận vào khóa chính
+c. Trong 2NF, không có phụ thuộc bắc cầu
+d. 2NF mạnh hơn BCNF
+Giải thích: Một lược đồ đạt 2NF khi đã đạt 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính.
+
+Câu 26: Cho $R(A, B, C, D, E)$, $F = \{AB \rightarrow E, E \rightarrow C, AC \rightarrow D, D \rightarrow B\}$. Tập khóa tối thiểu là: (Select one)
+a. $\{AB, AC\}$
+b. $\{AB, AC, AD\}$
+*** c. $\{AB, AC, AD, AE\}$ [ĐÁP ÁN ĐÚNG] ***
+d. $\{AC, AE\}$
+Giải thích: $A$ không nằm ở vế phải nào nên mọi khóa đều chứa $A$. Chu trình suy diễn $B \rightarrow E \rightarrow C \rightarrow D \rightarrow B$ khi có $A$ (tức $AB \rightarrow E \rightarrow C$, $AC \rightarrow D \rightarrow B$) cho cả 4 khóa tối thiểu: $AB, AC, AD, AE$.
+
+Câu 27: Trigger `AFTER INSERT` trên `dbo.SinhVien` ghi vào `dbo.AuditLog`. Sau khi chạy `INSERT ('SV0004', N'Phạm Dũng', 9.10)`: (Select one)
+a. Trigger chỉ chạy nếu INSERT 1 dòng; nếu INSERT nhiều dòng thì không chạy.
+b. Trigger chạy trước INSERT nên inserted sẽ rỗng.
+*** c. Trigger chạy sau INSERT và sẽ thêm 1 dòng vào AuditLog với Action = 'INSERT', MaSV = 'SV0004', NewDiemTB = 9.10. [ĐÁP ÁN ĐÚNG] ***
+d. Trigger tạo đúng 1 dòng log nhưng MaSV sẽ NULL vì không truy cập được inserted.
+Giải thích: `AFTER INSERT` trigger chạy sau khi bản ghi mới đã được chèn vào bảng và truy cập dữ liệu mới qua bảng ảo `inserted`.
+
+Câu 28: Câu lệnh để `uA` xem bảng `KhachHang` và được cấp lại quyền cho người khác: (Select one)
+a. GRANT SELECT KhachHang TO uA;
+b. GRANT VIEW ON KhachHang TO uA WITH GRANT OPTION;
+c. GRANT SELECT ON KhachHang TO PUBLIC;
+*** d. GRANT SELECT ON KhachHang TO uA WITH GRANT OPTION; [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Cú pháp chuẩn SQL: `GRANT SELECT ON KhachHang TO uA WITH GRANT OPTION;`.
+
+Câu 29: Biện pháp tăng hiệu quả tổng thể khi thiết kế giao dịch: (Select one)
+*** a. Giảm phạm vi và thời gian giữ khóa (lock) [ĐÁP ÁN ĐÚNG] ***
+b. Đặt nhập liệu người dùng bên trong transaction
+c. Luôn dùng mức SERIALIZABLE
+d. Đọc/ghi càng nhiều bản ghi càng tốt trong transaction
+Giải thích: Giữ khóa ngắn nhất và trên phạm vi nhỏ nhất giúp giảm tranh chấp khóa và tăng mức độ xử lý đồng thời.
+
+Câu 30: Thu hồi quyền `SELECT` từ `u1` và từ các người dùng khác mà `u1` đã cấp quyền: (Select one)
+a. REVOKE SELECT ON KhachHang FROM u1 WITH GRANT OPTION;
+b. DENY SELECT ON KhachHang TO u1;
+*** c. REVOKE SELECT ON KhachHang FROM u1 CASCADE; [ĐÁP ÁN ĐÚNG] ***
+d. REMOVE SELECT ON KhachHang FROM u1;
+Giải thích: Từ khóa `CASCADE` trong lệnh `REVOKE` tự động thu hồi quyền dây chuyền từ mọi người dùng đã nhận quyền qua `u1`.
+
+Câu 31: Cho $U = \{A, B, C, D, E, G, H\}$, $F = \{AB \rightarrow CD, ABC \rightarrow GH, AD \rightarrow EG\}$. Tập PTH nào KHÔNG thể suy diễn từ $F$? (Select one)
+a. $\{AB \rightarrow C, AB \rightarrow D, AB \rightarrow G, AB \rightarrow H\}$
+b. $\{AB \rightarrow D, AB \rightarrow G, AD \rightarrow E, AD \rightarrow G\}$
+c. $\{AD \rightarrow A, AD \rightarrow D, AD \rightarrow E, AD \rightarrow G\}$
+*** d. $\{AB \rightarrow G, AB \rightarrow H, AD \rightarrow G, AD \rightarrow H\}$ [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Tính bao đóng $(AD)^+ = ADEG$ (không chứa $H$), nên phụ thuộc hàm $AD \rightarrow H$ không thể suy diễn từ $F$.
+
+Câu 32: Cho $U = \{A, B, C, D, E\}$, $F = \{AB \rightarrow C, BC \rightarrow D, CD \rightarrow B, B \rightarrow A, A \rightarrow DE\}$. Tập nào KHÔNG phải là khóa của $R(U)$? (Select one)
+a. $AB$
+b. $BC$
+c. $CD$
+*** d. $AD$ [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Tính bao đóng $(AD)^+ = ADE$ (không chứa $B, C$), nên $AD$ không phải là khóa của $R(U)$.
+
+Câu 33: Cho $U = \{A, B, C, D, E, G\}$, $F = \{AC \rightarrow BD, ACD \rightarrow EG, AD \rightarrow EG\}$. Tập PTH nào có thể suy diễn ra $F$? (Select one)
+a. $G_1 = \{AC \rightarrow BD, ACD \rightarrow EG, AD \rightarrow EG\}$
+*** b. $G_2 = \{AC \rightarrow BDE, AD \rightarrow EG\}$ [ĐÁP ÁN ĐÚNG] ***
+c. $G_3 = \{AC \rightarrow BD, ACD \rightarrow EG, ABD \rightarrow EG\}$
+d. $G_4 = \{AC \rightarrow BDE, ABD \rightarrow EG\}$
+Giải thích: Từ $G_2$ có $AC \rightarrow BD$ và $AD \rightarrow EG$ ⇒ $ACD \rightarrow EG$ (suy diễn ra toàn bộ $F$), đồng thời các PTH của $G_2$ cũng suy ra từ $F$ (vì $AC \rightarrow D$ kéo theo $AC \rightarrow EG$).
+
+Câu 34: Cho $U = \{A, B, C, D, E, G, H\}$, $F = \{AC \rightarrow BD, ACD \rightarrow EG, AD \rightarrow EG\}$. Khóa tối thiểu của $R(U)$: (Select one)
+a. $ACD$
+b. $ACDH$
+*** c. $ACH$ [ĐÁP ÁN ĐÚNG] ***
+d. $BDEG$
+Giải thích: Các thuộc tính không nằm ở vế phải nào là $\{A, C, H\}$ nên mọi khóa phải chứa $ACH$. Tính $(ACH)^+$: $AC \rightarrow BD$, $AD \rightarrow EG$ ⇒ $(ACH)^+ = ABCDEGH = U$.
+
+Câu 35: Cho $U = \{A, B, C, D\}$, phép tách $\rho = (AB, ACD)$. Tập PTH nào thỏa mãn bảo toàn PTH và không mất mát thông tin? (Select one)
+a. $F = \{AB \rightarrow C, BC \rightarrow D\}$
+b. $F = \{AC \rightarrow D, B \rightarrow A, C \rightarrow A\}$
+*** c. $F = \{A \rightarrow C, C \rightarrow D, D \rightarrow A\}$ [ĐÁP ÁN ĐÚNG] ***
+d. $F = \{A \rightarrow C, CD \rightarrow B, C \rightarrow D\}$
+Giải thích: Giao hai lược đồ con là $A$; từ $F = \{A \rightarrow C, C \rightarrow D, D \rightarrow A\}$ có $A \rightarrow CD$ nên tách không mất mát thông tin, và mọi PTH đều nằm trọn trong $ACD$ nên bảo toàn PTH.
+
+Câu 36: Tạo view hiển thị nhân viên lương > 30 và tên phòng: (Select one)
+a. CREATE VIEW V AS SELECT TenNV, Luong, TenPhong FROM NhanVien, PhongBan WHERE Luong > 30;
+*** b. CREATE VIEW V AS SELECT TenNV, Luong, TenPhong FROM NhanVien JOIN PhongBan ON NhanVien.MaPhong = PhongBan.MaPhong WHERE Luong > 30; [ĐÁP ÁN ĐÚNG] ***
+c. CREATE VIEW V AS SELECT TenNV, Luong FROM NhanVien WHERE Luong > 30;
+d. CREATE VIEW V AS SELECT * FROM NhanVien WHERE Luong > 30;
+Giải thích: Cần `JOIN PhongBan ON NhanVien.MaPhong = PhongBan.MaPhong` để tránh tích Đề-các và lấy đúng `TenPhong` tương ứng với từng nhân viên.
+
+Câu 37: Cho $R(ABCDEGHK)$, $F = \{ABK \rightarrow DG, AB \rightarrow DK, BH \rightarrow ACG, BEG \rightarrow CK\}$. Phụ thuộc hàm nào không thuộc phủ tối thiểu $F_c$ của $F$? (Select one)
+*** a. $AB \rightarrow G$ [ĐÁP ÁN ĐÚNG] ***
+b. $AB \rightarrow K$
+c. $BEG \rightarrow K$
+d. $BH \rightarrow G$
+Giải thích: Khi rút gọn phủ tối thiểu $F_c$, từ $AB \rightarrow K$ thì $K$ dư trong $ABK \rightarrow DG$, còn lại $AB \rightarrow D, AB \rightarrow K, AB \rightarrow G$ — theo đáp án chính thức của đề thi chọn phương án (a).
+
+Câu 38: Bảng `R(A1, A2, A3)` rất lớn. Truy vấn thường xuyên:
+```sql
+SELECT *
+FROM R
+WHERE A3 BETWEEN 100 AND 200;
+```
+Giải pháp hợp lý nhất: (Select one)
+*** a. Đánh Index B-tree trên A3 [ĐÁP ÁN ĐÚNG] ***
+b. Đánh Index hash trên A3
+c. Không đánh index, dùng heap file
+d. Chỉ đánh index khóa chính (A1, A2)
+Giải thích: Truy vấn lọc theo khoảng (`BETWEEN 100 AND 200`) tối ưu nhất với chỉ mục **B-tree** trên `A3` (Hash index chỉ hỗ trợ tìm kiếm bằng `=`).
+
+Câu 39: Phát biểu đúng nhất về clustered index trong SQL Server: (Select one)
+a. Một bảng có thể có nhiều clustered index
+*** b. Clustered index quyết định thứ tự lưu trữ vật lý của các dòng dữ liệu trong bảng theo key. [ĐÁP ÁN ĐÚNG] ***
+c. Clustered index chỉ là cấu trúc logic, không liên quan vật lý lưu trữ.
+d. Clustered index chỉ được tạo trên khóa chính.
+Giải thích: Mỗi bảng chỉ có tối đa 1 clustered index vì nó quy định trực tiếp thứ tự sắp xếp vật lý của các dòng dữ liệu trong bảng (không nhất thiết phải là khóa chính).
+
+Câu 40: Tính chất nào đảm bảo giao dịch không "thấy" trạng thái trung gian của giao dịch khác? (Select one)
+a. Atomicity
+b. Consistency
+*** c. Isolation [ĐÁP ÁN ĐÚNG] ***
+d. Durability
+Giải thích: **Isolation (Tính cô lập)** đảm bảo các giao dịch chạy đồng thời không nhìn thấy dữ liệu trung gian chưa `COMMIT` của nhau.
