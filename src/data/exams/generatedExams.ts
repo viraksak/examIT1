@@ -37,7 +37,7 @@ export const GENERATED_EXAMS: Exam[] = [
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Database/database%20cuoi%20ky%202023.1.txt",
-        "uploadedAt": "2026-12-26T09:26:50.599Z"
+        "uploadedAt": "2026-12-26T09:28:05.512Z"
       }
     ],
     "pages": [
@@ -48,8 +48,8 @@ export const GENERATED_EXAMS: Exam[] = [
         "extractedText": "Câu 1: Cho sơ đồ quan hệ $S(U)$ với $U = \\{A, B, C, D, E, F\\}$, $F = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow EF\\}$. Phủ tối thiểu của $F$ là: (Select one)\na. $F_C = \\{A \\rightarrow B, C \\rightarrow E, C \\rightarrow F\\}$\nb. $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow EF\\}$\nc. $F_C = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow E, CD \\rightarrow F\\}$\n*** d. $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow E, C \\rightarrow F\\}$ [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Tách vế phải thành $\\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow E, CD \\rightarrow F\\}$. Do có $C \\rightarrow D$, thuộc tính $D$ ở vế trái của $CD \\rightarrow E$ và $CD \\rightarrow F$ là dư thừa nên rút gọn thành $C \\rightarrow E$ và $C \\rightarrow F$.\n\nCâu 2: Cho một cơ sở dữ liệu gồm các quan hệ: `NhanVien(MaNV, TenNV, DiaChi, NamSinh, MaPh, MaCV)`; `Phong(MaPh, TenPh, DiaChi, Tel)`; `CongViec(MaCV, TenCV, Cap, KinhPhi)`. Chọn biểu diễn SQL của yêu cầu: \"Đưa ra tên của các phòng mà không có một nhân viên nào có địa chỉ ở Hà Nội.\" (Select one)\n*** a. SELECT TenPh FROM Phong WHERE MaPh NOT IN (SELECT MaPh FROM NhanVien WHERE DiaChi = 'Hà Nội'); [ĐÁP ÁN ĐÚNG] ***\nb. SELECT TenPh FROM Phong WHERE MaPh IN (SELECT MaPh FROM NhanVien WHERE DiaChi = 'Hà Nội');\nc. SELECT TenPh FROM Phong NATURAL JOIN NhanVien WHERE DiaChi = 'Hà Nội';\nd. SELECT TenPh FROM Phong WHERE MaPh NOT IN (SELECT MaPh FROM NhanVien WHERE DiaChi <> 'Hà Nội');\nGiải thích: Lấy tất cả mã phòng không nằm trong tập các mã phòng có ít nhất một nhân viên ở `'Hà Nội'`.\n\nCâu 3: $X$ là một khóa tối thiểu của lược đồ quan hệ $S = \\langle U, F \\rangle$ khi và chỉ khi: (Select one)\na. $(X \\rightarrow U) \\in F^+, \\forall Z \\subset X : (Z \\rightarrow U) \\in F^+$\n*** b. $(X \\rightarrow U) \\in F^+, \\forall Z \\subset X : (Z \\rightarrow U) \\notin F^+$ [ĐÁP ÁN ĐÚNG] ***\nc. $\\forall Z \\subset X : (Z \\rightarrow U) \\in F^+$\nd. $(X \\rightarrow U) \\in F^+$\nGiải thích: $X$ xác định toàn bộ $U$ và không tồn tại tập con thực sự $Z \\subset X$ nào làm được điều đó.\n\nCâu 4: Cho biết phát biểu nào dưới đây là không chính xác về khóa chính (primary key) của 1 bảng: (Select one)\na. Khóa chính có thể có nhiều hơn 1 thuộc tính\n*** b. Trong 1 bảng có thể có nhiều hơn 1 khóa chính [ĐÁP ÁN ĐÚNG] ***\nc. Hai bản ghi bất kỳ không được có giá trị trên khóa chính trùng nhau\nd. Bảng có thể không cần khóa chính.\nGiải thích: Một bảng chỉ có duy nhất 1 khóa chính (dù khóa chính có thể gồm nhiều thuộc tính).\n\nCâu 5: Câu lệnh phân quyền cho người sử dụng: `GRANT x ON y TO z WITH GRANT OPTION`. Phát biểu nào đúng về `x`, `y`, `z`? (Select one)\n*** a. x là một hoặc nhiều thao tác, y là một hoặc nhiều đối tượng, z là một hoặc một nhóm người sử dụng [ĐÁP ÁN ĐÚNG] ***\nb. x là một hoặc nhiều đối tượng, y là một hoặc nhiều thao tác, z là một hoặc một nhóm người sử dụng\nc. x là một hoặc nhiều thao tác, y là một hoặc một nhóm người sử dụng, z là một hoặc nhiều đối tượng\nd. x là một hoặc một nhóm người sử dụng, y là một hoặc nhiều thao tác, z là một hoặc nhiều đối tượng\n\nCâu 6: Cho lược đồ quan hệ $R(ABCDEGH)$ và tập phụ thuộc hàm $F = \\{AB \\rightarrow C; D \\rightarrow EG; C \\rightarrow A; BE \\rightarrow C; ACD \\rightarrow B; CE \\rightarrow AG; BC \\rightarrow D; CG \\rightarrow BD; G \\rightarrow H\\}$. Tính $(BE)^+$: (Select one)\na. $BDEGH$\nb. $ABCDEH$\nc. $ACDGH$\n*** d. $ABCDEGH$ [ĐÁP ÁN ĐÚNG] ***\nGiải thích: $\\{B, E\\} \\xrightarrow{BE \\rightarrow C} \\{B, C, E\\} \\xrightarrow{C \\rightarrow A} \\{A, B, C, E\\} \\xrightarrow{CE \\rightarrow AG} \\{A, B, C, E, G\\} \\xrightarrow{BC \\rightarrow D} \\{A, B, C, D, E, G\\} \\xrightarrow{G \\rightarrow H} \\{A, B, C, D, E, G, H\\}$.\n\nCâu 7: Trong mô hình thực thể liên kết, các thuộc tính có thể là (Select one or more)\n*** a. thuộc tính tổng hợp [ĐÁP ÁN ĐÚNG] ***\n*** b. thuộc tính suy diễn (tính toán được từ thuộc tính khác) [ĐÁP ÁN ĐÚNG] ***\nc. thuộc tính tham chiếu (đến thực thể khác)\nd. thuộc tính phức\n\nCâu 8: Cho CSDL `Sinhvien`, `Lop`, `Dangky`, `Monhoc`. Cho câu lệnh SQL:\n```sql\nSELECT TenSV\nFROM Sinhvien\nWHERE MaSV IN (\n  SELECT MaSV FROM Dangky\n  GROUP BY MaSV\n  HAVING COUNT(MaMH) >= 0\n);\n```\nNhận định nào dưới đây là đúng? (Select one)\n*** a. Đưa ra TenSV đăng ký ít nhất 1 môn học [ĐÁP ÁN ĐÚNG] ***\nb. Đưa ra TenSV không đăng ký môn học nào\nc. Câu lệnh sai cú pháp\nd. Câu lệnh đưa ra Danh sách TenSV của tất cả các sinh viên\nGiải thích: `GROUP BY MaSV` trên bảng `Dangky` chỉ tạo nhóm cho các sinh viên có mặt trong `Dangky` (tức ít nhất 1 môn). Điều kiện `HAVING COUNT(MaMH) >= 0` luôn đúng với các nhóm đó nhưng vẫn loại sinh viên chưa đăng ký môn nào.\n\nCâu 9: Cho lược đồ quan hệ `Học(ma_sv, ma_lop, hoc_ky, diemthi)`. Cho biết tác động của lệnh sau:\n```sql\nUPDATE Hoc\nSET diemthi = 0\nWHERE NOT (NULL = 1);\n```\n(Select one)\na. Trường diemthi của bản ghi đầu tiên trong bảng bị cập nhật thành 0.\nb. Trường diemthi của tất cả các bản ghi bị cập nhật thành 0.\n*** c. Không bản ghi nào bị thay đổi. [ĐÁP ÁN ĐÚNG] ***\nd. Trường diemthi của bản ghi cuối cùng trong bảng bị cập nhật thành 0.\nGiải thích: Trong logic 3 giá trị của SQL, `NULL = 1` trả về `UNKNOWN`, và `NOT(UNKNOWN)` vẫn là `UNKNOWN`, nên không có bản ghi nào thỏa mãn điều kiện `WHERE`.\n\nCâu 10: Cho 2 quan hệ $R(A, B, C)$ và $S(D, E, C)$:\nQuan hệ $R$:\nR.A | R.B | R.C\n1 | 5 | 8\n9 | 9 | 9\n6 | 5 | 7\n2 | 8 | 7\nQuan hệ $S$:\nS.D | S.E | S.C\n2 | 3 | 8\n4 | 6 | 8\n6 | 5 | 7\nKết quả khi thực hiện biểu thức đại số quan hệ $R * S$ (kết nối tự nhiên) là gì? (Select one)\na. (A, B, C, D, E): (1, 5, 8, 2, 3), (6, 5, 7, 6, 5)\nb. (A, B, C, D, E): (1, 5, 8, 2, 3), (1, 5, 8, 4, 6), (6, 5, 7, 6, 5)\n*** c. (A, B, C, D, E): (1, 5, 8, 2, 3), (1, 5, 8, 4, 6), (6, 5, 7, 6, 5), (2, 8, 7, 6, 5) [ĐÁP ÁN ĐÚNG] ***\nd. (A, B, C, D, E): (1, 5, 8, 2, 3), (1, 5, 8, 4, 6), (6, 5, 7, 6, 5), (2, 6, 7, 6, 5)\nGiải thích: Kết nối tự nhiên theo thuộc tính chung $C$:\n- $C = 8$: $(1, 5, 8)$ nối với $(2, 3, 8)$ và $(4, 6, 8) \\rightarrow (1, 5, 8, 2, 3), (1, 5, 8, 4, 6)$.\n- $C = 9$: không có dòng nào trong $S$ có $C = 9$.\n- $C = 7$: $(6, 5, 7)$ và $(2, 8, 7)$ nối với $(6, 5, 7) \\rightarrow (6, 5, 7, 6, 5), (2, 8, 7, 6, 5)$.\n\nCâu 11: Cho biết phát biểu nào dưới đây là đúng? (Select one)\na. Trigger được thực thi ở phía ứng dụng (client).\nb. Các xử lý trong trigger không làm thay đổi dữ liệu ở các bảng.\nc. Trigger được gọi tường minh bởi người phát triển hệ thống.\n*** d. Trigger được tự động kích hoạt khi có sự kiện xảy ra. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 12: Giả sử một bảng được tạo với lệnh sau:\n```sql\nCREATE TABLE sinhvien (\n  MSSV char(8) NOT NULL PRIMARY KEY,\n  Hoten varchar(50) NOT NULL,\n  Gioitinh boolean NOT NULL\n);\n```\nNhững câu lệnh nào dưới đây chắc chắn KHÔNG cho phép thêm thành công bản ghi vào bảng trên? (Select one or more)\na. INSERT INTO sinhvien VALUES ('20220101', 'Nguyen Van An', 1);\n*** b. INSERT INTO sinhvien(MSSV, Hoten) VALUES ('20220101', 'Nguyen Van An'); [ĐÁP ÁN ĐÚNG] ***\n*** c. INSERT INTO sinhvien(MSSV, Gioitinh, Hoten) VALUES ('20220101', 2, 'Nguyen Van An'); [ĐÁP ÁN ĐÚNG] ***\nd. INSERT INTO sinhvien(Hoten, MSSV, Gioitinh) VALUES ('N.V.An', '20220101', true);\nGiải thích:\n- (b) Thiếu cột `Gioitinh` có ràng buộc `NOT NULL`.\n- (c) Giá trị `2` không hợp lệ cho kiểu `boolean` (chỉ nhận TRUE/FALSE hoặc 1/0).\n\nCâu 13: Cho CSDL `NhanVien(NV, HoTen, NamSinh)`, `DuAn(DA, TenDA, KinhPhi)`, `ThamGia(NV, DA, MucLuong)`. Câu lệnh SQL nào sau đây đưa ra `HoTen` nhân viên và số dự án họ tham gia? (Select one)\n*** a. SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV [ĐÁP ÁN ĐÚNG] ***\nb. SELECT HoTen, SUM(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV\nc. SELECT HoTen, COUNT(NV) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.DA\nd. SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NV\n\nCâu 14: Thứ tự đúng khi viết câu lệnh truy vấn trong ngôn ngữ SQL là gì? (Select one)\na. SELECT, GROUP BY, HAVING, FROM, ORDER BY\nb. SELECT, GROUP BY, HAVING, WHERE, ORDER BY\n*** c. SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY [ĐÁP ÁN ĐÚNG] ***\nd. SELECT, FROM, GROUP BY, HAVING, WHERE, ORDER BY\n\nCâu 15: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E, B \\rightarrow C, ABC \\rightarrow D, A \\rightarrow C\\}$. Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố? (Select one)\na. 3NF\nb. AB\nc. 2NF\nd. Không đạt chuẩn 1\n*** e. 1NF [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Khóa duy nhất là $AB$. Thuộc tính không khóa $C$ phụ thuộc bộ phận vào khóa ($A \\rightarrow C$, $B \\rightarrow C$) nên vi phạm 2NF.\n\nCâu 16: Cho CSDL `KhachHang(IdKH, HoTen, DiaChi)`, `MatHang(IdMH, TenHang, ChungLoai, GiaBan)`, `DatHang(IDDonHang, IdKH, IdMH, NgayMua, SoLuong)`. Câu lệnh SQL nào sau đây đưa ra tổng số khách hàng khác nhau mua hàng trong ngày 31/05/2017? (Select one)\n*** a. SELECT COUNT(IdKH) FROM KhachHang WHERE IdKH IN (SELECT IdKH FROM DatHang WHERE NgayMua = '31/05/2017'); [ĐÁP ÁN ĐÚNG] ***\nb. SELECT COUNT(IdKH) FROM DatHang WHERE NgayMua = '31/05/2017';\nc. SELECT MAX(IdKH) FROM DatHang WHERE NgayMua = '31/05/2017';\nd. SELECT COUNT(IdMH) FROM DatHang WHERE NgayMua = '31/05/2017';\nGiải thích: Vì `IdKH` trong bảng `KhachHang` là khóa chính (duy nhất), nên `COUNT(IdKH)` tự động đếm số khách hàng khác nhau.\n\nCâu 17: Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F = \\{AB \\rightarrow D; C \\rightarrow B; CB \\rightarrow E; E \\rightarrow DE\\}$. Phép tách lược đồ $R$ thành các lược đồ con $R_1(ABC), R_2(CBE), R_3(DE)$ thỏa mãn các tiêu chí nào dưới đây? (Select one)\na. Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\nb. Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\nc. Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm.\n*** d. Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: $AB \\rightarrow D$ không nằm trọn trong bảng nào (không bảo toàn PTH). Áp dụng thuật toán Chase với $CB \\rightarrow E$ rồi $E \\rightarrow DE$, dòng $R_1$ thành $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin.\n\nCâu 18: Chọn câu truy vấn `SELECT` trả về tất cả các mặt hàng mà tên bắt đầu bởi chuỗi kí tự `'choco'`: (Select one)\n*** a. SELECT * FROM items WHERE name LIKE 'choco%' [ĐÁP ÁN ĐÚNG] ***\nb. SELECT * FROM items WHERE name LIKE 'choco'\nc. SELECT * FROM items WHERE name = 'choco%'\nd. SELECT * FROM items WHERE name LIKE '%choco%'\n\nCâu 19: Cho câu lệnh SQL:\n```sql\nSELECT NV, HoTen FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DA = 'P01'\nINTERSECT\nSELECT NV, HoTen FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DA = 'P02';\n```\nNhận định nào đúng? (Select one)\na. Đưa ra danh sách nhân viên đã tham gia ít nhất 1 trong hai dự án P01, P02.\nb. Luôn cho kết quả rỗng.\nc. Lỗi cú pháp.\n*** d. Đưa ra danh sách nhân viên đã tham gia cả hai dự án P01 và P02. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 20: Cho CSDL `DonHang(DonID, NgayMua, TenKhach, TongTien)`, `SanPham(SanphamID, TenSP, Gia)`, `ChitietDonHang(ChitietDonID, DonID, SanphamID, quantity, NgayMua)`. Hãy chọn các câu lệnh truy vấn đúng để thực hiện yêu cầu: \"Đưa ra danh sách mã đơn hàng (`DonID`) mà có mua cả 2 sản phẩm có tên `'ADAPTATION SECRETS'` và `'AFFAIR GENTLEMENT'`.\" (Select one or more)\n*** a. SELECT ct.DonID FROM ChitietDonHang ct JOIN SanPham sp ON ct.SanphamID = sp.SanphamID WHERE sp.TenSP = 'ADAPTATION SECRETS' INTERSECT SELECT ct.DonID FROM ChitietDonHang ct JOIN SanPham sp ON ct.SanphamID = sp.SanphamID WHERE sp.TenSP = 'AFFAIR GENTLEMENT'; [ĐÁP ÁN ĐÚNG] ***\nb. SELECT DonID FROM ChitietDonHang ctdh JOIN SanPham sp ON ctdh.SanphamID = sp.SanphamID WHERE sp.TenSP IN ('ADAPTATION SECRETS', 'AFFAIR GENTLEMENT');\n*** c. SELECT ctdh.DonID FROM ChitietDonHang ctdh JOIN SanPham sp ON ctdh.SanphamID = sp.SanphamID WHERE sp.TenSP = 'ADAPTATION SECRETS' AND EXISTS (SELECT 1 FROM ChitietDonHang ct2 JOIN SanPham sp2 ON sp2.SanphamID = ct2.SanphamID WHERE sp2.TenSP = 'AFFAIR GENTLEMENT' AND ct2.DonID = ctdh.DonID); [ĐÁP ÁN ĐÚNG] ***\n*** d. SELECT ct1.DonID FROM ChitietDonHang ct1 JOIN SanPham sp1 ON ct1.SanphamID = sp1.SanphamID JOIN ChitietDonHang ct2 ON ct1.DonID = ct2.DonID JOIN SanPham sp2 ON ct2.SanphamID = sp2.SanphamID WHERE sp1.TenSP = 'ADAPTATION SECRETS' AND sp2.TenSP = 'AFFAIR GENTLEMENT'; [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Câu (b) sai vì `IN (...)` tương đương với `OR` (chỉ cần mua 1 trong 2 sản phẩm). Cả 3 cách (a) `INTERSECT`, (c) `EXISTS`, và (d) tự kết nối (self-join) đều trả về đúng các đơn hàng mua đủ cả 2 sản phẩm.\n\nCâu 21: Cho lược đồ quan hệ $R(A, B, C, D, E, F, G)$ và tập phụ thuộc hàm $F = \\{B \\rightarrow A; D \\rightarrow C; D \\rightarrow E; DF \\rightarrow G\\}$. Phép tách về dạng chuẩn 3 (3NF) không mất mát thông tin và bảo toàn tập phụ thuộc hàm là: (Select one)\na. $R_1(BA), R_2(DC), R_3(DE), R_4(DFG)$\n*** b. $R_1(BA), R_2(DCE), R_3(DFG), R_4(BDF)$ [ĐÁP ÁN ĐÚNG] ***\nc. $R_1(BA), R_2(DBCE), R_3(DFG)$\nd. $R_1(BA), R_2(DBCFG)$\nGiải thích: Phủ tối thiểu gồm $\\{B \\rightarrow A, D \\rightarrow C, D \\rightarrow E, DF \\rightarrow G\\}$. Các thuộc tính không nằm ở vế phải là $\\{B, D, F\\}$, và $(BDF)^+ = ABCDEFG$ nên khóa duy nhất là $BDF$. Để đảm bảo không mất mát thông tin, cần thêm một lược đồ con chứa trọn khóa $BDF$.\n\nCâu 22: Cho `NhanVien(MaNV, HoTen, NamSinh)`, `DuAn(MaDA, TenDA, KinhPhi)`, `ThamGia(MaNV, MaDA, MucLuong)`. Phương án nào đảm bảo luôn xóa được nhân viên có tên là `'Nguyễn Văn A'`? (Select one)\na. DELETE FROM NhanVien WHERE HoTen = 'Nguyễn Văn A';\n*** b. DELETE FROM ThamGia WHERE MaNV IN (SELECT MaNV FROM NhanVien WHERE HoTen = 'Nguyễn Văn A'); DELETE FROM NhanVien WHERE HoTen = 'Nguyễn Văn A'; [ĐÁP ÁN ĐÚNG] ***\nc. DELETE FROM NhanVien WHERE HoTen = 'Nguyễn Văn A'; DELETE FROM ThamGia WHERE MaNV IN (...);\nGiải thích: Phải xóa các bản ghi tham chiếu ở bảng con `ThamGia` trước khi xóa ở bảng cha `NhanVien`.\n\nCâu 23: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E, B \\rightarrow C, ABC \\rightarrow D, A \\rightarrow C\\}$. Tập phụ thuộc hàm tương đương với $F$ là: (Fill in the blank)\nFill: {AB -> ED, B -> C, A -> C} | {AB -> E, AB -> D, B -> C, A -> C}\nGiải thích: Từ $AB \\rightarrow E$, $B \\rightarrow C$ suy ra $ABC$ có thể rút gọn thành $AB$ trong $ABC \\rightarrow D \\Rightarrow AB \\rightarrow D$. Gộp lại với $AB \\rightarrow E$ được $AB \\rightarrow ED$.\n\nCâu 24: Cho 1 bảng `R(A1, A2, A3)`. Giả sử câu truy vấn sau được thực hiện thường xuyên trên `R` có số lượng bản ghi lớn:\n```sql\nSELECT *\nFROM R\nWHERE A3 >= 5 AND A3 <= 15;\n```\nLựa chọn nào giúp cải tiến thời gian thực thi? (Select one)\n*** a. Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***\nb. Đánh chỉ mục trên A3 dùng hàm băm\nc. Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)\nd. Dùng tệp đống.\n\nCâu 25: Cho lược đồ quan hệ $R(ABCDEGH)$ (và $I$) với tập phụ thuộc hàm $F = \\{BG \\rightarrow E; I \\rightarrow H; BC \\rightarrow IH; A \\rightarrow CD\\}$. Các phụ thuộc hàm nào sau đây KHÔNG suy diễn được từ $F$? (Select one or more)\na. $BG \\rightarrow E$\n*** b. $B \\rightarrow I$ [ĐÁP ÁN ĐÚNG] ***\n*** c. $C \\rightarrow I$ [ĐÁP ÁN ĐÚNG] ***\nd. $BGC \\rightarrow I$\n\nCâu 26: Cho CSDL `Sinhvien`, `Lop`, `Dangky`, `Monhoc`. Cho câu lệnh SQL:\n```sql\nSELECT s.*\nFROM Sinhvien s, DangKy d\nWHERE s.MaSV = d.MaSV AND MaLop = 'NN01' AND TenMH = 'Database';\n```\nNhận định nào dưới đây là đúng? (Select one)\na. Câu truy vấn đưa ra thông tin sinh viên thuộc lớp có mã số NN01 mà đã từng đăng ký môn Database.\n*** b. Câu truy vấn không thực thi được [ĐÁP ÁN ĐÚNG] ***\nc. Câu truy vấn đưa ra thông tin sinh viên cũng như điểm số...\nd. Câu lệnh vẫn được thực thi nhưng kết quả khác...\nGiải thích: Cột `TenMH` thuộc bảng `Monhoc`, nhưng mệnh đề `FROM` lại không khai báo bảng `Monhoc`.\n\nCâu 27: Cho sơ đồ ER sau (`TaiKhoan`, `Doituong`, `Email` đa trị, `Tạo` 1–m đệ quy, `Sở hữu` 1–n, `Có quyền` n–m). Sơ đồ CSDL quan hệ tương ứng là: (Select one)\n[img: images/erd_q31.svg]\n*** a. TaiKhoan(TKID, MatKhau, TKID_Cha), TK_Email(TKID, Email), Dtuong(DTuongID, Ten, TKID, ThoiGianTao), Quyen(TKID, DTuongID, ThoiHan) [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Thuộc tính đa trị `Email` tách thành bảng riêng `TK_Email`. Liên kết đệ quy `1-m` thêm khóa ngoại `TKID_Cha` vào `TaiKhoan`. Liên kết `1-n` (`Sở hữu`) chuyển khóa ngoại `TKID` và thuộc tính `ThoiGianTao` sang `Dtuong`. Liên kết `n-m` (`Có quyền`) tạo bảng riêng `Quyen`.\n\nCâu 28: Tạo khung nhìn `KH` chứa mã khách hàng, họ tên và số điện thoại của những khách hàng thuê nhà có giá thuê cao hơn 50 triệu đồng: (Select one)\n*** a. CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) AS SELECT MaKH, HoTen, SoDienThoai FROM Kháchhàng WHERE MaKH IN (SELECT MaKH FROM Hợpđồng, Nhàchothuê WHERE Hợpđồng.MaN = Nhàchothuê.MaN AND Giáthuê > 50); [ĐÁP ÁN ĐÚNG] ***\n\nCâu 29: Cho CSDL `NhanVien(NV, HoTen, NamSinh)`, `DuAn(DA, TenDA, KinhPhi)`, `ThamGia(NV, DA, MucLuong)`. Câu lệnh SQL nào đưa ra `HoTen` nhân viên làm việc tại dự án có tên là `'007'`? (Select one)\n*** a. SELECT HoTen FROM NhanVien, DuAn, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DuAn.DA = ThamGia.DA AND TenDA = '007' [ĐÁP ÁN ĐÚNG] ***\n\nCâu 30: Trong một trigger, nhận định nào sau đây là đúng về biến `\"NEW\"` và `\"OLD\"`? (Select one or more)\na. \"NEW\" được sử dụng để chọn bản ghi, trong khi \"OLD\" được sử dụng để chèn bản ghi.\n*** b. \"NEW\" đại diện cho bản ghi sau sửa đổi dữ liệu, trong khi \"OLD\" là biến đại diện cho bản ghi trước sửa đổi. [ĐÁP ÁN ĐÚNG] ***\nc. \"NEW\" chỉ áp dụng trong trigger \"AFTER\", trong khi \"OLD\" được sử dụng trong trigger \"BEFORE\".\n*** d. \"NEW\" và \"OLD\" là 2 biến có cùng cấu trúc với cấu trúc của bảng/view có sự kiện kích hoạt trigger. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 31: Giả sử có chỉ mục được tạo trên thuộc tính `A` của quan hệ `R`. Phát biểu nào dưới đây đúng? (Select one)\n*** a. Khi thực hiện câu lệnh truy vấn trên thuộc tính A, chỉ mục này có thể không được sử dụng. [ĐÁP ÁN ĐÚNG] ***\nb. Mọi phép so sánh áp dụng trên thuộc tính A đều có thể sử dụng chỉ mục này.\nc. Chỉ mục này không làm phát sinh không gian lưu trữ của hệ thống.\nd. Không thể tạo thêm chỉ mục khác trên quan hệ R.\n\nCâu 32: Trong mô hình cơ sở dữ liệu 3 tầng (mức trong, mức khái niệm, mức ngoài). Điều khẳng định nào sau đây là đúng? (Select one)\na. Người dùng cuối thông thường, không phải là chuyên gia CNTT thường chỉ xử lý ở mức khái niệm.\nb. Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài.\n*** c. Hầu hết người dùng cơ sở dữ liệu không bao giờ xem sơ đồ trong (không cần). [ĐÁP ÁN ĐÚNG] ***\nd. Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong.\n\nCâu 33: Khi một bảng đã được tạo, nếu muốn bổ sung thêm cột hoặc loại bỏ cột cho bảng này thì chúng ta sử dụng câu lệnh bắt đầu với từ khóa nào dưới đây? (Select one)\n*** a. ALTER TABLE [ĐÁP ÁN ĐÚNG] ***\nb. DROP COLUMN\nc. ADD COLUMN\nd. ALTER COLUMN\n\nCâu 34: Phát biểu nào dưới đây là SAI? (Select one)\na. Định nghĩa tốt giao dịch cho phép đảm bảo tính nhất quán và đúng đắn của dữ liệu.\n*** b. Một giao dịch cụ thể do hệ quản trị cơ sở dữ liệu tự phát hiện và định nghĩa. [ĐÁP ÁN ĐÚNG] ***\nc. Các tính chất của giao dịch (ACID) được đảm bảo bởi mô đun quản trị giao dịch của hệ quản trị cơ sở dữ liệu.\nd. Giao dịch là một tập các thao tác được xử lý như một đơn vị không thể chia cắt được.\n\nCâu 35: Một nhà máy sản xuất ô-tô sản xuất nhiều mẫu xe khác nhau. Mỗi mẫu xe lắp ráp từ nhiều linh kiện và 1 linh kiện dùng cho nhiều mẫu xe. Mỗi mẫu xe sản xuất tại 1 phân xưởng ở 1 thành phố (mỗi TP có 1 phân xưởng). Mỗi linh kiện chỉ sản xuất tại 1 phân xưởng. Sơ đồ ER phù hợp nhất là: (Select one)\n[img: images/erd_q6_opt1.svg]\n*** a. Sơ đồ có 3 liên kết: FACTORY (1) — makes — (m) MODEL, MODEL (m) — Is-made-of — (m) PARTS, và FACTORY (1) — produces — (m) PARTS [ĐÁP ÁN ĐÚNG] ***\n\nCâu 36: Hãy cho biết nhận định đúng về khung nhìn (View): (Select one)\na. Không thể cập nhật giá trị cho bản ghi trong khung nhìn.\n*** b. Có thể sử dụng trigger để cập nhật giá trị của các bản ghi trong khung nhìn. [ĐÁP ÁN ĐÚNG] ***\nc. Không thể định nghĩa khung nhìn thông qua một khung nhìn khác.\nd. Khung nhìn sẽ không còn tồn tại trong CSDL sau khi người dùng đóng kết nối.\n\nCâu 37: Cho `CongDan(CCCD, HoTen, Tuoi, DiaChi)`, `Tiem(CCCD, MaV, NgayTiem, MuiTiem)`, `Vaccine(MaV, TenVaccine)`. Biểu thức đại số quan hệ nào KHÔNG đúng khi liệt kê họ tên công dân dưới 11 tuổi đã tiêm vaccine Pfizer mũi thứ hai? (Select one)\n*** a. Biểu thức chiếu $\\Pi_{HoTen}(\\sigma_{Tuoi<11}(CongDan))$ rồi nối trực tiếp (thiếu khóa nối `CCCD`) hoặc chỉ chiếu $\\Pi_{MuiTiem}(\\sigma_{MuiTiem=2}(Tiem))$ làm mất khóa nối `CCCD`, `MaV` [ĐÁP ÁN ĐÚNG] ***\n\nCâu 38: Cho các quan hệ $R_1(A, B, C, D)$, $R_2(D, C, E)$, $R_3(B, C)$. Hãy cho biết trong các biểu thức dưới đây, biểu thức nào cho quan hệ kết quả khả hợp với quan hệ $R(A, C, D, E)$? (Select one)\na. $\\Pi_{ACDE}(R_1 * R_2) * R_3$\n*** b. $\\Pi_{ACDE}(R_1 * R_2)$ [ĐÁP ÁN ĐÚNG] ***\nc. $(R_1 * R_3) * R_2$\nd. $R_1 * \\Pi_{CDE}(R_2 * R_3)$\nGiải thích: Phép chiếu $\\Pi_{ACDE}(R_1 * R_2)$ cho đúng tập thuộc tính $\\{A, C, D, E\\}$, khả hợp trực tiếp với $R(A, C, D, E)$. Các biểu thức khác đều thừa thuộc tính $B$.\n\nCâu 39: Cho CSDL gồm các quan hệ: `NhaHang(MaNH, TenNH, DiaChi, SoDienThoai)`, `NguoiDung(MaNSD, HoTen, SDT, Email)`, `DanhGia(MaNSD, MaNH, DiemSo, YeuThich)`. Biểu thức đại số quan hệ nào mô tả yêu cầu: \"Liệt kê số điện thoại những nhà hàng được khách hàng có tên `'Monte Carlos'` đánh giá từ 8 điểm trở lên (`DiemSo >= 8`).\" (Select one)\n*** a. $\\Pi_{SoDienThoai}(NhaHang * \\sigma_{DiemSo \\ge 8}(DanhGia) * \\Pi_{MaNSD}(\\sigma_{HoTen='Monte\\ Carlos'}(NguoiDung)))$ [ĐÁP ÁN ĐÚNG] ***\nb. $\\sigma_{SoDienThoai}(NhaHang * \\sigma_{DiemSo \\ge 8}(DanhGia) * \\Pi_{MaNSD}(\\sigma_{HoTen='Monte\\ Carlos'}(NguoiDung)))$\nc. $\\Pi_{SoDienThoai}(\\sigma_{DiemSo \\ge 8}(DanhGia) * \\Pi_{MaNSD}(\\sigma_{HoTen='Monte\\ Carlos'}(NguoiDung)))$\nd. $\\Pi_{SoDienThoai}(NhaHang * \\sigma_{DiemSo \\ge 8}(DanhGia) * \\Pi_{HoTen}(\\sigma_{HoTen='Monte\\ Carlos'}(NguoiDung)))$\nGiải thích: (b) sai vì dùng phép chọn $\\sigma$ thay vì phép chiếu $\\Pi$ ở ngoài cùng; (c) thiếu bảng `NhaHang`; (d) chiếu nhầm `HoTen` thay vì khóa nối `MaNSD`.\n"
       }
     ],
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2",
@@ -77,7 +77,7 @@ export const GENERATED_EXAMS: Exam[] = [
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Database/database%20cuoi%20ky%202023.2.txt",
-        "uploadedAt": "2026-12-26T09:26:51.135Z"
+        "uploadedAt": "2026-12-26T09:28:05.590Z"
       }
     ],
     "pages": [
@@ -88,8 +88,8 @@ export const GENERATED_EXAMS: Exam[] = [
         "extractedText": "Câu 1: Cho cơ sở dữ liệu gồm các bảng: `Acc(AccID, Password, AccID_parent)`, `Object(ObjectID, name, type, AccID)`, `Permission(AccID, ObjectID, type, expired_date)`. Trong đó: `Acc` lưu thông tin tài khoản (`AccID_parent` là khóa ngoài tham chiếu `AccID`); `Object` có $DOM(type) = \\{'table', 'view'\\}$; `Permission` có $DOM(type) = \\{'r', 'w'\\}$. Cho biết kết quả của câu lệnh sau:\n```sql\nDELETE FROM Acc\nWHERE NOT EXISTS (\n  SELECT * FROM Permission p\n  WHERE Acc.AccID = p.AccID\n);\n```\n(Select one)\n*** a. Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào. [ĐÁP ÁN ĐÚNG] ***\nb. Không bao giờ có bản ghi nào được xóa.\nc. Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.\nd. Lỗi cú pháp.\nGiải thích: Điều kiện `NOT EXISTS` đúng khi `Acc.AccID` không xuất hiện trong bất kỳ dòng nào của bảng `Permission`.\n\nCâu 2: Trong mô hình cơ sở dữ liệu 3 tầng (mức trong, mức khái niệm, mức ngoài). Điều khẳng định nào sau đây là đúng? (Select one)\n*** a. Hầu hết người dùng cơ sở dữ liệu không bao giờ xem sơ đồ trong (không cần). [ĐÁP ÁN ĐÚNG] ***\nb. Người quản trị cơ sở dữ liệu, người thiết kế cơ sở dữ liệu và người dùng cuối thường chỉ xử lý ở mức khung nhìn bên ngoài.\nc. Người thiết kế cơ sở dữ liệu thường chỉ xử lý với sơ đồ trong.\nd. Người dùng cuối thông thường, không phải là chuyên gia CNTT thường chỉ xử lý ở mức khái niệm.\nGiải thích: Nhờ tính độc lập dữ liệu vật lý, chi tiết lưu trữ ở mức trong được ẩn khỏi người dùng cuối.\n\nCâu 3: Khẳng định nào sau đây là đúng? (Select one)\na. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa phụ thuộc vào tập con thực sự của khóa chính.\nb. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa không phụ thuộc bắc cầu vào khóa chính.\nc. Trong quan hệ ở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khóa chính.\n*** d. Trong quan hệ ở dạng chuẩn 2, tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Định nghĩa 2NF yêu cầu đạt 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính.\n\nCâu 4: Cho hai quan hệ $R$ và $S$ khả hợp, biểu thức nào dưới đây cho kết quả đúng bằng kết quả của phép giao $R \\cap S$? (Select one)\n*** a. $R \\setminus (R \\setminus S)$ [ĐÁP ÁN ĐÚNG] ***\nb. $(R \\cup S) \\setminus (R \\setminus S)$\nc. $R \\setminus (S \\setminus R)$\nd. $S \\setminus (R \\setminus S)$\n\nCâu 5: Phát biểu nào dưới đây là ĐÚNG về khóa ngoài? (Select one)\n*** a. Khóa ngoài của một bảng có thể tham chiếu đến khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***\nb. Một bảng luôn có ít nhất 1 khóa ngoài.\nc. Một bảng chỉ có nhiều nhất 1 khóa ngoài.\nd. Khóa ngoài luôn tham gia vào khóa chính.\n\nCâu 6: Cho 3 quan hệ $R_1(A, B, E)$, $R_2(B, E, D)$, $R_3(A, E)$:\nQuan hệ $R_1$:\nR1.A | R1.B | R1.E\n1 | b2 | 4\n9 | b4 | 5\n7 | b7 | 6\nQuan hệ $R_2$:\nR2.B | R2.E | R2.D\nb2 | 4 | 7\nb7 | 6 | 1\nb4 | 5 | 4\nb4 | 8 | 6\nQuan hệ $R_3$:\nR3.A | R3.E\n1 | 4\n3 | 6\n7 | 5\n7 | 6\nCho biết kết quả của biểu thức đại số quan hệ sau: $\\Pi_{AE}(\\sigma_{A > D}(R_1 * R_2)) \\setminus R_3$ (Select one)\na. (A, E): (1, 4), (3, 6), (7, 5), (7, 6), (9, 5)\nb. (A, E): (1, 4), (3, 6), (7, 5)\n*** c. (A, E): (9, 5) [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n1. $R_1 * R_2$ theo $(B, E)$ cho: $(1, b2, 4, 7)$, $(9, b4, 5, 4)$, $(7, b7, 6, 1)$.\n2. Lọc $\\sigma_{A > D}$: giữ $(9, b4, 5, 4)$ ($9 > 4$) và $(7, b7, 6, 1)$ ($7 > 1$).\n3. Chiếu $\\Pi_{AE}$ được $\\{(9, 5), (7, 6)\\}$.\n4. Trừ $R_3$: loại $(7, 6)$ vì có trong $R_3 \\Rightarrow$ còn lại `(A, E): (9, 5)`.\n\nCâu 7: Đảm bảo tính không thể chia cắt là tính chất nào của một giao dịch? (Select one)\na. Tính cách ly\n*** b. Tính nguyên tố [ĐÁP ÁN ĐÚNG] ***\nc. Tính bền vững\nd. Tính nhất quán\n\nCâu 8: Cho CSDL: `NhânViên(MaNV, TenNV, DiaChi, NamSinh, MaPh, MaCV)`, `Phòng(MaPh, TenPh, DiaChi, Tel)`, `CôngViệc(MaCV, TenCV, Cấp, KinhPhí)`. Chọn biểu diễn SQL: \"Đưa ra tên của các công việc có ít nhất 2 nhân viên có địa chỉ ở `'Hà Nội'` thực hiện.\" (Select one or more)\n*** a. SELECT TenCV FROM CôngViệc WHERE MaCV IN (SELECT MaCV FROM NhânViên WHERE DiaChi = 'Hà Nội' GROUP BY MaCV HAVING COUNT(MaNV) >= 2) [ĐÁP ÁN ĐÚNG] ***\nb. SELECT TenCV FROM CôngViệc NATURAL JOIN NhânViên WHERE COUNT(MaNV) > 1\nc. SELECT TenCV FROM CôngViệc, NhânViên WHERE NhânViên.MaCV = CôngViệc.MaCV AND COUNT(MaNV) > 1\n*** d. SELECT TenCV FROM CôngViệc WHERE MaCV IN (SELECT MaCV FROM NhânViên WHERE DiaChi = 'Hà Nội' GROUP BY MaCV HAVING COUNT(MaNV) > 1) [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Cả hai điều kiện `HAVING COUNT(MaNV) >= 2` và `HAVING COUNT(MaNV) > 1` đều tương đương về mặt ngữ nghĩa vì `COUNT` là số nguyên.\n\nCâu 9: Cho bảng `Customers(ID, name, phone)`. Câu lệnh nào sau đây chắc chắn sai? (Select one)\na. DELETE FROM Customers WHERE ID = '14168';\nb. UPDATE Customers SET phone = '033 3456789' where ID = '14168';\nc. SELECT name FROM Customers as TenKH;\n*** d. INSERT Customers (ID, name, phone) VALUES ('14288', 'Nguyen Van A', '0393456789'); [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Theo SQL chuẩn, câu lệnh `INSERT` bắt buộc phải có từ khóa `INTO` (`INSERT INTO Customers ...`).\n\nCâu 10: Cho sơ đồ ER sau. Khi chuyển đổi sơ đồ này sang sơ đồ CSDL quan hệ, số bảng tạo ra từ sơ đồ này là: (Select one)\n[img: images/erd_q31.svg]\na. 2\nb. 1\nc. 3\n*** d. 4 [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n1. Thực thể mạnh `TaiKhoan` $\\rightarrow$ 1 bảng.\n2. Thuộc tính đa trị `Email` $\\rightarrow$ 1 bảng (`TK_Email`).\n3. Thực thể mạnh `Doituong` $\\rightarrow$ 1 bảng (nhận thêm khóa ngoại `TKID` và `ThoiGianTao` từ liên kết `1-n`).\n4. Liên kết nhiều–nhiều `Có quyền` $\\rightarrow$ 1 bảng (`Quyen`).\nTổng cộng tạo ra **4 bảng**.\n\nCâu 11: Cho $U = \\{A, B, C, D, E, G, H\\}$ và tập phụ thuộc hàm $F = \\{A \\rightarrow D, AB \\rightarrow DE, CE \\rightarrow G, E \\rightarrow H\\}$. Phụ thuộc hàm nào không được dẫn xuất từ $F$? (Select one)\na. $AB \\rightarrow E$\nb. $AB \\rightarrow D$\n*** c. $AB \\rightarrow G$ [ĐÁP ÁN ĐÚNG] ***\nd. $AB \\rightarrow H$\nGiải thích: $(AB)^+ = ABDEH$ (không chứa $G$ do không có $C$ để áp dụng $CE \\rightarrow G$).\n\nCâu 12: Cho sơ đồ quan hệ $S(U)$ với $U = \\{A, B, C, D, E, F\\}$ và $F = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow EF\\}$. Phủ tối thiểu của $F$ là: (Select one)\na. $F_C = \\{A \\rightarrow B, C \\rightarrow E, C \\rightarrow F\\}$\nb. $F_C = \\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow E, CD \\rightarrow F\\}$\n*** c. $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow E, C \\rightarrow F\\}$ [ĐÁP ÁN ĐÚNG] ***\nd. $F_C = \\{A \\rightarrow B, C \\rightarrow D, C \\rightarrow EF\\}$\n\nCâu 13: Cho sơ đồ quan hệ $R(U)$ với $U = \\{A, B, C, D, E, F\\}$ và hai tập phụ thuộc hàm $F = \\{AB \\rightarrow CE, D \\rightarrow EF, C \\rightarrow D, E \\rightarrow F\\}$ và $G = \\{AB \\rightarrow CD, D \\rightarrow EF, C \\rightarrow DF\\}$. Phát biểu nào đúng? (Select one)\na. Bổ sung phụ thuộc hàm $C \\rightarrow F$ vào tập $F$ thì $F$ tương đương $G$\n*** b. Bổ sung phụ thuộc hàm $E \\rightarrow F$ vào tập $G$ thì $F$ tương đương $G$ [ĐÁP ÁN ĐÚNG] ***\nc. Bổ sung phụ thuộc hàm $AB \\rightarrow E$ vào tập $G$ thì $F$ tương đương $G$\nd. Hai tập $F$ và $G$ tương đương nhau.\nGiải thích: Trên $G$, $(AB)_G^+ = ABCDEF$ (đã suy được $AB \\rightarrow E$), nhưng $(E)_G^+ = E$ không suy ra được $E \\rightarrow F$. Do đó cần bổ sung $E \\rightarrow F$ vào $G$.\n\nCâu 14: Kiến trúc của một Hệ quản trị cơ sở dữ liệu bao gồm: (Select one)\n*** a. Bộ xử lý câu hỏi, bộ quản trị giao dịch, bộ quản lý lưu trữ [ĐÁP ÁN ĐÚNG] ***\nb. Bộ xử lý câu hỏi, sơ đồ dữ liệu, bộ quản lý lưu trữ\nc. Bộ xử lý câu hỏi, các truy vấn, bộ quản lý lưu trữ\nd. Bộ xử lý câu hỏi, ngôn ngữ dữ liệu, bộ quản lý lưu trữ\n\nCâu 15: Khi cấp quyền `READ`, người sử dụng chỉ được quyền....... (Select one)\na. sử dụng các câu truy vấn và cập nhật, lưu trữ dữ liệu.\nb. sửa đổi, bổ sung và cập nhật dữ liệu.\n*** c. truy vấn, không được phép sửa đổi, bổ sung. [ĐÁP ÁN ĐÚNG] ***\nd. đọc và ghi.\n\nCâu 16: Cho 2 quan hệ $R(A, B, C)$ và $S(D, E, C)$:\nQuan hệ $R$:\nR.A | R.B | R.C\n1 | 5 | 8\n9 | 9 | 9\n6 | 5 | 7\n2 | 8 | 7\nQuan hệ $S$:\nS.D | S.E | S.C\n2 | 10 | 8\n4 | 5 | 8\n6 | 8 | 7\nKết quả khi thực hiện biểu thức đại số quan hệ $\\Pi_{AE}(R \\bowtie_{R.B > S.E} S)$ là gì? (Select one)\n*** a. (A, E): (9, 5), (9, 8), (2, 5) [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n- $(A=9, B=9)$: lớn hơn $S.E = 5$ và $S.E = 8 \\Rightarrow (9, 5), (9, 8)$.\n- $(A=2, B=8)$: lớn hơn $S.E = 5 \\Rightarrow (2, 5)$.\n\nCâu 17: Cho 2 quan hệ $R$ ($n$ bản ghi), $S$ ($m$ bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên $R * S$ là: (Select one)\na. Nhỏ hơn hoặc bằng $\\min(n, m)$\nb. Nhỏ hơn $\\min(n, m)$\nc. $n \\cdot m$\n*** d. Đáp án khác [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Số bản ghi nằm trong khoảng $[0, n \\cdot m]$.\n\nCâu 18: Cho lược đồ quan hệ $R(U, F)$ với $U = \\{A, B, C, D, E, G, H, I\\}$ và tập phụ thuộc hàm $F = \\{BG \\rightarrow E; I \\rightarrow H; BC \\rightarrow H; A \\rightarrow CD\\}$. Hãy xác định một khóa tối thiểu của lược đồ quan hệ $R$: (Select one)\na. $BGA$\n*** b. $BGIA$ [ĐÁP ÁN ĐÚNG] ***\nc. $ABC$\nd. $BGICA$\nGiải thích: Vì $I$ không xuất hiện ở vế phải nào của $F$, nên mọi khóa đều phải chứa $\\{A, B, G, I\\}$. Tính $(BGIA)^+ = ABCDEGHI = U$.\n\nCâu 19: Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E, B \\rightarrow C, ABC \\rightarrow D, A \\rightarrow C\\}$. Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố? (Select one)\na. Không đạt chuẩn 1\nb. 2NF\n*** c. 1NF [ĐÁP ÁN ĐÚNG] ***\nd. 3NF\nGiải thích: Khóa là $AB$; $C$ phụ thuộc bộ phận vào $A$ và $B$ nên vi phạm 2NF.\n\nCâu 20: Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F = \\{A \\rightarrow BC; BD \\rightarrow E; B \\rightarrow C\\}$. Phép tách lược đồ $R$ thành các lược đồ con $R_1(ABD), R_2(BC), R_3(ADE)$ sẽ: (Select one)\na. Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm\n*** b. Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***\nc. Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm\nd. Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.\nGiải thích: Thuật toán Chase đưa dòng $R_3$ về $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin; phụ thuộc $BD \\rightarrow E$ bị mất nên không bảo toàn tập phụ thuộc hàm.\n\nCâu 21: Sử dụng khung nhìn (view) có ưu điểm nào? Chọn 1 phương án phù hợp nhất: (Select one)\n*** a. Bảo mật, đơn giản, nhất quán [ĐÁP ÁN ĐÚNG] ***\nb. Bảo mật, đơn giản, nhất quán, tăng hiệu năng\nc. Đơn giản, nhất quán\nd. Bảo mật, đơn giản\n\nCâu 22: Cho quan hệ `ThueBao(MaTB, TenTB, SoTB, DiaChi)`. Biểu thức đại số quan hệ biểu diễn yêu cầu \"Liệt kê thông tin thuê bao có mã thuê bao là 3590\" là: (Select one)\na. $\\Pi_{SoTB}(\\sigma_{MaTB=3590}(ThueBao))$\n*** b. $\\sigma_{MaTB=3590}(ThueBao)$ [ĐÁP ÁN ĐÚNG] ***\nc. $\\Pi_{TenTB}(\\sigma_{MaTB=3590}(ThueBao))$\nd. $\\Pi_{COUNT(*)}(\\sigma_{MaTB=3590}(ThueBao))$\n\nCâu 23: Cho CSDL `NhanVien(NV, HoTen, NamSinh)`, `DuAn(DA, TenDA, KinhPhi)`, `ThamGia(NV, DA, MucLuong)`.\n```sql\nSELECT NV, HoTen\nFROM NhanVien\nWHERE (SELECT count(DA) FROM DuAn) = (\n  SELECT count(DA) FROM ThamGia\n  WHERE NhanVien.NV = ThamGia.NV\n);\n```\nNhận định nào dưới đây là đúng? (Select one)\n*** a. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia tất cả các dự án. [ĐÁP ÁN ĐÚNG] ***\nb. Câu truy vấn luôn cho kết quả rỗng.\nc. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia nhiều dự án nhất.\nd. Câu truy vấn cho phép đưa ra danh sách nhân viên tham gia ít nhất 1 dự án.\n\nCâu 24: Cho CSDL `Sinhvien(MaSV, HotenSV, Gioitinh, QueQuan, Malop)`, `Lop(Malop, Tenlop, Khoa)`, `Dangky(MaSV, MaMH, Hocky, Diem)`, `Monhoc(MaMH, TenMH, soTinChi)`. Yêu cầu: \"Đưa ra danh sách sinh viên đã đăng ký môn `'He phan tan'`, sắp xếp theo học kỳ đăng ký.\" (Select one)\n*** a. SELECT * FROM Sinhvien s, DangKy d, Monhoc m WHERE s.MaSV = d.MaSV AND m.MaMH = d.MaMH AND TenMH = 'He phan tan' ORDER BY Hocky; [ĐÁP ÁN ĐÚNG] ***\nb. SELECT s.* FROM Sinhvien s, DangKy d WHERE s.MaSV = d.MaSV AND TenMH = 'He phan tan' ORDER BY Hocky;\nc. SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE s.MaSV = d.MaSV AND TenMH = 'He phan tan' ORDER BY Hocky;\nd. SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE m.MaMH = d.MaMH AND TenMH = 'He phan tan' ORDER BY Hocky;\nGiải thích: Phương án (a) là câu duy nhất kết nối đầy đủ cả 3 bảng (`s.MaSV = d.MaSV AND m.MaMH = d.MaMH`).\n"
       }
     ],
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1",
@@ -655,8 +655,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q2",
@@ -699,8 +699,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q3",
@@ -743,8 +743,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q4",
@@ -787,8 +787,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q5",
@@ -831,8 +831,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q6",
@@ -875,8 +875,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q7",
@@ -919,8 +919,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q8",
@@ -963,8 +963,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q9",
@@ -1007,8 +1007,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q10",
@@ -1051,8 +1051,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q11",
@@ -1095,8 +1095,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q12",
@@ -1139,8 +1139,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q13",
@@ -1183,8 +1183,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q14",
@@ -1227,8 +1227,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q15",
@@ -1278,8 +1278,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q16",
@@ -1322,8 +1322,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q17",
@@ -1366,8 +1366,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q18",
@@ -1410,8 +1410,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q19",
@@ -1454,8 +1454,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q20",
@@ -1498,8 +1498,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q21",
@@ -1542,8 +1542,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q22",
@@ -1579,8 +1579,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q23",
@@ -1594,8 +1594,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q24",
@@ -1638,8 +1638,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q25",
@@ -1682,8 +1682,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q26",
@@ -1726,8 +1726,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q27",
@@ -1749,8 +1749,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q28",
@@ -1772,8 +1772,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q29",
@@ -1795,8 +1795,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q30",
@@ -1839,8 +1839,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q31",
@@ -1883,8 +1883,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q32",
@@ -1927,8 +1927,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q33",
@@ -1971,8 +1971,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q34",
@@ -2015,8 +2015,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q35",
@@ -2038,8 +2038,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q36",
@@ -2082,8 +2082,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q37",
@@ -2105,8 +2105,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q38",
@@ -2149,8 +2149,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q39",
@@ -2193,8 +2193,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:50.599Z",
-    "updatedAt": "2026-12-26T09:26:50.599Z"
+    "createdAt": "2026-12-26T09:28:05.512Z",
+    "updatedAt": "2026-12-26T09:28:05.512Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q1",
@@ -2237,8 +2237,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q2",
@@ -2281,8 +2281,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q3",
@@ -2325,8 +2325,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q4",
@@ -2369,8 +2369,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q5",
@@ -2413,8 +2413,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q6",
@@ -2450,8 +2450,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q7",
@@ -2494,8 +2494,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q8",
@@ -2538,8 +2538,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q9",
@@ -2582,8 +2582,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q10",
@@ -2626,8 +2626,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q11",
@@ -2670,8 +2670,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q12",
@@ -2714,8 +2714,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q13",
@@ -2758,8 +2758,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q14",
@@ -2802,8 +2802,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q15",
@@ -2846,8 +2846,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q16",
@@ -2869,8 +2869,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q17",
@@ -2913,8 +2913,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q18",
@@ -2957,8 +2957,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q19",
@@ -3001,8 +3001,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q20",
@@ -3045,8 +3045,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q21",
@@ -3089,8 +3089,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q22",
@@ -3133,8 +3133,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q23",
@@ -3177,8 +3177,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2023_2_q24",
@@ -3221,8 +3221,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:26:51.135Z",
-    "updatedAt": "2026-12-26T09:26:51.135Z"
+    "createdAt": "2026-12-26T09:28:05.590Z",
+    "updatedAt": "2026-12-26T09:28:05.590Z"
   },
   {
     "id": "exam_database_database_cuoi_ky_2024_1_q1",
@@ -17883,15 +17883,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 1,
-    "text": "Điều nào sau đây là lý do để thực hiện xét duyệt mã (code review)? (Select one) - A. Huấn luyện thành viên mới",
+    "text": "Điều nào sau đây là lý do để thực hiện xét duyệt mã (code review)? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q1_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q1",
+        "label": "A",
+        "text": "Huấn luyện thành viên mới",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q1_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q1",
         "label": "B",
-        "text": "Mã có dễ hiểu không? - C. Sản xuất các trường hợp kiểm thử mới - D. Đánh giá lập trình viên để thăng chức",
-        "orderIndex": 0
+        "text": "Mã có dễ hiểu không?",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q1_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q1",
+        "label": "C",
+        "text": "Sản xuất các trường hợp kiểm thử mới",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q1_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q1",
+        "label": "D",
+        "text": "Đánh giá lập trình viên để thăng chức",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -17906,15 +17927,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 2,
-    "text": "Phát biểu \"Các danh sách dữ liệu cần hiển thị để thuận tiện cho việc quản lý với không quá 20 mục trên một trang màn hình và thời gian tải mỗi trang không quá 0.5 giây\" là? (Select one) - A. Tất cả các lựa chọn còn lại - B. Yêu cầu chức năng - C. Yêu cầu phần cứng",
+    "text": "Phát biểu \"Các danh sách dữ liệu cần hiển thị để thuận tiện cho việc quản lý với không quá 20 mục trên một trang màn hình và thời gian tải mỗi trang không quá 0.5 giây\" là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q2_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q2",
+        "label": "A",
+        "text": "Tất cả các lựa chọn còn lại",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q2_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q2",
+        "label": "B",
+        "text": "Yêu cầu chức năng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q2_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q2",
+        "label": "C",
+        "text": "Yêu cầu phần cứng",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q2_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q2",
         "label": "D",
         "text": "Yêu cầu phi chức năng",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -17936,8 +17978,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q3_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q3",
         "label": "A",
-        "text": "Dễ dàng xác minh sự phù hợp giữa mã nguồn với bản đặc tả của nó - B. Giúp phần mềm có hiệu quả kinh tế cao - C. Các thủ tục xử lý chi tiết được thiết kế, mã hoá và hiệu chỉnh - D. Ước lượng thời gian truy nhập và dung lượng",
+        "text": "Dễ dàng xác minh sự phù hợp giữa mã nguồn với bản đặc tả của nó",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q3_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q3",
+        "label": "B",
+        "text": "Giúp phần mềm có hiệu quả kinh tế cao",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q3_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q3",
+        "label": "C",
+        "text": "Các thủ tục xử lý chi tiết được thiết kế, mã hoá và hiệu chỉnh",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q3_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q3",
+        "label": "D",
+        "text": "Ước lượng thời gian truy nhập và dung lượng",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -17959,8 +18022,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q4_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q4",
         "label": "A",
-        "text": "Chất lượng - B. Sự phức tạp - C. Phạm vi - D. Sự chính xác",
+        "text": "Chất lượng",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q4_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q4",
+        "label": "B",
+        "text": "Sự phức tạp",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q4_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q4",
+        "label": "C",
+        "text": "Phạm vi",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q4_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q4",
+        "label": "D",
+        "text": "Sự chính xác",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -17975,15 +18059,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 5,
-    "text": "Hoàn chỉnh phát biểu sau về mối quan hệ giữa các usecases: \"Sử dụng ...... khi chúng ta muốn tạo một use case mới bằng cách thêm một số bước vào một use case có sẵn.\" (Select one) - A. include - B. generalization",
+    "text": "Hoàn chỉnh phát biểu sau về mối quan hệ giữa các usecases: \"Sử dụng ...... khi chúng ta muốn tạo một use case mới bằng cách thêm một số bước vào một use case có sẵn.\" (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q5_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q5",
+        "label": "A",
+        "text": "include",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q5_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q5",
+        "label": "B",
+        "text": "generalization",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q5_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q5",
         "label": "C",
-        "text": "extend - D. delegation",
-        "orderIndex": 0
+        "text": "extend",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q5_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q5",
+        "label": "D",
+        "text": "delegation",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -17998,15 +18103,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 6,
-    "text": "Chọn phát biểu đúng nhất trong các phát biểu sau? (Select one) - A. Mục tiêu chính của kiểm thử chấp nhận là kiểm tra hệ thống tương thích với các hệ thống khác",
+    "text": "Chọn phát biểu đúng nhất trong các phát biểu sau? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q6_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q6",
+        "label": "A",
+        "text": "Mục tiêu chính của kiểm thử chấp nhận là kiểm tra hệ thống tương thích với các hệ thống khác",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q6_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q6",
         "label": "B",
-        "text": "Mục tiêu chính của kiểm thử chấp nhận là đảm bảo rằng hệ thống có thể đáp ứng đúng nhu cầu, chấp nhận đối với người dùng - C. Mục tiêu chính của kiểm thử chấp nhận là kiểm tra việc đáp ứng yêu cầu phi chức năng - D. Mục tiêu chính của kiểm thử chấp nhận là tìm lỗi trong hệ thống",
-        "orderIndex": 0
+        "text": "Mục tiêu chính của kiểm thử chấp nhận là đảm bảo rằng hệ thống có thể đáp ứng đúng nhu cầu, chấp nhận đối với người dùng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q6_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q6",
+        "label": "C",
+        "text": "Mục tiêu chính của kiểm thử chấp nhận là kiểm tra việc đáp ứng yêu cầu phi chức năng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q6_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q6",
+        "label": "D",
+        "text": "Mục tiêu chính của kiểm thử chấp nhận là tìm lỗi trong hệ thống",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18028,8 +18154,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q7_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q7",
         "label": "A",
-        "text": "Một tập hợp các thành phần liên kết với nhau, thể hiện trong một phạm vi xác định, hoạt động liên kết với nhau nhằm tạo tới mục đích xác định - B. Một tập hợp của nhiều tổ chức - C. Một phần mềm hoàn chỉnh - D. Một tập hợp của nhiều thành phần độc lập",
+        "text": "Một tập hợp các thành phần liên kết với nhau, thể hiện trong một phạm vi xác định, hoạt động liên kết với nhau nhằm tạo tới mục đích xác định",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q7_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q7",
+        "label": "B",
+        "text": "Một tập hợp của nhiều tổ chức",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q7_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q7",
+        "label": "C",
+        "text": "Một phần mềm hoàn chỉnh",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q7_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q7",
+        "label": "D",
+        "text": "Một tập hợp của nhiều thành phần độc lập",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18044,15 +18191,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 8,
-    "text": "Lệnh để xem phiên bản Git đã cài đặt là gì? (Select one) - A. getGitVersion",
+    "text": "Lệnh để xem phiên bản Git đã cài đặt là gì? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q8_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q8",
+        "label": "A",
+        "text": "getGitVersion",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q8_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q8",
         "label": "B",
-        "text": "git --version - C. gitVersion - D. git help version",
-        "orderIndex": 0
+        "text": "git --version",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q8_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q8",
+        "label": "C",
+        "text": "gitVersion",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q8_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q8",
+        "label": "D",
+        "text": "git help version",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18074,8 +18242,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q9_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q9",
         "label": "A",
-        "text": "Một giáo viên chỉ dạy hai khóa học - B. Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên - C. Một số giáo viên có thể dạy ba khóa học - D. Một số giáo viên có thể không dạy bất kỳ khóa học nào",
+        "text": "Một giáo viên chỉ dạy hai khóa học",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q9_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q9",
+        "label": "B",
+        "text": "Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q9_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q9",
+        "label": "C",
+        "text": "Một số giáo viên có thể dạy ba khóa học",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q9_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q9",
+        "label": "D",
+        "text": "Một số giáo viên có thể không dạy bất kỳ khóa học nào",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18090,15 +18279,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 10,
-    "text": "Kỹ thuật kiểm thử nào thường dùng cho mức kiểm thử đơn vị? (Select one) - A. Kỹ thuật kiểm thử hộp đen - B. Kỹ thuật kiểm thử hồi quy",
+    "text": "Kỹ thuật kiểm thử nào thường dùng cho mức kiểm thử đơn vị? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q10_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q10",
+        "label": "A",
+        "text": "Kỹ thuật kiểm thử hộp đen",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q10_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q10",
+        "label": "B",
+        "text": "Kỹ thuật kiểm thử hồi quy",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q10_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q10",
         "label": "C",
-        "text": "Kỹ thuật kiểm thử hộp trắng - D. Kỹ thuật kiểm thử tích hợp",
-        "orderIndex": 0
+        "text": "Kỹ thuật kiểm thử hộp trắng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q10_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q10",
+        "label": "D",
+        "text": "Kỹ thuật kiểm thử tích hợp",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18113,15 +18323,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 11,
-    "text": "Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: \"A Person keeps animals as pets. An animal has a single person as its owner\". (Select one) [Hình ảnh: 4 Option UML về Person và Animal] - A. Option 1 - B. Option 2",
+    "text": "Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: \"A Person keeps animals as pets. An animal has a single person as its owner\". (Select one) [Hình ảnh: 4 Option UML về Person và Animal]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
+        "label": "A",
+        "text": "Option 1",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
+        "label": "B",
+        "text": "Option 2",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
         "label": "C",
-        "text": "Option 4 - D. Option 3",
-        "orderIndex": 0
+        "text": "Option 4",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
+        "label": "D",
+        "text": "Option 3",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18136,15 +18367,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 12,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các khối hộp 3D <<device>> chứa <<artifact>>] - A. Package Diagram - B. Object Diagram - C. Component Diagram",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các khối hộp 3D <<device>> chứa <<artifact>>]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q12_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q12",
+        "label": "A",
+        "text": "Package Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q12_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q12",
+        "label": "B",
+        "text": "Object Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q12_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q12",
+        "label": "C",
+        "text": "Component Diagram",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q12_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q12",
         "label": "D",
         "text": "Deployment Diagram",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18166,15 +18418,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q13_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q13",
         "label": "A",
-        "text": "Nhiều người dùng sẽ có thể đăng nhập mà không gặp xung đột hoặc thời gian tải chậm - B. Hệ thống sẽ ngắt kết nối và trừng phạt người dùng nếu họ nhập giá trị không hợp lệ vào bất kỳ phần nào - C. Chương trình sẽ không có bất kỳ lỗi nào",
+        "text": "Nhiều người dùng sẽ có thể đăng nhập mà không gặp xung đột hoặc thời gian tải chậm",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q13_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q13",
+        "label": "B",
+        "text": "Hệ thống sẽ ngắt kết nối và trừng phạt người dùng nếu họ nhập giá trị không hợp lệ vào bất kỳ phần nào",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q13_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q13",
+        "label": "C",
+        "text": "Chương trình sẽ không có bất kỳ lỗi nào",
+        "orderIndex": 2
       },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q13_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q13",
         "label": "D",
         "text": "Nếu hệ thống gặp phải một vấn đề nghiêm trọng, nó sẽ lưu trạng thái và khởi động lại",
-        "orderIndex": 1
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18189,15 +18455,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 14,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ tương tác User, Account Page, Transaction có đánh số thứ tự thông điệp] - A. Activity Diagram - B. Object Diagram",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ tương tác User, Account Page, Transaction có đánh số thứ tự thông điệp]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q14_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q14",
+        "label": "A",
+        "text": "Activity Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q14_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q14",
+        "label": "B",
+        "text": "Object Diagram",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q14_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q14",
         "label": "C",
-        "text": "Communication Diagram - D. State Transition Diagram",
-        "orderIndex": 0
+        "text": "Communication Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q14_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q14",
+        "label": "D",
+        "text": "State Transition Diagram",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18212,15 +18499,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 15,
-    "text": "Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one) [Hình ảnh: Sơ đồ lớp Student --- 1..* Instructor] - A. Mỗi Student có thể liên kết với nhiều Instructor - B. Nhiều Student có thể được liên kết với mỗi Instructor",
+    "text": "Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one) [Hình ảnh: Sơ đồ lớp Student --- 1..* Instructor]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q15_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q15",
+        "label": "A",
+        "text": "Mỗi Student có thể liên kết với nhiều Instructor",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q15_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q15",
+        "label": "B",
+        "text": "Nhiều Student có thể được liên kết với mỗi Instructor",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q15_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q15",
         "label": "C",
-        "text": "Tất cả các lựa chọn còn lại - D. Mỗi Instructor có một hoặc nhiều Student",
-        "orderIndex": 0
+        "text": "Tất cả các lựa chọn còn lại",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q15_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q15",
+        "label": "D",
+        "text": "Mỗi Instructor có một hoặc nhiều Student",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18235,15 +18543,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 16,
-    "text": "Nếu muốn tổ chức các phần tử vào trong các nhóm được sử dụng lại với sự che dấu thông tin đầy đủ, có thể sử dụng một trong các cấu trúc nào của UML? (Select one) - A. Package - B. Class và interface",
+    "text": "Nếu muốn tổ chức các phần tử vào trong các nhóm được sử dụng lại với sự che dấu thông tin đầy đủ, có thể sử dụng một trong các cấu trúc nào của UML? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q16_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q16",
+        "label": "A",
+        "text": "Package",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q16_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q16",
+        "label": "B",
+        "text": "Class và interface",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q16_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q16",
         "label": "C",
-        "text": "Subsystem hoặc Component - D. Class",
-        "orderIndex": 0
+        "text": "Subsystem hoặc Component",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q16_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q16",
+        "label": "D",
+        "text": "Class",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18258,15 +18587,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 17,
-    "text": "Đâu là mô tả chính xác nhất về kiểm thử tích hợp trong tiến trình phát triển hệ thống, ngay sau kiểm thử đơn vị (kiểm thử module) được hoàn tất? (Select one) - A. Xác nhận mục tiêu cần đạt được về thời gian xử lý và hồi đáp - B. Xác nhận về không có vấn đề về kiểu và số lượng các thiết bị vào/ra; các thiết bị truyền thông được ghép nối - C. Xác nhận hệ thống có thể thi hành một cách hoàn hảo tất cả các chức năng trong tài liệu thiết kế",
+    "text": "Đâu là mô tả chính xác nhất về kiểm thử tích hợp trong tiến trình phát triển hệ thống, ngay sau kiểm thử đơn vị (kiểm thử module) được hoàn tất? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q17_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q17",
+        "label": "A",
+        "text": "Xác nhận mục tiêu cần đạt được về thời gian xử lý và hồi đáp",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q17_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q17",
+        "label": "B",
+        "text": "Xác nhận về không có vấn đề về kiểu và số lượng các thiết bị vào/ra; các thiết bị truyền thông được ghép nối",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q17_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q17",
+        "label": "C",
+        "text": "Xác nhận hệ thống có thể thi hành một cách hoàn hảo tất cả các chức năng trong tài liệu thiết kế",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q17_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q17",
         "label": "D",
         "text": "Xác nhận không có vấn đề về giao diện giữa các module – các thành phần của chương trình",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18281,15 +18631,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 18,
-    "text": "Việc che dấu thông tin trong lập trình hướng đối tượng (OOP) được thực hiện theo khái niệm? (Select one) - A. Polymorphism",
+    "text": "Việc che dấu thông tin trong lập trình hướng đối tượng (OOP) được thực hiện theo khái niệm? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q18_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q18",
+        "label": "A",
+        "text": "Polymorphism",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q18_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q18",
         "label": "B",
-        "text": "Encapsulation - C. Inheritance - D. Abstraction",
-        "orderIndex": 0
+        "text": "Encapsulation",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q18_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q18",
+        "label": "C",
+        "text": "Inheritance",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q18_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q18",
+        "label": "D",
+        "text": "Abstraction",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18304,15 +18675,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 19,
-    "text": "Loại biểu đồ nào thường dùng để nắm bắt các luồng sự kiện (flow of event) của một usecase? (Select one) - A. Deployment diagram - B. Class diagram - C. Relationship diagram",
+    "text": "Loại biểu đồ nào thường dùng để nắm bắt các luồng sự kiện (flow of event) của một usecase? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q19_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q19",
+        "label": "A",
+        "text": "Deployment diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q19_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q19",
+        "label": "B",
+        "text": "Class diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q19_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q19",
+        "label": "C",
+        "text": "Relationship diagram",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q19_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q19",
         "label": "D",
         "text": "Activity diagram",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18327,15 +18719,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 20,
-    "text": "Trong biểu đồ trình tự (sequence diagram), dòng đời hoạt động (life line) là? (Select one) - A. Hình chữ nhật hẹp đứng để nhấn mạnh rằng một đối tượng chỉ hoạt động trong suốt phần kịch bản tương ứng",
+    "text": "Trong biểu đồ trình tự (sequence diagram), dòng đời hoạt động (life line) là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q20_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q20",
+        "label": "A",
+        "text": "Hình chữ nhật hẹp đứng để nhấn mạnh rằng một đối tượng chỉ hoạt động trong suốt phần kịch bản tương ứng",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q20_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q20",
         "label": "B",
-        "text": "Đường thẳng đứng dưới một đối tượng chỉ rõ khoảng thời gian trôi qua của đối tượng - C. Thông điệp - D. Thông điệp phản hồi",
-        "orderIndex": 0
+        "text": "Đường thẳng đứng dưới một đối tượng chỉ rõ khoảng thời gian trôi qua của đối tượng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q20_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q20",
+        "label": "C",
+        "text": "Thông điệp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q20_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q20",
+        "label": "D",
+        "text": "Thông điệp phản hồi",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18357,8 +18770,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q21_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q21",
         "label": "A",
-        "text": "Development Team - B. Product Owner - C. Scrum Master - D. Delivery Manager",
+        "text": "Development Team",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q21_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q21",
+        "label": "B",
+        "text": "Product Owner",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q21_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q21",
+        "label": "C",
+        "text": "Scrum Master",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q21_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q21",
+        "label": "D",
+        "text": "Delivery Manager",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18373,15 +18807,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 22,
-    "text": "Tính gắn kết (cohesion) là một chỉ số chất lượng để đánh giá thiết kế một module? (Select one) - A. Có thể được viết gọn hơn",
+    "text": "Tính gắn kết (cohesion) là một chỉ số chất lượng để đánh giá thiết kế một module? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q22_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q22",
+        "label": "A",
+        "text": "Có thể được viết gọn hơn",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q22_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q22",
         "label": "B",
-        "text": "Tập trung vào một nhiệm vụ đơn nhất - C. Được kết nối với các module khác và thế giới bên ngoài - D. Hoàn thành chức năng của nó một cách kịp thời",
-        "orderIndex": 0
+        "text": "Tập trung vào một nhiệm vụ đơn nhất",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q22_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q22",
+        "label": "C",
+        "text": "Được kết nối với các module khác và thế giới bên ngoài",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q22_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q22",
+        "label": "D",
+        "text": "Hoàn thành chức năng của nó một cách kịp thời",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18396,15 +18851,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 23,
-    "text": "Mô hình quy trình phần mềm dựa trên mẫu thử là? (Select one) - A. Một phương pháp thích hợp được sử dụng khi các yêu cầu đã được xác định rõ ràng",
+    "text": "Mô hình quy trình phần mềm dựa trên mẫu thử là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q23_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q23",
+        "label": "A",
+        "text": "Một phương pháp thích hợp được sử dụng khi các yêu cầu đã được xác định rõ ràng",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q23_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q23",
         "label": "B",
-        "text": "Một phương pháp hữu ích khi khách hàng không thể xác định yêu cầu một cách rõ ràng - C. Phương pháp tốt nhất được sử dụng trong các dự án có nhiều thành viên - D. Một mô hình rất rủi ro, khó đưa ra được một sản phẩm tốt",
-        "orderIndex": 0
+        "text": "Một phương pháp hữu ích khi khách hàng không thể xác định yêu cầu một cách rõ ràng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q23_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q23",
+        "label": "C",
+        "text": "Phương pháp tốt nhất được sử dụng trong các dự án có nhiều thành viên",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q23_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q23",
+        "label": "D",
+        "text": "Một mô hình rất rủi ro, khó đưa ra được một sản phẩm tốt",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18426,8 +18902,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q24_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q24",
         "label": "A",
-        "text": "Tất cả các lựa chọn còn lại - B. Ràng buộc hay kết nối giữa các thành phần - C. Mô hình ngữ nghĩa - D. Tập hợp những thành phần",
+        "text": "Tất cả các lựa chọn còn lại",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q24_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q24",
+        "label": "B",
+        "text": "Ràng buộc hay kết nối giữa các thành phần",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q24_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q24",
+        "label": "C",
+        "text": "Mô hình ngữ nghĩa",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q24_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q24",
+        "label": "D",
+        "text": "Tập hợp những thành phần",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18442,15 +18939,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 25,
-    "text": "Phát biểu nào sau đây là sai khi nói về thiết kế? (Select one) - A. Thiết kế phải chỉ ra được hệ thống thực thi như thế nào, các yêu cầu được hiện thực hóa ra sao - B. Thiết kế phải được đánh giá chất lượng khi nó đang được tạo không phải khi nó có vấn đề - C. Mô hình thiết kế cung cấp chi tiết về kiến trúc (architecture), giao diện (interfaces) và thành phần (component) cần thiết để cài đặt phần mềm",
+    "text": "Phát biểu nào sau đây là sai khi nói về thiết kế? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q25_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q25",
+        "label": "A",
+        "text": "Thiết kế phải chỉ ra được hệ thống thực thi như thế nào, các yêu cầu được hiện thực hóa ra sao",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q25_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q25",
+        "label": "B",
+        "text": "Thiết kế phải được đánh giá chất lượng khi nó đang được tạo không phải khi nó có vấn đề",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q25_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q25",
+        "label": "C",
+        "text": "Mô hình thiết kế cung cấp chi tiết về kiến trúc (architecture), giao diện (interfaces) và thành phần (component) cần thiết để cài đặt phần mềm",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q25_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q25",
         "label": "D",
         "text": "Thiết kế không là code, code không là thiết kế",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18465,15 +18983,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 26,
-    "text": "Trong nhận diện rủi ro dự án, việc không chắc chắn đáp ứng về lịch biểu thuộc loại rủi ro? (Select one) - A. Về hỗ trợ - B. Về hiệu năng - C. Về con người",
+    "text": "Trong nhận diện rủi ro dự án, việc không chắc chắn đáp ứng về lịch biểu thuộc loại rủi ro? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q26_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q26",
+        "label": "A",
+        "text": "Về hỗ trợ",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q26_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q26",
+        "label": "B",
+        "text": "Về hiệu năng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q26_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q26",
+        "label": "C",
+        "text": "Về con người",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q26_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q26",
         "label": "D",
         "text": "Về tiến độ",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18488,15 +19027,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 27,
-    "text": "Burndown chart thể hiện thông tin gì? (Select one) - A. Biên bản của các cuộc họp đứng hàng ngày - B. Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành - C. Danh sách đầy đủ các yêu cầu — bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất — hiện không có trong bản phát hành sản phẩm",
+    "text": "Burndown chart thể hiện thông tin gì? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q27_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q27",
+        "label": "A",
+        "text": "Biên bản của các cuộc họp đứng hàng ngày",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q27_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q27",
+        "label": "B",
+        "text": "Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q27_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q27",
+        "label": "C",
+        "text": "Danh sách đầy đủ các yêu cầu — bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất — hiện không có trong bản phát hành sản phẩm",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q27_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q27",
         "label": "D",
         "text": "Biểu diễn trực quan của công việc còn tồn đọng lại phải làm theo thời gian",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18518,8 +19078,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q28_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q28",
         "label": "A",
-        "text": "Mốc giới hay Đường cơ sở (baseline) - B. Bản phát hành (release) - C. Cơ sở dữ liệu dự án (project database) - D. Kho lưu trữ (repository)",
+        "text": "Mốc giới hay Đường cơ sở (baseline)",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q28_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q28",
+        "label": "B",
+        "text": "Bản phát hành (release)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q28_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q28",
+        "label": "C",
+        "text": "Cơ sở dữ liệu dự án (project database)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q28_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q28",
+        "label": "D",
+        "text": "Kho lưu trữ (repository)",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18534,15 +19115,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 29,
-    "text": "Phân chia các kết quả (sản phẩm) chính của dự án thành những thành phần nhỏ hơn, dễ quản lý hơn gọi là? (Select one) - A. Xác định phạm vi",
+    "text": "Phân chia các kết quả (sản phẩm) chính của dự án thành những thành phần nhỏ hơn, dễ quản lý hơn gọi là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q29_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q29",
+        "label": "A",
+        "text": "Xác định phạm vi",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q29_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q29",
         "label": "B",
-        "text": "Xây dựng cấu trúc phân chia công việc (WBS) - C. Kiểm tra phạm vi - D. Hoạch định phạm vi",
-        "orderIndex": 0
+        "text": "Xây dựng cấu trúc phân chia công việc (WBS)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q29_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q29",
+        "label": "C",
+        "text": "Kiểm tra phạm vi",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q29_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q29",
+        "label": "D",
+        "text": "Hoạch định phạm vi",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18557,15 +19159,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 30,
-    "text": "Mô hình xoắn ốc WINWIN khác với mô hình xoắn ốc như thế nào? (Select one) - A. Nó xác định các nhiệm vụ cần thiết để đánh giá cả rủi ro quản lý và kỹ thuật",
+    "text": "Mô hình xoắn ốc WINWIN khác với mô hình xoắn ốc như thế nào? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q30_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q30",
+        "label": "A",
+        "text": "Nó xác định các nhiệm vụ cần thiết để đánh giá cả rủi ro quản lý và kỹ thuật",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q30_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q30",
         "label": "B",
-        "text": "Khi bắt đầu mỗi lần vượt qua vòng xoắn ốc, nó xác định một tập hợp các hoạt động liên quan đến đàm phán - C. Nó xác định các nhiệm vụ cần thiết để kiểm tra, cài đặt, xây dựng và cung cấp hỗ trợ người dùng - D. Nó xác định các nhiệm vụ cần thiết để xác định các mốc thời gian, tài nguyên và các thông tin liên quan đến dự án khác",
-        "orderIndex": 0
+        "text": "Khi bắt đầu mỗi lần vượt qua vòng xoắn ốc, nó xác định một tập hợp các hoạt động liên quan đến đàm phán",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q30_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q30",
+        "label": "C",
+        "text": "Nó xác định các nhiệm vụ cần thiết để kiểm tra, cài đặt, xây dựng và cung cấp hỗ trợ người dùng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q30_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q30",
+        "label": "D",
+        "text": "Nó xác định các nhiệm vụ cần thiết để xác định các mốc thời gian, tài nguyên và các thông tin liên quan đến dự án khác",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18580,15 +19203,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 31,
-    "text": "Phát biểu đúng về biểu đồ thực thể - quan hệ (ER diagram)? (Select one) - A. Đưa ra hình ảnh những chức năng biến đổi luồng dữ liệu",
+    "text": "Phát biểu đúng về biểu đồ thực thể - quan hệ (ER diagram)? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q31_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q31",
+        "label": "A",
+        "text": "Đưa ra hình ảnh những chức năng biến đổi luồng dữ liệu",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q31_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q31",
         "label": "B",
-        "text": "Đưa ra hình ảnh quan hệ giữa các đối tượng dữ liệu - C. Chỉ ra sự tương tác của hệ thống với sự kiện bên ngoài - D. Chỉ ra những quyết định logic chính khi chúng xuất hiện",
-        "orderIndex": 0
+        "text": "Đưa ra hình ảnh quan hệ giữa các đối tượng dữ liệu",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q31_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q31",
+        "label": "C",
+        "text": "Chỉ ra sự tương tác của hệ thống với sự kiện bên ngoài",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q31_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q31",
+        "label": "D",
+        "text": "Chỉ ra những quyết định logic chính khi chúng xuất hiện",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18603,15 +19247,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 32,
-    "text": "Hoạt động sau đây thuộc loại bảo trì nào: “Làm cho hệ thống tốt hơn, nhanh hơn, nhỏ hơn, tài liệu đầy đủ hơn”? (Select one) - A. Bảo trì sửa lỗi (Corrective maintenance) - B. Bảo trì phòng tránh (Preventive maintenance)",
+    "text": "Hoạt động sau đây thuộc loại bảo trì nào: “Làm cho hệ thống tốt hơn, nhanh hơn, nhỏ hơn, tài liệu đầy đủ hơn”? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q32_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q32",
+        "label": "A",
+        "text": "Bảo trì sửa lỗi (Corrective maintenance)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q32_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q32",
+        "label": "B",
+        "text": "Bảo trì phòng tránh (Preventive maintenance)",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q32_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q32",
         "label": "C",
-        "text": "Bảo trì hoàn chỉnh (Perfective maintenance) - D. Bảo trì thích nghi (Adaptive maintenance)",
-        "orderIndex": 0
+        "text": "Bảo trì hoàn chỉnh (Perfective maintenance)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q32_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q32",
+        "label": "D",
+        "text": "Bảo trì thích nghi (Adaptive maintenance)",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18626,15 +19291,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 33,
-    "text": "Đâu là quy trình đúng của mô hình xoắn ốc (spiral)? (Select one) - A. Lập kế hoạch phát triển, Kỹ nghệ, Phân tích rủi ro, Xây dựng & Xuất xưởng, Đánh giá, Giao tiếp khách hàng - B. Phân tích rủi ro, Giao tiếp khách hàng, Lập kế hoạch phát triển, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá",
+    "text": "Đâu là quy trình đúng của mô hình xoắn ốc (spiral)? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q33_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q33",
+        "label": "A",
+        "text": "Lập kế hoạch phát triển, Kỹ nghệ, Phân tích rủi ro, Xây dựng & Xuất xưởng, Đánh giá, Giao tiếp khách hàng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q33_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q33",
+        "label": "B",
+        "text": "Phân tích rủi ro, Giao tiếp khách hàng, Lập kế hoạch phát triển, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q33_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q33",
         "label": "C",
-        "text": "Giao tiếp khách hàng, Lập kế hoạch phát triển, Phân tích rủi ro, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá - D. Kỹ nghệ, Lập kế hoạch phát triển, Phân tích rủi ro, Đánh giá, Xây dựng & Xuất xưởng, Giao tiếp khách hàng",
-        "orderIndex": 0
+        "text": "Giao tiếp khách hàng, Lập kế hoạch phát triển, Phân tích rủi ro, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q33_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q33",
+        "label": "D",
+        "text": "Kỹ nghệ, Lập kế hoạch phát triển, Phân tích rủi ro, Đánh giá, Xây dựng & Xuất xưởng, Giao tiếp khách hàng",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18649,15 +19335,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 34,
-    "text": "Cách viết chú thích nào sau đây là phù hợp? (Select one) - A. Chú thích cho từng câu lệnh đơn trong chương trình - B. Chú thích mô tả phân công nhiệm vụ của người lập trình viên",
+    "text": "Cách viết chú thích nào sau đây là phù hợp? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q34_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q34",
+        "label": "A",
+        "text": "Chú thích cho từng câu lệnh đơn trong chương trình",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q34_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q34",
+        "label": "B",
+        "text": "Chú thích mô tả phân công nhiệm vụ của người lập trình viên",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q34_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q34",
         "label": "C",
-        "text": "Chú thích ở đầu các module / hàm, mô tả mục đích, chức năng của module, tham số, giá trị trả về - D. Chú thích cho tất cả các biến khai báo trong chương trình",
-        "orderIndex": 0
+        "text": "Chú thích ở đầu các module / hàm, mô tả mục đích, chức năng của module, tham số, giá trị trả về",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q34_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q34",
+        "label": "D",
+        "text": "Chú thích cho tất cả các biến khai báo trong chương trình",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18672,15 +19379,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 35,
-    "text": "Giả sử ta đã thực thi/chạy bộ kiểm thử T trên chương trình P và thu được kết quả kiểm thử. Chọn kết luận đúng trong các kết luận sau: (Select one) - A. Nếu có 1 ca kiểm thử thất bại thì chương trình P chỉ có 1 lỗi - B. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì P không còn lỗi",
+    "text": "Giả sử ta đã thực thi/chạy bộ kiểm thử T trên chương trình P và thu được kết quả kiểm thử. Chọn kết luận đúng trong các kết luận sau: (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q35_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q35",
+        "label": "A",
+        "text": "Nếu có 1 ca kiểm thử thất bại thì chương trình P chỉ có 1 lỗi",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q35_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q35",
+        "label": "B",
+        "text": "Nếu tất cả các ca kiểm thử đều thành công (all passed) thì P không còn lỗi",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q35_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q35",
         "label": "C",
-        "text": "Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T không phát hiện được lỗi của chương trình P - D. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T đã chứng minh rằng P không có lỗi",
-        "orderIndex": 0
+        "text": "Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T không phát hiện được lỗi của chương trình P",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q35_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q35",
+        "label": "D",
+        "text": "Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T đã chứng minh rằng P không có lỗi",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18739,15 +19467,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 37,
-    "text": "Mô hình phát triển phần mềm gia tăng là? (Select one) - A. Một hướng tốt nhất dùng cho những dự án có những nhóm phát triển lớn - B. Một mô hình cách mạng nhưng không được dùng cho sản phẩm thương mại",
+    "text": "Mô hình phát triển phần mềm gia tăng là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q37_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q37",
+        "label": "A",
+        "text": "Một hướng tốt nhất dùng cho những dự án có những nhóm phát triển lớn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q37_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q37",
+        "label": "B",
+        "text": "Một mô hình cách mạng nhưng không được dùng cho sản phẩm thương mại",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q37_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q37",
         "label": "C",
-        "text": "Một hướng tốt khi cần tạo nhanh một sản phẩm lõi với những yêu cầu cơ bản nhất của hệ thống được phát triển - D. Một hướng hợp lý khi yêu cầu được xác định rõ",
-        "orderIndex": 0
+        "text": "Một hướng tốt khi cần tạo nhanh một sản phẩm lõi với những yêu cầu cơ bản nhất của hệ thống được phát triển",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q37_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q37",
+        "label": "D",
+        "text": "Một hướng hợp lý khi yêu cầu được xác định rõ",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18762,15 +19511,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 38,
-    "text": "Lựa chọn nào sau đây là một trong những cơ hội để kiểm tra và thích ứng trong phương pháp Scrum? (Select one) - A. Cuộc họp đánh giá vận tốc - B. Cuộc họp rủi ro Sprint",
+    "text": "Lựa chọn nào sau đây là một trong những cơ hội để kiểm tra và thích ứng trong phương pháp Scrum? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q38_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q38",
+        "label": "A",
+        "text": "Cuộc họp đánh giá vận tốc",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q38_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q38",
+        "label": "B",
+        "text": "Cuộc họp rủi ro Sprint",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q38_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q38",
         "label": "C",
-        "text": "Cuộc họp đứng hàng ngày - D. Cuộc họp lập kế hoạch hồi cứu",
-        "orderIndex": 0
+        "text": "Cuộc họp đứng hàng ngày",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q38_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q38",
+        "label": "D",
+        "text": "Cuộc họp lập kế hoạch hồi cứu",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18785,15 +19555,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 39,
-    "text": "Lệnh để commit các thay đổi theo giai đoạn cho kho lưu trữ Git là gì? (Select one) - A. git com - B. git save - C. git snapshot",
+    "text": "Lệnh để commit các thay đổi theo giai đoạn cho kho lưu trữ Git là gì? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q39_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q39",
+        "label": "A",
+        "text": "git com",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q39_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q39",
+        "label": "B",
+        "text": "git save",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q39_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q39",
+        "label": "C",
+        "text": "git snapshot",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q39_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q39",
         "label": "D",
         "text": "git commit",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18815,8 +19606,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q40_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q40",
         "label": "A",
-        "text": "Những người dùng cuối - B. Kỹ sư hệ thống - C. Nhóm kiểm thử - D. Người phát triển",
+        "text": "Những người dùng cuối",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q40_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q40",
+        "label": "B",
+        "text": "Kỹ sư hệ thống",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q40_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q40",
+        "label": "C",
+        "text": "Nhóm kiểm thử",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q40_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q40",
+        "label": "D",
+        "text": "Người phát triển",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18831,15 +19643,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 41,
-    "text": "Điều nào sau đây không phải là một trong các giá trị của Agile? (Select one) - A. Hợp tác khách hàng - B. Cá nhân & Tương tác - C. Phần mềm làm việc",
+    "text": "Điều nào sau đây không phải là một trong các giá trị của Agile? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q41_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q41",
+        "label": "A",
+        "text": "Hợp tác khách hàng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q41_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q41",
+        "label": "B",
+        "text": "Cá nhân & Tương tác",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q41_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q41",
+        "label": "C",
+        "text": "Phần mềm làm việc",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q41_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q41",
         "label": "D",
         "text": "Lập kế hoạch và Họp hành",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18861,8 +19694,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q42_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q42",
         "label": "A",
-        "text": "Đánh giá rủi ro và tác động liên quan đến thay đổi - B. Đánh giá tác động của lỗi dịch vụ và tìm kiếm các thay đổi liên quan - C. Xác định xu hướng và nguyên nhân gốc rễ - D. Ánh xạ cơ sở hạ tầng tới các ứng dụng và quy trình kinh doanh",
+        "text": "Đánh giá rủi ro và tác động liên quan đến thay đổi",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q42_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q42",
+        "label": "B",
+        "text": "Đánh giá tác động của lỗi dịch vụ và tìm kiếm các thay đổi liên quan",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q42_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q42",
+        "label": "C",
+        "text": "Xác định xu hướng và nguyên nhân gốc rễ",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q42_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q42",
+        "label": "D",
+        "text": "Ánh xạ cơ sở hạ tầng tới các ứng dụng và quy trình kinh doanh",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18884,8 +19738,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q43_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q43",
         "label": "A",
-        "text": "Tuỳ vào độ phức tạp của dự án - B. Mãi mãi - C. Từ 3 đến 8 tháng - D. Từ 1 đến 4 tuần",
+        "text": "Tuỳ vào độ phức tạp của dự án",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q43_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q43",
+        "label": "B",
+        "text": "Mãi mãi",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q43_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q43",
+        "label": "C",
+        "text": "Từ 3 đến 8 tháng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q43_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q43",
+        "label": "D",
+        "text": "Từ 1 đến 4 tuần",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18900,15 +19775,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 44,
-    "text": "Ca sử dụng (usecase) chứa những mô tả về? (Select one) - A. Những công cụ CASE sẽ được dùng như thế nào để xây dựng hệ thống - B. Những testcases cho sản phẩm phần mềm - C. Kế hoạch xây dựng cho sản phẩm phần mềm",
+    "text": "Ca sử dụng (usecase) chứa những mô tả về? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q44_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q44",
+        "label": "A",
+        "text": "Những công cụ CASE sẽ được dùng như thế nào để xây dựng hệ thống",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q44_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q44",
+        "label": "B",
+        "text": "Những testcases cho sản phẩm phần mềm",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q44_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q44",
+        "label": "C",
+        "text": "Kế hoạch xây dựng cho sản phẩm phần mềm",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q44_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q44",
         "label": "D",
         "text": "Phần mềm thực hiện như thế nào khi được dùng trong một tình huống cho trước",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18930,8 +19826,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q45_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q45",
         "label": "A",
-        "text": "Aggregation (kết tập) - B. Association (kết hợp) - C. Generalization (tổng quát hóa) - D. Composition (hợp thành)",
+        "text": "Aggregation (kết tập)",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q45_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q45",
+        "label": "B",
+        "text": "Association (kết hợp)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q45_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q45",
+        "label": "C",
+        "text": "Generalization (tổng quát hóa)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q45_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q45",
+        "label": "D",
+        "text": "Composition (hợp thành)",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18953,8 +19870,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q46_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q46",
         "label": "A",
-        "text": "Biểu đồ giao tiếp (communication diagram) - B. Biểu đồ trạng thái (state diagram) - C. Biểu đồ trình tự (sequence diagram) - D. Biểu đồ hoạt động (activity diagram)",
+        "text": "Biểu đồ giao tiếp (communication diagram)",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q46_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q46",
+        "label": "B",
+        "text": "Biểu đồ trạng thái (state diagram)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q46_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q46",
+        "label": "C",
+        "text": "Biểu đồ trình tự (sequence diagram)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q46_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q46",
+        "label": "D",
+        "text": "Biểu đồ hoạt động (activity diagram)",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18969,15 +19907,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 47,
-    "text": "Đâu là ưu điểm của mô hình chữ V? (Select one) - A. Công việc liên quan chặt chẽ với nhau - B. Công việc đều có mức độ quan trọng như nhau",
+    "text": "Đâu là ưu điểm của mô hình chữ V? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q47_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q47",
+        "label": "A",
+        "text": "Công việc liên quan chặt chẽ với nhau",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q47_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q47",
+        "label": "B",
+        "text": "Công việc đều có mức độ quan trọng như nhau",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q47_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q47",
         "label": "C",
-        "text": "Công việc được kiểm tra ở mỗi giai đoạn - D. Tất cả các lựa chọn khác đều sai",
-        "orderIndex": 0
+        "text": "Công việc được kiểm tra ở mỗi giai đoạn",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q47_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q47",
+        "label": "D",
+        "text": "Tất cả các lựa chọn khác đều sai",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -18992,15 +19951,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 48,
-    "text": "Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: 3 màn hình Page 1, Page 2, Page 3 có vị trí thanh nav và nút mũi tên thay đổi lộn xộn] - A. Không có hướng dẫn / giúp đỡ - B. Quá nhiều ghi nhớ",
+    "text": "Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: 3 màn hình Page 1, Page 2, Page 3 có vị trí thanh nav và nút mũi tên thay đổi lộn xộn]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q48_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q48",
+        "label": "A",
+        "text": "Không có hướng dẫn / giúp đỡ",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q48_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q48",
+        "label": "B",
+        "text": "Quá nhiều ghi nhớ",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q48_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q48",
         "label": "C",
-        "text": "Thiếu nhất quán - D. Đáp ứng kém",
-        "orderIndex": 0
+        "text": "Thiếu nhất quán",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q48_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q48",
+        "label": "D",
+        "text": "Đáp ứng kém",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19015,15 +19995,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 49,
-    "text": "Mục đích của biểu đồ gói (package diagram) là? (Select one) - A. Biểu diễn các đối tượng cộng tác trong một usecase như thế nào - B. Cung cấp định nghĩa chặt chẽ mục đích các hành vi và trạng thái hợp lệ của lớp",
+    "text": "Mục đích của biểu đồ gói (package diagram) là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q49_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q49",
+        "label": "A",
+        "text": "Biểu diễn các đối tượng cộng tác trong một usecase như thế nào",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q49_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q49",
+        "label": "B",
+        "text": "Cung cấp định nghĩa chặt chẽ mục đích các hành vi và trạng thái hợp lệ của lớp",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q49_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q49",
         "label": "C",
-        "text": "Biểu diễn cho nhóm các lớp và các phụ thuộc giữa chúng - D. Cung cấp một vài kỹ thuật hữu ích cho phân tích, thiết kế và viết mã",
-        "orderIndex": 0
+        "text": "Biểu diễn cho nhóm các lớp và các phụ thuộc giữa chúng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q49_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q49",
+        "label": "D",
+        "text": "Cung cấp một vài kỹ thuật hữu ích cho phân tích, thiết kế và viết mã",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19038,15 +20039,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 50,
-    "text": "Loại biểu đồ nhằm diễn tả một quá trình xử lý thông tin ở mức logic, nhằm trả lời câu hỏi \"Làm gì?\" mà bỏ qua câu hỏi là \"Làm như thế nào\"… là? (Select one) - A. Tất cả các lựa chọn còn lại",
+    "text": "Loại biểu đồ nhằm diễn tả một quá trình xử lý thông tin ở mức logic, nhằm trả lời câu hỏi \"Làm gì?\" mà bỏ qua câu hỏi là \"Làm như thế nào\"… là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q50_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q50",
+        "label": "A",
+        "text": "Tất cả các lựa chọn còn lại",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q50_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q50",
         "label": "B",
-        "text": "Biểu đồ luồng dữ liệu - C. Biểu đồ phân tích - D. Biểu đồ thực thể quan hệ",
-        "orderIndex": 0
+        "text": "Biểu đồ luồng dữ liệu",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q50_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q50",
+        "label": "C",
+        "text": "Biểu đồ phân tích",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q50_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q50",
+        "label": "D",
+        "text": "Biểu đồ thực thể quan hệ",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19061,15 +20083,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 51,
-    "text": "Ưu tiên cao nhất của phát triển phần mềm Agile là gì? (Select one) - A. Sự tích hợp phần mềm liên tục - B. Bảo trì phần mềm liên tục",
+    "text": "Ưu tiên cao nhất của phát triển phần mềm Agile là gì? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q51_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q51",
+        "label": "A",
+        "text": "Sự tích hợp phần mềm liên tục",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q51_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q51",
+        "label": "B",
+        "text": "Bảo trì phần mềm liên tục",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q51_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q51",
         "label": "C",
-        "text": "Cung cấp / phân phối phần mềm liên tục - D. Việc triển khai phần mềm liên tục",
-        "orderIndex": 0
+        "text": "Cung cấp / phân phối phần mềm liên tục",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q51_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q51",
+        "label": "D",
+        "text": "Việc triển khai phần mềm liên tục",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19091,8 +20134,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q52_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q52",
         "label": "A",
-        "text": "Component Diagram - B. Package Diagram - C. Profile Diagram - D. Object Diagram",
+        "text": "Component Diagram",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q52_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q52",
+        "label": "B",
+        "text": "Package Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q52_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q52",
+        "label": "C",
+        "text": "Profile Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q52_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q52",
+        "label": "D",
+        "text": "Object Diagram",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19107,15 +20171,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 53,
-    "text": "Việc đo “độ mạnh” của sự kết nối giữa hai thành phần hệ thống được biết như là? (Select one) - A. Cohesion (gắn kết)",
+    "text": "Việc đo “độ mạnh” của sự kết nối giữa hai thành phần hệ thống được biết như là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q53_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q53",
+        "label": "A",
+        "text": "Cohesion (gắn kết)",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q53_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q53",
         "label": "B",
-        "text": "Coupling (liên kết) - C. Aggregation (kết tập) - D. Inheritance (kế thừa)",
-        "orderIndex": 0
+        "text": "Coupling (liên kết)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q53_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q53",
+        "label": "C",
+        "text": "Aggregation (kết tập)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q53_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q53",
+        "label": "D",
+        "text": "Inheritance (kế thừa)",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19130,15 +20215,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 54,
-    "text": "Mô hình mẫu thử tiến hóa (evolutionary prototype) thường thích được dùng hơn mô hình mẫu thử bỏ đi (throwaway prototype) bởi vì? (Select one) - A. Sự tin cậy cao hơn - B. Không đòi hỏi làm việc nhiều với khách hàng - C. Dễ dàng thực hiện nhanh",
+    "text": "Mô hình mẫu thử tiến hóa (evolutionary prototype) thường thích được dùng hơn mô hình mẫu thử bỏ đi (throwaway prototype) bởi vì? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q54_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q54",
+        "label": "A",
+        "text": "Sự tin cậy cao hơn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q54_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q54",
+        "label": "B",
+        "text": "Không đòi hỏi làm việc nhiều với khách hàng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q54_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q54",
+        "label": "C",
+        "text": "Dễ dàng thực hiện nhanh",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q54_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q54",
         "label": "D",
         "text": "Cho phép tái sử dụng nguyên mẫu đầu",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19160,8 +20266,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q55_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q55",
         "label": "A",
-        "text": "Giao tiếp với khách hàng và người sử dụng để xác định các yêu cầu của họ - B. Xem xét các yêu cầu không thực tế, không thể đạt được - C. Các yêu cầu được ghi nhận lại theo nhiều hình thức - D. Các yêu cầu được tổng hợp lại theo nhiều hình thức",
+        "text": "Giao tiếp với khách hàng và người sử dụng để xác định các yêu cầu của họ",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q55_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q55",
+        "label": "B",
+        "text": "Xem xét các yêu cầu không thực tế, không thể đạt được",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q55_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q55",
+        "label": "C",
+        "text": "Các yêu cầu được ghi nhận lại theo nhiều hình thức",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q55_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q55",
+        "label": "D",
+        "text": "Các yêu cầu được tổng hợp lại theo nhiều hình thức",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19176,15 +20303,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 56,
-    "text": "Mô hình phát triển phần mềm xoắn ốc có đặc điểm là? (Select one) - A. Nhiều hỗn độn hơn với mô hình gia tăng - B. Kết thúc với việc xuất xưởng sản phẩm phần mềm - C. Tất cả các lựa chọn còn lại",
+    "text": "Mô hình phát triển phần mềm xoắn ốc có đặc điểm là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q56_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q56",
+        "label": "A",
+        "text": "Nhiều hỗn độn hơn với mô hình gia tăng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q56_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q56",
+        "label": "B",
+        "text": "Kết thúc với việc xuất xưởng sản phẩm phần mềm",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q56_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q56",
+        "label": "C",
+        "text": "Tất cả các lựa chọn còn lại",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q56_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q56",
         "label": "D",
         "text": "Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19199,15 +20347,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 57,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các lớp Customer, Order, OrderLine, Product với thuộc tính, Operation, Association, Generalization] - A. Component Diagram",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các lớp Customer, Order, OrderLine, Product với thuộc tính, Operation, Association, Generalization]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q57_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q57",
+        "label": "A",
+        "text": "Component Diagram",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q57_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q57",
         "label": "B",
-        "text": "Class Diagram - C. Deployment Diagram - D. Object Diagram",
-        "orderIndex": 0
+        "text": "Class Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q57_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q57",
+        "label": "C",
+        "text": "Deployment Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q57_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q57",
+        "label": "D",
+        "text": "Object Diagram",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19222,15 +20391,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 58,
-    "text": "Trong biểu đồ usecase, một tác nhân đại diện cho: (Select one) - A. Một hệ thống vật lý hoặc một thiết bị phần cứng cùng với các giao diện của nó - B. Cùng một người dùng thực hiện nhiều hành động khác nhau",
+    "text": "Trong biểu đồ usecase, một tác nhân đại diện cho: (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q58_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q58",
+        "label": "A",
+        "text": "Một hệ thống vật lý hoặc một thiết bị phần cứng cùng với các giao diện của nó",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q58_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q58",
+        "label": "B",
+        "text": "Cùng một người dùng thực hiện nhiều hành động khác nhau",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q58_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q58",
         "label": "C",
-        "text": "Một vai trò là một người, một thiết bị phần cứng hoặc hệ thống khác - D. Một người dùng, khách hàng và không quan tâm đến vai trò của họ",
-        "orderIndex": 0
+        "text": "Một vai trò là một người, một thiết bị phần cứng hoặc hệ thống khác",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q58_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q58",
+        "label": "D",
+        "text": "Một người dùng, khách hàng và không quan tâm đến vai trò của họ",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19245,15 +20435,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 59,
-    "text": "Lệnh khởi tạo Git trên kho lưu trữ hiện tại là gì? (Select one) - A. git start - B. start git",
+    "text": "Lệnh khởi tạo Git trên kho lưu trữ hiện tại là gì? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q59_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q59",
+        "label": "A",
+        "text": "git start",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q59_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q59",
+        "label": "B",
+        "text": "start git",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q59_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q59",
         "label": "C",
-        "text": "git init - D. initialize git",
-        "orderIndex": 0
+        "text": "git init",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q59_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q59",
+        "label": "D",
+        "text": "initialize git",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19275,8 +20486,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q60_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q60",
         "label": "A",
-        "text": "git log - B. git history - C. git --full-log - D. git commits",
+        "text": "git log",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q60_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q60",
+        "label": "B",
+        "text": "git history",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q60_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q60",
+        "label": "C",
+        "text": "git --full-log",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q60_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q60",
+        "label": "D",
+        "text": "git commits",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19298,8 +20530,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q61_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q61",
         "label": "A",
-        "text": "Mô hình RAD - B. Mô hình xoắn ốc - C. Mô hình tăng dần - D. Mô hình thác nước",
+        "text": "Mô hình RAD",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q61_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q61",
+        "label": "B",
+        "text": "Mô hình xoắn ốc",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q61_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q61",
+        "label": "C",
+        "text": "Mô hình tăng dần",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q61_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q61",
+        "label": "D",
+        "text": "Mô hình thác nước",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19314,15 +20567,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 62,
-    "text": "Phát biểu sai về kiểm thử phần mềm? (Select one) - A. Bộ dữ liệu kiểm thử không nên dư thừa và quá phức tạp - B. Bộ dữ liệu kiểm thử phải có khả năng tìm ra lỗi cao",
+    "text": "Phát biểu sai về kiểm thử phần mềm? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q62_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q62",
+        "label": "A",
+        "text": "Bộ dữ liệu kiểm thử không nên dư thừa và quá phức tạp",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q62_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q62",
+        "label": "B",
+        "text": "Bộ dữ liệu kiểm thử phải có khả năng tìm ra lỗi cao",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q62_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q62",
         "label": "C",
-        "text": "Bộ dữ liệu kiểm thử nhằm xác định phần mềm không có lỗi - D. Bộ dữ liệu kiểm thử phải có tính chọn lọc",
-        "orderIndex": 0
+        "text": "Bộ dữ liệu kiểm thử nhằm xác định phần mềm không có lỗi",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q62_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q62",
+        "label": "D",
+        "text": "Bộ dữ liệu kiểm thử phải có tính chọn lọc",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19337,15 +20611,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 63,
-    "text": "Lựa chọn nào sau đây mô tả một yêu cầu chức năng? (Select one) - A. Hệ thống phải có khả năng trả lời tất cả các truy vấn trong 5 giây - B. Hàng tháng, báo cáo phải nộp lên giám đốc trước ngày 5 của tháng sau đó - C. Các người sử dụng của hệ thống sẽ gây ra ít lỗi hơn 50% so với hệ thống hiện tại",
+    "text": "Lựa chọn nào sau đây mô tả một yêu cầu chức năng? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q63_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q63",
+        "label": "A",
+        "text": "Hệ thống phải có khả năng trả lời tất cả các truy vấn trong 5 giây",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q63_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q63",
+        "label": "B",
+        "text": "Hàng tháng, báo cáo phải nộp lên giám đốc trước ngày 5 của tháng sau đó",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q63_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q63",
+        "label": "C",
+        "text": "Các người sử dụng của hệ thống sẽ gây ra ít lỗi hơn 50% so với hệ thống hiện tại",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q63_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q63",
         "label": "D",
         "text": "Hệ thống phải cho phép chủ cửa hàng nhập vào các chi tiết của sản phẩm mới",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19360,15 +20655,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 64,
-    "text": "Trong lập trình cấu trúc, nhân tố quan trọng cho việc xây dựng logic module trong khởi tạo chương trình? (Select one) - A. Nguyên tắc thụt cột giúp cho việc đọc chương trình dễ hơn - B. Kích thước chuẩn cho mỗi mô đun từ 100 đến 150 bước - C. Sử dụng chú giải hiệu quả để hiểu chương trình khi đọc mã",
+    "text": "Trong lập trình cấu trúc, nhân tố quan trọng cho việc xây dựng logic module trong khởi tạo chương trình? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q64_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q64",
+        "label": "A",
+        "text": "Nguyên tắc thụt cột giúp cho việc đọc chương trình dễ hơn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q64_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q64",
+        "label": "B",
+        "text": "Kích thước chuẩn cho mỗi mô đun từ 100 đến 150 bước",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q64_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q64",
+        "label": "C",
+        "text": "Sử dụng chú giải hiệu quả để hiểu chương trình khi đọc mã",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q64_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q64",
         "label": "D",
         "text": "Được mô tả với 3 cấu trúc điều khiển cơ bản: “tuần tự”, “rẽ nhánh” và “lặp”",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19427,15 +20743,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 66,
-    "text": "Đặc điểm chung của các mô hình phát triển phần mềm tiến hóa (evolutionary models)? (Select one) - A. Bản chất lặp",
+    "text": "Đặc điểm chung của các mô hình phát triển phần mềm tiến hóa (evolutionary models)? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q66_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q66",
+        "label": "A",
+        "text": "Bản chất lặp",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q66_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q66",
         "label": "B",
-        "text": "Tất cả các lựa chọn còn lại - C. Nói chung không tạo ra những sản phẩm bỏ đi - D. Dễ dàng điều tiết những thay đổi yêu cầu sản phẩm",
-        "orderIndex": 0
+        "text": "Tất cả các lựa chọn còn lại",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q66_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q66",
+        "label": "C",
+        "text": "Nói chung không tạo ra những sản phẩm bỏ đi",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q66_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q66",
+        "label": "D",
+        "text": "Dễ dàng điều tiết những thay đổi yêu cầu sản phẩm",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19450,15 +20787,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 67,
-    "text": "Git là gì? (Select one) - A. Một biệt danh cho GitHub - B. Một ngôn ngữ lập trình - C. Một nền tảng kho lưu trữ từ xa",
+    "text": "Git là gì? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q67_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q67",
+        "label": "A",
+        "text": "Một biệt danh cho GitHub",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q67_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q67",
+        "label": "B",
+        "text": "Một ngôn ngữ lập trình",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q67_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q67",
+        "label": "C",
+        "text": "Một nền tảng kho lưu trữ từ xa",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q67_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q67",
         "label": "D",
         "text": "Một hệ thống kiểm soát phiên bản",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19473,15 +20831,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 68,
-    "text": "Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: Trang web LINGsCARS.com quá nhiều chữ, màu sắc, hình ảnh nhấp nháy rối mắt] - A. Không có hướng dẫn / giúp đỡ - B. Không nhạy cảm với ngữ cảnh",
+    "text": "Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: Trang web LINGsCARS.com quá nhiều chữ, màu sắc, hình ảnh nhấp nháy rối mắt]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q68_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q68",
+        "label": "A",
+        "text": "Không có hướng dẫn / giúp đỡ",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q68_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q68",
+        "label": "B",
+        "text": "Không nhạy cảm với ngữ cảnh",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q68_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q68",
         "label": "C",
-        "text": "Phức tạp / không thân thiện - D. Thiếu nhất quán",
-        "orderIndex": 0
+        "text": "Phức tạp / không thân thiện",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q68_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q68",
+        "label": "D",
+        "text": "Thiếu nhất quán",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19496,15 +20875,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 69,
-    "text": "Phát biểu nào sau đây là đúng khi nói về sơ đồ luồng dữ liệu (DFD)? (Select one) - A. DFD chỉ ra các mối quan hệ giữa các thực thể - B. DFD có thể chứa tham số về thời gian - C. DFD không cho biết chi tiết về dữ liệu trong các dòng dữ liệu cũng như kho dữ liệu",
+    "text": "Phát biểu nào sau đây là đúng khi nói về sơ đồ luồng dữ liệu (DFD)? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q69_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q69",
+        "label": "A",
+        "text": "DFD chỉ ra các mối quan hệ giữa các thực thể",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q69_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q69",
+        "label": "B",
+        "text": "DFD có thể chứa tham số về thời gian",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q69_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q69",
+        "label": "C",
+        "text": "DFD không cho biết chi tiết về dữ liệu trong các dòng dữ liệu cũng như kho dữ liệu",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q69_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q69",
         "label": "D",
         "text": "DFD là một trong những phương pháp thông dụng để cấu trúc các yêu cầu của một hệ thống",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19519,15 +20919,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 70,
-    "text": "Trong biểu diễn lịch biểu dự án, \"critical path\" là đường? (Select one) - A. Là một đường duy nhất - B. Không tồn tại khái niệm về \"critical path\"",
+    "text": "Trong biểu diễn lịch biểu dự án, \"critical path\" là đường? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q70_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q70",
+        "label": "A",
+        "text": "Là một đường duy nhất",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q70_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q70",
+        "label": "B",
+        "text": "Không tồn tại khái niệm về \"critical path\"",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q70_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q70",
         "label": "C",
-        "text": "Tập hợp các công việc có quan hệ với nhau và ảnh hưởng trực tiếp đến ngày kết thúc dự án - D. Có thời gian ngắn nhất",
-        "orderIndex": 0
+        "text": "Tập hợp các công việc có quan hệ với nhau và ảnh hưởng trực tiếp đến ngày kết thúc dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q70_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q70",
+        "label": "D",
+        "text": "Có thời gian ngắn nhất",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19542,15 +20963,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 71,
-    "text": "Tính hiệu quả của việc quản lý dự án phần mềm tập trung vào 4 yếu tố P nào? (Select one) - A. people, process, payoff, product - B. people, performance, payoff, product",
+    "text": "Tính hiệu quả của việc quản lý dự án phần mềm tập trung vào 4 yếu tố P nào? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q71_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q71",
+        "label": "A",
+        "text": "people, process, payoff, product",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q71_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q71",
+        "label": "B",
+        "text": "people, performance, payoff, product",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q71_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q71",
         "label": "C",
-        "text": "people, product, process, project - D. people, product, performance, process",
-        "orderIndex": 0
+        "text": "people, product, process, project",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q71_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q71",
+        "label": "D",
+        "text": "people, product, performance, process",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19565,15 +21007,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 72,
-    "text": "Ba giai đoạn tổng quát của công nghệ phần mềm? (Select one) - A. Programming, Debugging, Maintenance - B. Analysis, Design, Testing",
+    "text": "Ba giai đoạn tổng quát của công nghệ phần mềm? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q72_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q72",
+        "label": "A",
+        "text": "Programming, Debugging, Maintenance",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q72_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q72",
+        "label": "B",
+        "text": "Analysis, Design, Testing",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q72_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q72",
         "label": "C",
-        "text": "Definition, Development, Support - D. What, How, Where",
-        "orderIndex": 0
+        "text": "Definition, Development, Support",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q72_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q72",
+        "label": "D",
+        "text": "What, How, Where",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19595,8 +21058,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q73_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q73",
         "label": "A",
-        "text": "Cung cấp khả năng tương tác đa dạng cho người dùng - B. Giảm tải bộ nhớ cho người dùng - C. Giao diện cần nhất quán - D. Đặt người dùng làm trung tâm",
+        "text": "Cung cấp khả năng tương tác đa dạng cho người dùng",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q73_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q73",
+        "label": "B",
+        "text": "Giảm tải bộ nhớ cho người dùng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q73_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q73",
+        "label": "C",
+        "text": "Giao diện cần nhất quán",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q73_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q73",
+        "label": "D",
+        "text": "Đặt người dùng làm trung tâm",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19611,15 +21095,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 74,
-    "text": "Loại mô hình nào được tạo ra trong phân tích yêu cầu phần mềm? (Select one) - A. Giải thuật và cấu trúc dữ liệu",
+    "text": "Loại mô hình nào được tạo ra trong phân tích yêu cầu phần mềm? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q74_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q74",
+        "label": "A",
+        "text": "Giải thuật và cấu trúc dữ liệu",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q74_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q74",
         "label": "B",
-        "text": "Chức năng và hành vi - C. Kiến trúc và cấu trúc - D. Tính tin cậy và tính sử dụng",
-        "orderIndex": 0
+        "text": "Chức năng và hành vi",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q74_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q74",
+        "label": "C",
+        "text": "Kiến trúc và cấu trúc",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q74_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q74",
+        "label": "D",
+        "text": "Tính tin cậy và tính sử dụng",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19634,15 +21139,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 75,
-    "text": "Phát biểu nào sau đây là không đúng khi nói đến kỹ nghệ yêu cầu phần mềm? (Select one) - A. Yêu cầu rất dễ bị thay đổi",
+    "text": "Phát biểu nào sau đây là không đúng khi nói đến kỹ nghệ yêu cầu phần mềm? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q75_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q75",
+        "label": "A",
+        "text": "Yêu cầu rất dễ bị thay đổi",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q75_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q75",
         "label": "B",
-        "text": "Yêu cầu luôn được biết một cách chính xác - C. Yêu cầu rất khó phát hiện - D. Yêu cầu phải luôn thống nhất",
-        "orderIndex": 0
+        "text": "Yêu cầu luôn được biết một cách chính xác",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q75_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q75",
+        "label": "C",
+        "text": "Yêu cầu rất khó phát hiện",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q75_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q75",
+        "label": "D",
+        "text": "Yêu cầu phải luôn thống nhất",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19657,15 +21183,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 76,
-    "text": "Trong thiết kế dữ liệu quan hệ khi gặp quan hệ nhiều - nhiều, giải pháp thường thực hiện là? (Select one) - A. Gộp hai tập thực thể thành một tập thực thể - B. Xoá đi một quan hệ - C. Giữ nguyên không cần thay đổi",
+    "text": "Trong thiết kế dữ liệu quan hệ khi gặp quan hệ nhiều - nhiều, giải pháp thường thực hiện là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q76_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q76",
+        "label": "A",
+        "text": "Gộp hai tập thực thể thành một tập thực thể",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q76_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q76",
+        "label": "B",
+        "text": "Xoá đi một quan hệ",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q76_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q76",
+        "label": "C",
+        "text": "Giữ nguyên không cần thay đổi",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q76_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q76",
         "label": "D",
         "text": "Tách thành hai quan hệ một - nhiều và nhiều - một",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19687,29 +21234,36 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q77_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q77",
         "label": "A",
-        "text": "Tư vấn cho Development Team và Product Owner - B. Thu hẹp khoảng cách giữa Team và Customer",
+        "text": "Tư vấn cho Development Team và Product Owner",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q77_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q77",
+        "label": "B",
+        "text": "Thu hẹp khoảng cách giữa Team và Customer",
+        "orderIndex": 1
       },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q77_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q77",
         "label": "C",
         "text": "Loại bỏ các trở ngại",
-        "orderIndex": 1
+        "orderIndex": 2
       },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q77_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q77",
         "label": "D",
         "text": "Tạo điều kiện cho cuộc họp khi và khi được yêu cầu",
-        "orderIndex": 2
+        "orderIndex": 3
       },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q77_opt_e",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q77",
         "label": "E",
         "text": "Giúp Product Owner đặt hàng Product Backlog",
-        "orderIndex": 3
+        "orderIndex": 4
       }
     ],
     "topics": [],
@@ -19724,15 +21278,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 78,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ gồm Initial, State (Dialing, Calling...), Transition (dial, receiveCall...), Final State] - A. Object Diagram - B. Activity Diagram",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ gồm Initial, State (Dialing, Calling...), Transition (dial, receiveCall...), Final State]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q78_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q78",
+        "label": "A",
+        "text": "Object Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q78_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q78",
+        "label": "B",
+        "text": "Activity Diagram",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q78_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q78",
         "label": "C",
-        "text": "State Machine Diagram - D. Class Diagram",
-        "orderIndex": 0
+        "text": "State Machine Diagram",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q78_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q78",
+        "label": "D",
+        "text": "Class Diagram",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19747,15 +21322,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 79,
-    "text": "Phát biểu đúng về biểu đồ trạng thái (State diagram)? (Select one) - A. Đưa ra hình ảnh chức năng biến đổi luồng dữ liệu - B. Đưa ra hình ảnh về các đối tượng dữ liệu - C. Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi hệ thống",
+    "text": "Phát biểu đúng về biểu đồ trạng thái (State diagram)? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q79_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q79",
+        "label": "A",
+        "text": "Đưa ra hình ảnh chức năng biến đổi luồng dữ liệu",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q79_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q79",
+        "label": "B",
+        "text": "Đưa ra hình ảnh về các đối tượng dữ liệu",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q79_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q79",
+        "label": "C",
+        "text": "Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi hệ thống",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q79_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q79",
         "label": "D",
         "text": "Chỉ ra những tương tác của hệ thống đối với sự kiện bên ngoài",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19770,15 +21366,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 80,
-    "text": "Trong biểu đồ luồng dữ liệu (DFD), một chức năng / xử lý được biểu diễn bởi? (Select one) - A. Một hình bình hành - B. Một hình chữ nhật - C. Một hình thoi",
+    "text": "Trong biểu đồ luồng dữ liệu (DFD), một chức năng / xử lý được biểu diễn bởi? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q80_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q80",
+        "label": "A",
+        "text": "Một hình bình hành",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q80_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q80",
+        "label": "B",
+        "text": "Một hình chữ nhật",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q80_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q80",
+        "label": "C",
+        "text": "Một hình thoi",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q80_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q80",
         "label": "D",
         "text": "Một hình tròn hay một hình oval",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19793,15 +21410,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 81,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các Package (GUI, Controller, Data Acquisition System, Storage Device) nối bằng mũi tên Dependency] - A. Deployment Diagram - B. Object Diagram - C. Use-Case Diagram",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các Package (GUI, Controller, Data Acquisition System, Storage Device) nối bằng mũi tên Dependency]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q81_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q81",
+        "label": "A",
+        "text": "Deployment Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q81_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q81",
+        "label": "B",
+        "text": "Object Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q81_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q81",
+        "label": "C",
+        "text": "Use-Case Diagram",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q81_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q81",
         "label": "D",
         "text": "Package Diagram",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19816,15 +21454,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 82,
-    "text": "Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả luồng hoạt động trong một usecase và thường được dùng trong mô hình nghiệp vụ\" (Select one) - A. Biểu đồ cộng tác (collaboration diagram) - B. Biểu đồ lớp (class diagram)",
+    "text": "Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả luồng hoạt động trong một usecase và thường được dùng trong mô hình nghiệp vụ\" (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q82_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q82",
+        "label": "A",
+        "text": "Biểu đồ cộng tác (collaboration diagram)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q82_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q82",
+        "label": "B",
+        "text": "Biểu đồ lớp (class diagram)",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q82_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q82",
         "label": "C",
-        "text": "Biểu đồ hoạt động (activity diagram) - D. Biểu đồ trạng thái (state diagram)",
-        "orderIndex": 0
+        "text": "Biểu đồ hoạt động (activity diagram)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q82_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q82",
+        "label": "D",
+        "text": "Biểu đồ trạng thái (state diagram)",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19846,8 +21505,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q83_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q83",
         "label": "A",
-        "text": "Tất cả các lựa chọn còn lại - B. Theo một cách thức đầy đủ - C. Nỗ lực và thời gian là tối thiểu - D. Mục tiêu nhằm khám phá lỗi",
+        "text": "Tất cả các lựa chọn còn lại",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q83_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q83",
+        "label": "B",
+        "text": "Theo một cách thức đầy đủ",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q83_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q83",
+        "label": "C",
+        "text": "Nỗ lực và thời gian là tối thiểu",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q83_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q83",
+        "label": "D",
+        "text": "Mục tiêu nhằm khám phá lỗi",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19862,15 +21542,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 84,
-    "text": "Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one) [Hình ảnh: Mô hình xoắn ốc (Spiral Model)] - A. 0 - B. 4 - C. 1",
+    "text": "Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one) [Hình ảnh: Mô hình xoắn ốc (Spiral Model)]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q84_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q84",
+        "label": "A",
+        "text": "0",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q84_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q84",
+        "label": "B",
+        "text": "4",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q84_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q84",
+        "label": "C",
+        "text": "1",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q84_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q84",
         "label": "D",
         "text": "2",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19885,15 +21586,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 85,
-    "text": "Thuật ngữ nào sau đây thể hiện số liên kết của một đối tượng với một đối tượng khác? (Select one) - A. Tất cả các lựa chọn còn lại",
+    "text": "Thuật ngữ nào sau đây thể hiện số liên kết của một đối tượng với một đối tượng khác? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q85_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q85",
+        "label": "A",
+        "text": "Tất cả các lựa chọn còn lại",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q85_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q85",
         "label": "B",
-        "text": "Cardinality - C. Coupling - D. Linkness",
-        "orderIndex": 0
+        "text": "Cardinality",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q85_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q85",
+        "label": "C",
+        "text": "Coupling",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q85_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q85",
+        "label": "D",
+        "text": "Linkness",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19908,15 +21630,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 86,
-    "text": "Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dùng sơ đồ nào của UML? (Select one) - A. Sơ đồ hoạt động (Activity Diagram) - B. Sơ đồ trạng thái (State Diagram)",
+    "text": "Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dùng sơ đồ nào của UML? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q86_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q86",
+        "label": "A",
+        "text": "Sơ đồ hoạt động (Activity Diagram)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q86_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q86",
+        "label": "B",
+        "text": "Sơ đồ trạng thái (State Diagram)",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q86_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q86",
         "label": "C",
-        "text": "Sơ đồ triển khai (Deployment Diagram) - D. Sơ đồ lớp (Class Diagram)",
-        "orderIndex": 0
+        "text": "Sơ đồ triển khai (Deployment Diagram)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q86_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q86",
+        "label": "D",
+        "text": "Sơ đồ lớp (Class Diagram)",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19938,8 +21681,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q87_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q87",
         "label": "A",
-        "text": "Kết nối với module khác và môi trường bên ngoài - B. Có thể được xây dựng một cách vững chắc - C. Có thể hoàn thành chức năng của nó trong một cách thức phù hợp về thời gian - D. Tập trung vào một nhiệm vụ duy nhất",
+        "text": "Kết nối với module khác và môi trường bên ngoài",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q87_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q87",
+        "label": "B",
+        "text": "Có thể được xây dựng một cách vững chắc",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q87_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q87",
+        "label": "C",
+        "text": "Có thể hoàn thành chức năng của nó trong một cách thức phù hợp về thời gian",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q87_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q87",
+        "label": "D",
+        "text": "Tập trung vào một nhiệm vụ duy nhất",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19961,8 +21725,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q88_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q88",
         "label": "A",
-        "text": "Phần mềm thời gian thực (Real time software) - B. Phần mềm trí tuệ nhân tạo (Artificial Intelligence Software) - C. Phần mềm hệ thống (System software) - D. Phần mềm nghiệp vụ (Business software)",
+        "text": "Phần mềm thời gian thực (Real time software)",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q88_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q88",
+        "label": "B",
+        "text": "Phần mềm trí tuệ nhân tạo (Artificial Intelligence Software)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q88_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q88",
+        "label": "C",
+        "text": "Phần mềm hệ thống (System software)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q88_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q88",
+        "label": "D",
+        "text": "Phần mềm nghiệp vụ (Business software)",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -19977,15 +21762,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 89,
-    "text": "Đối với các nhóm Agile, thước đo tiến độ chính là: (Select one) - A. Sự hài lòng của khách hàng - B. Biểu đồ Burndown",
+    "text": "Đối với các nhóm Agile, thước đo tiến độ chính là: (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q89_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q89",
+        "label": "A",
+        "text": "Sự hài lòng của khách hàng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q89_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q89",
+        "label": "B",
+        "text": "Biểu đồ Burndown",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q89_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q89",
         "label": "C",
-        "text": "Phần mềm làm việc - D. Bảng Kanban",
-        "orderIndex": 0
+        "text": "Phần mềm làm việc",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q89_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q89",
+        "label": "D",
+        "text": "Bảng Kanban",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20000,15 +21806,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 90,
-    "text": "Trong biểu đồ ca sử dụng (usecase diagram) các loại quan hệ có thể sử dụng là? (Select one) - A. Quan hệ bao gồm (includes relationship) - B. Quan hệ tổng quát hoá (generalization relationship) - C. Quan hệ mở rộng (extends relationship)",
+    "text": "Trong biểu đồ ca sử dụng (usecase diagram) các loại quan hệ có thể sử dụng là? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q90_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q90",
+        "label": "A",
+        "text": "Quan hệ bao gồm (includes relationship)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q90_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q90",
+        "label": "B",
+        "text": "Quan hệ tổng quát hoá (generalization relationship)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q90_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q90",
+        "label": "C",
+        "text": "Quan hệ mở rộng (extends relationship)",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q90_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q90",
         "label": "D",
         "text": "Tất cả các lựa chọn còn lại",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20030,8 +21857,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q91_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q91",
         "label": "A",
-        "text": "Software Requirement Specification - B. Solution Requirement Specification - C. Solve Requirement Specification - D. Studying Requirement Specification",
+        "text": "Software Requirement Specification",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q91_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q91",
+        "label": "B",
+        "text": "Solution Requirement Specification",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q91_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q91",
+        "label": "C",
+        "text": "Solve Requirement Specification",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q91_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q91",
+        "label": "D",
+        "text": "Studying Requirement Specification",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20046,15 +21894,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 92,
-    "text": "Theo Tuyên ngôn Agile, cách truyền đạt thông tin hiệu quả nhất là: (Select one) - A. Qua tin nhắn riêng - B. Thông qua email an toàn",
+    "text": "Theo Tuyên ngôn Agile, cách truyền đạt thông tin hiệu quả nhất là: (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q92_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q92",
+        "label": "A",
+        "text": "Qua tin nhắn riêng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q92_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q92",
+        "label": "B",
+        "text": "Thông qua email an toàn",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q92_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q92",
         "label": "C",
-        "text": "Thông qua các cuộc trò chuyện trực tiếp - D. Thông qua các cuộc họp công cộng",
-        "orderIndex": 0
+        "text": "Thông qua các cuộc trò chuyện trực tiếp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q92_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q92",
+        "label": "D",
+        "text": "Thông qua các cuộc họp công cộng",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20069,15 +21938,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 93,
-    "text": "Hướng tiếp cận nào để phân tích tác vụ của người dùng trong thiết kế giao diện người dùng? (Select one) - A. Dựa vào ý kiến của những lập trình viên có kinh nghiệm",
+    "text": "Hướng tiếp cận nào để phân tích tác vụ của người dùng trong thiết kế giao diện người dùng? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q93_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q93",
+        "label": "A",
+        "text": "Dựa vào ý kiến của những lập trình viên có kinh nghiệm",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q93_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q93",
         "label": "B",
-        "text": "Quan sát thao tác người dùng - C. Người dùng cho biết những ưa thích qua bảng câu hỏi - D. Nghiên cứu những hệ thống tự động liên quan",
-        "orderIndex": 0
+        "text": "Quan sát thao tác người dùng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q93_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q93",
+        "label": "C",
+        "text": "Người dùng cho biết những ưa thích qua bảng câu hỏi",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q93_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q93",
+        "label": "D",
+        "text": "Nghiên cứu những hệ thống tự động liên quan",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20099,8 +21989,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q94_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q94",
         "label": "A",
-        "text": "Quản lý thay đổi - B. Quản lý phát hành - C. Quản lý phiên bản - D. Xây dựng hệ thống",
+        "text": "Quản lý thay đổi",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q94_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q94",
+        "label": "B",
+        "text": "Quản lý phát hành",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q94_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q94",
+        "label": "C",
+        "text": "Quản lý phiên bản",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q94_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q94",
+        "label": "D",
+        "text": "Xây dựng hệ thống",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20122,8 +22033,29 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q95_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q95",
         "label": "A",
-        "text": "Analyse requirements, Design solution, Validate design, Implement design, Test solution, Document solution - B. Implement design, Validate design, Integration, Test solution, Document solution - C. Analyse requirements, Design solution, Integration, Document solution, Implement design, Test solution - D. Design solution, Test solution, Validate design, Test solution, Integration, Document solution",
+        "text": "Analyse requirements, Design solution, Validate design, Implement design, Test solution, Document solution",
         "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q95_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q95",
+        "label": "B",
+        "text": "Implement design, Validate design, Integration, Test solution, Document solution",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q95_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q95",
+        "label": "C",
+        "text": "Analyse requirements, Design solution, Integration, Document solution, Implement design, Test solution",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q95_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q95",
+        "label": "D",
+        "text": "Design solution, Test solution, Validate design, Test solution, Integration, Document solution",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20138,22 +22070,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 96,
-    "text": "Các lựa chọn nào sau đây là hoạt động quản lý cấu hình phần mềm? (Select one or more) - A. Deployment management - B. Risk management",
+    "text": "Các lựa chọn nào sau đây là hoạt động quản lý cấu hình phần mềm? (Select one or more)",
     "type": "multiple_select",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q96_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q96",
+        "label": "A",
+        "text": "Deployment management",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q96_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q96",
+        "label": "B",
+        "text": "Risk management",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q96_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q96",
         "label": "C",
         "text": "Branch management",
-        "orderIndex": 0
+        "orderIndex": 2
       },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q96_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q96",
         "label": "D",
         "text": "Configuration item identification",
-        "orderIndex": 1
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20168,15 +22114,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 97,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ gồm swimlane Author/Moderator, Initial Node, Action, Control Flow, Activity Final Node] - A. Deployment Diagram - B. Class Diagram - C. Package Diagram",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ gồm swimlane Author/Moderator, Initial Node, Action, Control Flow, Activity Final Node]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q97_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q97",
+        "label": "A",
+        "text": "Deployment Diagram",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q97_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q97",
+        "label": "B",
+        "text": "Class Diagram",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q97_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q97",
+        "label": "C",
+        "text": "Package Diagram",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q97_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q97",
         "label": "D",
         "text": "Activity Diagram",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20191,15 +22158,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 98,
-    "text": "Kỹ thuật kiểm thử nào sử dụng các đặc tả yêu cầu để xây dựng các ca kiểm thử? (Select one) - A. Kiểm thử hộp trắng",
+    "text": "Kỹ thuật kiểm thử nào sử dụng các đặc tả yêu cầu để xây dựng các ca kiểm thử? (Select one)",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q98_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q98",
+        "label": "A",
+        "text": "Kiểm thử hộp trắng",
+        "orderIndex": 0
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q98_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q98",
         "label": "B",
-        "text": "Kiểm thử hộp đen - C. Kiểm thử từ dưới lên - D. Kiểm thử từ trên xuống",
-        "orderIndex": 0
+        "text": "Kiểm thử hộp đen",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q98_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q98",
+        "label": "C",
+        "text": "Kiểm thử từ dưới lên",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q98_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q98",
+        "label": "D",
+        "text": "Kiểm thử từ trên xuống",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20214,15 +22202,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 99,
-    "text": "Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: Màn hình nhập Credit card Number nhưng hiện bàn phím chữ QWERTY] - A. Không có hướng dẫn / giúp đỡ - B. Quá nhiều ghi nhớ - C. Thiếu nhất quán",
+    "text": "Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: Màn hình nhập Credit card Number nhưng hiện bàn phím chữ QWERTY]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q99_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q99",
+        "label": "A",
+        "text": "Không có hướng dẫn / giúp đỡ",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q99_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q99",
+        "label": "B",
+        "text": "Quá nhiều ghi nhớ",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q99_opt_c",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q99",
+        "label": "C",
+        "text": "Thiếu nhất quán",
+        "orderIndex": 2
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q99_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q99",
         "label": "D",
         "text": "Không nhạy cảm với ngữ cảnh",
-        "orderIndex": 0
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -20237,15 +22246,36 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 100,
-    "text": "Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one) [Hình ảnh: Thanh đồng bộ ngang có 1 mũi tên đi vào và 3 mũi tên đi ra (Fork node)] - A. Biểu đồ ca sử dụng - B. Biểu đồ lớp",
+    "text": "Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one) [Hình ảnh: Thanh đồng bộ ngang có 1 mũi tên đi vào và 3 mũi tên đi ra (Fork node)]",
     "type": "multiple_choice",
     "options": [
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q100_opt_a",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q100",
+        "label": "A",
+        "text": "Biểu đồ ca sử dụng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q100_opt_b",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q100",
+        "label": "B",
+        "text": "Biểu đồ lớp",
+        "orderIndex": 1
+      },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q100_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q100",
         "label": "C",
-        "text": "Biểu đồ hoạt động - D. Biểu đồ trình tự",
-        "orderIndex": 0
+        "text": "Biểu đồ hoạt động",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_software_engineering_cnpm_on_tap_2026_1_q100_opt_d",
+        "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q100",
+        "label": "D",
+        "text": "Biểu đồ trình tự",
+        "orderIndex": 3
       }
     ],
     "topics": [],
@@ -24935,7 +26965,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Tách vế phải thành $\\{A \\rightarrow B, C \\rightarrow D, CD \\rightarrow E, CD \\rightarrow F\\}$. Do có $C \\rightarrow D$, thuộc tính $D$ ở vế trái của $CD \\rightarrow E$ và $CD \\rightarrow F$ là dư thừa nên rút gọn thành $C \\rightarrow E$ và $C \\rightarrow F$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q2": {
@@ -24947,7 +26977,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Lấy tất cả mã phòng không nằm trong tập các mã phòng có ít nhất một nhân viên ở `'Hà Nội'`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q3": {
@@ -24959,7 +26989,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "$X$ xác định toàn bộ $U$ và không tồn tại tập con thực sự $Z \\subset X$ nào làm được điều đó.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q4": {
@@ -24971,7 +27001,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Một bảng chỉ có duy nhất 1 khóa chính (dù khóa chính có thể gồm nhiều thuộc tính).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q5": {
@@ -24982,7 +27012,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q6": {
@@ -24994,7 +27024,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "$\\{B, E\\} \\xrightarrow{BE \\rightarrow C} \\{B, C, E\\} \\xrightarrow{C \\rightarrow A} \\{A, B, C, E\\} \\xrightarrow{CE \\rightarrow AG} \\{A, B, C, E, G\\} \\xrightarrow{BC \\rightarrow D} \\{A, B, C, D, E, G\\} \\xrightarrow{G \\rightarrow H} \\{A, B, C, D, E, G, H\\}$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q7": {
@@ -25006,7 +27036,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q8": {
@@ -25018,7 +27048,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "`GROUP BY MaSV` trên bảng `Dangky` chỉ tạo nhóm cho các sinh viên có mặt trong `Dangky` (tức ít nhất 1 môn). Điều kiện `HAVING COUNT(MaMH) >= 0` luôn đúng với các nhóm đó nhưng vẫn loại sinh viên chưa đăng ký môn nào.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q9": {
@@ -25030,7 +27060,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Trong logic 3 giá trị của SQL, `NULL = 1` trả về `UNKNOWN`, và `NOT(UNKNOWN)` vẫn là `UNKNOWN`, nên không có bản ghi nào thỏa mãn điều kiện `WHERE`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q10": {
@@ -25042,7 +27072,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Kết nối tự nhiên theo thuộc tính chung $C$:\n- $C = 8$: $(1, 5, 8)$ nối với $(2, 3, 8)$ và $(4, 6, 8) \\rightarrow (1, 5, 8, 2, 3), (1, 5, 8, 4, 6)$.\n- $C = 9$: không có dòng nào trong $S$ có $C = 9$.\n- $C = 7$: $(6, 5, 7)$ và $(2, 8, 7)$ nối với $(6, 5, 7) \\rightarrow (6, 5, 7, 6, 5), (2, 8, 7, 6, 5)$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q11": {
@@ -25053,7 +27083,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q12": {
@@ -25066,7 +27096,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "- (b) Thiếu cột `Gioitinh` có ràng buộc `NOT NULL`.\n- (c) Giá trị `2` không hợp lệ cho kiểu `boolean` (chỉ nhận TRUE/FALSE hoặc 1/0).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q13": {
@@ -25077,7 +27107,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q14": {
@@ -25088,7 +27118,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q15": {
@@ -25100,7 +27130,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Khóa duy nhất là $AB$. Thuộc tính không khóa $C$ phụ thuộc bộ phận vào khóa ($A \\rightarrow C$, $B \\rightarrow C$) nên vi phạm 2NF.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q16": {
@@ -25112,7 +27142,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Vì `IdKH` trong bảng `KhachHang` là khóa chính (duy nhất), nên `COUNT(IdKH)` tự động đếm số khách hàng khác nhau.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q17": {
@@ -25124,7 +27154,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "$AB \\rightarrow D$ không nằm trọn trong bảng nào (không bảo toàn PTH). Áp dụng thuật toán Chase với $CB \\rightarrow E$ rồi $E \\rightarrow DE$, dòng $R_1$ thành $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q18": {
@@ -25135,7 +27165,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q19": {
@@ -25146,7 +27176,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q20": {
@@ -25160,7 +27190,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Câu (b) sai vì `IN (...)` tương đương với `OR` (chỉ cần mua 1 trong 2 sản phẩm). Cả 3 cách (a) `INTERSECT`, (c) `EXISTS`, và (d) tự kết nối (self-join) đều trả về đúng các đơn hàng mua đủ cả 2 sản phẩm.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q21": {
@@ -25172,7 +27202,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Phủ tối thiểu gồm $\\{B \\rightarrow A, D \\rightarrow C, D \\rightarrow E, DF \\rightarrow G\\}$. Các thuộc tính không nằm ở vế phải là $\\{B, D, F\\}$, và $(BDF)^+ = ABCDEFG$ nên khóa duy nhất là $BDF$. Để đảm bảo không mất mát thông tin, cần thêm một lược đồ con chứa trọn khóa $BDF$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q22": {
@@ -25184,7 +27214,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Phải xóa các bản ghi tham chiếu ở bảng con `ThamGia` trước khi xóa ở bảng cha `NhanVien`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q23": {
@@ -25198,7 +27228,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Từ $AB \\rightarrow E$, $B \\rightarrow C$ suy ra $ABC$ có thể rút gọn thành $AB$ trong $ABC \\rightarrow D \\Rightarrow AB \\rightarrow D$. Gộp lại với $AB \\rightarrow E$ được $AB \\rightarrow ED$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q24": {
@@ -25209,7 +27239,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q25": {
@@ -25221,7 +27251,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q26": {
@@ -25233,7 +27263,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Cột `TenMH` thuộc bảng `Monhoc`, nhưng mệnh đề `FROM` lại không khai báo bảng `Monhoc`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q27": {
@@ -25245,7 +27275,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Thuộc tính đa trị `Email` tách thành bảng riêng `TK_Email`. Liên kết đệ quy `1-m` thêm khóa ngoại `TKID_Cha` vào `TaiKhoan`. Liên kết `1-n` (`Sở hữu`) chuyển khóa ngoại `TKID` và thuộc tính `ThoiGianTao` sang `Dtuong`. Liên kết `n-m` (`Có quyền`) tạo bảng riêng `Quyen`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q28": {
@@ -25256,7 +27286,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q29": {
@@ -25267,7 +27297,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q30": {
@@ -25279,7 +27309,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q31": {
@@ -25290,7 +27320,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q32": {
@@ -25301,7 +27331,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q33": {
@@ -25312,7 +27342,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q34": {
@@ -25323,7 +27353,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q35": {
@@ -25334,7 +27364,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q36": {
@@ -25345,7 +27375,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q37": {
@@ -25356,7 +27386,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q38": {
@@ -25368,7 +27398,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Phép chiếu $\\Pi_{ACDE}(R_1 * R_2)$ cho đúng tập thuộc tính $\\{A, C, D, E\\}$, khả hợp trực tiếp với $R(A, C, D, E)$. Các biểu thức khác đều thừa thuộc tính $B$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_1_q39": {
@@ -25380,7 +27410,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "(b) sai vì dùng phép chọn $\\sigma$ thay vì phép chiếu $\\Pi$ ở ngoài cùng; (c) thiếu bảng `NhaHang`; (d) chiếu nhầm `HoTen` thay vì khóa nối `MaNSD`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:50.599Z",
+    "verifiedAt": "2026-12-26T09:28:05.512Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q1": {
@@ -25392,7 +27422,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Điều kiện `NOT EXISTS` đúng khi `Acc.AccID` không xuất hiện trong bất kỳ dòng nào của bảng `Permission`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q2": {
@@ -25404,7 +27434,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Nhờ tính độc lập dữ liệu vật lý, chi tiết lưu trữ ở mức trong được ẩn khỏi người dùng cuối.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q3": {
@@ -25416,7 +27446,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định nghĩa 2NF yêu cầu đạt 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q4": {
@@ -25427,7 +27457,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q5": {
@@ -25438,7 +27468,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q6": {
@@ -25450,7 +27480,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "1. $R_1 * R_2$ theo $(B, E)$ cho: $(1, b2, 4, 7)$, $(9, b4, 5, 4)$, $(7, b7, 6, 1)$.\n2. Lọc $\\sigma_{A > D}$: giữ $(9, b4, 5, 4)$ ($9 > 4$) và $(7, b7, 6, 1)$ ($7 > 1$).\n3. Chiếu $\\Pi_{AE}$ được $\\{(9, 5), (7, 6)\\}$.\n4. Trừ $R_3$: loại $(7, 6)$ vì có trong $R_3 \\Rightarrow$ còn lại `(A, E): (9, 5)`.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q7": {
@@ -25461,7 +27491,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q8": {
@@ -25474,7 +27504,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Cả hai điều kiện `HAVING COUNT(MaNV) >= 2` và `HAVING COUNT(MaNV) > 1` đều tương đương về mặt ngữ nghĩa vì `COUNT` là số nguyên.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q9": {
@@ -25486,7 +27516,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Theo SQL chuẩn, câu lệnh `INSERT` bắt buộc phải có từ khóa `INTO` (`INSERT INTO Customers ...`).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q10": {
@@ -25498,7 +27528,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "1. Thực thể mạnh `TaiKhoan` $\\rightarrow$ 1 bảng.\n2. Thuộc tính đa trị `Email` $\\rightarrow$ 1 bảng (`TK_Email`).\n3. Thực thể mạnh `Doituong` $\\rightarrow$ 1 bảng (nhận thêm khóa ngoại `TKID` và `ThoiGianTao` từ liên kết `1-n`).\n4. Liên kết nhiều–nhiều `Có quyền` $\\rightarrow$ 1 bảng (`Quyen`).\nTổng cộng tạo ra **4 bảng**.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q11": {
@@ -25510,7 +27540,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "$(AB)^+ = ABDEH$ (không chứa $G$ do không có $C$ để áp dụng $CE \\rightarrow G$).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q12": {
@@ -25521,7 +27551,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q13": {
@@ -25533,7 +27563,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Trên $G$, $(AB)_G^+ = ABCDEF$ (đã suy được $AB \\rightarrow E$), nhưng $(E)_G^+ = E$ không suy ra được $E \\rightarrow F$. Do đó cần bổ sung $E \\rightarrow F$ vào $G$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q14": {
@@ -25544,7 +27574,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q15": {
@@ -25555,7 +27585,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q16": {
@@ -25567,7 +27597,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "- $(A=9, B=9)$: lớn hơn $S.E = 5$ và $S.E = 8 \\Rightarrow (9, 5), (9, 8)$.\n- $(A=2, B=8)$: lớn hơn $S.E = 5 \\Rightarrow (2, 5)$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q17": {
@@ -25579,7 +27609,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Số bản ghi nằm trong khoảng $[0, n \\cdot m]$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q18": {
@@ -25591,7 +27621,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Vì $I$ không xuất hiện ở vế phải nào của $F$, nên mọi khóa đều phải chứa $\\{A, B, G, I\\}$. Tính $(BGIA)^+ = ABCDEGHI = U$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q19": {
@@ -25603,7 +27633,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Khóa là $AB$; $C$ phụ thuộc bộ phận vào $A$ và $B$ nên vi phạm 2NF.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q20": {
@@ -25615,7 +27645,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Thuật toán Chase đưa dòng $R_3$ về $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin; phụ thuộc $BD \\rightarrow E$ bị mất nên không bảo toàn tập phụ thuộc hàm.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q21": {
@@ -25626,7 +27656,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q22": {
@@ -25637,7 +27667,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q23": {
@@ -25648,7 +27678,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2023_2_q24": {
@@ -25660,7 +27690,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Phương án (a) là câu duy nhất kết nối đầy đủ cả 3 bảng (`s.MaSV = d.MaSV AND m.MaMH = d.MaMH`).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:26:51.135Z",
+    "verifiedAt": "2026-12-26T09:28:05.590Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_database_database_cuoi_ky_2024_1_q1": {

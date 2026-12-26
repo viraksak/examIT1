@@ -40,7 +40,7 @@ function guessYear(title) {
 
 const PREFIXED_QUESTION_START_RE = /^(?:Question|Q\.?|Câu|Bài)\s*(\d{1,3})\s*[.):-]\s+(.+)$/i
 const QUESTION_START_RE = /^(?:(?:Question|Q\.?|Câu|Bài)\s*)?(\d{1,3})\s*[.):-]\s+(.+)$/i
-const OPTION_START_RE = /^(?:\*{1,3}\s*|>>\s*)?\(?([A-Ha-h])\s*[.):-]\s+(.+)$/
+const OPTION_START_RE = /^(?:[-•]\s+|\*{1,3}\s*|>>\s*)?\(?([A-Ha-h])\s*[.):-]\s+(.+)$/
 const INLINE_ANSWER_RE =
   /^(?:Answer|Correct\s*Answer|Đáp\s*án)\s*[:-]\s*([A-H](?:\s*[,&/]\s*[A-H])*)$/i
 const FILL_ANSWER_RE =
