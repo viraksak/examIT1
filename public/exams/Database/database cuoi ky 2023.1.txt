@@ -1,0 +1,190 @@
+ĐỀ ÔN TẬP CUỐI KỲ – CƠ SỞ DỮ LIỆU IT3090 (20231)
+(Đáp án đúng được đánh dấu bằng *** [ĐÁP ÁN ĐÚNG] ***)
+
+======================================================================
+Câu hỏi #171196: Cho sơ đồ quan hệ s(U) với $U=\{A,B,C,D,E,F\}$, $F=\{A\rightarrow B, C\rightarrow D, CD\rightarrow EF\}$. Phủ tối thiểu của F là:
+- $FC = \{A\rightarrow B, C\rightarrow E, C\rightarrow F\}$
+- $FC = \{A\rightarrow B, C\rightarrow D, C\rightarrow EF\}$
+- $FC = \{A\rightarrow B, C\rightarrow D, CD\rightarrow E, CD\rightarrow F\}$
+*** $FC = \{A\rightarrow B, C\rightarrow D, C\rightarrow E, C\rightarrow F\}$ [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Tách vế phải thành $\{A \to B, C \to D, CD \to E, CD \to F\}$. Do có $C \to D$, thuộc tính $D$ ở vế trái của $CD \to E$ và $CD \to F$ là dư thừa nên rút gọn thành $C \to E$ và $C \to F$.
+
+----------------------------------------------------------------------
+Câu hỏi #d033da: Cho một cơ sở dữ liệu gồm các quan hệ: Nhân Viên (MaNV, TenNV, DiaChi, NamSinh, MaPh, MaCV), Phòng (MaPh, TenPh, DiaChi, Tel), Công Việc (MaCV, TenCV, Cấp, KinhPhi). Chọn biểu diễn SQL của yêu cầu: Đưa ra tên của các phòng mà không có một nhân viên nào có địa chỉ ở Hà Nội.
+*** SELECT TênPh FROM Phòng WHERE MaPh NOT IN (SELECT MaPh FROM NhânViên WHERE ĐịaChỉ = 'Hà Nội') [ĐÁP ÁN ĐÚNG] ***
+- SELECT TênPh FROM Phòng WHERE MaPh IN (SELECT MaPh FROM NhânViên WHERE ĐịaChỉ = 'Hà Nội')
+- SELECT TênPh FROM Phòng NATURAL JOIN NhânViên WHERE ĐịaChỉ = 'Hà Nội'
+Giải thích: Dùng `NOT IN` để loại bỏ các mã phòng có nhân viên tại `'Hà Nội'`.
+
+----------------------------------------------------------------------
+Câu hỏi #10eea6: X là một khóa tối thiểu của lược đồ quan hệ $S = <U, F>$ khi và chỉ khi:
+- $(X\rightarrow U)\in F^+, \forall Z\subset X : (Z\rightarrow U)\in F^+$
+*** $(X\rightarrow U)\in F^+, \forall Z\subset X : (Z\rightarrow U)\notin F^+$ [ĐÁP ÁN ĐÚNG] ***
+- $\forall Z\subset X : (Z\rightarrow U)\in F^+$
+- $(X\rightarrow U)\in F^+$
+Giải thích: $X$ xác định toàn bộ tập thuộc tính $U$, và không tồn tại tập con thực sự nào của $X$ làm được điều đó.
+
+----------------------------------------------------------------------
+Câu hỏi #a020d2: Cho biết phát biểu nào dưới đây là không chính xác về khóa chính (primary key) của 1 bảng:
+- Khóa chính có thể có nhiều hơn 1 thuộc tính
+*** Trong 1 bảng có thể có nhiều hơn 1 khóa chính [ĐÁP ÁN ĐÚNG] ***
+- Hai bản ghi bất kỳ không được có giá trị trên khóa chính trùng nhau
+- Bảng có thể không cần khóa chính.
+Giải thích: Một bảng chỉ có duy nhất 1 khóa chính (dù khóa chính đó có thể gồm nhiều thuộc tính).
+
+----------------------------------------------------------------------
+Câu hỏi #bcde7f: Câu lệnh phân quyền cho người sử dụng: GRANT x ON y TO z WITH GRANT OPTION. Phát biểu nào đúng về x, y, z?
+*** x là một hoặc nhiều thao tác, y là một hoặc nhiều đối tượng, z là một hoặc một nhóm người sử dụng [ĐÁP ÁN ĐÚNG] ***
+- x là một hoặc nhiều đối tượng, y là một hoặc nhiều thao tác, z là một hoặc một nhóm người sử dụng
+- x là một hoặc nhiều thao tác, y là một hoặc một nhóm người sử dụng, z là một hoặc nhiều đối tượng
+- x là một hoặc một nhóm người sử dụng, y là một hoặc nhiều thao tác, z là một hoặc nhiều đối tượng
+
+----------------------------------------------------------------------
+Câu hỏi #bd3fc8: Cho lược đồ quan hệ $R(ABCDEGH)$ và tập phụ thuộc hàm $F=\{AB\rightarrow C; D\rightarrow EG; C\rightarrow A; BE\rightarrow C; ACD\rightarrow B; CE\rightarrow AG; BC\rightarrow D; CG\rightarrow BD; G\rightarrow H\}$. Tính $(BE)^+$:
+- BDEGH
+- ABCDEH
+- ACDGH
+*** ABCDEGH [ĐÁP ÁN ĐÚNG] ***
+Giải thích: $\{B, E\} \xrightarrow{BE \to C} \{B, C, E\} \xrightarrow{C \to A} \{A, B, C, E\} \xrightarrow{CE \to AG} \{A, B, C, E, G\} \xrightarrow{BC \to D} \{A, B, C, D, E, G\} \xrightarrow{G \to H} \{A, B, C, D, E, G, H\}$.
+
+----------------------------------------------------------------------
+Câu hỏi #bd...: Trong mô hình thực thể liên kết, các thuộc tính có thể là (chọn tất cả các phương án có thể):
+*** thuộc tính tổng hợp [ĐÁP ÁN ĐÚNG] ***
+*** thuộc tính suy diễn (tính toán được từ thuộc tính khác) [ĐÁP ÁN ĐÚNG] ***
+- thuộc tính tham chiếu (đến thực thể khác)
+- thuộc tính phức
+
+----------------------------------------------------------------------
+Câu hỏi #4: Cho CSDL Sinhvien, Lop, Dangky, Monhoc. Cho câu lệnh SQL:
+SELECT TenSV FROM Sinhvien WHERE MaSV IN (SELECT MaSV FROM Dangky GROUP BY MaSV HAVING COUNT(MaMH) >= 0);
+Nhận định nào dưới đây là đúng?
+*** Đưa ra TenSV đăng ký ít nhất 1 môn học [ĐÁP ÁN ĐÚNG] ***
+- Đưa ra TenSV không đăng ký môn học nào
+- Câu lệnh sai cú pháp
+- Câu lệnh đưa ra Danh sách TenSV của tất cả các sinh viên
+Giải thích: `GROUP BY MaSV` trên bảng `Dangky` chỉ sinh ra nhóm cho những sinh viên có mặt trong bảng `Dangky` (tức ít nhất 1 môn), điều kiện `HAVING COUNT(MaMH) >= 0` luôn đúng với các nhóm đó nhưng vẫn loại những sinh viên chưa đăng ký môn nào.
+
+----------------------------------------------------------------------
+Câu hỏi #af7e: Cho lược đồ quan hệ: Học (ma_sv, ma_lop, hoc_ky, diemthi). Cho biết tác động của lệnh sau lên dữ liệu:
+Update Hoc set diemthi = 0 where NOT(NULL=1);
+- Trường diemthi của bản ghi đầu tiên trong bảng bị cập nhật thành 0.
+- Trường diemthi của tất cả các bản ghi bị cập nhật thành 0.
+*** Không bản ghi nào bị thay đổi. [ĐÁP ÁN ĐÚNG] ***
+- Trường diemthi của bản ghi cuối cùng trong bảng bị cập nhật thành 0.
+Giải thích: Trong SQL (logic 3 giá trị), `NULL = 1` cho kết quả `UNKNOWN`, và `NOT(UNKNOWN)` vẫn là `UNKNOWN` nên mệnh đề `WHERE` không thỏa mãn cho bất kỳ dòng nào.
+
+----------------------------------------------------------------------
+Câu hỏi #35e4ea: Cho biết phát biểu nào dưới đây là đúng?
+- Trigger được thực thi ở phía ứng dụng (client).
+- Các xử lý trong trigger không làm thay đổi dữ liệu ở các bảng.
+- Trigger được gọi tường minh bởi người phát triển hệ thống.
+*** Trigger được tự động kích hoạt khi có sự kiện xảy ra. [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Câu hỏi #7110a: Giả sử bảng được tạo:
+CREATE TABLE sinhvien(MSSV char(8) NOT NULL PRIMARY KEY, Hoten varchar(50) NOT NULL, Gioitinh boolean NOT NULL);
+Những câu lệnh nào dưới đây chắc chắn KHÔNG cho phép thêm thành công bản ghi vào bảng trên?
+- INSERT INTO sinhvien VALUES ('20220101', 'Nguyen Van An', 1);
+*** INSERT INTO sinhvien(MSSV, Hoten) VALUES ('20220101', 'Nguyen Van An'); [ĐÁP ÁN ĐÚNG] ***
+*** INSERT INTO sinhvien(MSSV, Gioitinh, Hoten) VALUES ('20220101', 2, 'Nguyen Van An'); [ĐÁP ÁN ĐÚNG] ***
+- INSERT INTO sinhvien(Hoten, MSSV, Gioitinh) VALUES ('20220101', 'N.V.An', true);
+Giải thích: Câu 2 thiếu cột `Gioitinh` có ràng buộc `NOT NULL`; Câu 3 truyền giá trị `2` không hợp lệ cho kiểu `boolean`.
+
+----------------------------------------------------------------------
+Câu hỏi #db53ea: Cho CSDL: NhanVien(NV, HoTen, NamSinh), DuAn(DA, TenDA, KinhPhi), ThamGia(NV, DA, MucLuong). Câu lệnh SQL nào sau đây đưa ra HoTen nhân viên và Số dự án họ tham gia?
+*** SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV [ĐÁP ÁN ĐÚNG] ***
+- SELECT HoTen, SUM(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV
+- SELECT HoTen, COUNT(NV) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.DA
+- SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NV
+
+----------------------------------------------------------------------
+Câu hỏi #fd9e34: Thứ tự đúng khi viết câu lệnh truy vấn trong ngôn ngữ SQL là gì?
+*** SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Câu hỏi #1c0b2b: Cho quan hệ $R(A,B,C,D,E)$ với tập phụ thuộc hàm $F=\{AB\rightarrow E, B\rightarrow C, ABC\rightarrow D, A\rightarrow C\}$. Cho biết dạng chuẩn cao nhất của lược đồ, giả sử các thuộc tính đều chỉ nhận giá trị nguyên tố?
+- 3NF
+- AB
+- 2NF
+- Không đạt chuẩn 1
+*** 1NF [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Khóa duy nhất là $AB$. Thuộc tính không khóa $C$ phụ thuộc bộ phận vào khóa ($A \to C$, $B \to C$) nên vi phạm 2NF.
+
+----------------------------------------------------------------------
+Câu hỏi #230313: Cho CSDL: KhachHang(IdKH, HoTen, DiaChi), MatHang(IdMH, TenHang, ChungLoai, GiaBan), DatHang(IDDonHang, IdKH, IdMH, NgayMua, SoLuong). Câu lệnh SQL nào sau đây đưa ra tổng số khách hàng khác nhau mua hàng trong ngày 31/05/2017?
+*** SELECT COUNT(IdKH) FROM KhachHang WHERE IdKH IN (SELECT IdKH FROM DatHang WHERE NgayMua = '31/05/2017'); [ĐÁP ÁN ĐÚNG] ***
+- SELECT COUNT(IdKH) FROM DatHang WHERE NgayMua = '31/05/2017';
+- SELECT MAX(IdKH) FROM DatHang WHERE NgayMua = '31/05/2017';
+- SELECT COUNT(IdMH) FROM DatHang WHERE NgayMua = '31/05/2017';
+Giải thích: Vì `IdKH` trong bảng `KhachHang` là khóa chính (duy nhất), nên `COUNT(IdKH)` sẽ tự động đếm số khách hàng khác nhau.
+
+----------------------------------------------------------------------
+Câu hỏi #964124: Cho lược đồ quan hệ $R(ABCDE)$ và tập phụ thuộc hàm $F=\{AB\rightarrow D; C\rightarrow B; CB\rightarrow E; E\rightarrow DE\}$. Phép tách lược đồ R thành các lược đồ con $R1(ABC), R2(CBE), R3(DE)$ thỏa mãn các tiêu chí nào dưới đây?
+- Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.
+- Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.
+- Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm.
+*** Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***
+Giải thích: $AB \to D$ không nằm trọn trong bảng nào (không bảo toàn PTH). Áp dụng Chase với $CB \to E$ rồi $E \to DE$, dòng $R_1$ thành $(a_A, a_B, a_C, a_D, a_E)$ nên có bảo toàn thông tin.
+
+----------------------------------------------------------------------
+Câu hỏi #d0457b: Chọn câu truy vấn SELECT trả về tất cả các mặt hàng mà tên bắt đầu bởi chuỗi kí tự 'choco':
+*** SELECT * FROM items WHERE name LIKE 'choco%' [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Câu hỏi #61f0e8: Cho câu lệnh SQL:
+SELECT NV, HoTen FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DA = 'P01'
+INTERSECT
+SELECT NV, HoTen FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV AND DA = 'P02';
+Nhận định nào đúng?
+- Đưa ra danh sách nhân viên đã tham gia ít nhất 1 trong hai dự án P01, P02.
+- Luôn cho kết quả rỗng.
+- Lỗi cú pháp.
+*** Đưa ra danh sách nhân viên đã tham gia cả hai dự án P01 và P02. [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Câu hỏi #8fb6ae: Cho lược đồ quan hệ R(ABCDEFG), tập phụ thuộc hàm $F=\{B\rightarrow A; D\rightarrow C; D\rightarrow E; DF\rightarrow G\}$. Tách về dạng chuẩn 3:
+- R1(BA), R2(DBCE), R3(DFG)
+*** R1(BA), R2(DC), R3(DE), R4(DFG) [ĐÁP ÁN ĐÚNG] ***
+- R1(BA), R2(DBCFG)
+
+----------------------------------------------------------------------
+Câu hỏi #723dcd: Cho 1 bảng R(A1, A2, A3). Giả sử câu truy vấn SELECT * FROM R WHERE A3 >= 5 AND A3 <= 15 được thực hiện thường xuyên trên R có số lượng bản ghi lớn. Lựa chọn nào giúp cải tiến thời gian thực thi?
+*** Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***
+- Đánh chỉ mục trên A3 dùng hàm băm
+- Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)
+- Dùng tệp đống.
+
+----------------------------------------------------------------------
+Câu hỏi #a2b96d: Trong một trigger, nhận định nào sau đây là đúng về biến "NEW" và "OLD"?
+- "NEW" được sử dụng để chọn bản ghi, trong khi "OLD" được sử dụng để chèn bản ghi.
+*** "NEW" đại diện cho bản ghi sau sửa đổi dữ liệu, trong khi "OLD" đại diện cho bản ghi trước sửa đổi. [ĐÁP ÁN ĐÚNG] ***
+- "NEW" chỉ áp dụng trong trigger "AFTER", trong khi "OLD" được sử dụng trong trigger "BEFORE".
+*** "NEW" và "OLD" là 2 biến có cùng cấu trúc với cấu trúc của bảng/view có sự kiện kích hoạt trigger. [ĐÁP ÁN ĐÚNG] ***
+
+----------------------------------------------------------------------
+Câu hỏi #876508: Giả sử có chỉ mục được tạo trên thuộc tính A của quan hệ R. Phát biểu nào dưới đây đúng?
+*** Khi thực hiện câu lệnh truy vấn trên thuộc tính A, chỉ mục này có thể không được sử dụng. [ĐÁP ÁN ĐÚNG] ***
+- Mọi phép so sánh áp dụng trên thuộc tính A đều có thể sử dụng chỉ mục này.
+- Chỉ mục này không làm phát sinh không gian lưu trữ của hệ thống.
+- Không thể tạo thêm chỉ mục khác trên quan hệ R.
+
+----------------------------------------------------------------------
+Câu hỏi #ea45b0: Khi một bảng đã được tạo, nếu muốn bổ sung thêm cột hoặc loại bỏ cột cho bảng này thì chúng ta sử dụng câu lệnh bắt đầu với từ khóa nào?
+*** ALTER TABLE [ĐÁP ÁN ĐÚNG] ***
+- DROP COLUMN
+- ADD COLUMN
+- ALTER COLUMN
+
+----------------------------------------------------------------------
+Câu hỏi #8b0736: Hãy cho biết nhận định đúng về khung nhìn (View):
+- Không thể cập nhật giá trị cho bản ghi trong khung nhìn.
+*** Có thể sử dụng trigger để cập nhật giá trị của các bản ghi trong khung nhìn. [ĐÁP ÁN ĐÚNG] ***
+- Không thể định nghĩa khung nhìn thông qua một khung nhìn khác.
+- Khung nhìn sẽ không còn tồn tại trong CSDL sau khi người dùng đóng kết nối.
+
+----------------------------------------------------------------------
+[Ghi chú cho các câu bị thiếu bảng / phương án trong bản OCR]
+- Câu hỏi #bb5e14: SELECT s.* FROM Sinhvien s, DangKy d WHERE s.MaSV = d.MaSV AND MaLop = 'NN01' AND TenMH = 'Database'; -> Lỗi cú pháp / thiếu bảng Monhoc trong mệnh đề FROM (không truy cập được cột TenMH).
+- Câu hỏi #95836d: Để luôn xóa được nhân viên mà không vi phạm ràng buộc khóa ngoài từ ThamGia, phải xóa các dòng liên quan trong bảng ThamGia trước, sau đó mới xóa trong bảng NhanVien.
+- Câu hỏi #1498b8: Tương tự câu ER ô tô: FACTORY (1) — makes — (m) MODEL, MODEL (m) — Is-made-of — (m) PARTS, FACTORY (1) — produces — (m) PARTS.
+- Câu hỏi #bidb45: R1(ABCD), R2(DCE), R3(BC) -> biểu thức khả hợp với R(ACDE) là phép chiếu $\Pi_{ACDE}$ hoặc kết nối rồi chia cho R3(BC).
