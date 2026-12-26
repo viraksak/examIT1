@@ -429,7 +429,7 @@ export function PracticeSessionPage() {
                               q.type === 'multiple_select' ? 'rounded-[4px]' : 'rounded-full'
                             } ${
                               isSelected
-                                ? 'border-[#0B6EFD] bg-[#0B6EFD] text-white'
+                                ? 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-fg)]'
                                 : 'border-[var(--muted)]/60 bg-[var(--panel)]'
                             }`}
                           >
@@ -437,7 +437,7 @@ export function PracticeSessionPage() {
                               q.type === 'multiple_select' ? (
                                 <Check className="h-3.5 w-3.5 stroke-[3]" />
                               ) : (
-                                <span className="h-2 w-2 rounded-full bg-white" />
+                                <span className="h-2 w-2 rounded-full bg-[var(--accent-fg)]" />
                               )
                             ) : null}
                           </span>
@@ -464,7 +464,7 @@ export function PracticeSessionPage() {
                     <button
                       type="button"
                       onClick={() => handleCheckPracticeAnswer(q, idx)}
-                      className="px-5 py-2 rounded-lg border border-[#0B6EFD] text-sm font-medium text-[var(--fg)] bg-transparent hover:bg-[#0B6EFD]/10 transition-colors cursor-pointer active:scale-95"
+                      className="px-5 py-2 rounded-lg border border-[var(--accent)] text-sm font-medium text-[var(--fg)] bg-transparent hover:bg-[var(--primary-soft)] transition-colors cursor-pointer active:scale-95"
                     >
                       Check Answer
                     </button>
@@ -479,7 +479,7 @@ export function PracticeSessionPage() {
                         ? 'border-t-[var(--success)]'
                         : rec?.isCorrect === false
                           ? 'border-t-[var(--danger)]'
-                          : 'border-t-[#0B6EFD]'
+                          : 'border-t-[var(--accent)]'
                     }`}
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
@@ -493,7 +493,7 @@ export function PracticeSessionPage() {
                         </p>
                       ) : (
                         <p className="text-sm font-medium text-[var(--fg)] flex items-center gap-2">
-                          <Info className="h-4 w-4 shrink-0 text-[#0B6EFD]" /> Answer submitted.
+                          <Info className="h-4 w-4 shrink-0 text-[var(--accent)]" /> Answer submitted.
                         </p>
                       )}
 
@@ -508,7 +508,7 @@ export function PracticeSessionPage() {
 
                     {practiceSolution ? (
                       <div className="rounded-lg bg-[var(--panel)] border border-[var(--border)] p-3.5 space-y-1.5">
-                        <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[#0B6EFD] dark:text-[var(--accent)]">
+                        <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-[var(--accent)]">
                           <Lightbulb className="h-3.5 w-3.5" />
                           <span>How to Solve</span>
                         </div>
@@ -539,7 +539,7 @@ export function PracticeSessionPage() {
                   </div>
                 ) : (
                   <div className="pt-2">
-                    <div className="border-t-[2.5px] border-[#0B6EFD] w-full" />
+                    <div className="border-t-[2.5px] border-[var(--accent)]/70 w-full" />
                   </div>
                 )}
               </section>

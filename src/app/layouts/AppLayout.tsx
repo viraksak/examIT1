@@ -37,7 +37,7 @@ export function AppLayout() {
       <div className="hidden lg:block shrink-0 pl-4 py-4">
         <aside
           aria-label="Main navigation"
-          className="sticky top-4 h-[calc(100vh-2rem)] w-[76px] rounded-[34px] bg-[var(--nav-bg)] text-white flex flex-col items-center py-5 shadow-[0_14px_34px_rgba(122,59,255,0.28)] z-30"
+          className="sticky top-4 h-[calc(100vh-2rem)] w-[76px] rounded-[34px] bg-[var(--nav-bg)] text-white flex flex-col items-center py-5 shadow-[var(--shadow-float)] z-30"
         >
           {/* Top Brand Emblem */}
           <Link
@@ -136,7 +136,7 @@ export function AppLayout() {
       </div>
 
       {/* Mobile Header */}
-      <header className="lg:hidden sticky top-0 z-30 h-15 bg-[var(--nav-bg)] text-white px-4 flex items-center justify-between shadow-[0_6px_20px_rgba(122,59,255,0.22)]">
+      <header className="lg:hidden sticky top-0 z-30 h-15 bg-[var(--nav-bg)] text-white px-4 flex items-center justify-between shadow-[var(--shadow-soft)]">
         <Link to="/" className="flex items-center gap-2.5">
           <div className="h-9 w-9 rounded-full bg-[#0C0A14] border border-white/25 p-1 flex items-center justify-center overflow-hidden">
             <img
@@ -158,7 +158,7 @@ export function AppLayout() {
               aria-label="Dark mode"
               className={cn(
                 'h-7 w-7 rounded-full flex items-center justify-center transition-colors cursor-pointer',
-                theme === 'dark' ? 'bg-white text-[#7A3BFF]' : 'text-white/80',
+                theme === 'dark' ? 'bg-[var(--bg)] text-[var(--nav-active-fg)]' : 'text-white/80',
               )}
             >
               <Moon className="h-3.5 w-3.5" />
@@ -169,7 +169,7 @@ export function AppLayout() {
               aria-label="Light mode"
               className={cn(
                 'h-7 w-7 rounded-full flex items-center justify-center transition-colors cursor-pointer',
-                theme === 'light' ? 'bg-white text-[#7A3BFF]' : 'text-white/80',
+                theme === 'light' ? 'bg-[var(--bg)] text-[var(--nav-active-fg)]' : 'text-white/80',
               )}
             >
               <Sun className="h-3.5 w-3.5" />
@@ -220,7 +220,7 @@ export function AppLayout() {
                       cn(
                         'flex items-center gap-3 px-4 py-2.5 rounded-full text-sm font-semibold',
                         isActive
-                          ? 'bg-white text-[#7A3BFF]'
+                          ? 'bg-[var(--bg)] text-[var(--nav-active-fg)]'
                           : 'text-white/85 hover:bg-white/15',
                       )
                     }
@@ -250,7 +250,7 @@ export function AppLayout() {
                     setMobileMenuOpen(false)
                     openAuthModal()
                   }}
-                  className="w-full h-10 rounded-full bg-white text-[#7A3BFF] text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full h-10 rounded-full bg-[var(--bg)] text-[var(--nav-active-fg)] text-sm font-semibold flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <LogIn className="h-4 w-4" /> Sign In
                 </button>
@@ -347,7 +347,7 @@ export function AppLayout() {
 
       {/* Mobile Floating Bottom Navigation Pill */}
       <nav
-        className="lg:hidden fixed bottom-3 inset-x-3 z-30 h-15 rounded-full bg-[var(--nav-bg)] px-2 flex items-center justify-around shadow-[0_12px_30px_rgba(122,59,255,0.35)]"
+        className="lg:hidden fixed bottom-3 inset-x-3 z-30 h-15 rounded-full bg-[var(--nav-bg)] px-2 flex items-center justify-around shadow-[var(--shadow-float)]"
         aria-label="Mobile navigation"
       >
         {MAIN_NAV_ITEMS.slice(0, 5).map((item) => {
@@ -361,7 +361,7 @@ export function AppLayout() {
                 cn(
                   'flex flex-col items-center justify-center gap-0.5 px-3 py-1.5 rounded-full text-[11px] font-semibold min-w-[56px] transition-all duration-200',
                   isActive
-                    ? 'bg-white text-[#7A3BFF]'
+                    ? 'bg-[var(--bg)] text-[var(--nav-active-fg)]'
                     : 'text-white/80 hover:text-white',
                 )
               }
