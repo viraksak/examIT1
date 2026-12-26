@@ -501,23 +501,23 @@ export const GENERATED_EXAMS: Exam[] = [
     "semester": "Main",
     "examType": "Practice",
     "description": "",
-    "processingStatus": "verified",
+    "processingStatus": "extracted",
     "isPublic": true,
     "isSample": false,
-    "questionCount": 105,
-    "verifiedCount": 105,
+    "questionCount": 103,
+    "verifiedCount": 102,
     "documents": [
       {
         "id": "doc_software_engineering_cnpm_on_tap_2026_1",
         "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
         "fileName": "CNPM on tap 2026.1.txt",
         "mimeType": "text/plain",
-        "fileSize": 59691,
+        "fileSize": 48193,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Software%20Engineering/CNPM%20on%20tap%202026.1.txt",
-        "uploadedAt": "2026-12-26T09:16:37.689Z"
+        "uploadedAt": "2026-12-26T13:42:36.016Z"
       }
     ],
     "pages": [
@@ -525,11 +525,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_software_engineering_cnpm_on_tap_2026_1_p1",
         "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
         "pageNumber": 1,
-        "extractedText": "NGÂN HÀNG CÂU HỎI – NHẬP MÔN CÔNG NGHỆ PHẦN MỀM (105 CÂU)\n(Đáp án đúng được đánh dấu bằng *** [ĐÁP ÁN ĐÚNG] ***)\n(Phân loại: Single choice = Select one | Multiple choice = Select one or more | Fill/Essay = Điền đáp án / Tự luận)\n\n======================================================================\nCâu 1: Điều nào sau đây là lý do để thực hiện xét duyệt mã (code review)? (Select one)\n- A. Huấn luyện thành viên mới\n*** B. Mã có dễ hiểu không? [ĐÁP ÁN ĐÚNG] ***\n- C. Sản xuất các trường hợp kiểm thử mới\n- D. Đánh giá lập trình viên để thăng chức\nGiải thích: Code review giúp phát hiện lỗi, đảm bảo chuẩn code và tính dễ đọc/dễ bảo trì.\n\n----------------------------------------------------------------------\nCâu 2: Phát biểu \"Các danh sách dữ liệu cần hiển thị để thuận tiện cho việc quản lý với không quá 20 mục trên một trang màn hình và thời gian tải mỗi trang không quá 0.5 giây\" là? (Select one)\n- A. Tất cả các lựa chọn còn lại\n- B. Yêu cầu chức năng\n- C. Yêu cầu phần cứng\n*** D. Yêu cầu phi chức năng [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Quy định về hiệu năng (0.5s) và trình bày (20 mục/trang) là ràng buộc chất lượng (yêu cầu phi chức năng).\n\n----------------------------------------------------------------------\nCâu 3: Việc biên soạn tài liệu đi kèm với mã nguồn nhằm mục tiêu? (Select one)\n*** A. Dễ dàng xác minh sự phù hợp giữa mã nguồn với bản đặc tả của nó [ĐÁP ÁN ĐÚNG] ***\n- B. Giúp phần mềm có hiệu quả kinh tế cao\n- C. Các thủ tục xử lý chi tiết được thiết kế, mã hoá và hiệu chỉnh\n- D. Ước lượng thời gian truy nhập và dung lượng\nGiải thích: Mục tiêu chính của tài liệu đi kèm mã nguồn là dễ hiểu, dễ bảo trì và kiểm chứng sự phù hợp với đặc tả.\n\n----------------------------------------------------------------------\nCâu 4: Sự quan trọng của thiết kế phần mềm thể hiện qua mối quan hệ của thiết kế với? (Select one)\n*** A. Chất lượng [ĐÁP ÁN ĐÚNG] ***\n- B. Sự phức tạp\n- C. Phạm vi\n- D. Sự chính xác\nGiải thích: Thiết kế là nền tảng quyết định trực tiếp đến chất lượng phần mềm.\n\n----------------------------------------------------------------------\nCâu 5: Hoàn chỉnh phát biểu sau về mối quan hệ giữa các usecases: \"Sử dụng ...... khi chúng ta muốn tạo một use case mới bằng cách thêm một số bước vào một use case có sẵn.\" (Select one)\n- A. include\n- B. generalization\n*** C. extend [ĐÁP ÁN ĐÚNG] ***\n- D. delegation\nGiải thích: Quan hệ extend dùng khi mở rộng thêm bước cho use case cơ sở trong một số tình huống.\n\n----------------------------------------------------------------------\nCâu 6: Chọn phát biểu đúng nhất trong các phát biểu sau? (Select one)\n- A. Mục tiêu chính của kiểm thử chấp nhận là kiểm tra hệ thống tương thích với các hệ thống khác\n*** B. Mục tiêu chính của kiểm thử chấp nhận là đảm bảo rằng hệ thống có thể đáp ứng đúng nhu cầu, chấp nhận đối với người dùng [ĐÁP ÁN ĐÚNG] ***\n- C. Mục tiêu chính của kiểm thử chấp nhận là kiểm tra việc đáp ứng yêu cầu phi chức năng\n- D. Mục tiêu chính của kiểm thử chấp nhận là tìm lỗi trong hệ thống\nGiải thích: Định nghĩa chuẩn của Acceptance Testing.\n\n----------------------------------------------------------------------\nCâu 7: Khái niệm về hệ thống (system) là? (Select one)\n*** A. Một tập hợp các thành phần liên kết với nhau, thể hiện trong một phạm vi xác định, hoạt động liên kết với nhau nhằm tạo tới mục đích xác định [ĐÁP ÁN ĐÚNG] ***\n- B. Một tập hợp của nhiều tổ chức\n- C. Một phần mềm hoàn chỉnh\n- D. Một tập hợp của nhiều thành phần độc lập\nGiải thích: Định nghĩa chuẩn về hệ thống.\n\n----------------------------------------------------------------------\nCâu 8: Lệnh để xem phiên bản Git đã cài đặt là gì? (Select one)\n- A. getGitVersion\n*** B. git --version [ĐÁP ÁN ĐÚNG] ***\n- C. gitVersion\n- D. git help version\nGiải thích: Lệnh kiểm tra phiên bản Git trên terminal.\n\n----------------------------------------------------------------------\nCâu 9: Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây? (Select one)\n[Hình ảnh: Sơ đồ lớp Teacher (2) --- teaches > --- (0..3) Course]\n*** A. Một giáo viên chỉ dạy hai khóa học [ĐÁP ÁN ĐÚNG] ***\n- B. Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên\n- C. Một số giáo viên có thể dạy ba khóa học\n- D. Một số giáo viên có thể không dạy bất kỳ khóa học nào\nGiải thích: Bội số 0..3 phía Course nghĩa là mỗi Teacher dạy từ 0 đến 3 khóa học; bội số 2 phía Teacher nghĩa là mỗi Course do chính xác 2 giáo viên giảng dạy.\n\n----------------------------------------------------------------------\nCâu 10: Kỹ thuật kiểm thử nào thường dùng cho mức kiểm thử đơn vị? (Select one)\n- A. Kỹ thuật kiểm thử hộp đen\n- B. Kỹ thuật kiểm thử hồi quy\n*** C. Kỹ thuật kiểm thử hộp trắng [ĐÁP ÁN ĐÚNG] ***\n- D. Kỹ thuật kiểm thử tích hợp\nGiải thích: Unit testing thường kiểm tra logic bên trong từng hàm/module nên dùng White-box testing.\n\n----------------------------------------------------------------------\nCâu 11: Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: \"A Person keeps animals as pets. An animal has a single person as its owner\". (Select one)\n[Hình ảnh: 4 Option UML về Person và Animal]\n- A. Option 1\n- B. Option 2\n*** C. Option 4 [ĐÁP ÁN ĐÚNG] ***\n- D. Option 3\nGiải thích: Trong Option 4, phía Person là +Owner với bội số 1 (một con vật có 1 chủ), phía Animal là +pet với bội số 1..* (một người nuôi nhiều thú cưng).\n\n----------------------------------------------------------------------\nCâu 12: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ các khối hộp 3D <<device>> chứa <<artifact>>]\n- A. Package Diagram\n- B. Object Diagram\n- C. Component Diagram\n*** D. Deployment Diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Hình vẽ thể hiện các node thiết bị phần cứng (<<device>>) chứa các artifact phần mềm (<<artifact>>).\n\n----------------------------------------------------------------------\nCâu 13: Những lựa chọn nào sau đây là phát biểu thích hợp trong một tài liệu đặc tả yêu cầu? (Select one or more)\n*** A. Nhiều người dùng sẽ có thể đăng nhập mà không gặp xung đột hoặc thời gian tải chậm [ĐÁP ÁN ĐÚNG] ***\n- B. Hệ thống sẽ ngắt kết nối và trừng phạt người dùng nếu họ nhập giá trị không hợp lệ vào bất kỳ phần nào\n- C. Chương trình sẽ không có bất kỳ lỗi nào\n*** D. Nếu hệ thống gặp phải một vấn đề nghiêm trọng, nó sẽ lưu trạng thái và khởi động lại [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Yêu cầu cần cụ thể, hợp lý và có thể kiểm chứng. Loại câu \"không có bất kỳ lỗi nào\" và \"trừng phạt người dùng\".\n\n----------------------------------------------------------------------\nCâu 14: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ tương tác User, Account Page, Transaction có đánh số thứ tự thông điệp]\n- A. Activity Diagram\n- B. Object Diagram\n*** C. Communication Diagram [ĐÁP ÁN ĐÚNG] ***\n- D. State Transition Diagram\nGiải thích: Sơ đồ thể hiện tương tác giữa các đối tượng qua liên kết (Link) và thông điệp đánh số thứ tự (1: visit, 2: transfer...).\n\n----------------------------------------------------------------------\nCâu 15: Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one)\n[Hình ảnh: Sơ đồ lớp Student --- 1..* Instructor]\n- A. Mỗi Student có thể liên kết với nhiều Instructor\n- B. Nhiều Student có thể được liên kết với mỗi Instructor\n*** C. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\n- D. Mỗi Instructor có một hoặc nhiều Student\nGiải thích: Phía Instructor có bội số 1..* và phía Student để trống (mặc định nhiều / không giới hạn).\n\n----------------------------------------------------------------------\nCâu 16: Nếu muốn tổ chức các phần tử vào trong các nhóm được sử dụng lại với sự che dấu thông tin đầy đủ, có thể sử dụng một trong các cấu trúc nào của UML? (Select one)\n- A. Package\n- B. Class và interface\n*** C. Subsystem hoặc Component [ĐÁP ÁN ĐÚNG] ***\n- D. Class\nGiải thích: Subsystem và Component là hai cấu trúc UML hỗ trợ đóng gói, tái sử dụng và che giấu thông tin đầy đủ.\n\n----------------------------------------------------------------------\nCâu 17: Đâu là mô tả chính xác nhất về kiểm thử tích hợp trong tiến trình phát triển hệ thống, ngay sau kiểm thử đơn vị (kiểm thử module) được hoàn tất? (Select one)\n- A. Xác nhận mục tiêu cần đạt được về thời gian xử lý và hồi đáp\n- B. Xác nhận về không có vấn đề về kiểu và số lượng các thiết bị vào/ra; các thiết bị truyền thông được ghép nối\n- C. Xác nhận hệ thống có thể thi hành một cách hoàn hảo tất cả các chức năng trong tài liệu thiết kế\n*** D. Xác nhận không có vấn đề về giao diện giữa các module – các thành phần của chương trình [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trọng tâm của kiểm thử tích hợp (Integration Testing) là kiểm tra giao tiếp giữa các module.\n\n----------------------------------------------------------------------\nCâu 18: Việc che dấu thông tin trong lập trình hướng đối tượng (OOP) được thực hiện theo khái niệm? (Select one)\n- A. Polymorphism\n*** B. Encapsulation [ĐÁP ÁN ĐÚNG] ***\n- C. Inheritance\n- D. Abstraction\nGiải thích: Tính đóng gói (Encapsulation) giúp che giấu thông tin bên trong đối tượng.\n\n----------------------------------------------------------------------\nCâu 19: Loại biểu đồ nào thường dùng để nắm bắt các luồng sự kiện (flow of event) của một usecase? (Select one)\n- A. Deployment diagram\n- B. Class diagram\n- C. Relationship diagram\n*** D. Activity diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Biểu đồ hoạt động thường dùng để mô tả luồng sự kiện (flow of events) của use case.\n\n----------------------------------------------------------------------\nCâu 20: Trong biểu đồ trình tự (sequence diagram), dòng đời hoạt động (life line) là? (Select one)\n- A. Hình chữ nhật hẹp đứng để nhấn mạnh rằng một đối tượng chỉ hoạt động trong suốt phần kịch bản tương ứng\n*** B. Đường thẳng đứng dưới một đối tượng chỉ rõ khoảng thời gian trôi qua của đối tượng [ĐÁP ÁN ĐÚNG] ***\n- C. Thông điệp\n- D. Thông điệp phản hồi\nGiải thích: Đường đời (lifeline) là đường nét đứt thẳng đứng dưới đối tượng.\n\n----------------------------------------------------------------------\nCâu 21: Trong Scrum, ai chịu trách nhiệm đo lường hiệu suất của dự án? (Select one)\n*** A. Development Team [ĐÁP ÁN ĐÚNG] ***\n- B. Product Owner\n- C. Scrum Master\n- D. Delivery Manager\nGiải thích: Trong Scrum, đội phát triển tự quản lý và theo dõi tiến độ/hiệu suất qua Sprint Backlog & Burndown chart.\n\n----------------------------------------------------------------------\nCâu 22: Tính gắn kết (cohesion) là một chỉ số chất lượng để đánh giá thiết kế một module? (Select one)\n- A. Có thể được viết gọn hơn\n*** B. Tập trung vào một nhiệm vụ đơn nhất [ĐÁP ÁN ĐÚNG] ***\n- C. Được kết nối với các module khác và thế giới bên ngoài\n- D. Hoàn thành chức năng của nó một cách kịp thời\nGiải thích: Cohesion cao nghĩa là module tập trung làm tốt một việc duy nhất.\n\n----------------------------------------------------------------------\nCâu 23: Mô hình quy trình phần mềm dựa trên mẫu thử là? (Select one)\n- A. Một phương pháp thích hợp được sử dụng khi các yêu cầu đã được xác định rõ ràng\n*** B. Một phương pháp hữu ích khi khách hàng không thể xác định yêu cầu một cách rõ ràng [ĐÁP ÁN ĐÚNG] ***\n- C. Phương pháp tốt nhất được sử dụng trong các dự án có nhiều thành viên\n- D. Một mô hình rất rủi ro, khó đưa ra được một sản phẩm tốt\nGiải thích: Prototype giúp khách hàng hình dung và làm rõ yêu cầu.\n\n----------------------------------------------------------------------\nCâu 24: Mẫu kiến trúc (kiểu kiến trúc) nhấn mạnh tới những nội dung? (Select one)\n*** A. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\n- B. Ràng buộc hay kết nối giữa các thành phần\n- C. Mô hình ngữ nghĩa\n- D. Tập hợp những thành phần\nGiải thích: Kiểu kiến trúc gồm thành phần, ràng buộc/kết nối và mô hình ngữ nghĩa.\n\n----------------------------------------------------------------------\nCâu 25: Phát biểu nào sau đây là sai khi nói về thiết kế? (Select one)\n- A. Thiết kế phải chỉ ra được hệ thống thực thi như thế nào, các yêu cầu được hiện thực hóa ra sao\n- B. Thiết kế phải được đánh giá chất lượng khi nó đang được tạo không phải khi nó có vấn đề\n- C. Mô hình thiết kế cung cấp chi tiết về kiến trúc (architecture), giao diện (interfaces) và thành phần (component) cần thiết để cài đặt phần mềm\n*** D. Thiết kế không là code, code không là thiết kế [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trong bộ đề này, đáp án D được chọn là phát biểu sai vì thiết kế và code có mối liên hệ chặt chẽ với nhau.\n\n----------------------------------------------------------------------\nCâu 26: Trong nhận diện rủi ro dự án, việc không chắc chắn đáp ứng về lịch biểu thuộc loại rủi ro? (Select one)\n- A. Về hỗ trợ\n- B. Về hiệu năng\n- C. Về con người\n*** D. Về tiến độ [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Rủi ro liên quan đến lịch biểu là Schedule risk (rủi ro về tiến độ).\n\n----------------------------------------------------------------------\nCâu 27: Burndown chart thể hiện thông tin gì? (Select one)\n- A. Biên bản của các cuộc họp đứng hàng ngày\n- B. Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành\n- C. Danh sách đầy đủ các yêu cầu — bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất — hiện không có trong bản phát hành sản phẩm\n*** D. Biểu diễn trực quan của công việc còn tồn đọng lại phải làm theo thời gian [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trục tung là khối lượng công việc còn lại, trục hoành là thời gian.\n\n----------------------------------------------------------------------\nCâu 28: Phiên bản được phê duyệt của sản phẩm công việc mà chỉ có thể được thay đổi thông qua các quy trình kiểm soát thay đổi chính thức và được sử dụng làm cơ sở để so sánh với kết quả thực tế là gì? (Select one)\n*** A. Mốc giới hay Đường cơ sở (baseline) [ĐÁP ÁN ĐÚNG] ***\n- B. Bản phát hành (release)\n- C. Cơ sở dữ liệu dự án (project database)\n- D. Kho lưu trữ (repository)\nGiải thích: Định nghĩa chuẩn của Baseline trong quản lý cấu hình.\n\n----------------------------------------------------------------------\nCâu 29: Phân chia các kết quả (sản phẩm) chính của dự án thành những thành phần nhỏ hơn, dễ quản lý hơn gọi là? (Select one)\n- A. Xác định phạm vi\n*** B. Xây dựng cấu trúc phân chia công việc (WBS) [ĐÁP ÁN ĐÚNG] ***\n- C. Kiểm tra phạm vi\n- D. Hoạch định phạm vi\nGiải thích: Work Breakdown Structure (WBS).\n\n----------------------------------------------------------------------\nCâu 30: Mô hình xoắn ốc WINWIN khác với mô hình xoắn ốc như thế nào? (Select one)\n- A. Nó xác định các nhiệm vụ cần thiết để đánh giá cả rủi ro quản lý và kỹ thuật\n*** B. Khi bắt đầu mỗi lần vượt qua vòng xoắn ốc, nó xác định một tập hợp các hoạt động liên quan đến đàm phán [ĐÁP ÁN ĐÚNG] ***\n- C. Nó xác định các nhiệm vụ cần thiết để kiểm tra, cài đặt, xây dựng và cung cấp hỗ trợ người dùng\n- D. Nó xác định các nhiệm vụ cần thiết để xác định các mốc thời gian, tài nguyên và các thông tin liên quan đến dự án khác\nGiải thích: Đàm phán để cả hai bên cùng thắng (Win-Win).\n\n----------------------------------------------------------------------\nCâu 31: Phát biểu đúng về biểu đồ thực thể - quan hệ (ER diagram)? (Select one)\n- A. Đưa ra hình ảnh những chức năng biến đổi luồng dữ liệu\n*** B. Đưa ra hình ảnh quan hệ giữa các đối tượng dữ liệu [ĐÁP ÁN ĐÚNG] ***\n- C. Chỉ ra sự tương tác của hệ thống với sự kiện bên ngoài\n- D. Chỉ ra những quyết định logic chính khi chúng xuất hiện\nGiải thích: Mục đích của ER Diagram.\n\n----------------------------------------------------------------------\nCâu 32: Hoạt động sau đây thuộc loại bảo trì nào: “Làm cho hệ thống tốt hơn, nhanh hơn, nhỏ hơn, tài liệu đầy đủ hơn”? (Select one)\n- A. Bảo trì sửa lỗi (Corrective maintenance)\n- B. Bảo trì phòng tránh (Preventive maintenance)\n*** C. Bảo trì hoàn chỉnh (Perfective maintenance) [ĐÁP ÁN ĐÚNG] ***\n- D. Bảo trì thích nghi (Adaptive maintenance)\nGiải thích: Nâng cấp, tối ưu hiệu năng và tài liệu là Perfective maintenance.\n\n----------------------------------------------------------------------\nCâu 33: Đâu là quy trình đúng của mô hình xoắn ốc (spiral)? (Select one)\n- A. Lập kế hoạch phát triển, Kỹ nghệ, Phân tích rủi ro, Xây dựng & Xuất xưởng, Đánh giá, Giao tiếp khách hàng\n- B. Phân tích rủi ro, Giao tiếp khách hàng, Lập kế hoạch phát triển, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá\n*** C. Giao tiếp khách hàng, Lập kế hoạch phát triển, Phân tích rủi ro, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá [ĐÁP ÁN ĐÚNG] ***\n- D. Kỹ nghệ, Lập kế hoạch phát triển, Phân tích rủi ro, Đánh giá, Xây dựng & Xuất xưởng, Giao tiếp khách hàng\nGiải thích: 6 vùng tác vụ theo chiều kim đồng hồ của mô hình xoắn ốc.\n\n----------------------------------------------------------------------\nCâu 34: Cách viết chú thích nào sau đây là phù hợp? (Select one)\n- A. Chú thích cho từng câu lệnh đơn trong chương trình\n- B. Chú thích mô tả phân công nhiệm vụ của người lập trình viên\n*** C. Chú thích ở đầu các module / hàm, mô tả mục đích, chức năng của module, tham số, giá trị trả về [ĐÁP ÁN ĐÚNG] ***\n- D. Chú thích cho tất cả các biến khai báo trong chương trình\nGiải thích: Thực hành tốt nhất khi comment code.\n\n----------------------------------------------------------------------\nCâu 35: Giả sử ta đã thực thi/chạy bộ kiểm thử T trên chương trình P và thu được kết quả kiểm thử. Chọn kết luận đúng trong các kết luận sau: (Select one)\n- A. Nếu có 1 ca kiểm thử thất bại thì chương trình P chỉ có 1 lỗi\n- B. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì P không còn lỗi\n*** C. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T không phát hiện được lỗi của chương trình P [ĐÁP ÁN ĐÚNG] ***\n- D. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T đã chứng minh rằng P không có lỗi\nGiải thích: Không thể kết luận phần mềm hết lỗi, chỉ kết luận bộ test hiện tại chưa tìm ra lỗi.\n\n----------------------------------------------------------------------\nCâu 36: Những lựa chọn nào sau đây là các nhiệm vụ chung trong xây dựng phần mềm? (Select one or more)\n*** A. Thiết kế một giao diện người dùng [ĐÁP ÁN ĐÚNG] ***\n*** B. Lập trình một thành phần phần mềm [ĐÁP ÁN ĐÚNG] ***\n*** C. Kiểm thử đơn vị cho một thành phần [ĐÁP ÁN ĐÚNG] ***\n*** D. Đánh giá chất lượng của thành phần [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Quy trình xây dựng phần mềm bao gồm thiết kế chi tiết, coding, unit test và đánh giá chất lượng.\n\n----------------------------------------------------------------------\nCâu 37: Mô hình phát triển phần mềm gia tăng là? (Select one)\n- A. Một hướng tốt nhất dùng cho những dự án có những nhóm phát triển lớn\n- B. Một mô hình cách mạng nhưng không được dùng cho sản phẩm thương mại\n*** C. Một hướng tốt khi cần tạo nhanh một sản phẩm lõi với những yêu cầu cơ bản nhất của hệ thống được phát triển [ĐÁP ÁN ĐÚNG] ***\n- D. Một hướng hợp lý khi yêu cầu được xác định rõ\nGiải thích: Đặc trưng của mô hình Incremental.\n\n----------------------------------------------------------------------\nCâu 38: Lựa chọn nào sau đây là một trong những cơ hội để kiểm tra và thích ứng trong phương pháp Scrum? (Select one)\n- A. Cuộc họp đánh giá vận tốc\n- B. Cuộc họp rủi ro Sprint\n*** C. Cuộc họp đứng hàng ngày [ĐÁP ÁN ĐÚNG] ***\n- D. Cuộc họp lập kế hoạch hồi cứu\nGiải thích: Daily Scrum là một trong các sự kiện kiểm tra và thích ứng trong Scrum.\n\n----------------------------------------------------------------------\nCâu 39: Lệnh để commit các thay đổi theo giai đoạn cho kho lưu trữ Git là gì? (Select one)\n- A. git com\n- B. git save\n- C. git snapshot\n*** D. git commit [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Lệnh lưu thay đổi từ staging area vào repository.\n\n----------------------------------------------------------------------\nCâu 40: Kiểm thử chấp nhận thường được thực hiện bởi? (Select one)\n*** A. Những người dùng cuối [ĐÁP ÁN ĐÚNG] ***\n- B. Kỹ sư hệ thống\n- C. Nhóm kiểm thử\n- D. Người phát triển\nGiải thích: End-users / khách hàng là người thực hiện kiểm thử chấp nhận.\n\n----------------------------------------------------------------------\nCâu 41: Điều nào sau đây không phải là một trong các giá trị của Agile? (Select one)\n- A. Hợp tác khách hàng\n- B. Cá nhân & Tương tác\n- C. Phần mềm làm việc\n*** D. Lập kế hoạch và Họp hành [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Không nằm trong 4 giá trị của Tuyên ngôn Agile.\n\n----------------------------------------------------------------------\nCâu 42: Quản lý cấu hình hỗ trợ Quản lý thay đổi bằng cách: (Select one)\n*** A. Đánh giá rủi ro và tác động liên quan đến thay đổi [ĐÁP ÁN ĐÚNG] ***\n- B. Đánh giá tác động của lỗi dịch vụ và tìm kiếm các thay đổi liên quan\n- C. Xác định xu hướng và nguyên nhân gốc rễ\n- D. Ánh xạ cơ sở hạ tầng tới các ứng dụng và quy trình kinh doanh\nGiải thích: Quản lý cấu hình giúp nắm rõ các thành phần liên quan để đánh giá tác động thay đổi.\n\n----------------------------------------------------------------------\nCâu 43: Vòng đời của một phần mềm có thể kéo dài trong bao lâu? (Select one)\n*** A. Tuỳ vào độ phức tạp của dự án [ĐÁP ÁN ĐÚNG] ***\n- B. Mãi mãi\n- C. Từ 3 đến 8 tháng\n- D. Từ 1 đến 4 tuần\nGiải thích: Thời gian vòng đời phần mềm không cố định.\n\n----------------------------------------------------------------------\nCâu 44: Ca sử dụng (usecase) chứa những mô tả về? (Select one)\n- A. Những công cụ CASE sẽ được dùng như thế nào để xây dựng hệ thống\n- B. Những testcases cho sản phẩm phần mềm\n- C. Kế hoạch xây dựng cho sản phẩm phần mềm\n*** D. Phần mềm thực hiện như thế nào khi được dùng trong một tình huống cho trước [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Kịch bản tương tác giữa actor và hệ thống.\n\n----------------------------------------------------------------------\nCâu 45: Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào? (Select one)\n[Hình ảnh: Class1 ◇-------> Class2 (hình thoi rỗng ở đầu Class1)]\n*** A. Aggregation (kết tập) [ĐÁP ÁN ĐÚNG] ***\n- B. Association (kết hợp)\n- C. Generalization (tổng quát hóa)\n- D. Composition (hợp thành)\nGiải thích: Hình thoi rỗng là ký hiệu chuẩn của quan hệ Aggregation.\n\n----------------------------------------------------------------------\nCâu 46: Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả hành vi của một số đối tượng. Nó rất tốt để mô tả hành vi liên quan đến một số đối tượng hợp tác với nhau không cần biểu diễn rõ trình tự thời gian\" (Select one)\n*** A. Biểu đồ giao tiếp (communication diagram) [ĐÁP ÁN ĐÚNG] ***\n- B. Biểu đồ trạng thái (state diagram)\n- C. Biểu đồ trình tự (sequence diagram)\n- D. Biểu đồ hoạt động (activity diagram)\nGiải thích: Biểu đồ giao tiếp nhấn mạnh cấu trúc cộng tác giữa các đối tượng.\n\n----------------------------------------------------------------------\nCâu 47: Đâu là ưu điểm của mô hình chữ V? (Select one)\n- A. Công việc liên quan chặt chẽ với nhau\n- B. Công việc đều có mức độ quan trọng như nhau\n*** C. Công việc được kiểm tra ở mỗi giai đoạn [ĐÁP ÁN ĐÚNG] ***\n- D. Tất cả các lựa chọn khác đều sai\nGiải thích: Mỗi pha phát triển đều gắn với một pha kiểm thử tương ứng.\n\n----------------------------------------------------------------------\nCâu 48: Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[Hình ảnh: 3 màn hình Page 1, Page 2, Page 3 có vị trí thanh nav và nút mũi tên thay đổi lộn xộn]\n- A. Không có hướng dẫn / giúp đỡ\n- B. Quá nhiều ghi nhớ\n*** C. Thiếu nhất quán [ĐÁP ÁN ĐÚNG] ***\n- D. Đáp ứng kém\nGiải thích: Vị trí, màu sắc và hướng của thanh Main Nav bar, Other nav và các nút bị thay đổi không đồng nhất qua từng trang.\n\n----------------------------------------------------------------------\nCâu 49: Mục đích của biểu đồ gói (package diagram) là? (Select one)\n- A. Biểu diễn các đối tượng cộng tác trong một usecase như thế nào\n- B. Cung cấp định nghĩa chặt chẽ mục đích các hành vi và trạng thái hợp lệ của lớp\n*** C. Biểu diễn cho nhóm các lớp và các phụ thuộc giữa chúng [ĐÁP ÁN ĐÚNG] ***\n- D. Cung cấp một vài kỹ thuật hữu ích cho phân tích, thiết kế và viết mã\nGiải thích: Mục đích chính của Package Diagram.\n\n----------------------------------------------------------------------\nCâu 50: Loại biểu đồ nhằm diễn tả một quá trình xử lý thông tin ở mức logic, nhằm trả lời câu hỏi \"Làm gì?\" mà bỏ qua câu hỏi là \"Làm như thế nào\"… là? (Select one)\n- A. Tất cả các lựa chọn còn lại\n*** B. Biểu đồ luồng dữ liệu [ĐÁP ÁN ĐÚNG] ***\n- C. Biểu đồ phân tích\n- D. Biểu đồ thực thể quan hệ\nGiải thích: DFD mức logic trả lời câu hỏi \"Làm gì?\" (What).\n\n----------------------------------------------------------------------\nCâu 51: Ưu tiên cao nhất của phát triển phần mềm Agile là gì? (Select one)\n- A. Sự tích hợp phần mềm liên tục\n- B. Bảo trì phần mềm liên tục\n*** C. Cung cấp / phân phối phần mềm liên tục [ĐÁP ÁN ĐÚNG] ***\n- D. Việc triển khai phần mềm liên tục\nGiải thích: Theo Tuyên ngôn Agile: ưu tiên cao nhất là làm hài lòng khách hàng thông qua chuyển giao phần mềm có giá trị sớm và liên tục.\n\n----------------------------------------------------------------------\nCâu 52: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ gồm các <<component>> kết nối qua Provided Interface và Required Interface]\n*** A. Component Diagram [ĐÁP ÁN ĐÚNG] ***\n- B. Package Diagram\n- C. Profile Diagram\n- D. Object Diagram\nGiải thích: Sơ đồ sử dụng các thành phần <<component>> và giao diện cung cấp/yêu cầu.\n\n----------------------------------------------------------------------\nCâu 53: Việc đo “độ mạnh” của sự kết nối giữa hai thành phần hệ thống được biết như là? (Select one)\n- A. Cohesion (gắn kết)\n*** B. Coupling (liên kết) [ĐÁP ÁN ĐÚNG] ***\n- C. Aggregation (kết tập)\n- D. Inheritance (kế thừa)\nGiải thích: Mức độ phụ thuộc giữa các module là Coupling.\n\n----------------------------------------------------------------------\nCâu 54: Mô hình mẫu thử tiến hóa (evolutionary prototype) thường thích được dùng hơn mô hình mẫu thử bỏ đi (throwaway prototype) bởi vì? (Select one)\n- A. Sự tin cậy cao hơn\n- B. Không đòi hỏi làm việc nhiều với khách hàng\n- C. Dễ dàng thực hiện nhanh\n*** D. Cho phép tái sử dụng nguyên mẫu đầu [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Nguyên mẫu được phát triển dần thành sản phẩm thật.\n\n----------------------------------------------------------------------\nCâu 55: Khám phá yêu cầu hay làm rõ yêu cầu (eliciting requirements) là? (Select one)\n*** A. Giao tiếp với khách hàng và người sử dụng để xác định các yêu cầu của họ [ĐÁP ÁN ĐÚNG] ***\n- B. Xem xét các yêu cầu không thực tế, không thể đạt được\n- C. Các yêu cầu được ghi nhận lại theo nhiều hình thức\n- D. Các yêu cầu được tổng hợp lại theo nhiều hình thức\nGiải thích: Định nghĩa của Requirement Elicitation.\n\n----------------------------------------------------------------------\nCâu 56: Mô hình phát triển phần mềm xoắn ốc có đặc điểm là? (Select one)\n- A. Nhiều hỗn độn hơn với mô hình gia tăng\n- B. Kết thúc với việc xuất xưởng sản phẩm phần mềm\n- C. Tất cả các lựa chọn còn lại\n*** D. Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Đặc trưng nổi bật nhất của Spiral Model.\n\n----------------------------------------------------------------------\nCâu 57: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ các lớp Customer, Order, OrderLine, Product với thuộc tính, Operation, Association, Generalization]\n- A. Component Diagram\n*** B. Class Diagram [ĐÁP ÁN ĐÚNG] ***\n- C. Deployment Diagram\n- D. Object Diagram\nGiải thích: Biểu diễn các lớp, thuộc tính, phương thức và mối quan hệ hướng đối tượng.\n\n----------------------------------------------------------------------\nCâu 58: Trong biểu đồ usecase, một tác nhân đại diện cho: (Select one)\n- A. Một hệ thống vật lý hoặc một thiết bị phần cứng cùng với các giao diện của nó\n- B. Cùng một người dùng thực hiện nhiều hành động khác nhau\n*** C. Một vai trò là một người, một thiết bị phần cứng hoặc hệ thống khác [ĐÁP ÁN ĐÚNG] ***\n- D. Một người dùng, khách hàng và không quan tâm đến vai trò của họ\nGiải thích: Định nghĩa chuẩn của Actor.\n\n----------------------------------------------------------------------\nCâu 59: Lệnh khởi tạo Git trên kho lưu trữ hiện tại là gì? (Select one)\n- A. git start\n- B. start git\n*** C. git init [ĐÁP ÁN ĐÚNG] ***\n- D. initialize git\nGiải thích: Lệnh khởi tạo kho Git mới.\n\n----------------------------------------------------------------------\nCâu 60: Lệnh để xem lịch sử commit cho kho lưu trữ là gì? (Select one)\n*** A. git log [ĐÁP ÁN ĐÚNG] ***\n- B. git history\n- C. git --full-log\n- D. git commits\nGiải thích: Lệnh xem lịch sử các commit.\n\n----------------------------------------------------------------------\nCâu 61: Mô hình quy trình phần mềm nào dùng công cụ mạnh và thành phần tái sử dụng nhiều nhất? (Select one)\n*** A. Mô hình RAD [ĐÁP ÁN ĐÚNG] ***\n- B. Mô hình xoắn ốc\n- C. Mô hình tăng dần\n- D. Mô hình thác nước\nGiải thích: Rapid Application Development sử dụng công cụ mạnh (CASE) và tái sử dụng thành phần.\n\n----------------------------------------------------------------------\nCâu 62: Phát biểu sai về kiểm thử phần mềm? (Select one)\n- A. Bộ dữ liệu kiểm thử không nên dư thừa và quá phức tạp\n- B. Bộ dữ liệu kiểm thử phải có khả năng tìm ra lỗi cao\n*** C. Bộ dữ liệu kiểm thử nhằm xác định phần mềm không có lỗi [ĐÁP ÁN ĐÚNG] ***\n- D. Bộ dữ liệu kiểm thử phải có tính chọn lọc\nGiải thích: Kiểm thử chỉ để tìm lỗi, không chứng minh được phần mềm không còn lỗi.\n\n----------------------------------------------------------------------\nCâu 63: Lựa chọn nào sau đây mô tả một yêu cầu chức năng? (Select one)\n- A. Hệ thống phải có khả năng trả lời tất cả các truy vấn trong 5 giây\n- B. Hàng tháng, báo cáo phải nộp lên giám đốc trước ngày 5 của tháng sau đó\n- C. Các người sử dụng của hệ thống sẽ gây ra ít lỗi hơn 50% so với hệ thống hiện tại\n*** D. Hệ thống phải cho phép chủ cửa hàng nhập vào các chi tiết của sản phẩm mới [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Mô tả một chức năng cụ thể hệ thống phải làm.\n\n----------------------------------------------------------------------\nCâu 64: Trong lập trình cấu trúc, nhân tố quan trọng cho việc xây dựng logic module trong khởi tạo chương trình? (Select one)\n- A. Nguyên tắc thụt cột giúp cho việc đọc chương trình dễ hơn\n- B. Kích thước chuẩn cho mỗi mô đun từ 100 đến 150 bước\n- C. Sử dụng chú giải hiệu quả để hiểu chương trình khi đọc mã\n*** D. Được mô tả với 3 cấu trúc điều khiển cơ bản: “tuần tự”, “rẽ nhánh” và “lặp” [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Định lý lập trình có cấu trúc.\n\n----------------------------------------------------------------------\nCâu 65: Những nguyên lý thiết kế giao diện cho phép người dùng ít phải ghi nhớ? (Select one or more)\n*** A. Xác định những lối tắt trực quan [ĐÁP ÁN ĐÚNG] ***\n*** B. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\n*** C. Biểu lộ thông tin theo cách diễn tiến (tăng dần) [ĐÁP ÁN ĐÚNG] ***\n*** D. Thiết lập những trường hợp mặc định có ý nghĩa [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Các nguyên lý giảm tải bộ nhớ trong thiết kế UI (Theo Pressman).\n\n----------------------------------------------------------------------\nCâu 66: Đặc điểm chung của các mô hình phát triển phần mềm tiến hóa (evolutionary models)? (Select one)\n- A. Bản chất lặp\n*** B. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\n- C. Nói chung không tạo ra những sản phẩm bỏ đi\n- D. Dễ dàng điều tiết những thay đổi yêu cầu sản phẩm\nGiải thích: Bản chất lặp, dễ thích nghi thay đổi và không bỏ đi sản phẩm trung gian.\n\n----------------------------------------------------------------------\nCâu 67: Git là gì? (Select one)\n- A. Một biệt danh cho GitHub\n- B. Một ngôn ngữ lập trình\n- C. Một nền tảng kho lưu trữ từ xa\n*** D. Một hệ thống kiểm soát phiên bản [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Git là hệ thống kiểm soát phiên bản phân tán.\n\n----------------------------------------------------------------------\nCâu 68: Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[Hình ảnh: Trang web LINGsCARS.com quá nhiều chữ, màu sắc, hình ảnh nhấp nháy rối mắt]\n- A. Không có hướng dẫn / giúp đỡ\n- B. Không nhạy cảm với ngữ cảnh\n*** C. Phức tạp / không thân thiện [ĐÁP ÁN ĐÚNG] ***\n- D. Thiếu nhất quán\nGiải thích: Giao diện quá dày đặc, rối mắt gây khó khăn cho người dùng.\n\n----------------------------------------------------------------------\nCâu 69: Phát biểu nào sau đây là đúng khi nói về sơ đồ luồng dữ liệu (DFD)? (Select one)\n- A. DFD chỉ ra các mối quan hệ giữa các thực thể\n- B. DFD có thể chứa tham số về thời gian\n- C. DFD không cho biết chi tiết về dữ liệu trong các dòng dữ liệu cũng như kho dữ liệu\n*** D. DFD là một trong những phương pháp thông dụng để cấu trúc các yêu cầu của một hệ thống [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Phát biểu đúng nhất về DFD.\n\n----------------------------------------------------------------------\nCâu 70: Trong biểu diễn lịch biểu dự án, \"critical path\" là đường? (Select one)\n- A. Là một đường duy nhất\n- B. Không tồn tại khái niệm về \"critical path\"\n*** C. Tập hợp các công việc có quan hệ với nhau và ảnh hưởng trực tiếp đến ngày kết thúc dự án [ĐÁP ÁN ĐÚNG] ***\n- D. Có thời gian ngắn nhất\nGiải thích: Định nghĩa đường găng (Critical Path).\n\n----------------------------------------------------------------------\nCâu 71: Tính hiệu quả của việc quản lý dự án phần mềm tập trung vào 4 yếu tố P nào? (Select one)\n- A. people, process, payoff, product\n- B. people, performance, payoff, product\n*** C. people, product, process, project [ĐÁP ÁN ĐÚNG] ***\n- D. people, product, performance, process\nGiải thích: 4 chữ P trong quản lý dự án phần mềm.\n\n----------------------------------------------------------------------\nCâu 72: Ba giai đoạn tổng quát của công nghệ phần mềm? (Select one)\n- A. Programming, Debugging, Maintenance\n- B. Analysis, Design, Testing\n*** C. Definition, Development, Support [ĐÁP ÁN ĐÚNG] ***\n- D. What, How, Where\nGiải thích: Định nghĩa, Phát triển, Hỗ trợ.\n\n----------------------------------------------------------------------\nCâu 73: Lựa chọn nào không phải là quy tắc được chú trọng khi thiết kế giao diện người dùng? (Select one)\n*** A. Cung cấp khả năng tương tác đa dạng cho người dùng [ĐÁP ÁN ĐÚNG] ***\n- B. Giảm tải bộ nhớ cho người dùng\n- C. Giao diện cần nhất quán\n- D. Đặt người dùng làm trung tâm\nGiải thích: 3 quy tắc vàng của Mandel: Đặt người dùng làm trung tâm, giảm tải bộ nhớ, nhất quán.\n\n----------------------------------------------------------------------\nCâu 74: Loại mô hình nào được tạo ra trong phân tích yêu cầu phần mềm? (Select one)\n- A. Giải thuật và cấu trúc dữ liệu\n*** B. Chức năng và hành vi [ĐÁP ÁN ĐÚNG] ***\n- C. Kiến trúc và cấu trúc\n- D. Tính tin cậy và tính sử dụng\nGiải thích: Hai mô hình cốt lõi trong giai đoạn phân tích yêu cầu.\n\n----------------------------------------------------------------------\nCâu 75: Phát biểu nào sau đây là không đúng khi nói đến kỹ nghệ yêu cầu phần mềm? (Select one)\n- A. Yêu cầu rất dễ bị thay đổi\n*** B. Yêu cầu luôn được biết một cách chính xác [ĐÁP ÁN ĐÚNG] ***\n- C. Yêu cầu rất khó phát hiện\n- D. Yêu cầu phải luôn thống nhất\nGiải thích: Trong thực tế, yêu cầu ban đầu thường mơ hồ, thiếu sót và dễ thay đổi.\n\n----------------------------------------------------------------------\nCâu 76: Trong thiết kế dữ liệu quan hệ khi gặp quan hệ nhiều - nhiều, giải pháp thường thực hiện là? (Select one)\n- A. Gộp hai tập thực thể thành một tập thực thể\n- B. Xoá đi một quan hệ\n- C. Giữ nguyên không cần thay đổi\n*** D. Tách thành hai quan hệ một - nhiều và nhiều - một [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Thông qua một bảng/thực thể trung gian.\n\n----------------------------------------------------------------------\nCâu 77: Trách nhiệm chính của Scrum Master là gì? (Select one or more)\n*** A. Tư vấn cho Development Team và Product Owner [ĐÁP ÁN ĐÚNG] ***\n- B. Thu hẹp khoảng cách giữa Team và Customer\n*** C. Loại bỏ các trở ngại [ĐÁP ÁN ĐÚNG] ***\n*** D. Tạo điều kiện cho cuộc họp khi và khi được yêu cầu [ĐÁP ÁN ĐÚNG] ***\n*** E. Giúp Product Owner đặt hàng Product Backlog [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Loại \"Thu hẹp khoảng cách giữa Team và Customer\" vì đây thiên về vai trò của Product Owner.\n\n----------------------------------------------------------------------\nCâu 78: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ gồm Initial, State (Dialing, Calling...), Transition (dial, receiveCall...), Final State]\n- A. Object Diagram\n- B. Activity Diagram\n*** C. State Machine Diagram [ĐÁP ÁN ĐÚNG] ***\n- D. Class Diagram\nGiải thích: Sơ đồ thể hiện các trạng thái và sự chuyển đổi trạng thái.\n\n----------------------------------------------------------------------\nCâu 79: Phát biểu đúng về biểu đồ trạng thái (State diagram)? (Select one)\n- A. Đưa ra hình ảnh chức năng biến đổi luồng dữ liệu\n- B. Đưa ra hình ảnh về các đối tượng dữ liệu\n- C. Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi hệ thống\n*** D. Chỉ ra những tương tác của hệ thống đối với sự kiện bên ngoài [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Chỉ ra sự chuyển trạng thái của đối tượng/hệ thống khi có sự kiện bên ngoài.\n\n----------------------------------------------------------------------\nCâu 80: Trong biểu đồ luồng dữ liệu (DFD), một chức năng / xử lý được biểu diễn bởi? (Select one)\n- A. Một hình bình hành\n- B. Một hình chữ nhật\n- C. Một hình thoi\n*** D. Một hình tròn hay một hình oval [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Ký hiệu Process trong DFD.\n\n----------------------------------------------------------------------\nCâu 81: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ các Package (GUI, Controller, Data Acquisition System, Storage Device) nối bằng mũi tên Dependency]\n- A. Deployment Diagram\n- B. Object Diagram\n- C. Use-Case Diagram\n*** D. Package Diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Biểu diễn các gói thư mục và mối quan hệ phụ thuộc giữa chúng.\n\n----------------------------------------------------------------------\nCâu 82: Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả luồng hoạt động trong một usecase và thường được dùng trong mô hình nghiệp vụ\" (Select one)\n- A. Biểu đồ cộng tác (collaboration diagram)\n- B. Biểu đồ lớp (class diagram)\n*** C. Biểu đồ hoạt động (activity diagram) [ĐÁP ÁN ĐÚNG] ***\n- D. Biểu đồ trạng thái (state diagram)\nGiải thích: Mô tả luồng công việc/luồng hoạt động trong use case.\n\n----------------------------------------------------------------------\nCâu 83: Thiết kế dữ liệu kiểm thử (testcase) cần theo ràng buộc? (Select one)\n*** A. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\n- B. Theo một cách thức đầy đủ\n- C. Nỗ lực và thời gian là tối thiểu\n- D. Mục tiêu nhằm khám phá lỗi\nGiải thích: Mục tiêu tìm lỗi, đầy đủ nhưng tối ưu nỗ lực và thời gian.\n\n----------------------------------------------------------------------\nCâu 84: Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one)\n[Hình ảnh: Mô hình xoắn ốc (Spiral Model)]\n- A. 0\n- B. 4\n- C. 1\n*** D. 2 [ĐÁP ÁN ĐÚNG] ***\nGiải thích: 2 chiều gồm chiều góc (mức độ hoàn thiện / tiến độ qua từng vòng quay) và chiều bán kính (chi phí / độ phức tạp tích lũy).\n\n----------------------------------------------------------------------\nCâu 85: Thuật ngữ nào sau đây thể hiện số liên kết của một đối tượng với một đối tượng khác? (Select one)\n- A. Tất cả các lựa chọn còn lại\n*** B. Cardinality [ĐÁP ÁN ĐÚNG] ***\n- C. Coupling\n- D. Linkness\nGiải thích: Lực lượng / bội số của mối quan hệ (Cardinality).\n\n----------------------------------------------------------------------\nCâu 86: Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dùng sơ đồ nào của UML? (Select one)\n- A. Sơ đồ hoạt động (Activity Diagram)\n- B. Sơ đồ trạng thái (State Diagram)\n*** C. Sơ đồ triển khai (Deployment Diagram) [ĐÁP ÁN ĐÚNG] ***\n- D. Sơ đồ lớp (Class Diagram)\nGiải thích: Deployment Diagram biểu diễn kiến trúc vật lý (node, thiết bị phần cứng) và các thành phần phần mềm triển khai trên đó.\n\n----------------------------------------------------------------------\nCâu 87: Liên kết (Coupling) là một chỉ báo chất lượng cho biết mức độ một module ... (Select one)\n*** A. Kết nối với module khác và môi trường bên ngoài [ĐÁP ÁN ĐÚNG] ***\n- B. Có thể được xây dựng một cách vững chắc\n- C. Có thể hoàn thành chức năng của nó trong một cách thức phù hợp về thời gian\n- D. Tập trung vào một nhiệm vụ duy nhất\nGiải thích: Định nghĩa của Coupling.\n\n----------------------------------------------------------------------\nCâu 88: Phần mềm dự báo thời tiết thu thập các số liệu về nhiệt độ, độ ẩm, … xử lý tính toán để cho ra các dự báo thời tiết là 1 ví dụ của loại phần mềm: (Select one)\n*** A. Phần mềm thời gian thực (Real time software) [ĐÁP ÁN ĐÚNG] ***\n- B. Phần mềm trí tuệ nhân tạo (Artificial Intelligence Software)\n- C. Phần mềm hệ thống (System software)\n- D. Phần mềm nghiệp vụ (Business software)\nGiải thích: Thu thập, phân tích và xử lý dữ liệu từ thế giới thực liên tục.\n\n----------------------------------------------------------------------\nCâu 89: Đối với các nhóm Agile, thước đo tiến độ chính là: (Select one)\n- A. Sự hài lòng của khách hàng\n- B. Biểu đồ Burndown\n*** C. Phần mềm làm việc [ĐÁP ÁN ĐÚNG] ***\n- D. Bảng Kanban\nGiải thích: Working software is the primary measure of progress.\n\n----------------------------------------------------------------------\nCâu 90: Trong biểu đồ ca sử dụng (usecase diagram) các loại quan hệ có thể sử dụng là? (Select one)\n- A. Quan hệ bao gồm (includes relationship)\n- B. Quan hệ tổng quát hoá (generalization relationship)\n- C. Quan hệ mở rộng (extends relationship)\n*** D. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Gồm include, extend và generalization.\n\n----------------------------------------------------------------------\nCâu 91: SRS là viết tắt của cụm từ nào? (Select one)\n*** A. Software Requirement Specification [ĐÁP ÁN ĐÚNG] ***\n- B. Solution Requirement Specification\n- C. Solve Requirement Specification\n- D. Studying Requirement Specification\nGiải thích: Tài liệu đặc tả yêu cầu phần mềm.\n\n----------------------------------------------------------------------\nCâu 92: Theo Tuyên ngôn Agile, cách truyền đạt thông tin hiệu quả nhất là: (Select one)\n- A. Qua tin nhắn riêng\n- B. Thông qua email an toàn\n*** C. Thông qua các cuộc trò chuyện trực tiếp [ĐÁP ÁN ĐÚNG] ***\n- D. Thông qua các cuộc họp công cộng\nGiải thích: Face-to-face conversation.\n\n----------------------------------------------------------------------\nCâu 93: Hướng tiếp cận nào để phân tích tác vụ của người dùng trong thiết kế giao diện người dùng? (Select one)\n- A. Dựa vào ý kiến của những lập trình viên có kinh nghiệm\n*** B. Quan sát thao tác người dùng [ĐÁP ÁN ĐÚNG] ***\n- C. Người dùng cho biết những ưa thích qua bảng câu hỏi\n- D. Nghiên cứu những hệ thống tự động liên quan\nGiải thích: Cách hiệu quả nhất để phân tích tác vụ thực tế.\n\n----------------------------------------------------------------------\nCâu 94: Quy trình nào sau đây liên quan đến việc phân tích chi phí và lợi ích của những thay đổi được đề xuất? (Select one)\n*** A. Quản lý thay đổi [ĐÁP ÁN ĐÚNG] ***\n- B. Quản lý phát hành\n- C. Quản lý phiên bản\n- D. Xây dựng hệ thống\nGiải thích: Change Management.\n\n----------------------------------------------------------------------\nCâu 95: Trong giai đoạn xây dựng phần mềm (software construction phase), mỗi lần lặp sẽ bao gồm? (Select one)\n*** A. Analyse requirements, Design solution, Validate design, Implement design, Test solution, Document solution [ĐÁP ÁN ĐÚNG] ***\n- B. Implement design, Validate design, Integration, Test solution, Document solution\n- C. Analyse requirements, Design solution, Integration, Document solution, Implement design, Test solution\n- D. Design solution, Test solution, Validate design, Test solution, Integration, Document solution\nGiải thích: Chu trình đầy đủ trong một lần lặp xây dựng.\n\n----------------------------------------------------------------------\nCâu 96: Các lựa chọn nào sau đây là hoạt động quản lý cấu hình phần mềm? (Select one or more)\n- A. Deployment management\n- B. Risk management\n*** C. Branch management [ĐÁP ÁN ĐÚNG] ***\n*** D. Configuration item identification [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Loại Deployment management và Risk management vì đây là các quy trình quản lý khác.\n\n----------------------------------------------------------------------\nCâu 97: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[Hình ảnh: Sơ đồ gồm swimlane Author/Moderator, Initial Node, Action, Control Flow, Activity Final Node]\n- A. Deployment Diagram\n- B. Class Diagram\n- C. Package Diagram\n*** D. Activity Diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Sơ đồ hoạt động mô tả luồng công việc qua các làn bơi.\n\n----------------------------------------------------------------------\nCâu 98: Kỹ thuật kiểm thử nào sử dụng các đặc tả yêu cầu để xây dựng các ca kiểm thử? (Select one)\n- A. Kiểm thử hộp trắng\n*** B. Kiểm thử hộp đen [ĐÁP ÁN ĐÚNG] ***\n- C. Kiểm thử từ dưới lên\n- D. Kiểm thử từ trên xuống\nGiải thích: Black-box testing chỉ dựa vào đặc tả đầu vào/đầu ra.\n\n----------------------------------------------------------------------\nCâu 99: Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[Hình ảnh: Màn hình nhập Credit card Number nhưng hiện bàn phím chữ QWERTY]\n- A. Không có hướng dẫn / giúp đỡ\n- B. Quá nhiều ghi nhớ\n- C. Thiếu nhất quán\n*** D. Không nhạy cảm với ngữ cảnh [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trường nhập số thẻ tín dụng nhưng lại hiển thị bàn phím chữ thay vì bàn phím số.\n\n----------------------------------------------------------------------\nCâu 100: Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one)\n[Hình ảnh: Thanh đồng bộ ngang có 1 mũi tên đi vào và 3 mũi tên đi ra (Fork node)]\n- A. Biểu đồ ca sử dụng\n- B. Biểu đồ lớp\n*** C. Biểu đồ hoạt động [ĐÁP ÁN ĐÚNG] ***\n- D. Biểu đồ trình tự\nGiải thích: Đây là ký hiệu Fork node (rẽ nhánh song song) trong Activity Diagram.\n\n----------------------------------------------------------------------\nCâu 101: Vấn đề được phát hiện càng muộn trong quá trình phát triển phần mềm thì càng khó khắc phục. Giải thích ngắn gọn lý do? (Điền đáp án / Tự luận)\n*** Answer: Do hiệu ứng lan truyền (domino) và chi phí sửa đổi tăng theo cấp số nhân. [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n1. Hiệu ứng lan truyền (domino): Lỗi ở giai đoạn sớm (phân tích yêu cầu) bị kế thừa và khuếch đại qua các giai đoạn sau (thiết kế, cơ sở dữ liệu, mã nguồn, kiểm thử, tài liệu).\n2. Chi phí sửa đổi tăng theo cấp số nhân: Phát hiện muộn phải phân tích lại, sửa thiết kế, cập nhật tài liệu, viết lại mã nguồn và chạy lại kiểm thử hồi quy.\n\n----------------------------------------------------------------------\nCâu 102: Xem xét hai thành phần phần mềm A và B. Hai kỹ sư phần mềm, Linh và Hùng, đo lường sự phụ thuộc giữa A và B. Linh sử dụng những sự phụ thuộc này khi tính toán mức độ gắn kết (cohesion) và Hùng sử dụng những sự phụ thuộc này khi tính toán mức độ liên kết (coupling). Điều này có khả thi không? (Điền đáp án / Tự luận)\n*** Answer: Có thể khả thi, tùy thuộc vào mức độ trừu tượng (phạm vi hệ thống) mà mỗi người xét. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Hùng nhìn A và B như hai module độc lập nên sự phụ thuộc giữa chúng là coupling; Linh coi A và B là hai thành phần con nằm bên trong một module/subsystem lớn hơn C nên sự phụ thuộc giữa A và B chính là thước đo cohesion của C.\n\n----------------------------------------------------------------------\nCâu 103: Luật Hôn nhân và gia đình năm 2014 của Việt Nam quy định độ tuổi đăng ký kết hôn đối với nam là từ đủ 20 tuổi, nữ là từ đủ 18 tuổi. Xây dựng testcase kiểm thử hộp trắng (a. Bao phủ lệnh, b. Bao phủ nhánh) cho phương thức tính số năm chờ kết hôn. (Điền đáp án / Tự luận)\n*** Answer:\na) Bao phủ lệnh: TC1(15, 16) -> 5; TC2(18, 14) -> 4\nb) Bao phủ nhánh: TC1(15, 16) -> 5 (all True); TC2(22, 20) -> 0 (all False) [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\nGiả sử code:\nint waitYears(int maleAge, int femaleAge) {\n    int waitMale = 0, waitFemale = 0;\n    if (maleAge < 20) waitMale = 20 - maleAge;\n    if (femaleAge < 18) waitFemale = 18 - femaleAge;\n    if (waitMale > waitFemale) return waitMale;\n    else return waitFemale;\n}\n\n----------------------------------------------------------------------\nCâu 104: Vì sao nói kiểm nghiệm phần mềm không khẳng định được phần mềm không còn khiếm khuyết, chỉ khẳng định được phần mềm có lỗi và giảm thiểu lỗi? (Điền đáp án / Tự luận)\n*** Answer: Vì không thể kiểm thử vét cạn (Exhaustive testing is impossible) và đặc tả/test case luôn có giới hạn. [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n1. Không thể kiểm thử vét cạn vì số lượng đầu vào, trạng thái và đường đi thực thi là cực lớn hoặc vô hạn.\n2. Bộ test case chỉ phản ánh hiểu biết hiện tại và bản đặc tả có thể chưa đầy đủ. Khi tất cả test case pass, ta chỉ kết luận bộ test đó chưa phát hiện thêm lỗi.\n\n----------------------------------------------------------------------\nCâu 105: Có nhiều mô hình quy trình phần mềm, làm thế nào để biết được một mô hình có phù hợp với một dự án phần mềm cụ thể hay không? (Điền đáp án / Tự luận)\n*** Answer: Dựa vào độ rõ ràng của yêu cầu, mức độ rủi ro, quy mô dự án, sự tham gia của khách hàng và ràng buộc thời gian/ngân sách/công nghệ. [ĐÁP ÁN ĐÚNG] ***\nGiải thích:\n1. Độ rõ ràng và ổn định của yêu cầu (rõ ràng -> Thác nước/Chữ V; mơ hồ/hay đổi -> Agile/Scrum/Prototype).\n2. Mức độ rủi ro và quy mô dự án (rủi ro cao -> Spiral; cần giao nhanh -> RAD/Incremental/Agile).\n3. Sự tham gia của khách hàng (phản hồi liên tục -> Agile; chỉ chốt đầu kỳ -> Thác nước).\n4. Ràng buộc về thời gian, ngân sách và công nghệ sẵn có."
+        "extractedText": "Câu 1: Điều nào sau đây là lý do để thực hiện xét duyệt mã (code review)? (Select one)\na. Huấn luyện thành viên mới\n*** b. Mã có dễ hiểu không? [ĐÁP ÁN ĐÚNG] ***\nc. Sản xuất các trường hợp kiểm thử mới\nd. Đánh giá lập trình viên để thăng chức\nGiải thích: Code review giúp phát hiện lỗi, đảm bảo chuẩn code và tính dễ đọc/dễ bảo trì.\n\nCâu 2: Phát biểu \"Các danh sách dữ liệu cần hiển thị để thuận tiện cho việc quản lý với không quá 20 mục trên một trang màn hình và thời gian tải mỗi trang không quá 0.5 giây\" là? (Select one)\na. Tất cả các lựa chọn còn lại\nb. Yêu cầu chức năng\nc. Yêu cầu phần cứng\n*** d. Yêu cầu phi chức năng [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Quy định về hiệu năng (0.5s) và trình bày (20 mục/trang) là ràng buộc chất lượng (yêu cầu phi chức năng).\n\nCâu 3: Việc biên soạn tài liệu đi kèm với mã nguồn nhằm mục tiêu? (Select one)\n*** a. Dễ dàng xác minh sự phù hợp giữa mã nguồn với bản đặc tả của nó [ĐÁP ÁN ĐÚNG] ***\nb. Giúp phần mềm có hiệu quả kinh tế cao\nc. Các thủ tục xử lý chi tiết được thiết kế, mã hoá và hiệu chỉnh\nd. Ước lượng thời gian truy nhập và dung lượng\nGiải thích: Mục tiêu chính của tài liệu đi kèm mã nguồn là dễ hiểu, dễ bảo trì và kiểm chứng sự phù hợp với đặc tả.\n\nCâu 4: Sự quan trọng của thiết kế phần mềm thể hiện qua mối quan hệ của thiết kế với? (Select one)\n*** a. Chất lượng [ĐÁP ÁN ĐÚNG] ***\nb. Sự phức tạp\nc. Phạm vi\nd. Sự chính xác\nGiải thích: Thiết kế là nền tảng quyết định trực tiếp đến chất lượng phần mềm.\n\nCâu 5: Hoàn chỉnh phát biểu sau về mối quan hệ giữa các usecases: \"Sử dụng ...... khi chúng ta muốn tạo một use case mới bằng cách thêm một số bước vào một use case có sẵn.\" (Select one)\na. include\nb. generalization\n*** c. extend [ĐÁP ÁN ĐÚNG] ***\nd. delegation\nGiải thích: Quan hệ extend dùng khi mở rộng thêm bước cho use case cơ sở trong một số tình huống.\n\nCâu 6: Chọn phát biểu đúng nhất trong các phát biểu sau? (Select one)\na. Mục tiêu chính của kiểm thử chấp nhận là kiểm tra hệ thống tương thích với các hệ thống khác\n*** b. Mục tiêu chính của kiểm thử chấp nhận là đảm bảo rằng hệ thống có thể đáp ứng đúng nhu cầu, chấp nhận đối với người dùng [ĐÁP ÁN ĐÚNG] ***\nc. Mục tiêu chính của kiểm thử chấp nhận là kiểm tra việc đáp ứng yêu cầu phi chức năng\nd. Mục tiêu chính của kiểm thử chấp nhận là tìm lỗi trong hệ thống\nGiải thích: Định nghĩa chuẩn của Acceptance Testing.\n\nCâu 7: Khái niệm về hệ thống (system) là? (Select one)\n*** a. Một tập hợp các thành phần liên kết với nhau, thể hiện trong một phạm vi xác định, hoạt động liên kết với nhau nhằm tạo tới mục đích xác định [ĐÁP ÁN ĐÚNG] ***\nb. Một tập hợp của nhiều tổ chức\nc. Một phần mềm hoàn chỉnh\nd. Một tập hợp của nhiều thành phần độc lập\nGiải thích: Định nghĩa chuẩn về hệ thống.\n\nCâu 8: Lệnh để xem phiên bản Git đã cài đặt là gì? (Select one)\na. getGitVersion\n*** b. git --version [ĐÁP ÁN ĐÚNG] ***\nc. gitVersion\nd. git help version\nGiải thích: Lệnh kiểm tra phiên bản Git trên terminal.\n\nCâu 9: Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây? (Select one)\n[img: images/q9.png]\n*** a. Một giáo viên chỉ dạy hai khóa học [ĐÁP ÁN ĐÚNG] ***\nb. Mỗi khóa học được giảng dạy bởi chính xác hai giáo viên\nc. Một số giáo viên có thể dạy ba khóa học\nd. Một số giáo viên có thể không dạy bất kỳ khóa học nào\nGiải thích: Bội số `0..3` phía Course nghĩa là mỗi Teacher dạy từ 0 đến 3 khóa học; bội số `2` phía Teacher nghĩa là mỗi Course do chính xác 2 giáo viên giảng dạy.\n\nCâu 10: Kỹ thuật kiểm thử nào thường dùng cho mức kiểm thử đơn vị? (Select one)\na. Kỹ thuật kiểm thử hộp đen\nb. Kỹ thuật kiểm thử hồi quy\n*** c. Kỹ thuật kiểm thử hộp trắng [ĐÁP ÁN ĐÚNG] ***\nd. Kỹ thuật kiểm thử tích hợp\nGiải thích: Unit testing thường kiểm tra logic bên trong từng hàm/module nên dùng White-box testing.\n\nCâu 11: Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: \"A Person keeps animals as pets. An animal as a single person as its owner\". (Select one)\na. Option 1: [img: images/q11_opt1.png]\nb. Option 2: [img: images/q11_opt2.png]\n*** c. Option 4: [img: images/q11_opt4.png] [ĐÁP ÁN ĐÚNG] ***\nd. Option 3: [img: images/q11_opt3.png]\nGiải thích: Trong Option 4, phía Person là `+Owner` với bội số `1` (một con vật có 1 chủ), phía Animal là `+pet` với bội số `1..*` (một người nuôi nhiều thú cưng).\n\nCâu 12: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/q12.png]\na. Package Diagram\nb. Object Diagram\nc. Component Diagram\n*** d. Deployment Diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Hình vẽ thể hiện các node thiết bị phần cứng (`<<device>>`) chứa các artifact phần mềm (`<<artifact>>`).\n\nCâu 13: Những lựa chọn nào sau đây là phát biểu thích hợp trong một tài liệu đặc tả yêu cầu? (Select one or more)\n*** a. Nhiều người dùng sẽ có thể đăng nhập mà không gặp xung đột hoặc thời gian tải chậm [ĐÁP ÁN ĐÚNG] ***\nb. Hệ thống sẽ ngắt kết nối và trừng phạt người dùng nếu họ nhập giá trị không hợp lệ vào bất kỳ phần nào\nc. Chương trình sẽ không có bất kỳ lỗi nào\n*** d. Nếu hệ thống gặp phải một vấn đề nghiêm trọng, nó sẽ lưu trạng thái và khởi động lại [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Yêu cầu cần cụ thể, hợp lý và có thể kiểm chứng. Loại câu \"không có bất kỳ lỗi nào\" và \"trừng phạt người dùng\".\n\nCâu 14: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/q14.png]\na. Activity Diagram\nb. Object Diagram\n*** c. Communication Diagram [ĐÁP ÁN ĐÚNG] ***\nd. State Transition Diagram\nGiải thích: Sơ đồ thể hiện tương tác giữa các đối tượng qua liên kết (Link) và thông điệp đánh số thứ tự (`1: visit`, `2: transfer`...).\n\nCâu 15: Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one)\n[img: images/q15.png]\na. Mỗi Student có thể liên kết với nhiều Instructor\nb. Nhiều Student có thể được liên kết với mỗi Instructor\n*** c. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\nd. Mỗi Instructor có một hoặc nhiều Student\nGiải thích: Phía Instructor có bội số `1..*` và phía Student để trống (mặc định nhiều / không giới hạn).\n\nCâu 16: Nếu muốn tổ chức các phần tử vào trong các nhóm được sử dụng lại với sự che dấu thông tin đầy đủ, có thể sử dụng một trong các cấu trúc nào của UML? (Select one)\na. Package\nb. Class và interface\n*** c. Subsystem hoặc Component [ĐÁP ÁN ĐÚNG] ***\nd. Class\nGiải thích: Subsystem và Component là hai cấu trúc UML hỗ trợ đóng gói, tái sử dụng và che giấu thông tin đầy đủ.\n\nCâu 17: Đâu là mô tả chính xác nhất về kiểm thử tích hợp trong tiến trình phát triển hệ thống, ngay sau kiểm thử đơn vị (kiểm thử module) được hoàn tất? (Select one)\na. Xác nhận mục tiêu cần đạt được về thời gian xử lý và hồi đáp\nb. Xác nhận về không có vấn đề về kiểu và số lượng các thiết bị vào/ra; các thiết bị truyền thông được ghép nối\nc. Xác nhận hệ thống có thể thi hành một cách hoàn hảo tất cả các chức năng trong tài liệu thiết kế\n*** d. Xác nhận không có vấn đề về giao diện giữa các module – các thành phần của chương trình [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trọng tâm của kiểm thử tích hợp (Integration Testing) là kiểm tra giao tiếp giữa các module.\n\nCâu 18: Việc che dấu thông tin trong lập trình hướng đối tượng (OOP) được thực hiện theo khái niệm? (Select one)\na. Polymorphism\n*** b. Encapsulation [ĐÁP ÁN ĐÚNG] ***\nc. Inheritance\nd. Abstraction\nGiải thích: Tính đóng gói (Encapsulation) giúp che giấu thông tin bên trong đối tượng.\n\nCâu 19: Loại biểu đồ nào thường dùng để nắm bắt các luồng sự kiện (flow of event) của một usecase? (Select one)\na. Deployment diagram\nb. Class diagram\nc. Relationship diagram\n*** d. Activity diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Biểu đồ hoạt động thường dùng để mô tả luồng sự kiện (flow of events) của use case.\n\nCâu 20: Trong biểu đồ trình tự (sequence diagram), dòng đời hoạt động (life line) là? (Select one)\na. Hình chữ nhật hẹp đứng để nhấn mạnh rằng một đối tượng chỉ hoạt động trong suốt phần kịch bản tương ứng\n*** b. Đường thẳng đứng dưới một đối tượng chỉ rõ khoảng thời gian trôi qua của đối tượng [ĐÁP ÁN ĐÚNG] ***\nc. Thông điệp\nd. Thông điệp phản hồi\nGiải thích: Đường đời (lifeline) là đường nét đứt thẳng đứng dưới đối tượng.\n\nCâu 21: Trong Scrum, ai chịu trách nhiệm đo lường hiệu suất của dự án? (Select one)\n*** a. Development Team [ĐÁP ÁN ĐÚNG] ***\nb. Product Owner\nc. Scrum Master\nd. Delivery Manager\nGiải thích: Trong Scrum, đội phát triển tự quản lý và theo dõi tiến độ/hiệu suất qua Sprint Backlog & Burndown chart.\n\nCâu 22: Tính gắn kết (cohesion) là một chỉ số chất lượng để đánh giá thiết kế một module? (Select one)\na. Có thể được viết gọn hơn\n*** b. Tập trung vào một nhiệm vụ đơn nhất [ĐÁP ÁN ĐÚNG] ***\nc. Được kết nối với các module khác và thế giới bên ngoài\nd. Hoàn thành chức năng của nó một cách kịp thời\nGiải thích: Cohesion cao nghĩa là module tập trung làm tốt một việc duy nhất.\n\nCâu 23: Mô hình quy trình phần mềm dựa trên mẫu thử là? (Select one)\na. Một phương pháp thích hợp được sử dụng khi các yêu cầu đã được xác định rõ ràng\n*** b. Một phương pháp hữu ích khi khách hàng không thể xác định yêu cầu một cách rõ ràng [ĐÁP ÁN ĐÚNG] ***\nc. Phương pháp tốt nhất được sử dụng trong các dự án có nhiều thành viên\nd. Một mô hình rất rủi ro, khó đưa ra được một sản phẩm tốt\nGiải thích: Prototype giúp khách hàng hình dung và làm rõ yêu cầu.\n\nCâu 24: Mẫu kiến trúc (kiểu kiến trúc) nhấn mạnh tới những nội dung? (Select one)\n*** a. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\nb. Ràng buộc hay kết nối giữa các thành phần\nc. Mô hình ngữ nghĩa\nd. Tập hợp những thành phần\nGiải thích: Kiểu kiến trúc gồm thành phần, ràng buộc/kết nối và mô hình ngữ nghĩa.\n\nCâu 25: Phát biểu nào sau đây là sai khi nói về thiết kế? (Select one)\na. Thiết kế phải chỉ ra được hệ thống thực thi như thế nào, các yêu cầu được hiện thực hóa ra sao\nb. Thiết kế phải được đánh giá chất lượng khi nó đang được tạo không phải khi nó có vấn đề\nc. Mô hình thiết kế cung cấp chi tiết về kiến trúc (architecture), giao diện (interfaces) và thành phần (component) cần thiết để cài đặt phần mềm\n*** d. Thiết kế không là code, code không là thiết kế [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trong bộ đề này, đáp án d thường được chọn là phát biểu sai vì thiết kế và code liên quan chặt chẽ với nhau.\n\nCâu 26: Trong nhận diện rủi ro dự án, việc không chắc chắn đáp ứng về lịch biểu thuộc loại rủi ro? (Select one)\na. Về hỗ trợ\nb. Về hiệu năng\nc. Về con người\n*** d. Về tiến độ [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Rủi ro liên quan đến lịch biểu là Schedule risk (rủi ro về tiến độ).\n\nCâu 27: Burndown chart thể hiện thông tin gì? (Select one)\na. Biên bản của các cuộc họp đứng hàng ngày\nb. Danh sách các hạng mục tồn đọng được chỉ định cho một sprint, nhưng chưa hoàn thành\nc. Danh sách đầy đủ các yêu cầu — bao gồm lỗi, yêu cầu nâng cao, cải tiến khả năng sử dụng và hiệu suất — hiện không có trong bản phát hành sản phẩm\n*** d. Biểu diễn trực quan của công việc còn tồn đọng lại phải làm theo thời gian [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trục tung là khối lượng công việc còn lại, trục hoành là thời gian.\n\nCâu 28: Phiên bản được phê duyệt của sản phẩm công việc mà chỉ có thể được thay đổi thông qua các quy trình kiểm soát thay đổi chính thức và được sử dụng làm cơ sở để so sánh với kết quả thực tế. (Select one)\n*** a. Mốc giới hay Đường cơ sở (baseline) [ĐÁP ÁN ĐÚNG] ***\nb. Bản phát hành (release)\nc. Cơ sở dữ liệu dự án (project database)\nd. Kho lưu trữ (repository)\nGiải thích: Định nghĩa chuẩn của Baseline trong quản lý cấu hình.\n\nCâu 29: Phân chia các kết quả (sản phẩm) chính của dự án thành những thành phần nhỏ hơn, dễ quản lý hơn gọi là? (Select one)\na. Xác định phạm vi\n*** b. Xây dựng cấu trúc phân chia công việc (WBS) [ĐÁP ÁN ĐÚNG] ***\nc. Kiểm tra phạm vi\nd. Hoạch định phạm vi\nGiải thích: Work Breakdown Structure (WBS).\n\nCâu 30: Mô hình xoắn ốc WINWIN khác với mô hình xoắn ốc như thế nào? (Select one)\na. Nó xác định các nhiệm vụ cần thiết để đánh giá cả rủi ro quản lý và kỹ thuật\n*** b. Khi bắt đầu mỗi lần vượt qua vòng xoắn ốc, nó xác định một tập hợp các hoạt động liên quan đến đàm phán [ĐÁP ÁN ĐÚNG] ***\nc. Nó xác định các nhiệm vụ cần thiết để kiểm tra, cài đặt, xây dựng và cung cấp hỗ trợ người dùng\nd. Nó xác định các nhiệm vụ cần thiết để xác định các mốc thời gian, tài nguyên và các thông tin liên quan đến dự án khác\nGiải thích: Đàm phán để cả hai bên cùng thắng (Win-Win).\n\nCâu 31: Phát biểu đúng về biểu đồ thực thể - quan hệ (ER diagram)? (Select one)\na. Đưa ra hình ảnh những chức năng biến đổi luồng dữ liệu\n*** b. Đưa ra hình ảnh quan hệ giữa các đối tượng dữ liệu [ĐÁP ÁN ĐÚNG] ***\nc. Chỉ ra sự tương tác của hệ thống với sự kiện bên ngoài\nd. Chỉ ra những quyết định logic chính khi chúng xuất hiện\nGiải thích: Mục đích của ER Diagram.\n\nCâu 32: Hoạt động sau đây thuộc loại bảo trì nào “Làm cho hệ thống tốt hơn, nhanh hơn, nhỏ hơn, tài liệu đầy đủ hơn” (Select one)\na. Bảo trì sửa lỗi (Corrective maintenance)\nb. Bảo trì phòng tránh (Preventive maintenance)\n*** c. Bảo trì hoàn chỉnh (Perfective maintenance) [ĐÁP ÁN ĐÚNG] ***\nd. Bảo trì thích nghi (Adaptive maintenance)\nGiải thích: Nâng cấp, tối ưu hiệu năng và tài liệu là Perfective maintenance.\n\nCâu 33: Đâu là quy trình đúng của mô hình xoắn ốc (spiral)? (Select one)\na. Lập kế hoạch phát triển, Kỹ nghệ, Phân tích rủi ro, Xây dựng & Xuất xưởng, Đánh giá, Giao tiếp khách hàng\nb. Phân tích rủi ro, Giao tiếp khách hàng, Lập kế hoạch phát triển, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá\n*** c. Giao tiếp khách hàng, Lập kế hoạch phát triển, Phân tích rủi ro, Kỹ nghệ, Xây dựng & Xuất xưởng, Đánh giá [ĐÁP ÁN ĐÚNG] ***\nd. Kỹ nghệ, Lập kế hoạch phát triển, Phân tích rủi ro, Đánh giá, Xây dựng & Xuất xưởng, Giao tiếp khách hàng\nGiải thích: 6 vùng tác vụ theo chiều kim đồng hồ của mô hình xoắn ốc.\n\nCâu 34: Cách viết chú thích nào sau đây là phù hợp? (Select one)\na. Chú thích cho từng câu lệnh đơn trong chương trình\nb. Chú thích mô tả phân công nhiệm vụ của người lập trình viên\n*** c. Chú thích ở đầu các module / hàm, mô tả mục đích, chức năng của module, tham số, giá trị trả về [ĐÁP ÁN ĐÚNG] ***\nd. Chú thích cho tất cả các biến khai báo trong chương trình\nGiải thích: Thực hành tốt nhất khi comment code.\n\nCâu 35: Giả sử ta đã thực thi/chạy bộ kiểm tử T trên chương trình P và thu được kết quả kiểm thử. Chọn kết luận đúng trong các kết luận sau: (Select one)\na. Nếu có 1 ca kiểm thử thất bại thì chương trình P chỉ có 1 lỗi\nb. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì P không còn lỗi\n*** c. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T không phát hiện được lỗi của chương trình P [ĐÁP ÁN ĐÚNG] ***\nd. Nếu tất cả các ca kiểm thử đều thành công (all passed) thì T đã chứng minh rằng P không có lỗi\nGiải thích: Không thể kết luận phần mềm hết lỗi, chỉ kết luận bộ test hiện tại chưa tìm ra lỗi.\n\nCâu 36: Những lựa chọn nào sau đây là các nhiệm vụ chung trong xây dựng phần mềm? (Select one or more)\n*** a. Thiết kế một giao diện người dùng [ĐÁP ÁN ĐÚNG] ***\n*** b. Lập trình một thành phần phần mềm [ĐÁP ÁN ĐÚNG] ***\n*** c. Kiểm thử đơn vị cho một thành phần [ĐÁP ÁN ĐÚNG] ***\n*** d. Đánh giá chất lượng của thành phần [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Quy trình xây dựng phần mềm bao gồm thiết kế chi tiết, coding, unit test và đánh giá chất lượng.\n\nCâu 37: Mô hình phát triển phần mềm gia tăng là? (Select one)\na. Một hướng tốt nhất dùng cho những dự án có những nhóm phát triển lớn\nb. Một mô hình cách mạng nhưng không được dùng cho sản phẩm thương mại\n*** c. Một hướng tốt khi cần tạo nhanh một sản phẩm lõi với những yêu cầu cơ bản nhất của hệ thống được phát triển [ĐÁP ÁN ĐÚNG] ***\nd. Một hướng hợp lý khi yêu cầu được xác định rõ\nGiải thích: Đặc trưng của mô hình Incremental.\n\nCâu 38: Lựa chọn nào sau đây một trong những cơ hội để kiểm tra và thích ứng trong phương pháp Scrum? (Select one)\na. Cuộc họp đánh giá vận tốc\nb. Cuộc họp rủi ro Sprint\n*** c. Cuộc họp đứng hàng ngày [ĐÁP ÁN ĐÚNG] ***\nd. Cuộc họp lập kế hoạch hồi cứu\nGiải thích: Daily Scrum là một trong các sự kiện kiểm tra và thích ứng trong Scrum.\n\nCâu 39: Lệnh để commit các thay đổi theo giai đoạn cho kho lưu trữ Git là gì? (Select one)\na. git com\nb. git save\nc. git snapshot\n*** d. git commit [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Lệnh lưu thay đổi từ staging area vào repository.\n\nCâu 40: Kiểm thử chấp nhận thường được thực hiện bởi? (Select one)\n*** a. Những người dùng cuối [ĐÁP ÁN ĐÚNG] ***\nb. Kỹ sư hệ thống\nc. Nhóm kiểm thử\nd. Người phát triển\nGiải thích: End-users / khách hàng là người thực hiện kiểm thử chấp nhận.\n\nCâu 41: Điều nào sau đây không phải là một trong các giá trị của Agile? (Select one)\na. Hợp tác khách hàng\nb. Cá nhân & Tương tác\nc. Phần mềm làm việc\n*** d. Lập kế hoạch và Họp hành [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Không nằm trong 4 giá trị của Tuyên ngôn Agile.\n\nCâu 42: Quản lý cấu hình hỗ trợ Quản lý thay đổi bằng cách: (Select one)\n*** a. Đánh giá rủi ro và tác động liên quan đến thay đổi [ĐÁP ÁN ĐÚNG] ***\nb. Đánh giá tác động của lỗi dịch vụ và tìm kiếm các thay đổi liên quan\nc. Xác định xu hướng và nguyên nhân gốc rễ\nd. Ánh xạ cơ sở hạ tầng tới các ứng dụng và quy trình kinh doanh\nGiải thích: Quản lý cấu hình giúp nắm rõ các thành phần liên quan để đánh giá tác động thay đổi.\n\nCâu 43: Vòng đời của một phần mềm có thể kéo dài trong bao lâu? (Select one)\n*** a. Tuỳ vào độ phức tạp của dự án [ĐÁP ÁN ĐÚNG] ***\nb. Mãi mãi\nc. Từ 3 đến 8 tháng\nd. Từ 1 đến 4 tuần\nGiải thích: Thời gian vòng đời phần mềm không cố định.\n\nCâu 44: Ca sử dụng (usecase) chứa những mô tả về? (Select one)\na. Những công cụ CASE sẽ được dùng như thế nào để xây dựng hệ thống\nb. Những testcases cho sản phẩm phần mềm\nc. Kế hoạch xây dựng cho sản phẩm phần mềm\n*** d. Phần mềm thực hiện như thế nào khi được dùng trong một tình huống cho trước [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Kịch bản tương tác giữa actor và hệ thống.\n\nCâu 45: Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào? (Select one)\n[img: images/q45.png]\n*** a. Aggregation (kết tập) [ĐÁP ÁN ĐÚNG] ***\nb. Association (kết hợp)\nc. Generalization (tổng quát hóa)\nd. Composition (hợp thành)\nGiải thích: Hình thoi rỗng là ký hiệu chuẩn của quan hệ Aggregation.\n\nCâu 46: Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả hành vi của một số đối tượng. Nó rất tốt để mô tả hành vi liên quan đến một số đối tượng hợp tác với nhau không cần biểu diễn rõ trình tự thời gian\" (Select one)\n*** a. Biểu đồ giao tiếp (communication diagram) [ĐÁP ÁN ĐÚNG] ***\nb. Biểu đồ trạng thái (state diagram)\nc. Biểu đồ trình tự (sequence diagram)\nd. Biểu đồ hoạt động (activity diagram)\nGiải thích: Biểu đồ giao tiếp nhấn mạnh cấu trúc cộng tác giữa các đối tượng.\n\nCâu 47: Đâu là ưu điểm của mô hình chữ V? (Select one)\na. Công việc liên quan chặt chẽ với nhau\nb. Công việc đều có mức độ quan trọng như nhau\n*** c. Công việc được kiểm tra ở mỗi giai đoạn [ĐÁP ÁN ĐÚNG] ***\nd. Tất cả các lựa chọn khác đều sai\nGiải thích: Mỗi pha phát triển đều gắn với một pha kiểm thử tương ứng.\n\nCâu 48: Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[img: images/q48.png]\na. Không có hướng dẫn / giúp đỡ\nb. Quá nhiều ghi nhớ\n*** c. Thiếu nhất quán [ĐÁP ÁN ĐÚNG] ***\nd. Đáp ứng kém\nGiải thích: Vị trí, màu sắc và hướng của thanh Main Nav bar, Other nav và các nút bị thay đổi không đồng nhất qua từng trang.\n\nCâu 49: Mục đích của biểu đồ gói (package diagram) là? (Select one)\na. Biểu diễn các đối tượng cộng tác trong một usecase như thế nào\nb. Cung cấp định nghĩa chặt chẽ mục đích các hành vi và trạng thái hợp lệ của lớp\n*** c. Biểu diễn cho nhóm các lớp và các phụ thuộc giữa chúng [ĐÁP ÁN ĐÚNG] ***\nd. Cung cấp một vài kỹ thuật hữu ích cho phân tích, thiết kế và viết mã\nGiải thích: Mục đích chính của Package Diagram.\n\nCâu 50: Loại biểu đồ nhằm diễn tả một quá trình xử lý thông tin ở mức logic, nhằm trả lời câu hỏi \"Làm gì?\" mà bỏ qua câu hỏi là \"Làm như thế nào\"… là? (Select one)\na. Tất cả các lựa chọn còn lại\n*** b. Biểu đồ luồng dữ liệu [ĐÁP ÁN ĐÚNG] ***\nc. Biểu đồ phân tích\nd. Biểu đồ thực thể quan hệ\nGiải thích: DFD mức logic trả lời câu hỏi \"Làm gì?\" (What).\n\nCâu 51: Ưu tiên cao nhất của phát triển phần mềm Agile là gì? (Select one)\na. Sự tích hợp phần mềm liên tục\nb. Bảo trì phần mềm liên tục\n*** c. Cung cấp / phân phối phần mềm liên tục [ĐÁP ÁN ĐÚNG] ***\nd. Việc triển khai phần mềm liên tục\nGiải thích: Theo Tuyên ngôn Agile: ưu tiên cao nhất là làm hài lòng khách hàng thông qua chuyển giao phần mềm có giá trị sớm và liên tục.\n\nCâu 52: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/q52.png]\n*** a. Component Diagram [ĐÁP ÁN ĐÚNG] ***\nb. Package Diagram\nc. Profile Diagram\nd. Object Diagram\nGiải thích: Sơ đồ sử dụng các thành phần `<<component>>` và giao diện cung cấp/yêu cầu.\n\nCâu 53: Việc đo “độ mạnh” của sự kết nối giữa hai thành phần hệ thống được biết như là? (Select one)\na. Cohesion (gắn kết)\n*** b. Coupling (liên kết) [ĐÁP ÁN ĐÚNG] ***\nc. Aggregation (kết tập)\nd. Inheritance (kế thừa)\nGiải thích: Mức độ phụ thuộc giữa các module là Coupling.\n\nCâu 54: Mô hình mẫu thử tiến hóa (evolutionary prototype) thường thích được dùng hơn mô hình mẫu thử bỏ đi (throwaway prototype) bởi vì? (Select one)\na. Sự tin cậy cao hơn\nb. Không đòi hỏi làm việc nhiều với khách hàng\nc. Dễ dàng thực hiện nhanh\n*** d. Cho phép tái sử dụng nguyên mẫu đầu [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Nguyên mẫu được phát triển dần thành sản phẩm thật.\n\nCâu 55: Khám phá yêu cầu hay làm rõ yêu cầu (eliciting requirements) là? (Select one)\n*** a. Giao tiếp với khách hàng và người sử dụng để xác định các yêu cầu của họ [ĐÁP ÁN ĐÚNG] ***\nb. Xem xét các yêu cầu không thực tế, không thể đạt được\nc. Các yêu cầu được ghi nhận lại theo nhiều hình thức\nd. Các yêu cầu được tổng hợp lại theo nhiều hình thức\nGiải thích: Định nghĩa của Requirement Elicitation.\n\nCâu 56: Mô hình phát triển phần mềm xoắn ốc có đặc điểm là? (Select one)\na. Nhiều hỗn độn hơn với mô hình gia tăng\nb. Kết thúc với việc xuất xưởng sản phẩm phần mềm\nc. Tất cả các lựa chọn còn lại\n*** d. Bao gồm việc đánh giá những rủi ro phần mềm trong mỗi vòng lặp [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Đặc trưng nổi bật nhất của Spiral Model.\n\nCâu 57: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/q57.png]\na. Component Diagram\n*** b. Class Diagram [ĐÁP ÁN ĐÚNG] ***\nc. Deployment Diagram\nd. Object Diagram\nGiải thích: Biểu diễn các lớp, thuộc tính, phương thức và mối quan hệ hướng đối tượng.\n\nCâu 58: Trong biểu đồ usecase, một tác nhân đại diện cho: (Select one)\na. Một hệ thống vật lý hoặc một thiết bị phần cứng cùng với các giao diện của nó\nb. Cùng một người dùng thực hiện nhiều hành động khác nhau\n*** c. Một vai trò là một người, một thiết bị phần cứng hoặc hệ thống khác [ĐÁP ÁN ĐÚNG] ***\nd. Một người dùng, khách hàng và không quan tâm đến vai trò của họ\nGiải thích: Định nghĩa chuẩn của Actor.\n\nCâu 59: Lệnh khởi tạo Git trên kho lưu trữ hiện tại là gì? (Select one)\na. git start\nb. start git\n*** c. git init [ĐÁP ÁN ĐÚNG] ***\nd. initialize git\nGiải thích: Lệnh khởi tạo kho Git mới.\n\nCâu 60: Lệnh để xem lịch sử commit cho kho lưu trữ là gì? (Select one)\n*** a. git log [ĐÁP ÁN ĐÚNG] ***\nb. git history\nc. git --full-log\nd. git commits\nGiải thích: Lệnh xem lịch sử các commit.\n\nCâu 61: Mô hình quy trình phần mềm nào dùng công cụ mạnh và thành phần tái sử dụng nhiều nhất? (Select one)\n*** a. Mô hình RAD [ĐÁP ÁN ĐÚNG] ***\nb. Mô hình xoắn ốc\nc. Mô hình tăng dần\nd. Mô hình thác nước\nGiải thích: Rapid Application Development sử dụng công cụ mạnh (CASE) và tái sử dụng thành phần.\n\nCâu 62: Phát biểu sai về kiểm thử phần mềm? (Select one)\na. Bộ dữ liệu kiểm thử không nên dư thừa và quá phức tạp\nb. Bộ dữ liệu kiểm thử phải có khả năng tìm ra lỗi cao\n*** c. Bộ dữ liệu kiểm thử nhằm xác định phần mềm không có lỗi [ĐÁP ÁN ĐÚNG] ***\nd. Bộ dữ liệu kiểm thử phải có tính chọn lọc\nGiải thích: Kiểm thử chỉ để tìm lỗi, không chứng minh được phần mềm không còn lỗi.\n\nCâu 63: Lựa chọn nào sau đây mô tả một yêu cầu chức năng? (Select one)\na. Hệ thống phải có khả năng trả lời tất cả các truy vấn trong 5 giây\nb. Hàng tháng, báo cáo phải nộp lên giám đốc trước ngày 5 của tháng sau đó\nc. Các người sử dụng của hệ thống sẽ gây ra ít lỗi hơn 50% so với hệ thống hiện tại\n*** d. Hệ thống phải cho phép chủ cửa hàng nhập vào các chi tiết của sản phẩm mới [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Mô tả một chức năng cụ thể hệ thống phải làm.\n\nCâu 64: Trong lập trình cấu trúc, nhân tố quan trọng cho việc xây dựng logic module trong khởi tạo chương trình? (Select one)\na. Nguyên tắc thụt cột giúp cho việc đọc chương trình dễ hơn\nb. Kích thước chuẩn cho mỗi mô đun từ 100 đến 150 bước\nc. Sử dụng chú giải hiệu quả để hiểu chương trình khi đọc mã\n*** d. Được mô tả với 3 cấu trúc điều khiển cơ bản: “tuần tự”, “rẽ nhánh” và “lặp” [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Định lý lập trình có cấu trúc.\n\nCâu 65: Những nguyên lý thiết kế giao diện cho phép người dùng ít phải ghi nhớ? (Select one)\na. Xác định những lối tắt trực quan\n*** b. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\nc. Biểu lộ thông tin theo cách diễn tiến (tăng dần)\nd. Thiết lập những trường hợp mặc định có ý nghĩa\nGiải thích: Các nguyên lý giảm tải bộ nhớ trong thiết kế UI (Theo Pressman).\n\nCâu 66: Đặc điểm chung của các mô hình phát triển phần mềm tiến hóa (evolutionary models)? (Select one)\na. Bản chất lặp\n*** b. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\nc. Nói chung không tạo ra những sản phẩm bỏ đi\nd. Dễ dàng điều tiết những thay đổi yêu cầu sản phẩm\nGiải thích: Bản chất lặp, dễ thích nghi thay đổi và không bỏ đi sản phẩm trung gian.\n\nCâu 67: Git là gì? (Select one)\na. Một biệt danh cho GitHub\nb. Một ngôn ngữ lập trình\nc. Một nền tảng kho lưu trữ từ xa\n*** d. Một hệ thống kiểm soát phiên bản [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Git là hệ thống kiểm soát phiên bản phân tán.\n\nCâu 68: Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[img: images/q68.png]\na. Không có hướng dẫn / giúp đỡ\nb. Không nhạy cảm với ngữ cảnh\n*** c. Phức tạp / không thân thiện [ĐÁP ÁN ĐÚNG] ***\nd. Thiếu nhất quán\nGiải thích: Giao diện quá dày đặc, rối mắt gây khó khăn cho người dùng.\n\nCâu 69: Phát biểu nào sau đây là đúng khi nói về sơ đồ luồng dữ liệu (DFD)? (Select one)\na. DFD chỉ ra các mối quan hệ giữa các thực thể\nb. DFD có thể chứa tham số về thời gian\nc. DFD không cho biết chi tiết về dữ liệu trong các dòng dữ liệu cũng như kho dữ liệu\n*** d. DFD là một trong những phương pháp thông dụng để cấu trúc các yêu cầu của một hệ thống [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Phát biểu đúng nhất về DFD.\n\nCâu 70: Trong biểu diễn lịch biểu dự án, \"critical path\" là đường? (Select one)\na. Là một đường duy nhất\nb. Không tồn tại khái niệm về \"critical path\"\n*** c. Tập hợp các công việc có quan hệ với nhau và ảnh hưởng trực tiếp đến ngày kết thúc dự án [ĐÁP ÁN ĐÚNG] ***\nd. Có thời gian ngắn nhất\nGiải thích: Định nghĩa đường găng (Critical Path).\n\nCâu 71: Tính hiệu quả của việc quản lý dự án phần mềm tập trung vào 4 yếu tố P nào? (Select one)\na. people, process, payoff, product\nb. people, performance, payoff, product\n*** c. people, product, process, project [ĐÁP ÁN ĐÚNG] ***\nd. people, product, performance, process\nGiải thích: 4 chữ P trong quản lý dự án phần mềm.\n\nCâu 72: Ba giai đoạn tổng quát của công nghệ phần mềm? (Select one)\na. Programming, Debugging, Maintenance\nb. Analysis, Design, Testing\n*** c. Definition, Development, Support [ĐÁP ÁN ĐÚNG] ***\nd. What, How, Where\nGiải thích: Định nghĩa, Phát triển, Hỗ trợ.\n\nCâu 73: Lựa chọn nào không phải là quy tắc được chú trọng khi thiết kế giao diện người dùng? (Select one)\n*** a. Cung cấp khả tăng tương tác đa dạng cho người dùng [ĐÁP ÁN ĐÚNG] ***\nb. Giảm tải bộ nhớ cho người dùng\nc. Giao diện cần nhất quán\nd. Đặt người dùng làm trung tâm\nGiải thích: 3 quy tắc vàng của Mandel: Đặt người dùng làm trung tâm, giảm tải bộ nhớ, nhất quán.\n\nCâu 74: Loại mô hình nào được tạo ra trong phân tích yêu cầu phần mềm? (Select one)\na. Giải thuật và cấu trúc dữ liệu\n*** b. Chức năng và hành vi [ĐÁP ÁN ĐÚNG] ***\nc. Kiến trúc và cấu trúc\nd. Tính tin cậy và tính sử dụng\nGiải thích: Hai mô hình cốt lõi trong giai đoạn phân tích yêu cầu.\n\nCâu 75: Phát biểu nào sau đây là không đúng khi nói đến kỹ nghệ yêu cầu phần mềm? (Select one)\na. Yêu cầu rất dễ bị thay đổi\n*** b. Yêu cầu luôn được biết một cách chính xác [ĐÁP ÁN ĐÚNG] ***\nc. Yêu cầu rất khó phát hiện\nd. Yêu cầu phải luôn thống nhất\nGiải thích: Trong thực tế, yêu cầu ban đầu thường mơ hồ, thiếu sót và dễ thay đổi.\n\nCâu 76: Trong thiết kế dữ liệu quan hệ khi gặp quan hệ nhiều - nhiều, giải pháp thường thực hiện là? (Select one)\na. Gộp hai tập thực thể thành một tập thực thể\nb. Xoá đi một quan hệ\nc. Giữ nguyên không cần thay đổi\n*** d. Tách thành hai quan hệ một - nhiều và nhiều - một [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Thông qua một bảng/thực thể trung gian.\n\nCâu 77: Trách nhiệm chính của Scrum Master là gì? (Select one or more)\n*** a. Tư vấn cho Development Team và Product Owner [ĐÁP ÁN ĐÚNG] ***\nb. Thu hẹp khoảng cách giữa Team và Customer\n*** c. Loại bỏ các trở ngại [ĐÁP ÁN ĐÚNG] ***\n*** d. Tạo điều kiện cho cuộc họp khi và khi được yêu cầu [ĐÁP ÁN ĐÚNG] ***\n*** e. Giúp Product Owner đặt hàng Product Backlog [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Loại \"Thu hẹp khoảng cách giữa Team và Customer\" vì đây thiên về vai trò của Product Owner.\n\nCâu 78: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/q78.png]\na. Object Diagram\nb. Activity Diagram\n*** c. State Machine Diagram [ĐÁP ÁN ĐÚNG] ***\nd. Class Diagram\nGiải thích: Sơ đồ thể hiện các trạng thái và sự chuyển đổi trạng thái.\n\nCâu 79: Phát biểu đúng về biểu đồ trạng thái (State diagram)? (Select one)\na. Đưa ra hình ảnh chức năng biến đổi luồng dữ liệu\nb. Đưa ra hình ảnh về các đối tượng dữ liệu\nc. Chỉ ra hình ảnh dữ liệu được biến đổi như thế nào bởi hệ thống\n*** d. Chỉ ra những tương tác của hệ thống đối với sự kiện bên ngoài [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Chỉ ra sự chuyển trạng thái của đối tượng/hệ thống khi có sự kiện bên ngoài.\n\nCâu 80: Trong biểu đồ luồng dữ liệu (DFD), một chức năng / xử lý được biểu diễn bởi? (Select one)\na. Một hình bình hành\nb. Một hình chữ nhật\nc. Một hình thoi\n*** d. Một hình tròn hay một hình oval [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Ký hiệu Process trong DFD.\n\nCâu 81: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/q81.png]\na. Deployment Diagram\nb. Object Diagram\nc. Use-Case Diagram\n*** d. Package Diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Biểu diễn các gói thư mục và mối quan hệ phụ thuộc giữa chúng.\n\nCâu 82: Hoàn chỉnh phát biểu sau: \"...... là cách biểu diễn tốt để mô tả luồng hoạt động trong một usecase và thường được dùng trong mô hình nghiệp vụ\" (Select one)\na. Biểu đồ cộng tác (collaboration diagram)\nb. Biểu đồ lớp (class diagram)\n*** c. Biểu đồ hoạt động (activity diagram) [ĐÁP ÁN ĐÚNG] ***\nd. Biểu đồ trạng thái (state diagram)\nGiải thích: Mô tả luồng công việc/luồng hoạt động trong use case.\n\nCâu 83: Thiết kế dữ liệu kiểm thử (testcase) cần theo ràng buộc? (Select one)\n*** a. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\nb. Theo một cách thức đầy đủ\nc. Nỗ lực và thời gian là tối thiểu\nd. Mục tiêu nhằm khám phá lỗi\nGiải thích: Mục tiêu tìm lỗi, đầy đủ nhưng tối ưu nỗ lực và thời gian.\n\nCâu 84: Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one)\n[img: images/q84.png]\na. 0\nb. 4\nc. 1\n*** d. 2 [ĐÁP ÁN ĐÚNG] ***\nGiải thích: 2 chiều gồm chiều góc (mức độ hoàn thiện / tiến độ qua từng vòng quay) và chiều bán kính (chi phí / độ phức tạp tích lũy).\n\nCâu 85: Thuật ngữ nào sau đây thể hiện số liên kết của một đối tượng với một đối tượng khác? (Select one)\na. Tất cả các lựa chọn còn lại\n*** b. Cardinality [ĐÁP ÁN ĐÚNG] ***\nc. Coupling\nd. Linkness\nGiải thích: Lực lượng / bội số của mối quan hệ (Cardinality).\n\nCâu 86: Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dụng sơ đồ nào của UML? (Select one)\na. Sơ đồ hoạt động (Activity Diagram)\nb. Sơ đồ trạng thái (State Diagram)\n*** c. Sơ đồ triển khai (Deployment Diagram) [ĐÁP ÁN ĐÚNG] ***\nd. Sơ đồ lớp (Class Diagram)\nGiải thích: Deployment Diagram biểu diễn kiến trúc vật lý (node, thiết bị phần cứng) và các thành phần phần mềm triển khai trên đó.\n\nCâu 87: Liên kết (Coupling) là một chỉ báo chất lượng cho biết mức độ một module ... (Select one)\n*** a. Kết nối với module khác và môi trường bên ngoài [ĐÁP ÁN ĐÚNG] ***\nb. Có thể được xây dựng một cách vững chắc\nc. Có thể hoàn thành chức năng của nó trong một cách thức phù hợp về thời gian\nd. Tập trung vào một nhiệm vụ duy nhất\nGiải thích: Định nghĩa của Coupling.\n\nCâu 88: Phần mềm dự báo thời tiết thu thập các số liệu về nhiệt độ, độ ẩm, … xử lý tính toán để cho ra các dự báo thời tiết là 1 ví dụ của loại phần mềm: (Select one)\n*** a. Phần mềm thời gian thực (Real time software) [ĐÁP ÁN ĐÚNG] ***\nb. Phần mềm trí tuệ nhân tạo (Artificial Intelligence Software)\nc. Phần mềm hệ thống (System software)\nd. Phần mềm nghiệp vụ (Business software)\nGiải thích: Thu thập, phân tích và xử lý dữ liệu từ thế giới thực liên tục.\n\nCâu 89: Đối với các nhóm Agile, thước đo tiến độ chính là: (Select one)\na. Sự hài lòng của khách hàng\nb. Biểu đồ Burndown\n*** c. Phần mềm làm việc [ĐÁP ÁN ĐÚNG] ***\nd. Bảng Kanban\nGiải thích: Working software is the primary measure of progress.\n\nCâu 90: Trong biểu đồ ca sử dụng (usecase diagram) các loại quan hệ có thể sử dụng là? (Select one)\na. Quan hệ bao gồm (includes relationship)\nb. Quan hệ tổng quát hoá (generalization relationship)\nc. Quan hệ mở rộng (extends relationship)\n*** d. Tất cả các lựa chọn còn lại [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Gồm include, extend và generalization.\n\nCâu 91: SRS là viết tắt của cụm từ nào? (Select one)\n*** a. Software Requirement Specification [ĐÁP ÁN ĐÚNG] ***\nb. Solution Requirement Specification\nc. Solve Requirement Specification\nd. Studying Requirement Specification\nGiải thích: Tài liệu đặc tả yêu cầu phần mềm.\n\nCâu 92: Theo Tuyên ngôn Agile, cách truyền đạt thông tin hiệu quả nhất là: (Select one)\na. Qua tin nhắn riêng\nb. Thông qua email an toàn\n*** c. Thông qua các cuộc trò chuyện trực tiếp [ĐÁP ÁN ĐÚNG] ***\nd. Thông qua các cuộc họp công cộng\nGiải thích: Face-to-face conversation.\n\nCâu 93: Hướng tiếp cận nào để những phân tích tác vụ của người dùng trong thiết kế giao diện người dùng? (Select one)\na. Dựa vào ý kiến của những lập trình viên có kinh nghiệm\n*** b. Quan sát thao tác người dùng [ĐÁP ÁN ĐÚNG] ***\nc. Người dùng cho biết những ưa thích qua bảng câu hỏi\nd. Nghiên cứu những hệ thống tự động liên quan\nGiải thích: Cách hiệu quả nhất để phân tích tác vụ thực tế.\n\nCâu 94: Quy trình nào sau đây liên quan đến việc phân tích chi phí và lợi ích của những thay đổi được đề xuất? (Select one)\n*** a. Quản lý thay đổi [ĐÁP ÁN ĐÚNG] ***\nb. Quản lý phát hành\nc. Quản lý phiên bản\nd. Xây dựng hệ thống\nGiải thích: Change Management.\n\nCâu 95: Trong giai đoạn xây dựng phần mềm (software construction phase), mỗi lần lặp sẽ bao gồm? (Select one)\n*** a. Analyse requirements, Design solution, Validate design, Implement design, Test solution, Document solution [ĐÁP ÁN ĐÚNG] ***\nb. Implement design, Validate design, Integration, Test solution, Document solution\nc. Analyse requirements, Design solution, Integration, Document solution, Implement design, Test solution\nd. Design solution, Test solution, Validate design, Test solution, Integration, Document solution\nGiải thích: Chu trình đầy đủ trong một lần lặp xây dựng.\n\nCâu 96: Các lựa chọn nào sau đây là hoạt động quản lý cấu hình phần mềm? (Select one or more)\na. Deployment management\nb. Risk management\n*** c. Branch management [ĐÁP ÁN ĐÚNG] ***\n*** d. Configuration item identification [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Loại Deployment management và Risk management vì đây là các quy trình quản lý khác.\n\nCâu 97: Hình sau thuộc loại biểu đồ nào trong UML? (Select one)\n[img: images/q97.png]\na. Deployment Diagram\nb. Class Diagram\nc. Package Diagram\n*** d. Activity Diagram [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Sơ đồ hoạt động mô tả luồng công việc qua các làn bơi.\n\nCâu 98: Kỹ thuật kiểm thử nào sử dụng các đặc tả yêu cầu để xây dựng các ca kiểm thử? (Select one)\na. Kiểm thử hộp trắng\n*** b. Kiểm thử hộp đen [ĐÁP ÁN ĐÚNG] ***\nc. Kiểm thử từ dưới lên\nd. Kiểm thử từ trên xuống\nGiải thích: Black-box testing chỉ dựa vào đặc tả đầu vào/đầu ra.\n\nCâu 99: Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one)\n[img: images/q99.png]\na. Không có hướng dẫn / giúp đỡ\nb. Quá nhiều ghi nhớ\nc. Thiếu nhất quán\n*** d. Không nhạy cảm với ngữ cảnh [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Trường nhập số thẻ tín dụng nhưng lại hiển thị bàn phím chữ thay vì bàn phím số.\n\nCâu 100: Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one)\n[img: images/q100.png]\na. Biểu đồ ca sử dụng\nb. Biểu đồ lớp\n*** c. Biểu đồ hoạt động [ĐÁP ÁN ĐÚNG] ***\nd. Biểu đồ trình tự\nGiải thích: Đây là ký hiệu Fork node (rẽ nhánh song song) trong Activity Diagram.\n\nCâu 101: Vấn đề được phát hiện càng muộn trong quá trình phát triển phần mềm thì càng khó khắc phục. Giải thích ngắn gọn lý do? (Fill in the blank)\nFill: Hiệu ứng lan truyền và chi phí sửa đổi tăng theo cấp số nhân\nGiải thích: Lỗi ở giai đoạn sớm (phân tích yêu cầu) bị kế thừa và khuếch đại qua các giai đoạn sau (thiết kế, cơ sở dữ liệu, mã nguồn, kiểm thử, tài liệu). Khi phát hiện muộn, phải phân tích lại, sửa thiết kế, cập nhật tài liệu, viết lại mã nguồn và chạy lại kiểm thử hồi quy.\n\nCâu 102: Xem xét hai thành phần phần mềm A và B. Hai kỹ sư phần mềm, Linh và Hùng, đo lường sự phụ thuộc giữa A và B. Linh sử dụng những sự phụ thuộc này khi tính toán mức độ gắn kết (cohesion) và Hùng sử dụng những sự phụ thuộc này khi tính toán mức độ liên kết (coupling). Điều này có khả thi không? (Fill in the blank)\nFill: Có thể khả thi | Có\nGiải thích: Tùy thuộc vào mức độ trừu tượng (phạm vi hệ thống) mà mỗi người xét. Hùng nhìn A và B như hai module độc lập nên sự phụ thuộc giữa chúng là coupling; Linh coi A và B là hai thành phần con nằm bên trong một module/subsystem lớn hơn C nên sự phụ thuộc giữa A và B chính là thước đo cohesion của C.\n\nCâu 103: Luật Hôn nhân và gia đình năm 2014 của Việt Nam quy định độ tuổi đăng ký kết hôn đối với nam là từ đủ 20 tuổi, nữ là từ đủ 18 tuổi. Xây dựng testcase kiểm thử hộp trắng cho phương thức tính số năm chờ kết hôn trong 2 tình huống:\n- a) Bao phủ lệnh\n- b) Bao phủ nhánh\n(Fill in the blank)\n```java\nint waitYears(int maleAge, int femaleAge) {\n    int waitMale = 0, waitFemale = 0;\n    if (maleAge < 20) waitMale = 20 - maleAge;\n    if (femaleAge < 18) waitFemale = 18 - femaleAge;\n    if (waitMale > waitFemale) return waitMale;\n    else return waitFemale;\n}"
       }
     ],
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_se_final_20222",
@@ -17919,8 +17919,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q2",
@@ -17963,8 +17963,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q3",
@@ -18007,8 +18007,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q4",
@@ -18051,8 +18051,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q5",
@@ -18095,8 +18095,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q6",
@@ -18139,8 +18139,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q7",
@@ -18183,8 +18183,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q8",
@@ -18227,15 +18227,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q9",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 9,
-    "text": "Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây? (Select one) [Hình ảnh: Sơ đồ lớp Teacher (2) --- teaches > --- (0..3) Course]",
+    "text": "Lựa chọn nào sau đây KHÔNG được ngụ ý bởi sơ đồ lớp được đưa ra dưới đây? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q9.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -18271,8 +18271,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q10",
@@ -18315,43 +18315,43 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 11,
-    "text": "Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: \"A Person keeps animals as pets. An animal has a single person as its owner\". (Select one) [Hình ảnh: 4 Option UML về Person và Animal]",
+    "text": "Biểu đồ Lớp UML nào sau đây mô hình hóa chính xác nhất cho phát biểu: \"A Person keeps animals as pets. An animal as a single person as its owner\". (Select one)",
     "type": "multiple_choice",
     "options": [
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
         "label": "A",
-        "text": "Option 1",
+        "text": "Option 1: ![Exam diagram](/exams/Software%20Engineering/images/q11_opt1.png)",
         "orderIndex": 0
       },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
         "label": "B",
-        "text": "Option 2",
+        "text": "Option 2: ![Exam diagram](/exams/Software%20Engineering/images/q11_opt2.png)",
         "orderIndex": 1
       },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_c",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
         "label": "C",
-        "text": "Option 4",
+        "text": "Option 4: ![Exam diagram](/exams/Software%20Engineering/images/q11_opt4.png)",
         "orderIndex": 2
       },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_d",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q11",
         "label": "D",
-        "text": "Option 3",
+        "text": "Option 3: ![Exam diagram](/exams/Software%20Engineering/images/q11_opt3.png)",
         "orderIndex": 3
       }
     ],
@@ -18359,15 +18359,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q12",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 12,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các khối hộp 3D <<device>> chứa <<artifact>>]",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q12.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -18403,8 +18403,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q13",
@@ -18447,15 +18447,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q14",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 14,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ tương tác User, Account Page, Transaction có đánh số thứ tự thông điệp]",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q14.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -18491,15 +18491,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q15",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 15,
-    "text": "Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one) [Hình ảnh: Sơ đồ lớp Student --- 1..* Instructor]",
+    "text": "Kiểu liên kết nào được thể hiện trong sơ đồ lớp sau? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q15.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -18535,8 +18535,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q16",
@@ -18579,8 +18579,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q17",
@@ -18623,8 +18623,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q18",
@@ -18667,8 +18667,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q19",
@@ -18711,8 +18711,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q20",
@@ -18755,8 +18755,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q21",
@@ -18799,8 +18799,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q22",
@@ -18843,8 +18843,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q23",
@@ -18887,8 +18887,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q24",
@@ -18931,8 +18931,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q25",
@@ -18975,8 +18975,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q26",
@@ -19019,8 +19019,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q27",
@@ -19063,15 +19063,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q28",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 28,
-    "text": "Phiên bản được phê duyệt của sản phẩm công việc mà chỉ có thể được thay đổi thông qua các quy trình kiểm soát thay đổi chính thức và được sử dụng làm cơ sở để so sánh với kết quả thực tế là gì? (Select one)",
+    "text": "Phiên bản được phê duyệt của sản phẩm công việc mà chỉ có thể được thay đổi thông qua các quy trình kiểm soát thay đổi chính thức và được sử dụng làm cơ sở để so sánh với kết quả thực tế. (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -19107,8 +19107,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q29",
@@ -19151,8 +19151,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q30",
@@ -19195,8 +19195,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q31",
@@ -19239,15 +19239,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q32",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 32,
-    "text": "Hoạt động sau đây thuộc loại bảo trì nào: “Làm cho hệ thống tốt hơn, nhanh hơn, nhỏ hơn, tài liệu đầy đủ hơn”? (Select one)",
+    "text": "Hoạt động sau đây thuộc loại bảo trì nào “Làm cho hệ thống tốt hơn, nhanh hơn, nhỏ hơn, tài liệu đầy đủ hơn” (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -19283,8 +19283,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q33",
@@ -19327,8 +19327,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q34",
@@ -19371,15 +19371,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q35",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 35,
-    "text": "Giả sử ta đã thực thi/chạy bộ kiểm thử T trên chương trình P và thu được kết quả kiểm thử. Chọn kết luận đúng trong các kết luận sau: (Select one)",
+    "text": "Giả sử ta đã thực thi/chạy bộ kiểm tử T trên chương trình P và thu được kết quả kiểm thử. Chọn kết luận đúng trong các kết luận sau: (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -19415,8 +19415,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q36",
@@ -19459,8 +19459,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q37",
@@ -19503,15 +19503,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q38",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 38,
-    "text": "Lựa chọn nào sau đây là một trong những cơ hội để kiểm tra và thích ứng trong phương pháp Scrum? (Select one)",
+    "text": "Lựa chọn nào sau đây một trong những cơ hội để kiểm tra và thích ứng trong phương pháp Scrum? (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -19547,8 +19547,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q39",
@@ -19591,8 +19591,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q40",
@@ -19635,8 +19635,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q41",
@@ -19679,8 +19679,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q42",
@@ -19723,8 +19723,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q43",
@@ -19767,8 +19767,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q44",
@@ -19811,15 +19811,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q45",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 45,
-    "text": "Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào? (Select one) [Hình ảnh: Class1 ◇-------> Class2 (hình thoi rỗng ở đầu Class1)]",
+    "text": "Cho biết ký hiệu trong hình biểu diễn cho quan hệ nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q45.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -19855,8 +19855,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q46",
@@ -19899,8 +19899,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q47",
@@ -19943,15 +19943,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q48",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 48,
-    "text": "Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: 3 màn hình Page 1, Page 2, Page 3 có vị trí thanh nav và nút mũi tên thay đổi lộn xộn]",
+    "text": "Các minh họa (mockup) của 3 màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q48.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -19987,8 +19987,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q49",
@@ -20031,8 +20031,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q50",
@@ -20075,8 +20075,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q51",
@@ -20119,15 +20119,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q52",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 52,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ gồm các <<component>> kết nối qua Provided Interface và Required Interface]",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q52.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -20163,8 +20163,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q53",
@@ -20207,8 +20207,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q54",
@@ -20251,8 +20251,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q55",
@@ -20295,8 +20295,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q56",
@@ -20339,15 +20339,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q57",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 57,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các lớp Customer, Order, OrderLine, Product với thuộc tính, Operation, Association, Generalization]",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q57.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -20383,8 +20383,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q58",
@@ -20427,8 +20427,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q59",
@@ -20471,8 +20471,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q60",
@@ -20515,8 +20515,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q61",
@@ -20559,8 +20559,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q62",
@@ -20603,8 +20603,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q63",
@@ -20647,8 +20647,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q64",
@@ -20691,16 +20691,16 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q65",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 65,
-    "text": "Những nguyên lý thiết kế giao diện cho phép người dùng ít phải ghi nhớ? (Select one or more)",
-    "type": "multiple_select",
+    "text": "Những nguyên lý thiết kế giao diện cho phép người dùng ít phải ghi nhớ? (Select one)",
+    "type": "multiple_choice",
     "options": [
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q65_opt_a",
@@ -20735,8 +20735,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q66",
@@ -20779,8 +20779,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q67",
@@ -20823,15 +20823,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q68",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 68,
-    "text": "Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: Trang web LINGsCARS.com quá nhiều chữ, màu sắc, hình ảnh nhấp nháy rối mắt]",
+    "text": "Minh họa màn hình trong một ứng dụng sau mắc phải lỗi thiết kế giao diện nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q68.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -20867,8 +20867,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q69",
@@ -20911,8 +20911,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q70",
@@ -20955,8 +20955,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q71",
@@ -20999,8 +20999,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q72",
@@ -21043,8 +21043,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q73",
@@ -21058,7 +21058,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q73_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q73",
         "label": "A",
-        "text": "Cung cấp khả năng tương tác đa dạng cho người dùng",
+        "text": "Cung cấp khả tăng tương tác đa dạng cho người dùng",
         "orderIndex": 0
       },
       {
@@ -21087,8 +21087,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q74",
@@ -21131,8 +21131,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q75",
@@ -21175,8 +21175,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q76",
@@ -21219,8 +21219,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q77",
@@ -21270,15 +21270,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q78",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 78,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ gồm Initial, State (Dialing, Calling...), Transition (dial, receiveCall...), Final State]",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q78.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -21314,8 +21314,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q79",
@@ -21358,8 +21358,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q80",
@@ -21402,15 +21402,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q81",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 81,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ các Package (GUI, Controller, Data Acquisition System, Storage Device) nối bằng mũi tên Dependency]",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q81.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -21446,8 +21446,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q82",
@@ -21490,8 +21490,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q83",
@@ -21534,15 +21534,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q84",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 84,
-    "text": "Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one) [Hình ảnh: Mô hình xoắn ốc (Spiral Model)]",
+    "text": "Mô hình xoắn ốc quan tâm đến mấy chiều? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q84.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -21578,8 +21578,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q85",
@@ -21622,15 +21622,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q86",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 86,
-    "text": "Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dùng sơ đồ nào của UML? (Select one)",
+    "text": "Để biểu diễn các quan hệ vật lý giữa phần mềm và các thành phần phần cứng trong một hệ thống bạn sẽ dụng sơ đồ nào của UML? (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -21666,8 +21666,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q87",
@@ -21710,8 +21710,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q88",
@@ -21754,8 +21754,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q89",
@@ -21798,8 +21798,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q90",
@@ -21842,8 +21842,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q91",
@@ -21886,8 +21886,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q92",
@@ -21930,15 +21930,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q93",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 93,
-    "text": "Hướng tiếp cận nào để phân tích tác vụ của người dùng trong thiết kế giao diện người dùng? (Select one)",
+    "text": "Hướng tiếp cận nào để những phân tích tác vụ của người dùng trong thiết kế giao diện người dùng? (Select one)",
     "type": "multiple_choice",
     "options": [
       {
@@ -21974,8 +21974,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q94",
@@ -22018,8 +22018,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q95",
@@ -22062,8 +22062,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q96",
@@ -22106,15 +22106,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q97",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 97,
-    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) [Hình ảnh: Sơ đồ gồm swimlane Author/Moderator, Initial Node, Action, Control Flow, Activity Final Node]",
+    "text": "Hình sau thuộc loại biểu đồ nào trong UML? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q97.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -22150,8 +22150,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q98",
@@ -22194,15 +22194,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q99",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 99,
-    "text": "Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one) [Hình ảnh: Màn hình nhập Credit card Number nhưng hiện bàn phím chữ QWERTY]",
+    "text": "Minh họa thiết kế nhập dữ liệu trên màn hình trong một ứng dụng di động sau mắc phải lỗi thiết kế giao diện nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q99.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -22238,15 +22238,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q100",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 100,
-    "text": "Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one) [Hình ảnh: Thanh đồng bộ ngang có 1 mũi tên đi vào và 3 mũi tên đi ra (Fork node)]",
+    "text": "Ký hiệu sau được sử dụng trong biểu đồ UML nào? (Select one) ![Exam diagram](/exams/Software%20Engineering/images/q100.png)",
     "type": "multiple_choice",
     "options": [
       {
@@ -22282,98 +22282,68 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q101",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 101,
-    "text": "Vấn đề được phát hiện càng muộn trong quá trình phát triển phần mềm thì càng khó khắc phục. Giải thích ngắn gọn lý do? (Điền đáp án / Tự luận)",
+    "text": "Vấn đề được phát hiện càng muộn trong quá trình phát triển phần mềm thì càng khó khắc phục. Giải thích ngắn gọn lý do? (Fill in the blank)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q102",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 102,
-    "text": "Xem xét hai thành phần phần mềm A và B. Hai kỹ sư phần mềm, Linh và Hùng, đo lường sự phụ thuộc giữa A và B. Linh sử dụng những sự phụ thuộc này khi tính toán mức độ gắn kết (cohesion) và Hùng sử dụng những sự phụ thuộc này khi tính toán mức độ liên kết (coupling). Điều này có khả thi không? (Điền đáp án / Tự luận)",
+    "text": "Xem xét hai thành phần phần mềm A và B. Hai kỹ sư phần mềm, Linh và Hùng, đo lường sự phụ thuộc giữa A và B. Linh sử dụng những sự phụ thuộc này khi tính toán mức độ gắn kết (cohesion) và Hùng sử dụng những sự phụ thuộc này khi tính toán mức độ liên kết (coupling). Điều này có khả thi không? (Fill in the blank)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q103",
     "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
     "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
     "questionNumber": 103,
-    "text": "Luật Hôn nhân và gia đình năm 2014 của Việt Nam quy định độ tuổi đăng ký kết hôn đối với nam là từ đủ 20 tuổi, nữ là từ đủ 18 tuổi. Xây dựng testcase kiểm thử hộp trắng (a. Bao phủ lệnh, b. Bao phủ nhánh) cho phương thức tính số năm chờ kết hôn. (Điền đáp án / Tự luận) *** Answer:",
+    "text": "Luật Hôn nhân và gia đình năm 2014 của Việt Nam quy định độ tuổi đăng ký kết hôn đối với nam là từ đủ 20 tuổi, nữ là từ đủ 18 tuổi. Xây dựng testcase kiểm thử hộp trắng cho phương thức tính số năm chờ kết hôn trong 2 tình huống:",
     "type": "multiple_choice",
     "options": [
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q103_opt_a",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q103",
         "label": "A",
-        "text": "Bao phủ lệnh: TC1(15, 16) -> 5; TC2(18, 14) -> 4",
+        "text": "Bao phủ lệnh",
         "orderIndex": 0
       },
       {
         "id": "exam_software_engineering_cnpm_on_tap_2026_1_q103_opt_b",
         "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q103",
         "label": "B",
-        "text": "Bao phủ nhánh: TC1(15, 16) -> 5 (all True); TC2(22, 20) -> 0 (all False)",
+        "text": "Bao phủ nhánh (Fill in the blank)\n```java\nint waitYears(int maleAge, int femaleAge) {\n    int waitMale = 0, waitFemale = 0;\n    if (maleAge < 20) waitMale = 20 - maleAge;\n    if (femaleAge < 18) waitFemale = 18 - femaleAge;\n    if (waitMale > waitFemale) return waitMale;\n    else return waitFemale;\n}",
         "orderIndex": 1
       }
     ],
     "topics": [],
     "sourcePage": 1,
-    "verificationStatus": "verified",
-    "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
-  },
-  {
-    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q104",
-    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
-    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
-    "questionNumber": 104,
-    "text": "Vì sao nói kiểm nghiệm phần mềm không khẳng định được phần mềm không còn khiếm khuyết, chỉ khẳng định được phần mềm có lỗi và giảm thiểu lỗi? (Điền đáp án / Tự luận)",
-    "type": "fill_blank",
-    "options": [],
-    "topics": [],
-    "sourcePage": 1,
-    "verificationStatus": "verified",
-    "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
-  },
-  {
-    "id": "exam_software_engineering_cnpm_on_tap_2026_1_q105",
-    "examId": "exam_software_engineering_cnpm_on_tap_2026_1",
-    "documentId": "doc_software_engineering_cnpm_on_tap_2026_1",
-    "questionNumber": 105,
-    "text": "Có nhiều mô hình quy trình phần mềm, làm thế nào để biết được một mô hình có phù hợp với một dự án phần mềm cụ thể hay không? (Điền đáp án / Tự luận)",
-    "type": "fill_blank",
-    "options": [],
-    "topics": [],
-    "sourcePage": 1,
-    "verificationStatus": "verified",
-    "hasAnswerKey": true,
-    "createdAt": "2026-12-26T09:16:37.689Z",
-    "updatedAt": "2026-12-26T09:16:37.689Z"
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-26T13:42:36.016Z",
+    "updatedAt": "2026-12-26T13:42:36.016Z"
   },
   {
     "id": "exam_software_engineering_se_final_20222_q1",
@@ -31735,7 +31705,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Code review giúp phát hiện lỗi, đảm bảo chuẩn code và tính dễ đọc/dễ bảo trì.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q2": {
@@ -31747,7 +31717,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Quy định về hiệu năng (0.5s) và trình bày (20 mục/trang) là ràng buộc chất lượng (yêu cầu phi chức năng).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q3": {
@@ -31759,7 +31729,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Mục tiêu chính của tài liệu đi kèm mã nguồn là dễ hiểu, dễ bảo trì và kiểm chứng sự phù hợp với đặc tả.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q4": {
@@ -31771,7 +31741,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Thiết kế là nền tảng quyết định trực tiếp đến chất lượng phần mềm.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q5": {
@@ -31783,7 +31753,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Quan hệ extend dùng khi mở rộng thêm bước cho use case cơ sở trong một số tình huống.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q6": {
@@ -31795,7 +31765,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định nghĩa chuẩn của Acceptance Testing.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q7": {
@@ -31807,7 +31777,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định nghĩa chuẩn về hệ thống.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q8": {
@@ -31819,7 +31789,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Lệnh kiểm tra phiên bản Git trên terminal.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q9": {
@@ -31828,10 +31798,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_software_engineering_cnpm_on_tap_2026_1_q9_opt_a"
     ],
-    "explanation": "Bội số 0..3 phía Course nghĩa là mỗi Teacher dạy từ 0 đến 3 khóa học; bội số 2 phía Teacher nghĩa là mỗi Course do chính xác 2 giáo viên giảng dạy.",
+    "explanation": "Bội số `0..3` phía Course nghĩa là mỗi Teacher dạy từ 0 đến 3 khóa học; bội số `2` phía Teacher nghĩa là mỗi Course do chính xác 2 giáo viên giảng dạy.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q10": {
@@ -31843,7 +31813,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Unit testing thường kiểm tra logic bên trong từng hàm/module nên dùng White-box testing.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q11": {
@@ -31852,10 +31822,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_software_engineering_cnpm_on_tap_2026_1_q11_opt_c"
     ],
-    "explanation": "Trong Option 4, phía Person là +Owner với bội số 1 (một con vật có 1 chủ), phía Animal là +pet với bội số 1..* (một người nuôi nhiều thú cưng).",
+    "explanation": "Trong Option 4, phía Person là `+Owner` với bội số `1` (một con vật có 1 chủ), phía Animal là `+pet` với bội số `1..*` (một người nuôi nhiều thú cưng).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q12": {
@@ -31864,10 +31834,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_software_engineering_cnpm_on_tap_2026_1_q12_opt_d"
     ],
-    "explanation": "Hình vẽ thể hiện các node thiết bị phần cứng (<<device>>) chứa các artifact phần mềm (<<artifact>>).",
+    "explanation": "Hình vẽ thể hiện các node thiết bị phần cứng (`<<device>>`) chứa các artifact phần mềm (`<<artifact>>`).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q13": {
@@ -31880,7 +31850,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Yêu cầu cần cụ thể, hợp lý và có thể kiểm chứng. Loại câu \"không có bất kỳ lỗi nào\" và \"trừng phạt người dùng\".",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q14": {
@@ -31889,10 +31859,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_software_engineering_cnpm_on_tap_2026_1_q14_opt_c"
     ],
-    "explanation": "Sơ đồ thể hiện tương tác giữa các đối tượng qua liên kết (Link) và thông điệp đánh số thứ tự (1: visit, 2: transfer...).",
+    "explanation": "Sơ đồ thể hiện tương tác giữa các đối tượng qua liên kết (Link) và thông điệp đánh số thứ tự (`1: visit`, `2: transfer`...).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q15": {
@@ -31901,10 +31871,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_software_engineering_cnpm_on_tap_2026_1_q15_opt_c"
     ],
-    "explanation": "Phía Instructor có bội số 1..* và phía Student để trống (mặc định nhiều / không giới hạn).",
+    "explanation": "Phía Instructor có bội số `1..*` và phía Student để trống (mặc định nhiều / không giới hạn).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q16": {
@@ -31916,7 +31886,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Subsystem và Component là hai cấu trúc UML hỗ trợ đóng gói, tái sử dụng và che giấu thông tin đầy đủ.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q17": {
@@ -31928,7 +31898,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Trọng tâm của kiểm thử tích hợp (Integration Testing) là kiểm tra giao tiếp giữa các module.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q18": {
@@ -31940,7 +31910,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Tính đóng gói (Encapsulation) giúp che giấu thông tin bên trong đối tượng.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q19": {
@@ -31952,7 +31922,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Biểu đồ hoạt động thường dùng để mô tả luồng sự kiện (flow of events) của use case.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q20": {
@@ -31964,7 +31934,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Đường đời (lifeline) là đường nét đứt thẳng đứng dưới đối tượng.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q21": {
@@ -31976,7 +31946,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Trong Scrum, đội phát triển tự quản lý và theo dõi tiến độ/hiệu suất qua Sprint Backlog & Burndown chart.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q22": {
@@ -31988,7 +31958,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Cohesion cao nghĩa là module tập trung làm tốt một việc duy nhất.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q23": {
@@ -32000,7 +31970,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Prototype giúp khách hàng hình dung và làm rõ yêu cầu.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q24": {
@@ -32012,7 +31982,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Kiểu kiến trúc gồm thành phần, ràng buộc/kết nối và mô hình ngữ nghĩa.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q25": {
@@ -32021,10 +31991,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_software_engineering_cnpm_on_tap_2026_1_q25_opt_d"
     ],
-    "explanation": "Trong bộ đề này, đáp án D được chọn là phát biểu sai vì thiết kế và code có mối liên hệ chặt chẽ với nhau.",
+    "explanation": "Trong bộ đề này, đáp án d thường được chọn là phát biểu sai vì thiết kế và code liên quan chặt chẽ với nhau.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q26": {
@@ -32036,7 +32006,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Rủi ro liên quan đến lịch biểu là Schedule risk (rủi ro về tiến độ).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q27": {
@@ -32048,7 +32018,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Trục tung là khối lượng công việc còn lại, trục hoành là thời gian.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q28": {
@@ -32060,7 +32030,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định nghĩa chuẩn của Baseline trong quản lý cấu hình.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q29": {
@@ -32072,7 +32042,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Work Breakdown Structure (WBS).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q30": {
@@ -32084,7 +32054,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Đàm phán để cả hai bên cùng thắng (Win-Win).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q31": {
@@ -32096,7 +32066,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Mục đích của ER Diagram.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q32": {
@@ -32108,7 +32078,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Nâng cấp, tối ưu hiệu năng và tài liệu là Perfective maintenance.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q33": {
@@ -32120,7 +32090,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "6 vùng tác vụ theo chiều kim đồng hồ của mô hình xoắn ốc.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q34": {
@@ -32132,7 +32102,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Thực hành tốt nhất khi comment code.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q35": {
@@ -32144,7 +32114,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Không thể kết luận phần mềm hết lỗi, chỉ kết luận bộ test hiện tại chưa tìm ra lỗi.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q36": {
@@ -32159,7 +32129,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Quy trình xây dựng phần mềm bao gồm thiết kế chi tiết, coding, unit test và đánh giá chất lượng.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q37": {
@@ -32171,7 +32141,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Đặc trưng của mô hình Incremental.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q38": {
@@ -32183,7 +32153,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Daily Scrum là một trong các sự kiện kiểm tra và thích ứng trong Scrum.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q39": {
@@ -32195,7 +32165,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Lệnh lưu thay đổi từ staging area vào repository.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q40": {
@@ -32207,7 +32177,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "End-users / khách hàng là người thực hiện kiểm thử chấp nhận.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q41": {
@@ -32219,7 +32189,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Không nằm trong 4 giá trị của Tuyên ngôn Agile.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q42": {
@@ -32231,7 +32201,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Quản lý cấu hình giúp nắm rõ các thành phần liên quan để đánh giá tác động thay đổi.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q43": {
@@ -32243,7 +32213,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Thời gian vòng đời phần mềm không cố định.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q44": {
@@ -32255,7 +32225,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Kịch bản tương tác giữa actor và hệ thống.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q45": {
@@ -32267,7 +32237,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Hình thoi rỗng là ký hiệu chuẩn của quan hệ Aggregation.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q46": {
@@ -32279,7 +32249,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Biểu đồ giao tiếp nhấn mạnh cấu trúc cộng tác giữa các đối tượng.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q47": {
@@ -32291,7 +32261,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Mỗi pha phát triển đều gắn với một pha kiểm thử tương ứng.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q48": {
@@ -32303,7 +32273,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Vị trí, màu sắc và hướng của thanh Main Nav bar, Other nav và các nút bị thay đổi không đồng nhất qua từng trang.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q49": {
@@ -32315,7 +32285,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Mục đích chính của Package Diagram.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q50": {
@@ -32327,7 +32297,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "DFD mức logic trả lời câu hỏi \"Làm gì?\" (What).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q51": {
@@ -32339,7 +32309,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Theo Tuyên ngôn Agile: ưu tiên cao nhất là làm hài lòng khách hàng thông qua chuyển giao phần mềm có giá trị sớm và liên tục.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q52": {
@@ -32348,10 +32318,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_software_engineering_cnpm_on_tap_2026_1_q52_opt_a"
     ],
-    "explanation": "Sơ đồ sử dụng các thành phần <<component>> và giao diện cung cấp/yêu cầu.",
+    "explanation": "Sơ đồ sử dụng các thành phần `<<component>>` và giao diện cung cấp/yêu cầu.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q53": {
@@ -32363,7 +32333,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Mức độ phụ thuộc giữa các module là Coupling.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q54": {
@@ -32375,7 +32345,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Nguyên mẫu được phát triển dần thành sản phẩm thật.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q55": {
@@ -32387,7 +32357,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định nghĩa của Requirement Elicitation.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q56": {
@@ -32399,7 +32369,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Đặc trưng nổi bật nhất của Spiral Model.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q57": {
@@ -32411,7 +32381,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Biểu diễn các lớp, thuộc tính, phương thức và mối quan hệ hướng đối tượng.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q58": {
@@ -32423,7 +32393,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định nghĩa chuẩn của Actor.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q59": {
@@ -32435,7 +32405,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Lệnh khởi tạo kho Git mới.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q60": {
@@ -32447,7 +32417,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Lệnh xem lịch sử các commit.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q61": {
@@ -32459,7 +32429,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Rapid Application Development sử dụng công cụ mạnh (CASE) và tái sử dụng thành phần.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q62": {
@@ -32471,7 +32441,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Kiểm thử chỉ để tìm lỗi, không chứng minh được phần mềm không còn lỗi.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q63": {
@@ -32483,7 +32453,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Mô tả một chức năng cụ thể hệ thống phải làm.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q64": {
@@ -32495,22 +32465,19 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định lý lập trình có cấu trúc.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q65": {
     "id": "sol_exam_software_engineering_cnpm_on_tap_2026_1_q65",
     "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q65",
     "correctOptionIds": [
-      "exam_software_engineering_cnpm_on_tap_2026_1_q65_opt_a",
-      "exam_software_engineering_cnpm_on_tap_2026_1_q65_opt_b",
-      "exam_software_engineering_cnpm_on_tap_2026_1_q65_opt_c",
-      "exam_software_engineering_cnpm_on_tap_2026_1_q65_opt_d"
+      "exam_software_engineering_cnpm_on_tap_2026_1_q65_opt_b"
     ],
     "explanation": "Các nguyên lý giảm tải bộ nhớ trong thiết kế UI (Theo Pressman).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q66": {
@@ -32522,7 +32489,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Bản chất lặp, dễ thích nghi thay đổi và không bỏ đi sản phẩm trung gian.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q67": {
@@ -32534,7 +32501,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Git là hệ thống kiểm soát phiên bản phân tán.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q68": {
@@ -32546,7 +32513,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Giao diện quá dày đặc, rối mắt gây khó khăn cho người dùng.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q69": {
@@ -32558,7 +32525,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Phát biểu đúng nhất về DFD.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q70": {
@@ -32570,7 +32537,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định nghĩa đường găng (Critical Path).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q71": {
@@ -32582,7 +32549,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "4 chữ P trong quản lý dự án phần mềm.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q72": {
@@ -32594,7 +32561,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định nghĩa, Phát triển, Hỗ trợ.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q73": {
@@ -32606,7 +32573,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "3 quy tắc vàng của Mandel: Đặt người dùng làm trung tâm, giảm tải bộ nhớ, nhất quán.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q74": {
@@ -32618,7 +32585,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Hai mô hình cốt lõi trong giai đoạn phân tích yêu cầu.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q75": {
@@ -32630,7 +32597,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Trong thực tế, yêu cầu ban đầu thường mơ hồ, thiếu sót và dễ thay đổi.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q76": {
@@ -32642,7 +32609,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Thông qua một bảng/thực thể trung gian.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q77": {
@@ -32657,7 +32624,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Loại \"Thu hẹp khoảng cách giữa Team và Customer\" vì đây thiên về vai trò của Product Owner.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q78": {
@@ -32669,7 +32636,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Sơ đồ thể hiện các trạng thái và sự chuyển đổi trạng thái.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q79": {
@@ -32681,7 +32648,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Chỉ ra sự chuyển trạng thái của đối tượng/hệ thống khi có sự kiện bên ngoài.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q80": {
@@ -32693,7 +32660,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Ký hiệu Process trong DFD.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q81": {
@@ -32705,7 +32672,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Biểu diễn các gói thư mục và mối quan hệ phụ thuộc giữa chúng.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q82": {
@@ -32717,7 +32684,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Mô tả luồng công việc/luồng hoạt động trong use case.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q83": {
@@ -32729,7 +32696,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Mục tiêu tìm lỗi, đầy đủ nhưng tối ưu nỗ lực và thời gian.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q84": {
@@ -32741,7 +32708,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "2 chiều gồm chiều góc (mức độ hoàn thiện / tiến độ qua từng vòng quay) và chiều bán kính (chi phí / độ phức tạp tích lũy).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q85": {
@@ -32753,7 +32720,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Lực lượng / bội số của mối quan hệ (Cardinality).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q86": {
@@ -32765,7 +32732,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Deployment Diagram biểu diễn kiến trúc vật lý (node, thiết bị phần cứng) và các thành phần phần mềm triển khai trên đó.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q87": {
@@ -32777,7 +32744,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Định nghĩa của Coupling.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q88": {
@@ -32789,7 +32756,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Thu thập, phân tích và xử lý dữ liệu từ thế giới thực liên tục.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q89": {
@@ -32801,7 +32768,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Working software is the primary measure of progress.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q90": {
@@ -32813,7 +32780,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Gồm include, extend và generalization.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q91": {
@@ -32825,7 +32792,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Tài liệu đặc tả yêu cầu phần mềm.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q92": {
@@ -32837,7 +32804,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Face-to-face conversation.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q93": {
@@ -32849,7 +32816,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Cách hiệu quả nhất để phân tích tác vụ thực tế.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q94": {
@@ -32861,7 +32828,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Change Management.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q95": {
@@ -32873,7 +32840,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Chu trình đầy đủ trong một lần lặp xây dựng.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q96": {
@@ -32886,7 +32853,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Loại Deployment management và Risk management vì đây là các quy trình quản lý khác.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q97": {
@@ -32898,7 +32865,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Sơ đồ hoạt động mô tả luồng công việc qua các làn bơi.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q98": {
@@ -32910,7 +32877,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Black-box testing chỉ dựa vào đặc tả đầu vào/đầu ra.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q99": {
@@ -32922,7 +32889,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Trường nhập số thẻ tín dụng nhưng lại hiển thị bàn phím chữ thay vì bàn phím số.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q100": {
@@ -32934,7 +32901,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Đây là ký hiệu Fork node (rẽ nhánh song song) trong Activity Diagram.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q101": {
@@ -32942,12 +32909,12 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q101",
     "correctOptionIds": [],
     "acceptedTextAnswers": [
-      "Do hiệu ứng lan truyền (domino) và chi phí sửa đổi tăng theo cấp số nhân."
+      "Hiệu ứng lan truyền và chi phí sửa đổi tăng theo cấp số nhân"
     ],
-    "explanation": "1. Hiệu ứng lan truyền (domino): Lỗi ở giai đoạn sớm (phân tích yêu cầu) bị kế thừa và khuếch đại qua các giai đoạn sau (thiết kế, cơ sở dữ liệu, mã nguồn, kiểm thử, tài liệu).\n2. Chi phí sửa đổi tăng theo cấp số nhân: Phát hiện muộn phải phân tích lại, sửa thiết kế, cập nhật tài liệu, viết lại mã nguồn và chạy lại kiểm thử hồi quy.",
+    "explanation": "Lỗi ở giai đoạn sớm (phân tích yêu cầu) bị kế thừa và khuếch đại qua các giai đoạn sau (thiết kế, cơ sở dữ liệu, mã nguồn, kiểm thử, tài liệu). Khi phát hiện muộn, phải phân tích lại, sửa thiết kế, cập nhật tài liệu, viết lại mã nguồn và chạy lại kiểm thử hồi quy.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q102": {
@@ -32955,50 +32922,13 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q102",
     "correctOptionIds": [],
     "acceptedTextAnswers": [
-      "Có thể khả thi, tùy thuộc vào mức độ trừu tượng (phạm vi hệ thống) mà mỗi người xét."
+      "Có thể khả thi",
+      "Có"
     ],
-    "explanation": "Hùng nhìn A và B như hai module độc lập nên sự phụ thuộc giữa chúng là coupling; Linh coi A và B là hai thành phần con nằm bên trong một module/subsystem lớn hơn C nên sự phụ thuộc giữa A và B chính là thước đo cohesion của C.",
+    "explanation": "Tùy thuộc vào mức độ trừu tượng (phạm vi hệ thống) mà mỗi người xét. Hùng nhìn A và B như hai module độc lập nên sự phụ thuộc giữa chúng là coupling; Linh coi A và B là hai thành phần con nằm bên trong một module/subsystem lớn hơn C nên sự phụ thuộc giữa A và B chính là thước đo cohesion của C.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
-    "sourceNote": "Detected from marked correct answer in exam file."
-  },
-  "exam_software_engineering_cnpm_on_tap_2026_1_q103": {
-    "id": "sol_exam_software_engineering_cnpm_on_tap_2026_1_q103",
-    "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q103",
-    "correctOptionIds": [
-      "exam_software_engineering_cnpm_on_tap_2026_1_q103_opt_b"
-    ],
-    "explanation": "Giả sử code:\nint waitYears(int maleAge, int femaleAge) {\nint waitMale = 0, waitFemale = 0;\nif (maleAge < 20) waitMale = 20 - maleAge;\nif (femaleAge < 18) waitFemale = 18 - femaleAge;\nif (waitMale > waitFemale) return waitMale;\nelse return waitFemale;\n}",
-    "isVerified": true,
-    "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
-    "sourceNote": "Detected from marked correct answer in exam file."
-  },
-  "exam_software_engineering_cnpm_on_tap_2026_1_q104": {
-    "id": "sol_exam_software_engineering_cnpm_on_tap_2026_1_q104",
-    "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q104",
-    "correctOptionIds": [],
-    "acceptedTextAnswers": [
-      "Vì không thể kiểm thử vét cạn (Exhaustive testing is impossible) và đặc tả/test case luôn có giới hạn."
-    ],
-    "explanation": "1. Không thể kiểm thử vét cạn vì số lượng đầu vào, trạng thái và đường đi thực thi là cực lớn hoặc vô hạn.\n2. Bộ test case chỉ phản ánh hiểu biết hiện tại và bản đặc tả có thể chưa đầy đủ. Khi tất cả test case pass, ta chỉ kết luận bộ test đó chưa phát hiện thêm lỗi.",
-    "isVerified": true,
-    "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
-    "sourceNote": "Detected from marked correct answer in exam file."
-  },
-  "exam_software_engineering_cnpm_on_tap_2026_1_q105": {
-    "id": "sol_exam_software_engineering_cnpm_on_tap_2026_1_q105",
-    "questionId": "exam_software_engineering_cnpm_on_tap_2026_1_q105",
-    "correctOptionIds": [],
-    "acceptedTextAnswers": [
-      "Dựa vào độ rõ ràng của yêu cầu, mức độ rủi ro, quy mô dự án, sự tham gia của khách hàng và ràng buộc thời gian/ngân sách/công nghệ."
-    ],
-    "explanation": "1. Độ rõ ràng và ổn định của yêu cầu (rõ ràng -> Thác nước/Chữ V; mơ hồ/hay đổi -> Agile/Scrum/Prototype).\n2. Mức độ rủi ro và quy mô dự án (rủi ro cao -> Spiral; cần giao nhanh -> RAD/Incremental/Agile).\n3. Sự tham gia của khách hàng (phản hồi liên tục -> Agile; chỉ chốt đầu kỳ -> Thác nước).\n4. Ràng buộc về thời gian, ngân sách và công nghệ sẵn có.",
-    "isVerified": true,
-    "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-26T09:16:37.689Z",
+    "verifiedAt": "2026-12-26T13:42:36.016Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_20222_q1": {
