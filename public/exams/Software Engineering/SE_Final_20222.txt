@@ -1,8 +1,8 @@
 Câu 1: Lựa chọn nào dưới đây để chỉ một yêu cầu chức năng của hệ thống? (Select one)
 a. Khả năng bảo trì được
 b. Tính khả chuyển của hệ thống
-c. Không lựa chọn nào đúng
-*** d. Tính đúng đắn của hệ thống [ĐÁP ÁN ĐÚNG] ***
+*** c. Không lựa chọn nào đúng [ĐÁP ÁN ĐÚNG] ***
+d. Tính đúng đắn của hệ thống
 
 Câu 2: Chọn phát biểu đúng nhất của Kho dữ liệu trong mô hình hướng luồng dữ liệu DFD (Select one)
 a. Là tiền đề để xây dựng các thực thể dữ liệu khi PT Hệ thống về dữ liệu
@@ -103,7 +103,7 @@ d. Phần mềm làm việc dựa trên các quy trình và công cụ
 
 Câu 18: Trong những vấn đề sau, vấn đề nào không thuộc phạm vi quản trị dự án? (Select one)
 a. Lập kế hoạch dự án
-b. Tất cả các vấn đề liệt kê ở đây đều thuộc phạm vi quản trị dự án
+*** b. Tất cả các vấn đề liệt kê ở đây đều thuộc phạm vi quản trị dự án [ĐÁP ÁN ĐÚNG] ***
 c. Đảm bảo chất lượng
 d. Kiểm tra phạm vi
 
@@ -135,7 +135,7 @@ Câu 23: Khái niệm về thiết kế phần mềm: (Select one)
 a. Là các thiết kế tổng thể và thiết kế chi tiết
 b. Thiết kế chương trình, dữ liệu và giao diện
 c. Là 1 trong các giai đoạn của vòng đời phần mềm
-d. Là giai đoạn tiếp theo của PT nhằm xây dựng mô hình vật lý của PM về xử lý, dữ liệu, giao diện
+*** d. Là giai đoạn tiếp theo của PT nhằm xây dựng mô hình vật lý của PM về xử lý, dữ liệu, giao diện [ĐÁP ÁN ĐÚNG] ***
 
 Câu 24: Kiểm thử được thực hiện bằng cách xác thực mã nguồn được gọi là gì?. (Select one)
 *** a. Kiểm thử hộp trắng [ĐÁP ÁN ĐÚNG] ***
