@@ -96,10 +96,10 @@ c. Các chức năng mới có thể được thêm vào dự án ở các pha m
 *** d. Phân tích rủi ro quá nhiều mà đây là một hoạt động tương đối phức tạp [ĐÁP ÁN ĐÚNG] ***
 
 Câu 17: Lựa chọn nào sau đây đúng là một giá trị trong những Tuyên ngôn về Agile? (Select one)
-a. Đáp ứng sự thay đổi dựa trên tài liệu toàn diện
-b. Các cá nhân và tương tác giữa các cá nhân để tuân thủ kế hoạch
-c. Cộng tác với khách hàng trong quá trình đàm phán hợp
-d. Phần mềm làm việc dựa trên các quy trình và công cụ
+a. Đáp ứng sự thay đổi hơn là bám sát kế hoạch
+b. Các cá nhân và tương tác hơn là quy trình và công cụ
+*** c. Cộng tác với khách hàng hơn là đàm phán hợp đồng [ĐÁP ÁN ĐÚNG] ***
+d. Phần mềm chạy được hơn là tài liệu toàn diện
 
 Câu 18: Trong những vấn đề sau, vấn đề nào không thuộc phạm vi quản trị dự án? (Select one)
 a. Lập kế hoạch dự án
