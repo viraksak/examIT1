@@ -248,11 +248,11 @@
   display: none;
 }
 
-/* Clean print / Export PDF styling (preserves HD SVGs, PNGs, KaTeX & highlights) */
+/* Clean print / Export PDF styling (dense full-page A4 layout with HD SVGs, PNGs & KaTeX) */
 @media print {
   @page {
     size: A4;
-    margin: 12mm;
+    margin: 6mm 7mm;
   }
 
   html,
@@ -260,6 +260,8 @@
   .dark {
     background: #ffffff !important;
     color: #111111 !important;
+    font-size: 9.5pt !important;
+    line-height: 1.28 !important;
     --bg: #ffffff;
     --fg: #111111;
     --text: #111111;
@@ -283,21 +285,67 @@
     print-color-adjust: exact !important;
   }
 
-  main {
-    padding-bottom: 0 !important;
-  }
-
-  img,
-  svg {
+  main,
+  main > div {
+    padding: 0 !important;
+    margin: 0 !important;
     max-width: 100% !important;
-    break-inside: avoid !important;
-    page-break-inside: avoid !important;
+    width: 100% !important;
   }
 
   section[id^="exam-q-"] {
     break-inside: avoid !important;
     page-break-inside: avoid !important;
     border-bottom: 1px solid #d1d5db !important;
-    padding: 14px 0 !important;
+    padding: 6px 0 !important;
+    margin: 0 !important;
+  }
+
+  section[id^="exam-q-"] > * + * {
+    margin-top: 4px !important;
+  }
+
+  section[id^="exam-q-"] h2 {
+    font-size: 10pt !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+  }
+
+  section[id^="exam-q-"] p {
+    font-size: 8pt !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+  }
+
+  section[id^="exam-q-"] button {
+    padding: 2px 4px !important;
+    margin: 0 !important;
+    font-size: 9pt !important;
+    line-height: 1.25 !important;
+    gap: 6px !important;
+  }
+
+  section[id^="exam-q-"] .space-y-1\.5 > * + *,
+  section[id^="exam-q-"] .space-y-2 > * + *,
+  section[id^="exam-q-"] .space-y-3 > * + *,
+  section[id^="exam-q-"] .space-y-4 > * + * {
+    margin-top: 3px !important;
+  }
+
+  section[id^="exam-q-"] img,
+  section[id^="exam-q-"] svg {
+    max-width: 100% !important;
+    max-height: 185px !important;
+    width: auto !important;
+    height: auto !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  section[id^="exam-q-"] pre {
+    padding: 4px 8px !important;
+    margin: 3px 0 !important;
+    font-size: 8pt !important;
+    line-height: 1.25 !important;
   }
 }
