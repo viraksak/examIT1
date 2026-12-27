@@ -3,6 +3,8 @@ import {
   CheckCircle2,
   Clock,
   Copy,
+  Eye,
+  EyeOff,
   Flag,
   HelpCircle,
   Info,
@@ -45,6 +47,7 @@ export function PracticeSessionPage() {
   )
   const [confirmSubmitOpen, setConfirmSubmitOpen] = useState(false)
   const [copiedQuestionId, setCopiedQuestionId] = useState<string | null>(null)
+  const [showAllAnswers, setShowAllAnswers] = useState(false)
   const submittedRef = useRef(false)
 
   // Redirect if already completed
@@ -235,6 +238,25 @@ export function PracticeSessionPage() {
           </div>
 
           <div className="flex items-center gap-2">
+            {session.mode === 'practice' ? (
+              <Button
+                size="xs"
+                variant={showAllAnswers ? 'soft' : 'outline'}
+                onClick={() => setShowAllAnswers((prev) => !prev)}
+                aria-pressed={showAllAnswers}
+              >
+                {showAllAnswers ? (
+                  <>
+                    <EyeOff className="h-3.5 w-3.5" /> Hide Answers
+                  </>
+                ) : (
+                  <>
+                    <Eye className="h-3.5 w-3.5" /> Show All Answers
+                  </>
+                )}
+              </Button>
+            ) : null}
+
             <div
               className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border text-xs font-semibold ${
                 remainingSeconds !== null && remainingSeconds <= 120
@@ -285,12 +307,10 @@ export function PracticeSessionPage() {
             const typedAnswer = rec?.textAnswer ?? ''
             const isFlagged = Boolean(rec?.isFlagged)
             const isCheckedInPractice = session.mode === 'practice' && Boolean(rec?.isChecked)
+            const isRevealed = session.mode === 'practice' && (isCheckedInPractice || showAllAnswers)
 
             // Strictly protect answer keys in Exam Mode: NEVER read solutions during Exam Mode!
-            const practiceSolution =
-              session.mode === 'practice' && isCheckedInPractice
-                ? getSolutionForReview(q.id)
-                : undefined
+            const practiceSolution = isRevealed ? getSolutionForReview(q.id) : undefined
 
             const orderedOptions = getOrderedOptions(q)
 
@@ -407,7 +427,7 @@ export function PracticeSessionPage() {
                       )
 
                       let rowStyle = 'hover:bg-[var(--surface-subtle)]'
-                      if (isCheckedInPractice && practiceSolution) {
+                      if (isRevealed && practiceSolution) {
                         if (isCorrectOption) {
                           rowStyle = 'bg-[var(--success-soft)]/70'
                         } else if (isSelected && !isCorrectOption) {
@@ -446,10 +466,10 @@ export function PracticeSessionPage() {
                             <MathText text={opt.text} />
                           </div>
 
-                          {isCheckedInPractice && practiceSolution && isCorrectOption ? (
+                          {isRevealed && practiceSolution && isCorrectOption ? (
                             <CheckCircle2 className="h-5 w-5 text-[var(--success-strong)] shrink-0 mt-0.5" />
                           ) : null}
-                          {isCheckedInPractice && practiceSolution && isSelected && !isCorrectOption ? (
+                          {isRevealed && practiceSolution && isSelected && !isCorrectOption ? (
                             <XCircle className="h-5 w-5 text-[var(--danger-strong)] shrink-0 mt-0.5" />
                           ) : null}
                         </button>
@@ -459,7 +479,7 @@ export function PracticeSessionPage() {
                 )}
 
                 {/* Inline Check Answer button (Practice Mode only) */}
-                {session.mode === 'practice' && !isCheckedInPractice ? (
+                {session.mode === 'practice' && !isRevealed ? (
                   <div className="pt-1">
                     <button
                       type="button"
@@ -472,18 +492,22 @@ export function PracticeSessionPage() {
                 ) : null}
 
                 {/* Clean horizontal accent line under every question (matching reference image) */}
-                {session.mode === 'practice' && isCheckedInPractice ? (
+                {isRevealed ? (
                   <div
                     className={`border-t-[3px] border-b border-b-[var(--border)] bg-[var(--surface-subtle)]/60 px-4 py-3.5 space-y-3 ${
-                      rec?.isCorrect === true
+                      isCheckedInPractice && rec?.isCorrect === true
                         ? 'border-t-[var(--success)]'
-                        : rec?.isCorrect === false
+                        : isCheckedInPractice && rec?.isCorrect === false
                           ? 'border-t-[var(--danger)]'
                           : 'border-t-[var(--accent)]'
                     }`}
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      {rec?.isCorrect === true ? (
+                      {!isCheckedInPractice && showAllAnswers ? (
+                        <p className="text-sm font-semibold text-[var(--accent)] flex items-center gap-2">
+                          <Eye className="h-4 w-4 shrink-0" /> Answer revealed for review
+                        </p>
+                      ) : rec?.isCorrect === true ? (
                         <p className="text-sm font-semibold text-[var(--success-strong)] flex items-center gap-2">
                           <CheckCircle2 className="h-4 w-4 shrink-0" /> Answer submitted — Correct!
                         </p>
@@ -497,13 +521,15 @@ export function PracticeSessionPage() {
                         </p>
                       )}
 
-                      <button
-                        type="button"
-                        onClick={() => handleRetryPracticeQuestion(q, idx)}
-                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--muted)] hover:text-[var(--fg)] cursor-pointer transition-colors"
-                      >
-                        <RotateCcw className="h-3.5 w-3.5" /> Retry Question
-                      </button>
+                      {isCheckedInPractice ? (
+                        <button
+                          type="button"
+                          onClick={() => handleRetryPracticeQuestion(q, idx)}
+                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--muted)] hover:text-[var(--fg)] cursor-pointer transition-colors"
+                        >
+                          <RotateCcw className="h-3.5 w-3.5" /> Retry Question
+                        </button>
+                      ) : null}
                     </div>
 
                     {practiceSolution ? (
