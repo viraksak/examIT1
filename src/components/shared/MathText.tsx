@@ -132,7 +132,8 @@ function ExamImage({
         <img
           src={src}
           alt={alt}
-          loading="lazy"
+          loading="eager"
+          decoding="sync"
           onError={() => setFailed(true)}
           className="max-h-[260px] sm:max-h-[320px] max-w-full h-auto rounded-xl object-contain mx-auto"
         />
@@ -144,7 +145,7 @@ function ExamImage({
             e.stopPropagation()
             onZoom()
           }}
-          className="absolute top-3 right-3 h-8 w-8 rounded-xl bg-black/60 text-white flex items-center justify-center opacity-80 hover:opacity-100 transition-opacity cursor-pointer"
+          className="print:hidden absolute top-3 right-3 h-8 w-8 rounded-xl bg-black/60 text-white flex items-center justify-center opacity-80 hover:opacity-100 transition-opacity cursor-pointer"
         >
           <ZoomIn className="h-4 w-4" />
         </button>

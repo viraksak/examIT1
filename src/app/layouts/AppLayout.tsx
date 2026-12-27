@@ -34,7 +34,7 @@ export function AppLayout() {
   return (
     <div className="min-h-screen bg-[var(--bg)] text-[var(--fg)] flex flex-col lg:flex-row transition-colors duration-200">
       {/* Desktop Floating Vibrant Purple Pill Sidebar with Concave Cutout Active Tab */}
-      <div className="hidden lg:block shrink-0 pl-4 py-4">
+      <div className="hidden lg:block print:hidden shrink-0 pl-4 py-4">
         <aside
           aria-label="Main navigation"
           className="sticky top-4 h-[calc(100vh-2rem)] w-[76px] rounded-[34px] bg-[var(--nav-bg)] text-white flex flex-col items-center py-5 shadow-[var(--shadow-float)] z-30"
@@ -136,7 +136,7 @@ export function AppLayout() {
       </div>
 
       {/* Mobile Header */}
-      <header className="lg:hidden sticky top-0 z-30 h-15 bg-[var(--nav-bg)] text-white px-4 flex items-center justify-between shadow-[var(--shadow-soft)]">
+      <header className="lg:hidden print:hidden sticky top-0 z-30 h-15 bg-[var(--nav-bg)] text-white px-4 flex items-center justify-between shadow-[var(--shadow-soft)]">
         <Link to="/" className="flex items-center gap-2.5">
           <div className="h-9 w-9 rounded-full bg-[#0C0A14] border border-white/25 p-1 flex items-center justify-center overflow-hidden">
             <img
@@ -263,7 +263,7 @@ export function AppLayout() {
       {/* Main Content Area */}
       <div className="flex-1 min-w-0 flex flex-col">
         {/* Desktop Top Utility Bar */}
-        <header className="hidden lg:flex items-center justify-between gap-4 h-[74px] px-8 bg-[var(--bg)]/90 backdrop-blur border-b border-[var(--border)] sticky top-0 z-20">
+        <header className="hidden lg:flex print:hidden items-center justify-between gap-4 h-[74px] px-8 bg-[var(--bg)]/90 backdrop-blur border-b border-[var(--border)] sticky top-0 z-20">
           <div className="flex items-center gap-5 flex-1 min-w-0">
             <Link
               to="/"
@@ -347,7 +347,7 @@ export function AppLayout() {
 
       {/* Mobile Floating Bottom Navigation Pill */}
       <nav
-        className="lg:hidden fixed bottom-3 inset-x-3 z-30 h-15 rounded-full bg-[var(--nav-bg)] px-2 flex items-center justify-around shadow-[var(--shadow-float)]"
+        className="lg:hidden print:hidden fixed bottom-3 inset-x-3 z-30 h-15 rounded-full bg-[var(--nav-bg)] px-2 flex items-center justify-around shadow-[var(--shadow-float)]"
         aria-label="Mobile navigation"
       >
         {MAIN_NAV_ITEMS.slice(0, 5).map((item) => {

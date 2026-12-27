@@ -247,3 +247,57 @@
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
+/* Clean print / Export PDF styling (preserves HD SVGs, PNGs, KaTeX & highlights) */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  html,
+  body,
+  .dark {
+    background: #ffffff !important;
+    color: #111111 !important;
+    --bg: #ffffff;
+    --fg: #111111;
+    --text: #111111;
+    --panel: #ffffff;
+    --surface: #ffffff;
+    --surface-subtle: #f4f5f7;
+    --border: #d1d5db;
+    --muted: #4b5563;
+    --accent: #2f5e4e;
+    --accent-fg: #ffffff;
+    --primary: #2f5e4e;
+    --primary-strong: #1f4438;
+    --primary-soft: #e6f2ed;
+    --success: #166534;
+    --success-strong: #166534;
+    --success-soft: #dcfce7;
+    --danger: #991b1b;
+    --danger-strong: #991b1b;
+    --danger-soft: #fee2e2;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  main {
+    padding-bottom: 0 !important;
+  }
+
+  img,
+  svg {
+    max-width: 100% !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  section[id^="exam-q-"] {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    border-bottom: 1px solid #d1d5db !important;
+    padding: 14px 0 !important;
+  }
+}

@@ -9,6 +9,7 @@ import {
   HelpCircle,
   Info,
   Lightbulb,
+  Printer,
   RotateCcw,
   Send,
   XCircle,
@@ -195,6 +196,27 @@ export function PracticeSessionPage() {
     }
   }
 
+  const handleExportPdf = async () => {
+    const imgs = Array.from(document.querySelectorAll('section[id^="exam-q-"] img')) as HTMLImageElement[]
+    await Promise.all(
+      imgs.map(
+        (img) =>
+          new Promise<void>((resolve) => {
+            img.loading = 'eager'
+            if (img.complete) {
+              resolve()
+              return
+            }
+            const done = () => resolve()
+            img.addEventListener('load', done, { once: true })
+            img.addEventListener('error', done, { once: true })
+            window.setTimeout(done, 4000)
+          }),
+      ),
+    )
+    window.print()
+  }
+
   const handleJumpToQuestion = (idx: number) => {
     setCurrentIndex(idx)
     const el = document.getElementById(`exam-q-${idx}`)
@@ -226,7 +248,10 @@ export function PracticeSessionPage() {
   return (
     <div className="space-y-3 sm:space-y-4">
       {/* Compact Top Bar: Mode, Progress, Timer, Submit */}
-      <Card padding="none" className="px-3.5 py-2.5 sm:px-4 sm:py-3 space-y-2 sticky top-15 lg:top-[74px] z-10">
+      <Card
+        padding="none"
+        className="print:hidden px-3.5 py-2.5 sm:px-4 sm:py-3 space-y-2 sticky top-15 lg:top-[74px] z-10"
+      >
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 min-w-0">
             <Badge tone={session.mode === 'exam' ? 'warning' : 'primary'}>
@@ -237,7 +262,16 @@ export function PracticeSessionPage() {
             </h1>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              size="xs"
+              variant="outline"
+              onClick={() => void handleExportPdf()}
+              title="Export exam and images as PDF"
+            >
+              <Printer className="h-3.5 w-3.5" /> Export PDF
+            </Button>
+
             {session.mode === 'practice' ? (
               <Button
                 size="xs"
@@ -295,9 +329,18 @@ export function PracticeSessionPage() {
         </div>
       </Card>
 
+      {/* Print-only Exam Header */}
+      <div className="hidden print:block pb-3 mb-2 border-b-2 border-[#111111]">
+        <h1 className="text-xl font-bold text-[#111111]">{session.title}</h1>
+        <p className="text-xs text-[#4b5563] mt-1">
+          examIT1 · {totalQuestions} questions
+          {showAllAnswers ? ' · Answer Key & Explanations Included' : ''}
+        </p>
+      </div>
+
       {/* Main Split: Continuous Vertical Exam Sheet + Question Navigator */}
-      <div className="grid lg:grid-cols-12 gap-4 items-start">
-        <div className="lg:col-span-8 rounded-xl border border-[var(--border)] bg-[var(--panel)] min-w-0 shadow-[var(--shadow-soft)]">
+      <div className="grid lg:grid-cols-12 gap-4 items-start print:block">
+        <div className="lg:col-span-8 print:col-span-12 rounded-xl border border-[var(--border)] print:border-0 bg-[var(--panel)] min-w-0 shadow-[var(--shadow-soft)] print:shadow-none">
           {validQuestionIds.map((qId, idx) => {
             const q = questionMap.get(qId)
             if (!q) return null
@@ -327,7 +370,7 @@ export function PracticeSessionPage() {
                       Question #{idx + 1}
                     </h2>
 
-                    <div className="flex items-center gap-1">
+                    <div className="print:hidden flex items-center gap-1">
                       <Button
                         size="xs"
                         variant="ghost"
@@ -480,7 +523,7 @@ export function PracticeSessionPage() {
 
                 {/* Inline Check Answer button (Practice Mode only) */}
                 {session.mode === 'practice' && !isRevealed ? (
-                  <div className="pt-1">
+                  <div className="print:hidden pt-1">
                     <button
                       type="button"
                       onClick={() => handleCheckPracticeAnswer(q, idx)}
@@ -525,7 +568,7 @@ export function PracticeSessionPage() {
                         <button
                           type="button"
                           onClick={() => handleRetryPracticeQuestion(q, idx)}
-                          className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--muted)] hover:text-[var(--fg)] cursor-pointer transition-colors"
+                          className="print:hidden inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--muted)] hover:text-[var(--fg)] cursor-pointer transition-colors"
                         >
                           <RotateCcw className="h-3.5 w-3.5" /> Retry Question
                         </button>
@@ -573,7 +616,7 @@ export function PracticeSessionPage() {
           })}
 
           {/* Bottom Finish & Submit Footer */}
-          <div className="p-5 sm:p-7 flex flex-wrap items-center justify-between gap-3 bg-[var(--surface-subtle)]/40 rounded-b-xl">
+          <div className="print:hidden p-5 sm:p-7 flex flex-wrap items-center justify-between gap-3 bg-[var(--surface-subtle)]/40 rounded-b-xl">
             <span className="text-xs sm:text-sm text-[var(--muted)]">
               Answered <strong>{answeredCount}</strong> of <strong>{totalQuestions}</strong>{' '}
               questions
@@ -585,7 +628,7 @@ export function PracticeSessionPage() {
         </div>
 
         {/* Question Navigator (no inner scroll) */}
-        <Card padding="sm" className="lg:col-span-4 lg:sticky lg:top-[185px] space-y-3">
+        <Card padding="sm" className="print:hidden lg:col-span-4 lg:sticky lg:top-[185px] space-y-3">
           <h2 className="font-display font-semibold text-sm">Question Navigator</h2>
           <div className="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5">
             {validQuestionIds.map((qId, idx) => {
