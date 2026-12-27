@@ -461,23 +461,23 @@ export const GENERATED_EXAMS: Exam[] = [
     "semester": "Main",
     "examType": "Final",
     "description": "",
-    "processingStatus": "extracted",
+    "processingStatus": "verified",
     "isPublic": true,
     "isSample": false,
-    "questionCount": 7,
-    "verifiedCount": 1,
+    "questionCount": 64,
+    "verifiedCount": 64,
     "documents": [
       {
         "id": "doc_project_managment_qtda_ck_2023_2",
         "examId": "exam_project_managment_qtda_ck_2023_2",
         "fileName": "QTDA CK 2023.2.txt",
         "mimeType": "text/plain",
-        "fileSize": 37847,
+        "fileSize": 31212,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Project%20managment/QTDA%20CK%202023.2.txt",
-        "uploadedAt": "2026-12-24T10:10:39.166Z"
+        "uploadedAt": "2026-12-27T15:58:17.036Z"
       }
     ],
     "pages": [
@@ -485,11 +485,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_project_managment_qtda_ck_2023_2_p1",
         "documentId": "doc_project_managment_qtda_ck_2023_2",
         "pageNumber": 1,
-        "extractedText": "ĐỀ ÔN TẬP CUỐI KỲ – QUẢN TRỊ DỰ ÁN CNTT (20232)\n(Đã kiểm tra, tính toán lại các bài tập và đánh dấu đáp án đúng bằng *** [ĐÁP ÁN ĐÚNG] ***)\n\n======================================================================\nQuestion #9201be (Source: 1, 41)\nTrong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến.\nTuy nhiên, đoạn hội thoại ngắn sau đây cho thấy cách trình bày của bạn Thành Nam bị thiếu 2 yếu tố là gì?\n\nSếp: giao cho Thành Nam phụ trách phát triển tính năng Z1 và Z2.\nThành Nam: Oh. Thủy đang phụ trách có mỗi 1 tính năng X1. Em thì đang phụ trách cả 3 tính năng Y1, Y2, Y3. Vì vậy em bận hơn...\nSếp: (không thoải mái)\n\n- thiếu Describe\n- thiếu Express\n*** thiếu Specify [ĐÁP ÁN ĐÚNG] ***\n*** thiếu Consequences [ĐÁP ÁN ĐÚNG] ***\n(Giải thích: Nam đã mô tả tình hình (Describe) và giải thích mình bận hơn (Express), nhưng chưa đưa ra đề xuất cụ thể (Specify) và chưa phân tích hệ quả/ưu nhược điểm (Consequences).)\n\n----------------------------------------------------------------------\nQuestion #e0ba69 (Source: 6, 7, 22)\nTrong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến.\nTuy nhiên, đoạn hội thoại ngắn sau đây cho thấy cách trình bày của bạn Minh Đức bị thiếu 2 yếu tố là gì?\n\nSếp: Minh Đức làm ngay và luôn tính năng X1 và X2 mới.\nMinh Đức: \"Em bận quá. Sếp giao cho người khác đi. Em không làm đâu.\"\nSếp: (tức giận)\n\n- thiếu Describe\n*** thiếu Express [ĐÁP ÁN ĐÚNG] ***\n- thiếu Specify\n*** thiếu Consequences [ĐÁP ÁN ĐÚNG] ***\n(Giải thích: Đức đã mô tả trạng thái \"em bận quá\" (Describe) và nêu yêu cầu \"giao người khác\" (Specify), nhưng thiếu giải thích lý do/cảm xúc cụ thể (Express) và hệ quả (Consequences).)\n\n----------------------------------------------------------------------\nQuestion #e732b1 (Source: 70)\nTrong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến.\nTuy nhiên, đoạn hội thoại ngắn sau đây cho thấy một lỗi phổ biến mà bạn Chiến đã mắc phải. Bạn Chiến bị thiếu 2 yếu tố là gì?\n\nSếp: Nhiệm vụ phát triển sản phẩm X tôi giao cho cậu làm đến đâu rồi?\nChiến: Việc 1 và 2 em đã làm xong. Việc 3 đang kẹt vì thiếu tiền, thiếu nhân sự, kỹ thuật hiểm, vậy phải làm thế nào?\nSếp: Cậu chỉ có thể là thực thi công việc, chứ không thể trở thành người quản lý được.\n\n- thiếu Describe\n- thiếu Express\n*** thiếu Specify [ĐÁP ÁN ĐÚNG] ***\n*** thiếu Consequences [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #9e3756 / #906406 / #8376b3 (Source: 1, 4, 5, 60, 66, 67)\nCông ty TCIOS thực hiện một dự án IT có 3 module BACK-END, FRONT-END và IOT. Thời gian ước lượng cho mỗi hoạt động là như sau:\n1. Module BACK-END: O = 5 ngày, M = 7 ngày, P = 9 ngày.\n2. Module FRONT-END: O = 4 ngày, M = 6 ngày, P = 8 ngày.\n3. Module IOT: O = 3 ngày, M = 5 ngày, P = 7 ngày.\nBiết rằng chi phí lao động là 500000 vnđ mỗi ngày.\nHãy tính toán chi phí ước lượng của dự án này bằng phương pháp ước lượng 3 điểm (PERT). Lưu ý chỉ viết đáp án dạng số nguyên.\n\n*** Answer: 9000000 vnd [ĐÁP ÁN ĐÚNG] ***\n(Cách tính:\n- E_BE = (5 + 4*7 + 9) / 6 = 7 ngày\n- E_FE = (4 + 4*6 + 8) / 6 = 6 ngày\n- E_IOT = (3 + 4*5 + 7) / 6 = 5 ngày\n- Tổng thời gian = 7 + 6 + 5 = 18 ngày\n- Tổng chi phí = 18 * 500,000 = 9,000,000 vnđ)\n\n----------------------------------------------------------------------\nQuestion #4df115 (Source: 15, 19)\nCông ty TCIOS tính toán chi phí cho dự án web xephang.online. Họ xác định tình huống bình thường cần 200 triệu để làm sản phẩm. Với khung chi phí đó, TCIOS áp dụng phương pháp ước lượng chi phí 3 điểm (Three-point estimating) để tính toán tiếp:\n- Nếu may mắn dự án kế thừa được nhiều từ dự án trước, họ sẽ giảm được 50 triệu chi phí văn phòng và lương, và trích từ đó để tạo phần thưởng 30 triệu cho dev.\n- Nếu dự án bị muộn, họ phải chi trả thêm 80 triệu.\nHỏi chi phí dự án được xác định là bao nhiêu triệu? (Ví dụ điền 200)\n\n*** Answer: 210 [ĐÁP ÁN ĐÚNG] ***\n(Cách tính:\n- Chi phí bình thường (M) = 200 triệu\n- Chi phí lạc quan (O) = 200 - 50 + 30 = 180 triệu\n- Chi phí bi quan (P) = 200 + 80 = 280 triệu\n- Theo PERT (Beta distribution): E = (180 + 4*200 + 280) / 6 = 1260 / 6 = 210 triệu)\n\n----------------------------------------------------------------------\nQuestion #972158 (Source: 42, 64)\nCông ty TCIOS tính toán chi phí cho dự án web xephang.online. Họ xác định tình huống bình thường cần 180 triệu để làm sản phẩm. Với khung chi phí đó, TCIOS áp dụng phương pháp ước lượng chi phí 3 điểm (Three-point estimating) để tính toán tiếp:\n- Nếu may mắn dự án kế thừa được nhiều từ dự án trước, họ sẽ giảm được 40 triệu chi phí văn phòng và lương, và trích từ đó để tạo phần thưởng 30 triệu cho dev.\n- Nếu dự án bị muộn, họ phải chi trả thêm 70 triệu.\nHỏi chi phí dự án được xác định là bao nhiêu triệu? (Ví dụ điền 170)\n\n*** Answer: 190 [ĐÁP ÁN ĐÚNG] ***\n(Cách tính:\n- M = 180; O = 180 - 40 + 30 = 170; P = 180 + 70 = 250\n- E = (170 + 4*180 + 250) / 6 = 1140 / 6 = 190 triệu)\n\n----------------------------------------------------------------------\nQuestion #68d71d (Source: 14, 15)\nCông ty TCIOS đang thực hiện một dự án IT mới. Dự án này có kế hoạch hoàn thành trong vòng 8 tháng với tổng dự toán chi phí là 600 triệu vnđ. Sau 4 tháng, công ty đã chi tiêu 300 triệu vnd và hoàn thành được 40% tổng số công việc của dự án. Giả định rằng mọi đường chi phí, tiến độ đều tuyến tính. Vậy nếu tình trạng này tiếp tục duy trì thì:\n\n- Chi phí dự kiến khi kết thúc cả dự án sẽ vượt ngân sách ban đầu bao nhiêu triệu vnd?\n*** Answer: 150 [ĐÁP ÁN ĐÚNG] ***\n(Cách tính: BAC = 600, AC = 300, EV = 40% * 600 = 240. CPI = EV/AC = 240/300 = 0.8. EAC = BAC/CPI = 600/0.8 = 750 triệu. Vượt ngân sách = 750 - 600 = 150 triệu.)\n\n- Hoàn thành sớm/muộn so với kế hoạch ban đầu bao nhiêu tháng?\n*** Answer: 2 [ĐÁP ÁN ĐÚNG] ***\n(Cách tính: 4 tháng hoàn thành 40% => 100% mất 4 / 0.4 = 10 tháng. Muộn hơn kế hoạch = 10 - 8 = 2 tháng.)\n\n----------------------------------------------------------------------\nQuestion #e283ab (Source: 68)\nCông ty TCIOS đang thực hiện một dự án IT mới. Dự án này có kế hoạch hoàn thành trong vòng 7 tháng với tổng dự toán chi phí là 600 triệu vnd. Sau đúng 7 tháng, công ty chi tiêu 350 triệu vnd và hoàn thành được 70% tổng số công việc của dự án. Giả định rằng mọi đường chi phí, tiến độ đều tuyến tính. Vậy nếu tình trạng này tiếp tục duy trì thì:\n\n- Chi phí dự kiến khi kết thúc cả dự án sẽ tiết kiệm/thấp hơn so với ngân sách ban đầu bao nhiêu triệu vnd?\n*** Answer: 100 [ĐÁP ÁN ĐÚNG] ***\n(Cách tính: EAC = 350 / 0.7 = 500 triệu. Tiết kiệm = 600 - 500 = 100 triệu.)\n\n- Hoàn thành muộn hơn so với kế hoạch ban đầu bao nhiêu tháng?\n*** Answer: 3 [ĐÁP ÁN ĐÚNG] ***\n(Cách tính: 7 tháng hoàn thành 70% => 100% mất 10 tháng. Muộn hơn = 10 - 7 = 3 tháng.)\n\n----------------------------------------------------------------------\nQuestion #de8f12 (Source: 23, 30)\nCông ty TCIOS đã thu thập được bảng đánh giá KPI tốc độ lập trình của các thành viên như sau:\n- Kiên: Python 180 dòng/ngày, Java 150 dòng/ngày\n- Thành: Python 200 dòng/ngày, Java 50 dòng/ngày\n- Tiến: Python 120 dòng/ngày, Java 200 dòng/ngày\n- Thống kê lỗi bình quân: Python 4 lỗi/100 lệnh, Java 3 lỗi/100 lệnh\nVậy tất cả thành viên này cùng lập trình một dự án nào đó trong 30 ngày bằng ngôn ngữ Python thì ước lượng dự án này sẽ mắc bao nhiêu lỗi?\n\n*** Answer: 600 [ĐÁP ÁN ĐÚNG] ***\n(Cách tính: Tổng dòng lệnh/ngày Python = 180 + 200 + 120 = 500 dòng/ngày. Sau 30 ngày = 15,000 dòng. Số lỗi = 15,000 * 4 / 100 = 600 lỗi.)\n\n----------------------------------------------------------------------\nQuestion #389e15 (Source: 34, 39)\nCho bảng các công việc cần làm của một dự án (Critical path):\nA (2, —), B (3, A), C (4, A), D (2, B), E (5, C,D), F (2, B,C), G (1, D,E), H (2, F,G), I (2, H).\nHãy xác định số ngày làm việc của đường critical path?\n\n*** Answer: 16 [ĐÁP ÁN ĐÚNG] ***\n(Đường găng: A(2) -> C(4) -> E(5) -> G(1) -> H(2) -> I(2) = 16 ngày.)\n\n----------------------------------------------------------------------\nQuestion #e3498b (Source: 42, 70)\nCho bảng các công việc cần làm của một dự án (Critical path):\nA (2, —), B (4, A), C (1, A), D (1, A,B), E (3, C), F (3, D,E), End (—, C,F).\nHãy xác định số ngày làm việc của đường critical path?\n\n*** Answer: 10 [ĐÁP ÁN ĐÚNG] ***\n(Đường găng: A(2) -> B(4) -> D(1) -> F(3) = 10 ngày.)\n\n----------------------------------------------------------------------\nQuestion #abb56 / #a280a4 (Source: 2, 28, 44)\nHãy giải thích tại sao Ước lượng dự án ở giai đoạn sau của dự án - Thiết kế hệ thống/System Design - có độ chính xác cao, nhưng thường ít ảnh hưởng tới kinh phí toàn bộ dự án?\n\n- Vì nhằm tính toán các công việc kỹ thuật, không phải tính kinh phí dự án.\n- Vì người thực hiện là các lập trình viên, không phải người có chuyên môn về kinh tế.\n*** Vì cần nhiều nguồn lực để thực hiện, nên thường xảy ra khi hợp đồng dự án đã được thực hiện, giá trị hợp đồng đã xác định. [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #2799 (Source: 63)\nHãy giải thích tại sao Ước lượng dự án ở giai đoạn đầu của dự án (Giới thiệu công việc/Business Talk) lại có độ chính xác thấp, nhưng vẫn phải thực hiện?\n\n*** Vì thời gian chuẩn bị rất ngắn, mọi thông tin đều rất sơ lược [ĐÁP ÁN ĐÚNG] ***\n- Vì người thực hiện không phải thành viên chủ chốt\n- Vì giai đoạn đầu bàn về kinh doanh/business, không cần ước lượng\n\n----------------------------------------------------------------------\nQuestion #ea7094 (Source: 5, 19)\nMột cửa hàng bán quần áo đề nghị công ty TCIOS xây dựng cho họ website giới thiệu sản phẩm. Công ty nhận thấy rằng trước đây đã từng làm website quần áo với giá 74 triệu. Do ảnh hưởng Covid-19, TCIOS cân nhắc giảm giá rồi đề xuất chi phí cho dự án này là 68 triệu. Đây là kỹ thuật ước lượng nào?\n\n- Bottom-up / Ước lượng chi tiết từ dưới lên\n*** Analogous / Ước lượng tương tự [ĐÁP ÁN ĐÚNG] ***\n- Parametric / Ước lượng có tham số hiệu chỉnh\n- Three-point estimating / PERT / Ước lượng 3 điểm\n\n----------------------------------------------------------------------\nQuestion #9cb742 (Source: 71)\nMột cửa hàng bán máy tính đề nghị công ty TCIOS xây dựng cho họ website giới thiệu sản phẩm. Công ty TCIOS phân tích rất kỳ công từng tính năng, vẽ các loại sơ đồ UML rất chi tiết... rồi dựa vào đó tính toán giá thành sản phẩm cho chính xác và chặt chẽ. Cuối cùng TCIOS chốt lại giá trị hợp đồng là 96 triệu. Kỹ thuật ước lượng này là gì?\n\n*** Bottom-up / Ước lượng chi tiết từ dưới lên [ĐÁP ÁN ĐÚNG] ***\n- Analogous / Ước lượng tương tự\n- Parametric / Ước lượng có tham số hiệu chỉnh\n- Three-point estimating / PERT / Ước lượng 3 điểm\n\n----------------------------------------------------------------------\nQuestion #152664 (Source: 3, 18)\nCông ty TCIOS phát triển một phần mềm được đặt hàng dành riêng cho 1 khách hàng. Khi chuẩn bị hoàn thiện sản phẩm, TCIOS gửi phiên bản alpha1 cho khách hàng để đánh giá và dùng thử, khách hàng gửi về 50 lỗi. TCIOS sửa lỗi rồi lại gửi phần mềm phiên bản alpha2 cho khách hàng dùng thử, khách lại gửi về 46 lỗi.\nHỏi nguồn lực được sử dụng để khắc phục các lỗi nói trên thuộc về giai đoạn nào của quản lý dự án?\n\n*** Thực hiện [ĐÁP ÁN ĐÚNG] ***\n- Giám sát và Điều khiển\n- Khởi tạo dự án\n- Đóng\n- Lập kế hoạch\n\n----------------------------------------------------------------------\nQuestion #707764 (Source: 3, 26)\nLoại chi phí nào KHÔNG liên quan khi ước lượng chi phí phát triển sản phẩm phần mềm?\n\n- Chi phí máy móc thiết bị\n*** Chi phí quảng cáo tiếp thị [ĐÁP ÁN ĐÚNG] ***\n- Chi phí đào tạo kỹ năng liên quan cho các lập trình viên\n- Chi phí vận chuyển bàn giao sản phẩm\n\n----------------------------------------------------------------------\nQuestion #e07a55 / #763607 (Source: 12, 13, 20, 50, 58)\nCông ty TCIOS đã xây dựng được hệ thống nhận dạng ảnh CCCD, Thẻ sinh viên... \"Cứ trong 10000 ảnh, mà nhận dạng sai 2 bức ảnh thì chúng tôi sẽ bồi thường 20 triệu cho mỗi lần sai.\"\nBiên bản trên cho thấy TCIOS đang áp dụng kỹ thuật đối phó rủi ro nào?\n\n- Avoid / Tránh\n- Mitigate / Giảm\n*** Accept / Chấp nhận [ĐÁP ÁN ĐÚNG] ***\n- Transfer / Chuyển\n\n----------------------------------------------------------------------\nQuestion (Unlabeled Risk Response) (Source: 54)\nTriển khai 2 hệ thống đồng thời kiểu fail-over để sẵn sàng chuyển truy cập sang hệ thống dự phòng khi có sự cố. Đây là kỹ thuật đối phó rủi ro nào?\n\n- Transfer / Chuyển\n- Accept / Chấp nhận\n*** Mitigate / Giảm [ĐÁP ÁN ĐÚNG] ***\n- Avoid / Tránh\n\n----------------------------------------------------------------------\nQuestion #565fed (Source: 24)\n1. Bổ sung thêm 2 ngày tập huấn sử dụng phần mềm. Sự kiện này nghĩa là gì?\n  *** Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] ***\n  - Khách hàng đã thay đổi phạm vi sản phẩm\n2. Thực hiện bổ sung 300 testcase. Sự kiện này nghĩa là gì?\n  *** Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] ***\n  - Khách hàng đã thay đổi phạm vi sản phẩm\n\n----------------------------------------------------------------------\nQuestion #16d0fa / #3c755c (Source: 57, 61)\n1. Bổ sung thêm các báo cáo chi tiết về các lần kiểm thử, mô tả lỗi và cách giải quyết. Sự kiện này nghĩa là gì?\n  *** Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] ***\n  - Khách hàng đã thay đổi phạm vi sản phẩm\n2. Làm cho sản phẩm chạy đa nền tảng. Sự kiện này nghĩa là gì?\n  - Khách hàng đã thay đổi phạm vi quản lý dự án\n  *** Khách hàng đã thay đổi phạm vi sản phẩm [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #5f6be4 (Source: 10, 30)\nMột số người biết python, số còn lại biết java. Nhóm dự án quyết định: Lựa chọn ngôn ngữ java. Thành viên nào chưa biết thì tự học thêm. Đây là giải quyết mâu thuẫn kiểu nào?\n\n- Phục tùng\n- Tránh\n- Thỏa hiệp\n*** Cạnh tranh [ĐÁP ÁN ĐÚNG] *** (Hoặc Thỏa hiệp nếu xét theo ngữ cảnh buộc một phía theo; trong PMBOK ép buộc dùng 1 lựa chọn của 1 bên là Forcing/Cạnh tranh)\n- Pha trộn, hợp tác\n\n----------------------------------------------------------------------\nQuestion #746876 (Source: 62, 64)\nLớp lõi thuật toán viết bằng python, lớp vỏ giao diện viết bằng java để phù hợp về nhân sự. Đây là giải quyết mâu thuẫn kiểu nào?\n\n*** Pha trộn, hợp tác [ĐÁP ÁN ĐÚNG] ***\n- Cạnh tranh\n- Phục tùng\n- Tránh\n- Thỏa hiệp\n\n----------------------------------------------------------------------\nQuestion #c48335 & #c58189 (Source: 33, 36, 53, 65)\nSMART là viết tắt của các chữ cái nào?\n*** - S: Specific [ĐÁP ÁN ĐÚNG] ***\n*** - M: Measurable [ĐÁP ÁN ĐÚNG] ***\n*** - A: Attainable / Achievable [ĐÁP ÁN ĐÚNG] ***\n*** - R: Realistic / Relevant [ĐÁP ÁN ĐÚNG] ***\n*** - T: Time-bound [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #1497 (Source: 2, 31)\nYếu tố cơ hội trong dự án là (SWOT - Opportunities - yếu tố BÊN NGOÀI tích cực):\n\n*** Chưa ai cung cấp sản phẩm hay dịch vụ cụ thể này ra thị trường [ĐÁP ÁN ĐÚNG] ***\n*** Ít đối thủ cạnh tranh mạnh trong lĩnh vực [ĐÁP ÁN ĐÚNG] ***\n*** Nhu cầu mới nổi cho sản phẩm hoặc dịch vụ mà doanh nghiệp đã biết được [ĐÁP ÁN ĐÚNG] ***\n- Quản lý dự án giỏi, có khả năng tuyển người trong thời gian ngắn (Strengths - bên trong)\n- Lượng khách hàng trung thành tạo tiền đề cho sự mở rộng và phát triển (Strengths - bên trong)\n\n----------------------------------------------------------------------\nQuestion #c86462 (Source: 49, 67)\nYếu tố điểm mạnh trong dự án là (SWOT - Strengths - yếu tố BÊN TRONG tích cực):\n\n*** Những việc doanh nghiệp bạn làm tốt [ĐÁP ÁN ĐÚNG] ***\n*** Những tố chất khiến bạn nổi bật hơn đối thủ [ĐÁP ÁN ĐÚNG] ***\n*** Nguồn lực nội bộ như kỹ năng nghề nghiệp, kiến thức chuyên môn [ĐÁP ÁN ĐÚNG] ***\n*** Các tài sản hữu hình như máy móc, thiết bị tiên tiến [ĐÁP ÁN ĐÚNG] ***\n*** Các tài sản vô hình như kỹ thuật độc quyền, bằng phát minh, sáng chế [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #fd5bcf (Source: 56)\nYếu tố điểm yếu trong dự án là (SWOT - Weaknesses - yếu tố BÊN TRONG tiêu cực):\n\n*** Những khía cạnh hay chuyên môn doanh nghiệp làm chưa tốt [ĐÁP ÁN ĐÚNG] ***\n*** Những việc đối thủ làm tốt hơn bạn [ĐÁP ÁN ĐÚNG] ***\n*** Những nguồn lực bị giới hạn so với đối thủ [ĐÁP ÁN ĐÚNG] ***\n*** Những yếu điểm trong nội bộ [ĐÁP ÁN ĐÚNG] ***\n*** Những điểm cần cải thiện của đội ngũ [ĐÁP ÁN ĐÚNG] ***\n- Những điều khoản hợp đồng mua bán chưa rõ ràng (Rủi ro/Threats)\n\n----------------------------------------------------------------------\nQuestion #6da782 (Source: 28, 35)\nYếu tố nguy cơ trong dự án là (SWOT - Threats - yếu tố BÊN NGOÀI tiêu cực):\n\n*** Có những đối thủ mạnh, đối thủ mới nổi [ĐÁP ÁN ĐÚNG] ***\n*** Nhu cầu mới nổi cho sản phẩm hoặc dịch vụ nhưng không nắm bắt [ĐÁP ÁN ĐÚNG] ***\n- Nguồn lực hữu hạn khó đảm bảo thực thi dự án (Weakness)\n- Nguy cơ thiếu vốn (Weakness/Risk nội bộ)\n*** Khả năng chấp nhận sản phẩm của dự án trong thị trường [ĐÁP ÁN ĐÚNG] ***\n- Khả năng về trình độ kỹ thuật, khoa học công nghệ để đảm bảo chất lượng của sản phẩm\n*** Sản phẩm có thể lỗi thời trước khi ra thị trường [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #d55 / #a8b582 (Source: 3, 29, 31, 68)\nKhởi tạo dự án:\n*** Là quy trình đầu tiên trong dự án [ĐÁP ÁN ĐÚNG] ***\n*** Cần xác định mục đích của dự án [ĐÁP ÁN ĐÚNG] ***\n*** Cần xác định tuyên ngôn của dự án [ĐÁP ÁN ĐÚNG] ***\n*** Có sự giao tiếp giữa các bên liên quan trong dự án [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #56 (Source: 29, 31, 32)\nKhởi tạo dự án là tiến trình để dự án được xét duyệt có đầu vào là:\n*** Quy trình nghiệp vụ [ĐÁP ÁN ĐÚNG] ***\n*** Môi trường doanh nghiệp [ĐÁP ÁN ĐÚNG] ***\n*** Điều kiện làm việc [ĐÁP ÁN ĐÚNG] ***\n*** Quy trình tổ chức [ĐÁP ÁN ĐÚNG] ***\n- Công cụ, kĩ thuật\n\n----------------------------------------------------------------------\nQuestion #34fd07 / #2c3703 (Source: 35, 39, 43)\nKhởi tạo dự án:\n*** Thực hiện việc định nghĩa một dự án mới hoặc một phát sinh (hoặc trộn lẫn) mới của một dự án có sẵn [ĐÁP ÁN ĐÚNG] ***\n*** Cần xác định yêu cầu dự án [ĐÁP ÁN ĐÚNG] ***\n*** Cần xác định mức độ ưu tiên của dự án [ĐÁP ÁN ĐÚNG] ***\n*** Phân tích các yêu cầu đầu tư [ĐÁP ÁN ĐÚNG] ***\n*** Phân công trách nhiệm cho các bộ phận thực hiện [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #d26b8c / #8689e1 (Source: 6, 38, 56)\nLập kế hoạch dự án:\n*** Thiết lập phạm vi công việc của dự án [ĐÁP ÁN ĐÚNG] ***\n*** Cần xác định yêu cầu dự án [ĐÁP ÁN ĐÚNG] ***\n- Điều chỉnh mục tiêu của dự án\n*** Xác định đường đi tới mục tiêu của dự án [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #a (Triển khai dự án) (Source: 48, 52)\nTriển khai dự án:\n*** Thực hiện hoàn thành các công việc [ĐÁP ÁN ĐÚNG] ***\n*** Mục đích đảm bảo các yêu cầu của dự án [ĐÁP ÁN ĐÚNG] ***\n*** Cần có việc giám sát và kiểm soát trong quá trình triển khai [ĐÁP ÁN ĐÚNG] ***\n*** Triển khai dự án cần rà soát và điều chỉnh lại tiến độ [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #6 (Source: 17, 29, 32)\nDự án có đặc điểm nào sau đây:\n*** Có tính tạm thời [ĐÁP ÁN ĐÚNG] ***\n*** Tạo ra một sản phẩm hoặc dịch vụ hoặc kết quả [ĐÁP ÁN ĐÚNG] ***\n*** Có tính đơn nhất [ĐÁP ÁN ĐÚNG] ***\n- Các dự án khác nhau có mục đích và phạm vi khác nhau\n\n----------------------------------------------------------------------\nQuestion #200008 (Source: 57)\nCác dự án khác nhau có thể vì lý do nào:\n*** Người thực hiện mới [ĐÁP ÁN ĐÚNG] ***\n*** Thời gian bắt đầu và kết thúc khác nhau [ĐÁP ÁN ĐÚNG] ***\n*** Có mục đích và hoạt động khác nhau [ĐÁP ÁN ĐÚNG] ***\n*** Có sản phẩm mới [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #329874 (Source: 9, 37)\nTiểu dự án và dự án có những đặc điểm nào:\n*** Đều có mục tiêu và kết quả đầu ra [ĐÁP ÁN ĐÚNG] ***\n*** Đều có phạm vi, nguồn nhân lực [ĐÁP ÁN ĐÚNG] ***\n*** Đều có lịch trình, chi phí [ĐÁP ÁN ĐÚNG] ***\n- Ước lượng rủi ro sẽ được thực hiện ở tiểu dự án, phân tích rủi ro sẽ được thực hiện ở dự án\n\n----------------------------------------------------------------------\nQuestion #ecf0cc (Source: 9, 23)\nLựa chọn mục tiêu của dự án dựa trên yếu tố (SWOT):\n*** Điểm mạnh cần được sử dụng làm nền tảng [ĐÁP ÁN ĐÚNG] ***\n*** Điểm yếu cần được sửa chữa, thay thế hoặc chấm dứt [ĐÁP ÁN ĐÚNG] ***\n*** Các cơ hội cần được tận dụng, ưu tiên và nắm bắt kịp thời [ĐÁP ÁN ĐÚNG] ***\n*** Các nguy cơ cần được lên phương án giải quyết [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #20aca3 (Source: 7, 22, 36)\nTuyên ngôn dự án bao gồm:\n*** Mục đích [ĐÁP ÁN ĐÚNG] ***\n*** Các mục tiêu cụ thể [ĐÁP ÁN ĐÚNG] ***\n*** Các yêu cầu [ĐÁP ÁN ĐÚNG] ***\n*** Các mốc thời gian [ĐÁP ÁN ĐÚNG] ***\n- Bản kế hoạch\n\n----------------------------------------------------------------------\nQuestion #7696fa / #d9cedc (Source: 12, 13, 33, 66, 69)\nCác mục tiêu của dự án:\n*** Được xác định và viết rõ ràng trong tuyên ngôn dự án [ĐÁP ÁN ĐÚNG] ***\n*** Các mục tiêu có sự hỗ trợ lẫn nhau [ĐÁP ÁN ĐÚNG] ***\n*** Mục tiêu là cụ thể và phải thực hiện được [ĐÁP ÁN ĐÚNG] ***\n*** Có mốc thời gian cụ thể [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #527400 / #00a5e5 (Source: 17, 27, 53)\nQuản lý dự án giúp cho việc:\n- Xây dựng một nhóm thực hiện và một đội thực hiện dự án.\n- Xác định và đánh giá yêu cầu.\n*** Xây dựng các cấu trúc phân chia công việc [ĐÁP ÁN ĐÚNG] ***\n*** Lập dự toán dự án và tiến độ dự án. [ĐÁP ÁN ĐÚNG] ***\n*** Tạo ra kế hoạch dự án. [ĐÁP ÁN ĐÚNG] ***\n*** Quản lý kiểm soát thay đổi của dự án. [ĐÁP ÁN ĐÚNG] ***\n- Hoàn thành dự án với chiến lược chặt chẽ.\n\n----------------------------------------------------------------------\nQuestion #5e2955 / #998200 (Source: 14, 38, 63)\nChọn phát biểu đúng về quản lý dự án:\n*** Người quản lý dự án là trung tâm kết nối [ĐÁP ÁN ĐÚNG] ***\n*** Quản lý dự án là một công việc toàn thời gian [ĐÁP ÁN ĐÚNG] ***\n*** Người quản lý dự án phải biết về vòng đời dự án [ĐÁP ÁN ĐÚNG] ***\n- Vai trò của người quản lý dự án trong việc thực hiện dự án trong các giai đoạn vòng đời là khác nhau\n- Người lãnh đạo thay người quản lý phải nhận ra sự phức tạp của môi trường\n*** Các dự án thất bại chủ yếu đến từ nguyên nhân quản lý [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #194361 / #611d87 (Source: 8, 20, 46)\nNgười quản lý dự án cần:\n*** Giữ đúng kế hoạch [ĐÁP ÁN ĐÚNG] ***\n*** Bắt buộc hoàn thành sản phẩm trong phạm vi ngân sách [ĐÁP ÁN ĐÚNG] ***\n*** Đáp ứng yêu cầu của khách hàng [ĐÁP ÁN ĐÚNG] ***\n- Tập trung vào chất lượng của sản phẩm\n- Chú trọng đến kết quả kinh doanh sản phẩm\n\n----------------------------------------------------------------------\nQuestion #7bcd45 (Source: 6, 47)\nKỹ năng lãnh đạo là:\n*** Đưa ra mục tiêu và tập hợp các cá nhân để hoàn thành mục tiêu đó [ĐÁP ÁN ĐÚNG] ***\n*** Tìm ra những nhân tố đặc thù [ĐÁP ÁN ĐÚNG] ***\n*** Định hướng về tương lai [ĐÁP ÁN ĐÚNG] ***\n*** Hợp nhất các thành viên [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #eafbee (Source: 11, 24)\nKỹ năng quản lý là:\n*** Hiểu và kiểm soát các thành viên [ĐÁP ÁN ĐÚNG] ***\n*** Quản lý thành viên và nhiệm vụ cần thực hiện [ĐÁP ÁN ĐÚNG] ***\n*** Tuân theo các bước \"Plan-Do-Check-Act\" [ĐÁP ÁN ĐÚNG] ***\n- Tìm ra đặc trưng ở các thành viên và khai thác chúng\n\n----------------------------------------------------------------------\nQuestion #3c1c49 / #63c1c4 (Source: 10, 40, 45)\nPhát biểu nào là đúng về người lãnh đạo và người quản lý:\n*** Người lãnh đạo hướng về tương lai còn người quản lý hướng về hiện tại [ĐÁP ÁN ĐÚNG] ***\n*** Người lãnh đạo chú trọng đến tầm nhìn còn người quản lý chú trọng về phần hỗ trợ [ĐÁP ÁN ĐÚNG] ***\n*** Lãnh đạo là sáng tạo, truyền cảm hứng còn quản lý là phân tích và gỡ rối [ĐÁP ÁN ĐÚNG] ***\n- Lãnh đạo cần tư duy có cấu trúc, quản lý cần có tư duy tiến bộ\n\n----------------------------------------------------------------------\nQuestion #d5bf3b / #bf3bfd (Source: 47, 51, 53)\nCác nhân tố được vận dụng trong quản lý:\n*** Là chân lý và kết quả thông qua kinh nghiệm và học tập [ĐÁP ÁN ĐÚNG] ***\n*** Được đo lường kĩ năng bằng hành động [ĐÁP ÁN ĐÚNG] ***\n- Là tài năng dựa trên bản năng và hành vi\n*** Giúp nhận biết các rủi ro để có cách hành xử phù hợp [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #e37718 (Source: 8, 16, 20)\nSự phân lớp của thành công theo mức độ từ cao xuống thấp:\n*** Thành công về cơ hội phát triển - Thành công về kinh tế, lợi nhuận - Thành công về kinh nghiệm, tri thức - Thành công về chất lượng, giá thành và chuyển giao [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #865599 (Source: 65)\nThành công của dự án và các bên liên quan:\n*** Đáp ứng nhu cầu của các bên liên quan [ĐÁP ÁN ĐÚNG] ***\n*** Đáp ứng các kỳ vọng của các bên liên quan trong phạm vi, chi phí, thời gian và chất lượng [ĐÁP ÁN ĐÚNG] ***\n*** Đạt được mục tiêu trong thời gian và ngân sách được phân bổ để làm hài lòng tất cả các bên liên quan [ĐÁP ÁN ĐÚNG] ***\n- Đáp ứng các yêu cầu đã xác định lẫn các yêu cầu chưa xác định của dự án\n\n----------------------------------------------------------------------\nQuestion #2a9ee5 / #e52a9e (Source: 16, 25, 54)\nTrong 5 giai đoạn/tiến trình của quản lý dự án theo PMBOK, giai đoạn nào thường tiêu tốn nhiều ngân sách (tiền) nhất?\n*** Executing - Thực hiện [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #c25fda (Source: 25)\nTrong 5 giai đoạn/tiến trình của quản lý dự án theo PMBOK, giai đoạn nào có thời gian thực hiện lâu nhất?\n*** Monitoring and Controlling - Giám sát và Điều khiển [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #90b766 / #26770f (Source: 46, 61)\nTrong 5 giai đoạn tiến trình của quản lý dự án theo PMBOK, giai đoạn nào tiềm ẩn rủi ro nhiều nhất?\n*** Executing - Thực hiện [ĐÁP ÁN ĐÚNG] *** (Hoặc Initiation ở góc độ bất định cao nhất; trong bài tập PMBOK/đề thi, giai đoạn Thực hiện (Executing) tiêu tốn nguồn lực lớn nhất và rủi ro xảy ra nhiều nhất khi triển khai)\n\n----------------------------------------------------------------------\nQuestion #2a8a20 (Source: 37)\nKhẳng định nào sau đây là sai:\n*** Chương trình thường tạo ra một kết quả đầu ra và sau đó sẽ kết thúc [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #b05f6 / #1fe03b (Source: 45, 48, 52)\nKhẳng định nào sau đây là đúng:\n*** Chương trình (programme) là một nhóm các dự án [ĐÁP ÁN ĐÚNG] ***\n*** Các thành phần trong chương trình được quản lý theo cách phối hợp để thu được lợi ích lớn nhất [ĐÁP ÁN ĐÚNG] ***\n- Việc quản lý các thành phần trong chương trình có thể thực hiện riêng lẻ tùy theo phạm vi của chương trình\n*** Lợi ích và vấn đề kiểm soát là các vấn đề quan trọng đối với một chương trình [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #a0ef94 (Source: 40, 41)\nChọn phát biểu đúng về danh mục dự án:\n*** Tập hợp các dự án mà một tổ chức hoặc một nhóm các bên liên quan đang thực hiện [ĐÁP ÁN ĐÚNG] ***\n*** Trong danh mục, các dự án thường khác nhau về loại hình, độ phức tạp, chi phí, yêu cầu thời gian [ĐÁP ÁN ĐÚNG] ***\n- Mức độ rủi ro, mức độ ưu tiên của các dự án trong danh mục phụ thuộc chặt chẽ với nhau\n*** Có danh mục đầu tư có thể đang trong các giai đoạn bắt đầu, lập kế hoạch và thực hiện khác nhau ở các dự án khác nhau [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #a532c8 (Source: 18, 27)\nThông số nào được coi là Thước đo cho chất lượng của dự án?\n*** Số lỗi; Tỷ lệ lỗi [ĐÁP ÁN ĐÚNG] ***\n- Thời gian thực hiện dự án\n- Năng lực người tham gia, của lập trình viên\n- Số testcase; Độ phủ testcase\n\n----------------------------------------------------------------------\nQuestion #5914fc / #a9fc3c (Source: 51, 62)\nXác định các tác nhân và tổ chức ảnh hưởng:\n*** Cần đầu vào là tuyên ngôn dự án [ĐÁP ÁN ĐÚNG] ***\n*** Việc phân tích các tổ chức hoặc cá nhân có thể được thực hiện bởi các công cụ hoặc các chuyên gia [ĐÁP ÁN ĐÚNG] ***\n*** Đầu ra là chiến lược quản lý các đối tượng có ảnh hưởng đến dự án [ĐÁP ÁN ĐÚNG] ***\n- Các nhân tố ảnh hưởng đến dự án sẽ quyết định đến việc xây dựng đội ngũ dự án\n\n----------------------------------------------------------------------\nQuestion #b63f48 (Source: 69)\nCác bên liên quan (Project Stakeholders) của dự án:\n*** Là cá nhân, nhóm, tổ chức có ảnh hưởng hoặc bị ảnh hưởng bởi các quyết định, các hoạt động, đầu ra của dự án [ĐÁP ÁN ĐÚNG] ***\n*** Có thể có mục tiêu khác nhau nên có thể nảy sinh mâu thuẫn, thách thức [ĐÁP ÁN ĐÚNG] ***\n*** Cần được xác định nhu cầu và kì vọng [ĐÁP ÁN ĐÚNG] ***\n*** Có vai trò và trách nhiệm khác nhau [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #930f3d / #0cdb6b (Source: 55, 71)\nMô hình (Đầu vào - Công cụ và Kĩ thuật - Đầu ra) có:\n*** Đầu vào là danh sách các hành động [ĐÁP ÁN ĐÚNG] ***\n- Công cụ và Kĩ thuật để quyết định chuyên môn dựa trên việc ước lượng và phân tích\n- Đầu ra là thời lượng hành động\n*** Phạm vi yêu cầu được xác định trong quá trình cập nhật tài liệu ở đầu ra [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #4fd609 / #410609 (Source: 48, 49, 59)\nQuản lý dự án có các lĩnh vực:\n*** Quản lý hợp nhất [ĐÁP ÁN ĐÚNG] ***\n*** Quản lý phạm vi [ĐÁP ÁN ĐÚNG] ***\n*** Quản lý thời gian [ĐÁP ÁN ĐÚNG] ***\n*** Quản lý chi phí [ĐÁP ÁN ĐÚNG] ***\n*** Quản lý nguồn nhân lực [ĐÁP ÁN ĐÚNG] ***\n*** Quản lý giao tiếp [ĐÁP ÁN ĐÚNG] ***\n*** Quản lý rủi ro [ĐÁP ÁN ĐÚNG] ***\n*** Quản lý mua sắm [ĐÁP ÁN ĐÚNG] ***\n\n----------------------------------------------------------------------\nQuestion #8088de / #0c9808 (Source: 21, 26, 52)\nTrong số các cách đặt mục tiêu học tập sau, cách viết nào hiệu quả?\n- Cố gắng chăm chỉ hơn nữa\n*** Mỗi học kỳ không bị nợ quá 2 môn. [ĐÁP ÁN ĐÚNG] *** (Vì đây là mục tiêu duy nhất thỏa mãn tiêu chí SMART: cụ thể, đo lường được)\n- Nâng cao hiểu biết, học tập sâu rộng ở nhiều lĩnh vực\n- Dành thời gian học càng nhiều càng tốt\n\n----------------------------------------------------------------------\nQuestion #52fe71 (Source: 21, 26)\nNếu bị điểm kém ở môn học này, bạn nghĩ nguyên nhân là do đâu?\n*** Cũng phải. Mình chểnh mảng, học không cẩn thận môn này [ĐÁP ÁN ĐÚNG] *** (Câu hỏi phản ánh tư duy chịu trách nhiệm cá nhân/kiểm soát nội tại - Internal Locus of Control)\n- Môn này không phù hợp, không thích. Chỉ cần đạt/qua môn là ổn.\n- Đen quá. Ôn mà không trúng tủ\n- Lỗi là do giáo viên dạy nói kém. Chẳng hiểu gì cả."
+        "extractedText": "Câu 1: Trong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến. Đoạn hội thoại ngắn sau đây cho thấy cách trình bày của bạn Thành Nam bị thiếu 2 yếu tố là gì? (Sếp: giao cho Thành Nam phụ trách phát triển tính năng Z1 và Z2. Thành Nam: \"Oh. Thủy đang phụ trách có mỗi 1 tính năng X1. Em thì đang phụ trách cả 3 tính năng Y1, Y2, Y3. Vì vậy em bận hơn...\" Sếp: không thoải mái) (Select multiple)\na. thiếu Describe\nb. thiếu Express\n*** c. thiếu Specify [ĐÁP ÁN ĐÚNG] ***\n*** d. thiếu Consequences [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Nam đã mô tả tình hình (Describe) và giải thích mình bận hơn (Express), nhưng chưa đưa ra đề xuất cụ thể (Specify) và chưa phân tích hệ quả/ưu nhược điểm (Consequences).\n\nCâu 2: Trong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến. Đoạn hội thoại ngắn sau đây cho thấy cách trình bày của bạn Minh Đức bị thiếu 2 yếu tố là gì? (Sếp: Minh Đức làm ngay và luôn tính năng X1 và X2 mới. Minh Đức: \"Em bận quá. Sếp giao cho người khác đi. Em không làm đâu.\" Sếp: tức giận) (Select multiple)\na. thiếu Describe\n*** b. thiếu Express [ĐÁP ÁN ĐÚNG] ***\nc. thiếu Specify\n*** d. thiếu Consequences [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Đức đã mô tả trạng thái \"em bận quá\" (Describe) và nêu yêu cầu \"giao người khác\" (Specify), nhưng thiếu giải thích lý do/cảm xúc cụ thể (Express) và hệ quả (Consequences).\n\nCâu 3: Trong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến. Đoạn hội thoại ngắn sau đây cho thấy một lỗi phổ biến mà bạn Chiến đã mắc phải. Bạn Chiến bị thiếu 2 yếu tố là gì? (Sếp: Nhiệm vụ phát triển sản phẩm X tôi giao cho cậu làm đến đâu rồi? Chiến: \"Việc 1 và 2 em đã làm xong. Việc 3 đang kẹt vì thiếu tiền, thiếu nhân sự, kỹ thuật hiểm, vậy phải làm thế nào?\" Sếp: \"Cậu chỉ có thể là thực thi công việc, chứ không thể trở thành người quản lý được.\") (Select multiple)\na. thiếu Describe\nb. thiếu Express\n*** c. thiếu Specify [ĐÁP ÁN ĐÚNG] ***\n*** d. thiếu Consequences [ĐÁP ÁN ĐÚNG] ***\n\nCâu 4: Công ty TCIOS thực hiện một dự án IT có 3 module BACK-END (O = 5, M = 7, P = 9 ngày), FRONT-END (O = 4, M = 6, P = 8 ngày), và IOT (O = 3, M = 5, P = 7 ngày). Biết chi phí lao động là 500000 vnđ/ngày. Hãy tính toán chi phí ước lượng của dự án này bằng phương pháp ước lượng 3 điểm (PERT). (Chỉ viết đáp án dạng số nguyên) (Fill in the blank)\nFill: 9000000\nGiải thích: E_BE = (5 + 4*7 + 9)/6 = 7 ngày; E_FE = (4 + 4*6 + 8)/6 = 6 ngày; E_IOT = (3 + 4*5 + 7)/6 = 5 ngày. Tổng thời gian = 18 ngày. Tổng chi phí = 18 * 500,000 = 9,000,000 vnđ.\n\nCâu 5: Công ty TCIOS tính toán chi phí cho dự án web xephang.online. Tình huống bình thường cần 200 triệu. Nếu may mắn kế thừa được từ dự án trước, giảm được 50 triệu chi phí văn phòng/lương và trích tạo thưởng 30 triệu cho dev. Nếu dự án muộn, phải trả thêm 80 triệu. Hỏi chi phí dự án theo ước lượng 3 điểm là bao nhiêu triệu? (Fill in the blank)\nFill: 210\nGiải thích: M = 200; O = 200 - 50 + 30 = 180; P = 200 + 80 = 280. Theo PERT (Beta distribution): E = (180 + 4*200 + 280)/6 = 1260/6 = 210 triệu.\n\nCâu 6: Công ty TCIOS tính toán chi phí cho dự án web xephang.online. Tình huống bình thường cần 180 triệu. Nếu may mắn kế thừa được từ dự án trước, giảm được 40 triệu chi phí văn phòng/lương và trích tạo thưởng 30 triệu cho dev. Nếu dự án muộn, phải trả thêm 70 triệu. Hỏi chi phí dự án theo ước lượng 3 điểm là bao nhiêu triệu? (Fill in the blank)\nFill: 190\nGiải thích: M = 180; O = 180 - 40 + 30 = 170; P = 180 + 70 = 250. E = (170 + 4*180 + 250)/6 = 1140/6 = 190 triệu.\n\nCâu 7: Công ty TCIOS thực hiện dự án IT kế hoạch 8 tháng, dự toán 600 triệu vnđ. Sau 4 tháng, đã chi 300 triệu vnđ và hoàn thành 40% công việc (giả định tuyến tính). Hỏi chi phí dự kiến khi kết thúc cả dự án sẽ vượt ngân sách ban đầu bao nhiêu triệu vnđ? (Fill in the blank)\nFill: 150\nGiải thích: BAC = 600, AC = 300, EV = 40% * 600 = 240. CPI = EV/AC = 0.8. EAC = BAC/CPI = 600/0.8 = 750 triệu. Vượt ngân sách = 750 - 600 = 150 triệu.\n\nCâu 8: (Tiếp theo tình huống câu 7) Dự án kế hoạch 8 tháng, sau 4 tháng hoàn thành được 40% tổng công việc (giả định tuyến tính). Dự án sẽ hoàn thành muộn hơn so với kế hoạch ban đầu bao nhiêu tháng? (Fill in the blank)\nFill: 2\nGiải thích: 4 tháng hoàn thành 40% => 100% mất 4 / 0.4 = 10 tháng. Muộn hơn kế hoạch = 10 - 8 = 2 tháng.\n\nCâu 9: Công ty TCIOS thực hiện dự án IT kế hoạch 7 tháng, dự toán 600 triệu vnđ. Sau đúng 7 tháng, đã chi 350 triệu vnđ và hoàn thành 70% công việc (giả định tuyến tính). Chi phí dự kiến khi kết thúc cả dự án sẽ tiết kiệm/thấp hơn ngân sách ban đầu bao nhiêu triệu vnđ? (Fill in the blank)\nFill: 100\nGiải thích: EAC = 350 / 0.7 = 500 triệu. Tiết kiệm = 600 - 500 = 100 triệu.\n\nCâu 10: (Tiếp theo tình huống câu 9) Dự án kế hoạch 7 tháng, sau 7 tháng hoàn thành 70% công việc (giả định tuyến tính). Dự án sẽ hoàn thành muộn hơn so với kế hoạch ban đầu bao nhiêu tháng? (Fill in the blank)\nFill: 3\nGiải thích: 7 tháng hoàn thành 70% => 100% mất 10 tháng. Muộn hơn = 10 - 7 = 3 tháng.\n\nCâu 11: KPI tốc độ lập trình: Kiên (Python 180 dòng/ngày, Java 150), Thành (Python 200, Java 50), Tiến (Python 120, Java 200). Thống kê lỗi bình quân: Python 4 lỗi/100 lệnh, Java 3 lỗi/100 lệnh. Tất cả cùng lập trình trong 30 ngày bằng Python thì ước lượng dự án mắc bao nhiêu lỗi? (Fill in the blank)\nFill: 600\nGiải thích: Tổng dòng lệnh/ngày Python = 180 + 200 + 120 = 500 dòng/ngày. Sau 30 ngày = 15,000 dòng. Số lỗi = 15,000 * 4 / 100 = 600 lỗi.\n\nCâu 12: Cho bảng các công việc của một dự án: A (2, —), B (3, A), C (4, A), D (2, B), E (5, C,D), F (2, B,C), G (1, D,E), H (2, F,G), I (2, H). Hãy xác định số ngày làm việc của đường critical path? (Fill in the blank)\nFill: 16\nGiải thích: Đường găng: A(2) -> C(4) -> E(5) -> G(1) -> H(2) -> I(2) = 16 ngày.\n\nCâu 13: Cho bảng các công việc của một dự án: A (2, —), B (4, A), C (1, A), D (1, A,B), E (3, C), F (3, D,E), End (—, C,F). Hãy xác định số ngày làm việc của đường critical path? (Fill in the blank)\nFill: 10\nGiải thích: Đường găng: A(2) -> B(4) -> D(1) -> F(3) = 10 ngày.\n\nCâu 14: Hãy giải thích tại sao Ước lượng dự án ở giai đoạn sau của dự án - Thiết kế hệ thống/System Design - có độ chính xác cao, nhưng thường ít ảnh hưởng tới kinh phí toàn bộ dự án? (Select one)\na. Vì nhằm tính toán các công việc kỹ thuật, không phải tính kinh phí dự án.\nb. Vì người thực hiện là các lập trình viên, không phải người có chuyên môn về kinh tế.\n*** c. Vì cần nhiều nguồn lực để thực hiện, nên thường xảy ra khi hợp đồng dự án đã được thực hiện, giá trị hợp đồng đã xác định. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 15: Hãy giải thích tại sao Ước lượng dự án ở giai đoạn đầu của dự án (Giới thiệu công việc/Business Talk) lại có độ chính xác thấp, nhưng vẫn phải thực hiện? (Select one)\n*** a. Vì thời gian chuẩn bị rất ngắn, mọi thông tin đều rất sơ lược [ĐÁP ÁN ĐÚNG] ***\nb. Vì người thực hiện không phải thành viên chủ chốt\nc. Vì giai đoạn đầu bàn về kinh doanh/business, không cần ước lượng\n\nCâu 16: Một cửa hàng bán quần áo đề nghị công ty TCIOS xây dựng website giới thiệu sản phẩm. Công ty nhận thấy trước đây từng làm website quần áo giá 74 triệu. Do ảnh hưởng Covid-19, TCIOS giảm giá còn 68 triệu. Đây là kỹ thuật ước lượng nào? (Select one)\na. Bottom-up / Ước lượng chi tiết từ dưới lên\n*** b. Analogous / Ước lượng tương tự [ĐÁP ÁN ĐÚNG] ***\nc. Parametric / Ước lượng có tham số hiệu chỉnh\nd. Three-point estimating / PERT / Ước lượng 3 điểm\n\nCâu 17: Một cửa hàng bán máy tính đề nghị TCIOS xây dựng website giới thiệu sản phẩm. TCIOS phân tích rất kỳ công từng tính năng, vẽ sơ đồ UML chi tiết... rồi dựa vào đó tính giá thành và chốt 96 triệu. Kỹ thuật ước lượng này là gì? (Select one)\n*** a. Bottom-up / Ước lượng chi tiết từ dưới lên [ĐÁP ÁN ĐÚNG] ***\nb. Analogous / Ước lượng tương tự\nc. Parametric / Ước lượng có tham số hiệu chỉnh\nd. Three-point estimating / PERT / Ước lượng 3 điểm\n\nCâu 18: Khi chuẩn bị hoàn thiện sản phẩm, TCIOS gửi phiên bản alpha1 cho khách hàng đánh giá và nhận về 50 lỗi. Sửa lỗi xong gửi alpha2 lại nhận về 46 lỗi. Nguồn lực khắc phục các lỗi trên thuộc giai đoạn nào của quản lý dự án? (Select one)\n*** a. Thực hiện [ĐÁP ÁN ĐÚNG] ***\nb. Giám sát và Điều khiển\nc. Khởi tạo dự án\nd. Đóng\ne. Lập kế hoạch\n\nCâu 19: Loại chi phí nào KHÔNG liên quan khi ước lượng chi phí phát triển sản phẩm phần mềm? (Select one)\na. Chi phí máy móc thiết bị\n*** b. Chi phí quảng cáo tiếp thị [ĐÁP ÁN ĐÚNG] ***\nc. Chi phí đào tạo kỹ năng liên quan cho các lập trình viên\nd. Chi phí vận chuyển bàn giao sản phẩm\n\nCâu 20: TCIOS xây dựng hệ thống nhận dạng ảnh CCCD, Thẻ sinh viên với điều khoản: \"Cứ trong 10000 ảnh mà nhận dạng sai 2 bức ảnh thì chúng tôi sẽ bồi thường 20 triệu cho mỗi lần sai.\" TCIOS đang áp dụng kỹ thuật đối phó rủi ro nào? (Select one)\na. Avoid / Tránh\nb. Mitigate / Giảm\n*** c. Accept / Chấp nhận [ĐÁP ÁN ĐÚNG] ***\nd. Transfer / Chuyển\n\nCâu 21: Triển khai 2 hệ thống đồng thời kiểu fail-over để sẵn sàng chuyển truy cập sang hệ thống dự phòng khi có sự cố. Đây là kỹ thuật đối phó rủi ro nào? (Select one)\na. Transfer / Chuyển\nb. Accept / Chấp nhận\n*** c. Mitigate / Giảm [ĐÁP ÁN ĐÚNG] ***\nd. Avoid / Tránh\n\nCâu 22: Bổ sung thêm 2 ngày tập huấn sử dụng phần mềm và thực hiện bổ sung 300 testcase. Sự kiện này nghĩa là gì? (Select one)\n*** a. Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] ***\nb. Khách hàng đã thay đổi phạm vi sản phẩm\n\nCâu 23: Bổ sung thêm các báo cáo chi tiết về các lần kiểm thử, mô tả lỗi và cách giải quyết. Sự kiện này nghĩa là gì? (Select one)\n*** a. Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] ***\nb. Khách hàng đã thay đổi phạm vi sản phẩm\n\nCâu 24: Yêu cầu làm cho sản phẩm chạy đa nền tảng. Sự kiện này nghĩa là gì? (Select one)\na. Khách hàng đã thay đổi phạm vi quản lý dự án\n*** b. Khách hàng đã thay đổi phạm vi sản phẩm [ĐÁP ÁN ĐÚNG] ***\n\nCâu 25: Một số người biết python, số còn lại biết java. Nhóm dự án quyết định: Lựa chọn ngôn ngữ java, thành viên nào chưa biết thì tự học thêm. Đây là giải quyết mâu thuẫn kiểu nào? (Select one)\na. Phục tùng\nb. Tránh\nc. Thỏa hiệp\n*** d. Cạnh tranh [ĐÁP ÁN ĐÚNG] ***\ne. Pha trộn, hợp tác\nGiải thích: Trong PMBOK, việc áp đặt lựa chọn của một bên buộc bên còn lại làm theo là Forcing/Cạnh tranh.\n\nCâu 26: Lớp lõi thuật toán viết bằng python, lớp vỏ giao diện viết bằng java để phù hợp về nhân sự. Đây là giải quyết mâu thuẫn kiểu nào? (Select one)\n*** a. Pha trộn, hợp tác [ĐÁP ÁN ĐÚNG] ***\nb. Cạnh tranh\nc. Phục tùng\nd. Tránh\ne. Thỏa hiệp\n\nCâu 27: SMART là viết tắt của các chữ cái nào? (Select multiple)\n*** a. S: Specific [ĐÁP ÁN ĐÚNG] ***\n*** b. M: Measurable [ĐÁP ÁN ĐÚNG] ***\n*** c. A: Attainable / Achievable [ĐÁP ÁN ĐÚNG] ***\n*** d. R: Realistic / Relevant [ĐÁP ÁN ĐÚNG] ***\n*** e. T: Time-bound [ĐÁP ÁN ĐÚNG] ***\n\nCâu 28: Yếu tố cơ hội trong dự án là (SWOT - Opportunities - yếu tố BÊN NGOÀI tích cực): (Select multiple)\n*** a. Chưa ai cung cấp sản phẩm hay dịch vụ cụ thể này ra thị trường [ĐÁP ÁN ĐÚNG] ***\n*** b. Ít đối thủ cạnh tranh mạnh trong lĩnh vực [ĐÁP ÁN ĐÚNG] ***\n*** c. Nhu cầu mới nổi cho sản phẩm hoặc dịch vụ mà doanh nghiệp đã biết được [ĐÁP ÁN ĐÚNG] ***\nd. Quản lý dự án giỏi, có khả năng tuyển người trong thời gian ngắn\ne. Lượng khách hàng trung thành tạo tiền đề cho sự mở rộng và phát triển\n\nCâu 29: Yếu tố điểm mạnh trong dự án là (SWOT - Strengths - yếu tố BÊN TRONG tích cực): (Select multiple)\n*** a. Những việc doanh nghiệp bạn làm tốt [ĐÁP ÁN ĐÚNG] ***\n*** b. Những tố chất khiến bạn nổi bật hơn đối thủ [ĐÁP ÁN ĐÚNG] ***\n*** c. Nguồn lực nội bộ như kỹ năng nghề nghiệp, kiến thức chuyên môn [ĐÁP ÁN ĐÚNG] ***\n*** d. Các tài sản hữu hình như máy móc, thiết bị tiên tiến [ĐÁP ÁN ĐÚNG] ***\n*** e. Các tài sản vô hình như kỹ thuật độc quyền, bằng phát minh, sáng chế [ĐÁP ÁN ĐÚNG] ***\n\nCâu 30: Yếu tố điểm yếu trong dự án là (SWOT - Weaknesses - yếu tố BÊN TRONG tiêu cực): (Select multiple)\n*** a. Những khía cạnh hay chuyên môn doanh nghiệp làm chưa tốt [ĐÁP ÁN ĐÚNG] ***\n*** b. Những việc đối thủ làm tốt hơn bạn [ĐÁP ÁN ĐÚNG] ***\n*** c. Những nguồn lực bị giới hạn so với đối thủ [ĐÁP ÁN ĐÚNG] ***\n*** d. Những yếu điểm trong nội bộ [ĐÁP ÁN ĐÚNG] ***\n*** e. Những điểm cần cải thiện của đội ngũ [ĐÁP ÁN ĐÚNG] ***\nf. Những điều khoản hợp đồng mua bán chưa rõ ràng\n\nCâu 31: Yếu tố nguy cơ trong dự án là (SWOT - Threats - yếu tố BÊN NGOÀI tiêu cực): (Select multiple)\n*** a. Có những đối thủ mạnh, đối thủ mới nổi [ĐÁP ÁN ĐÚNG] ***\n*** b. Nhu cầu mới nổi cho sản phẩm hoặc dịch vụ nhưng không nắm bắt [ĐÁP ÁN ĐÚNG] ***\nc. Nguồn lực hữu hạn khó đảm bảo thực thi dự án\nd. Nguy cơ thiếu vốn\n*** e. Khả năng chấp nhận sản phẩm của dự án trong thị trường [ĐÁP ÁN ĐÚNG] ***\nf. Khả năng về trình độ kỹ thuật, khoa học công nghệ để đảm bảo chất lượng của sản phẩm\n*** g. Sản phẩm có thể lỗi thời trước khi ra thị trường [ĐÁP ÁN ĐÚNG] ***\n\nCâu 32: Khởi tạo dự án: (Select multiple)\n*** a. Là quy trình đầu tiên trong dự án [ĐÁP ÁN ĐÚNG] ***\n*** b. Cần xác định mục đích của dự án [ĐÁP ÁN ĐÚNG] ***\n*** c. Cần xác định tuyên ngôn của dự án [ĐÁP ÁN ĐÚNG] ***\n*** d. Có sự giao tiếp giữa các bên liên quan trong dự án [ĐÁP ÁN ĐÚNG] ***\n\nCâu 33: Khởi tạo dự án là tiến trình để dự án được xét duyệt có đầu vào là: (Select multiple)\n*** a. Quy trình nghiệp vụ [ĐÁP ÁN ĐÚNG] ***\n*** b. Môi trường doanh nghiệp [ĐÁP ÁN ĐÚNG] ***\n*** c. Điều kiện làm việc [ĐÁP ÁN ĐÚNG] ***\n*** d. Quy trình tổ chức [ĐÁP ÁN ĐÚNG] ***\ne. Công cụ, kĩ thuật\n\nCâu 34: Khởi tạo dự án (phát biểu mở rộng): (Select multiple)\n*** a. Thực hiện việc định nghĩa một dự án mới hoặc một phát sinh (hoặc trộn lẫn) mới của một dự án có sẵn [ĐÁP ÁN ĐÚNG] ***\n*** b. Cần xác định yêu cầu dự án [ĐÁP ÁN ĐÚNG] ***\n*** c. Cần xác định mức độ ưu tiên của dự án [ĐÁP ÁN ĐÚNG] ***\n*** d. Phân tích các yêu cầu đầu tư [ĐÁP ÁN ĐÚNG] ***\n*** e. Phân công trách nhiệm cho các bộ phận thực hiện [ĐÁP ÁN ĐÚNG] ***\n\nCâu 35: Lập kế hoạch dự án: (Select multiple)\n*** a. Thiết lập phạm vi công việc của dự án [ĐÁP ÁN ĐÚNG] ***\n*** b. Cần xác định yêu cầu dự án [ĐÁP ÁN ĐÚNG] ***\nc. Điều chỉnh mục tiêu của dự án\n*** d. Xác định đường đi tới mục tiêu của dự án [ĐÁP ÁN ĐÚNG] ***\n\nCâu 36: Triển khai dự án: (Select multiple)\n*** a. Thực hiện hoàn thành các công việc [ĐÁP ÁN ĐÚNG] ***\n*** b. Mục đích đảm bảo các yêu cầu của dự án [ĐÁP ÁN ĐÚNG] ***\n*** c. Cần có việc giám sát và kiểm soát trong quá trình triển khai [ĐÁP ÁN ĐÚNG] ***\n*** d. Triển khai dự án cần rà soát và điều chỉnh lại tiến độ [ĐÁP ÁN ĐÚNG] ***\n\nCâu 37: Dự án có đặc điểm nào sau đây: (Select multiple)\n*** a. Có tính tạm thời [ĐÁP ÁN ĐÚNG] ***\n*** b. Tạo ra một sản phẩm hoặc dịch vụ hoặc kết quả [ĐÁP ÁN ĐÚNG] ***\n*** c. Có tính đơn nhất [ĐÁP ÁN ĐÚNG] ***\nd. Các dự án khác nhau có mục đích và phạm vi khác nhau\n\nCâu 38: Các dự án khác nhau có thể vì lý do nào: (Select multiple)\n*** a. Người thực hiện mới [ĐÁP ÁN ĐÚNG] ***\n*** b. Thời gian bắt đầu và kết thúc khác nhau [ĐÁP ÁN ĐÚNG] ***\n*** c. Có mục đích và hoạt động khác nhau [ĐÁP ÁN ĐÚNG] ***\n*** d. Có sản phẩm mới [ĐÁP ÁN ĐÚNG] ***\n\nCâu 39: Tiểu dự án và dự án có những đặc điểm nào: (Select multiple)\n*** a. Đều có mục tiêu và kết quả đầu ra [ĐÁP ÁN ĐÚNG] ***\n*** b. Đều có phạm vi, nguồn nhân lực [ĐÁP ÁN ĐÚNG] ***\n*** c. Đều có lịch trình, chi phí [ĐÁP ÁN ĐÚNG] ***\nd. Ước lượng rủi ro sẽ được thực hiện ở tiểu dự án, phân tích rủi ro sẽ được thực hiện ở dự án\n\nCâu 40: Lựa chọn mục tiêu của dự án dựa trên yếu tố (SWOT): (Select multiple)\n*** a. Điểm mạnh cần được sử dụng làm nền tảng [ĐÁP ÁN ĐÚNG] ***\n*** b. Điểm yếu cần được sửa chữa, thay thế hoặc chấm dứt [ĐÁP ÁN ĐÚNG] ***\n*** c. Các cơ hội cần được tận dụng, ưu tiên và nắm bắt kịp thời [ĐÁP ÁN ĐÚNG] ***\n*** d. Các nguy cơ cần được lên phương án giải quyết [ĐÁP ÁN ĐÚNG] ***\n\nCâu 41: Tuyên ngôn dự án bao gồm: (Select multiple)\n*** a. Mục đích [ĐÁP ÁN ĐÚNG] ***\n*** b. Các mục tiêu cụ thể [ĐÁP ÁN ĐÚNG] ***\n*** c. Các yêu cầu [ĐÁP ÁN ĐÚNG] ***\n*** d. Các mốc thời gian [ĐÁP ÁN ĐÚNG] ***\ne. Bản kế hoạch\n\nCâu 42: Các mục tiêu của dự án: (Select multiple)\n*** a. Được xác định và viết rõ ràng trong tuyên ngôn dự án [ĐÁP ÁN ĐÚNG] ***\n*** b. Các mục tiêu có sự hỗ trợ lẫn nhau [ĐÁP ÁN ĐÚNG] ***\n*** c. Mục tiêu là cụ thể và phải thực hiện được [ĐÁP ÁN ĐÚNG] ***\n*** d. Có mốc thời gian cụ thể [ĐÁP ÁN ĐÚNG] ***\n\nCâu 43: Quản lý dự án giúp cho việc: (Select multiple)\na. Xây dựng một nhóm thực hiện và một đội thực hiện dự án.\nb. Xác định và đánh giá yêu cầu.\n*** c. Xây dựng các cấu trúc phân chia công việc [ĐÁP ÁN ĐÚNG] ***\n*** d. Lập dự toán dự án và tiến độ dự án. [ĐÁP ÁN ĐÚNG] ***\n*** e. Tạo ra kế hoạch dự án. [ĐÁP ÁN ĐÚNG] ***\n*** f. Quản lý kiểm soát thay đổi của dự án. [ĐÁP ÁN ĐÚNG] ***\ng. Hoàn thành dự án với chiến lược chặt chẽ.\n\nCâu 44: Chọn phát biểu đúng về quản lý dự án: (Select multiple)\n*** a. Người quản lý dự án là trung tâm kết nối [ĐÁP ÁN ĐÚNG] ***\n*** b. Quản lý dự án là một công việc toàn thời gian [ĐÁP ÁN ĐÚNG] ***\n*** c. Người quản lý dự án phải biết về vòng đời dự án [ĐÁP ÁN ĐÚNG] ***\nd. Vai trò của người quản lý dự án trong việc thực hiện dự án trong các giai đoạn vòng đời là khác nhau\ne. Người lãnh đạo thay người quản lý phải nhận ra sự phức tạp của môi trường\n*** f. Các dự án thất bại chủ yếu đến từ nguyên nhân quản lý [ĐÁP ÁN ĐÚNG] ***\n\nCâu 45: Người quản lý dự án cần: (Select multiple)\n*** a. Giữ đúng kế hoạch [ĐÁP ÁN ĐÚNG] ***\n*** b. Bắt buộc hoàn thành sản phẩm trong phạm vi ngân sách [ĐÁP ÁN ĐÚNG] ***\n*** c. Đáp ứng yêu cầu của khách hàng [ĐÁP ÁN ĐÚNG] ***\nd. Tập trung vào chất lượng của sản phẩm\ne. Chú trọng đến kết quả kinh doanh sản phẩm\n\nCâu 46: Kỹ năng lãnh đạo là: (Select multiple)\n*** a. Đưa ra mục tiêu và tập hợp các cá nhân để hoàn thành mục tiêu đó [ĐÁP ÁN ĐÚNG] ***\n*** b. Tìm ra những nhân tố đặc thù [ĐÁP ÁN ĐÚNG] ***\n*** c. Định hướng về tương lai [ĐÁP ÁN ĐÚNG] ***\n*** d. Hợp nhất các thành viên [ĐÁP ÁN ĐÚNG] ***\n\nCâu 47: Kỹ năng quản lý là: (Select multiple)\n*** a. Hiểu và kiểm soát các thành viên [ĐÁP ÁN ĐÚNG] ***\n*** b. Quản lý thành viên và nhiệm vụ cần thực hiện [ĐÁP ÁN ĐÚNG] ***\n*** c. Tuân theo các bước \"Plan-Do-Check-Act\" [ĐÁP ÁN ĐÚNG] ***\nd. Tìm ra đặc trưng ở các thành viên và khai thác chúng\n\nCâu 48: Phát biểu nào là đúng về người lãnh đạo và người quản lý: (Select multiple)\n*** a. Người lãnh đạo hướng về tương lai còn người quản lý hướng về hiện tại [ĐÁP ÁN ĐÚNG] ***\n*** b. Người lãnh đạo chú trọng đến tầm nhìn còn người quản lý chú trọng về phần hỗ trợ [ĐÁP ÁN ĐÚNG] ***\n*** c. Lãnh đạo là sáng tạo, truyền cảm hứng còn quản lý là phân tích và gỡ rối [ĐÁP ÁN ĐÚNG] ***\nd. Lãnh đạo cần tư duy có cấu trúc, quản lý cần có tư duy tiến bộ\n\nCâu 49: Các nhân tố được vận dụng trong quản lý: (Select multiple)\n*** a. Là chân lý và kết quả thông qua kinh nghiệm và học tập [ĐÁP ÁN ĐÚNG] ***\n*** b. Được đo lường kĩ năng bằng hành động [ĐÁP ÁN ĐÚNG] ***\nc. Là tài năng dựa trên bản năng và hành vi\n*** d. Giúp nhận biết các rủi ro để có cách hành xử phù hợp [ĐÁP ÁN ĐÚNG] ***\n\nCâu 50: Sự phân lớp của thành công theo mức độ từ cao xuống thấp là gì? (Fill in the blank)\nFill: Thành công về cơ hội phát triển - Thành công về kinh tế, lợi nhuận - Thành công về kinh nghiệm, tri thức - Thành công về chất lượng, giá thành và chuyển giao\n\nCâu 51: Thành công của dự án và các bên liên quan: (Select multiple)\n*** a. Đáp ứng nhu cầu của các bên liên quan [ĐÁP ÁN ĐÚNG] ***\n*** b. Đáp ứng các kỳ vọng của các bên liên quan trong phạm vi, chi phí, thời gian và chất lượng [ĐÁP ÁN ĐÚNG] ***\n*** c. Đạt được mục tiêu trong thời gian và ngân sách được phân bổ để làm hài lòng tất cả các bên liên quan [ĐÁP ÁN ĐÚNG] ***\nd. Đáp ứng các yêu cầu đã xác định lẫn các yêu cầu chưa xác định của dự án\n\nCâu 52: Trong 5 giai đoạn/tiến trình của quản lý dự án theo PMBOK, giai đoạn nào thường tiêu tốn nhiều ngân sách (tiền) nhất? (Select one)\n*** a. Executing - Thực hiện [ĐÁP ÁN ĐÚNG] ***\nb. Planning - Lập kế hoạch\nc. Monitoring and Controlling - Giám sát và Điều khiển\nd. Initiating - Khởi tạo\n\nCâu 53: Trong 5 giai đoạn/tiến trình của quản lý dự án theo PMBOK, giai đoạn nào có thời gian thực hiện lâu nhất? (Select one)\na. Executing - Thực hiện\n*** b. Monitoring and Controlling - Giám sát và Điều khiển [ĐÁP ÁN ĐÚNG] ***\nc. Planning - Lập kế hoạch\nd. Closing - Đóng dự án\n\nCâu 54: Trong 5 giai đoạn tiến trình của quản lý dự án theo PMBOK, giai đoạn nào tiềm ẩn rủi ro nhiều nhất? (Select one)\n*** a. Executing - Thực hiện [ĐÁP ÁN ĐÚNG] ***\nb. Planning - Lập kế hoạch\nc. Closing - Đóng dự án\nd. Initiating - Khởi tạo\nGiải thích: Ở góc độ triển khai thực tế và ngân hàng đề, giai đoạn Thực hiện (Executing) tiêu tốn nguồn lực lớn nhất và rủi ro xảy ra nhiều nhất.\n\nCâu 55: Khẳng định nào sau đây là sai về chương trình (programme)? (Select one)\n*** a. Chương trình thường tạo ra một kết quả đầu ra và sau đó sẽ kết thúc [ĐÁP ÁN ĐÚNG] ***\nb. Chương trình là một nhóm các dự án có liên quan\nc. Các thành phần trong chương trình được quản lý phối hợp\nd. Lợi ích và kiểm soát là vấn đề quan trọng của chương trình\n\nCâu 56: Khẳng định nào sau đây là đúng về chương trình (programme): (Select multiple)\n*** a. Chương trình (programme) là một nhóm các dự án [ĐÁP ÁN ĐÚNG] ***\n*** b. Các thành phần trong chương trình được quản lý theo cách phối hợp để thu được lợi ích lớn nhất [ĐÁP ÁN ĐÚNG] ***\nc. Việc quản lý các thành phần trong chương trình có thể thực hiện riêng lẻ tùy theo phạm vi của chương trình\n*** d. Lợi ích và vấn đề kiểm soát là các vấn đề quan trọng đối với một chương trình [ĐÁP ÁN ĐÚNG] ***\n\nCâu 57: Chọn phát biểu đúng về danh mục dự án: (Select multiple)\n*** a. Tập hợp các dự án mà một tổ chức hoặc một nhóm các bên liên quan đang thực hiện [ĐÁP ÁN ĐÚNG] ***\n*** b. Trong danh mục, các dự án thường khác nhau về loại hình, độ phức tạp, chi phí, yêu cầu thời gian [ĐÁP ÁN ĐÚNG] ***\nc. Mức độ rủi ro, mức độ ưu tiên của các dự án trong danh mục phụ thuộc chặt chẽ với nhau\n*** d. Có danh mục đầu tư có thể đang trong các giai đoạn bắt đầu, lập kế hoạch và thực hiện khác nhau ở các dự án khác nhau [ĐÁP ÁN ĐÚNG] ***\n\nCâu 58: Thông số nào được coi là Thước đo cho chất lượng của dự án? (Select one)\n*** a. Số lỗi; Tỷ lệ lỗi [ĐÁP ÁN ĐÚNG] ***\nb. Thời gian thực hiện dự án\nc. Năng lực người tham gia, của lập trình viên\nd. Số testcase; Độ phủ testcase\n\nCâu 59: Xác định các tác nhân và tổ chức ảnh hưởng: (Select multiple)\n*** a. Cần đầu vào là tuyên ngôn dự án [ĐÁP ÁN ĐÚNG] ***\n*** b. Việc phân tích các tổ chức hoặc cá nhân có thể được thực hiện bởi các công cụ hoặc các chuyên gia [ĐÁP ÁN ĐÚNG] ***\n*** c. Đầu ra là chiến lược quản lý các đối tượng có ảnh hưởng đến dự án [ĐÁP ÁN ĐÚNG] ***\nd. Các nhân tố ảnh hưởng đến dự án sẽ quyết định đến việc xây dựng đội ngũ dự án\n\nCâu 60: Các bên liên quan (Project Stakeholders) của dự án: (Select multiple)\n*** a. Là cá nhân, nhóm, tổ chức có ảnh hưởng hoặc bị ảnh hưởng bởi các quyết định, các hoạt động, đầu ra của dự án [ĐÁP ÁN ĐÚNG] ***\n*** b. Có thể có mục tiêu khác nhau nên có thể nảy sinh mâu thuẫn, thách thức [ĐÁP ÁN ĐÚNG] ***\n*** c. Cần được xác định nhu cầu và kì vọng [ĐÁP ÁN ĐÚNG] ***\n*** d. Có vai trò và trách nhiệm khác nhau [ĐÁP ÁN ĐÚNG] ***\n\nCâu 61: Mô hình (Đầu vào - Công cụ và Kĩ thuật - Đầu ra) có: (Select multiple)\n*** a. Đầu vào là danh sách các hành động [ĐÁP ÁN ĐÚNG] ***\nb. Công cụ và Kĩ thuật để quyết định chuyên môn dựa trên việc ước lượng và phân tích\nc. Đầu ra là thời lượng hành động\n*** d. Phạm vi yêu cầu được xác định trong quá trình cập nhật tài liệu ở đầu ra [ĐÁP ÁN ĐÚNG] ***\n\nCâu 62: Quản lý dự án có các lĩnh vực nào sau đây? (Select multiple)\n*** a. Quản lý hợp nhất [ĐÁP ÁN ĐÚNG] ***\n*** b. Quản lý phạm vi [ĐÁP ÁN ĐÚNG] ***\n*** c. Quản lý thời gian [ĐÁP ÁN ĐÚNG] ***\n*** d. Quản lý chi phí [ĐÁP ÁN ĐÚNG] ***\n*** e. Quản lý nguồn nhân lực [ĐÁP ÁN ĐÚNG] ***\n*** f. Quản lý giao tiếp [ĐÁP ÁN ĐÚNG] ***\n*** g. Quản lý rủi ro [ĐÁP ÁN ĐÚNG] ***\n*** h. Quản lý mua sắm [ĐÁP ÁN ĐÚNG] ***\n\nCâu 63: Trong số các cách đặt mục tiêu học tập sau, cách viết nào hiệu quả? (Select one)\na. Cố gắng chăm chỉ hơn nữa\n*** b. Mỗi học kỳ không bị nợ quá 2 môn. [ĐÁP ÁN ĐÚNG] ***\nc. Nâng cao hiểu biết, học tập sâu rộng ở nhiều lĩnh vực\nd. Dành thời gian học càng nhiều càng tốt\nGiải thích: Đây là mục tiêu duy nhất thỏa mãn tiêu chí SMART (cụ thể, đo lường được).\n\nCâu 64: Nếu bị điểm kém ở môn học này, bạn nghĩ nguyên nhân là do đâu? (Select one)\n*** a. Cũng phải. Mình chểnh mảng, học không cẩn thận môn này [ĐÁP ÁN ĐÚNG] ***\nb. Môn này không phù hợp, không thích. Chỉ cần đạt/qua môn là ổn.\nc. Đen quá. Ôn mà không trúng tủ\nd. Lỗi là do giáo viên dạy nói kém. Chẳng hiểu gì cả.\nGiải thích: Phản ánh tư duy chịu trách nhiệm cá nhân/kiểm soát nội tại (Internal Locus of Control)."
       }
     ],
-    "createdAt": "2026-12-24T10:10:39.166Z",
-    "updatedAt": "2026-12-24T10:10:39.166Z"
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1",
@@ -17778,105 +17778,2609 @@ export const GENERATED_QUESTIONS: Question[] = [
     "examId": "exam_project_managment_qtda_ck_2023_2",
     "documentId": "doc_project_managment_qtda_ck_2023_2",
     "questionNumber": 1,
-    "text": "Module BACK-END: O = 5 ngày, M = 7 ngày, P = 9 ngày.",
-    "type": "multiple_choice",
-    "options": [],
+    "text": "Trong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến. Đoạn hội thoại ngắn sau đây cho thấy cách trình bày của bạn Thành Nam bị thiếu 2 yếu tố là gì? (Sếp: giao cho Thành Nam phụ trách phát triển tính năng Z1 và Z2. Thành Nam: \"Oh. Thủy đang phụ trách có mỗi 1 tính năng X1. Em thì đang phụ trách cả 3 tính năng Y1, Y2, Y3. Vì vậy em bận hơn...\" Sếp: không thoải mái) (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q1_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q1",
+        "label": "A",
+        "text": "thiếu Describe",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q1_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q1",
+        "label": "B",
+        "text": "thiếu Express",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q1_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q1",
+        "label": "C",
+        "text": "thiếu Specify",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q1_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q1",
+        "label": "D",
+        "text": "thiếu Consequences",
+        "orderIndex": 3
+      }
+    ],
     "topics": [],
     "sourcePage": 1,
-    "verificationStatus": "unverified",
-    "hasAnswerKey": false,
-    "createdAt": "2026-12-24T10:10:39.166Z",
-    "updatedAt": "2026-12-24T10:10:39.166Z"
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
   },
   {
     "id": "exam_project_managment_qtda_ck_2023_2_q2",
     "examId": "exam_project_managment_qtda_ck_2023_2",
     "documentId": "doc_project_managment_qtda_ck_2023_2",
     "questionNumber": 2,
-    "text": "Module FRONT-END: O = 4 ngày, M = 6 ngày, P = 8 ngày.",
-    "type": "multiple_choice",
-    "options": [],
+    "text": "Trong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến. Đoạn hội thoại ngắn sau đây cho thấy cách trình bày của bạn Minh Đức bị thiếu 2 yếu tố là gì? (Sếp: Minh Đức làm ngay và luôn tính năng X1 và X2 mới. Minh Đức: \"Em bận quá. Sếp giao cho người khác đi. Em không làm đâu.\" Sếp: tức giận) (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q2_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q2",
+        "label": "A",
+        "text": "thiếu Describe",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q2_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q2",
+        "label": "B",
+        "text": "thiếu Express",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q2_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q2",
+        "label": "C",
+        "text": "thiếu Specify",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q2_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q2",
+        "label": "D",
+        "text": "thiếu Consequences",
+        "orderIndex": 3
+      }
+    ],
     "topics": [],
     "sourcePage": 1,
-    "verificationStatus": "unverified",
-    "hasAnswerKey": false,
-    "createdAt": "2026-12-24T10:10:39.166Z",
-    "updatedAt": "2026-12-24T10:10:39.166Z"
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
   },
   {
     "id": "exam_project_managment_qtda_ck_2023_2_q3",
     "examId": "exam_project_managment_qtda_ck_2023_2",
     "documentId": "doc_project_managment_qtda_ck_2023_2",
     "questionNumber": 3,
-    "text": "Module IOT: O = 3 ngày, M = 5 ngày, P = 7 ngày. Biết rằng chi phí lao động là 500000 vnđ mỗi ngày. Hãy tính toán chi phí ước lượng của dự án này bằng phương pháp ước lượng 3 điểm (PERT). Lưu ý chỉ viết đáp án dạng số nguyên. (Cách tính: - E_BE = (5 + 4*7 + 9) / 6 = 7 ngày - E_FE = (4 + 4*6 + 8) / 6 = 6 ngày - E_IOT = (3 + 4*5 + 7) / 6 = 5 ngày - Tổng thời gian = 7 + 6 + 5 = 18 ngày - Tổng chi phí = 18 * 500,000 = 9,000,000 vnđ) Question #4df115 (Source: 15, 19) Công ty TCIOS tính toán chi phí cho dự án web xephang.online. Họ xác định tình huống bình thường cần 200 triệu để làm sản phẩm. Với khung chi phí đó, TCIOS áp dụng phương pháp ước lượng chi phí 3 điểm (Three-point estimating) để tính toán tiếp: - Nếu may mắn dự án kế thừa được nhiều từ dự án trước, họ sẽ giảm được 50 triệu chi phí văn phòng và lương, và trích từ đó để tạo phần thưởng 30 triệu cho dev. - Nếu dự án bị muộn, họ phải chi trả thêm 80 triệu. Hỏi chi phí dự án được xác định là bao nhiêu triệu? (Ví dụ điền 200) (Cách tính: - Chi phí bình thường (M) = 200 triệu - Chi phí lạc quan (O) = 200 - 50 + 30 = 180 triệu - Chi phí bi quan (P) = 200 + 80 = 280 triệu - Theo PERT (Beta distribution): E = (180 + 4*200 + 280) / 6 = 1260 / 6 = 210 triệu) Question #972158 (Source: 42, 64) Công ty TCIOS tính toán chi phí cho dự án web xephang.online. Họ xác định tình huống bình thường cần 180 triệu để làm sản phẩm. Với khung chi phí đó, TCIOS áp dụng phương pháp ước lượng chi phí 3 điểm (Three-point estimating) để tính toán tiếp: - Nếu may mắn dự án kế thừa được nhiều từ dự án trước, họ sẽ giảm được 40 triệu chi phí văn phòng và lương, và trích từ đó để tạo phần thưởng 30 triệu cho dev. - Nếu dự án bị muộn, họ phải chi trả thêm 70 triệu. Hỏi chi phí dự án được xác định là bao nhiêu triệu? (Ví dụ điền 170) (Cách tính: - M = 180; O = 180 - 40 + 30 = 170; P = 180 + 70 = 250 - E = (170 + 4*180 + 250) / 6 = 1140 / 6 = 190 triệu) Question #68d71d (Source: 14, 15) Công ty TCIOS đang thực hiện một dự án IT mới. Dự án này có kế hoạch hoàn thành trong vòng 8 tháng với tổng dự toán chi phí là 600 triệu vnđ. Sau 4 tháng, công ty đã chi tiêu 300 triệu vnd và hoàn thành được 40% tổng số công việc của dự án. Giả định rằng mọi đường chi phí, tiến độ đều tuyến tính. Vậy nếu tình trạng này tiếp tục duy trì thì: - Chi phí dự kiến khi kết thúc cả dự án sẽ vượt ngân sách ban đầu bao nhiêu triệu vnd? (Cách tính: BAC = 600, AC = 300, EV = 40% * 600 = 240. CPI = EV/AC = 240/300 = 0.8. EAC = BAC/CPI = 600/0.8 = 750 triệu. Vượt ngân sách = 750 - 600 = 150 triệu.) - Hoàn thành sớm/muộn so với kế hoạch ban đầu bao nhiêu tháng? (Cách tính: 4 tháng hoàn thành 40% => 100% mất 4 / 0.4 = 10 tháng. Muộn hơn kế hoạch = 10 - 8 = 2 tháng.) Question #e283ab (Source: 68) Công ty TCIOS đang thực hiện một dự án IT mới. Dự án này có kế hoạch hoàn thành trong vòng 7 tháng với tổng dự toán chi phí là 600 triệu vnd. Sau đúng 7 tháng, công ty chi tiêu 350 triệu vnd và hoàn thành được 70% tổng số công việc của dự án. Giả định rằng mọi đường chi phí, tiến độ đều tuyến tính. Vậy nếu tình trạng này tiếp tục duy trì thì: - Chi phí dự kiến khi kết thúc cả dự án sẽ tiết kiệm/thấp hơn so với ngân sách ban đầu bao nhiêu triệu vnd? (Cách tính: EAC = 350 / 0.7 = 500 triệu. Tiết kiệm = 600 - 500 = 100 triệu.) - Hoàn thành muộn hơn so với kế hoạch ban đầu bao nhiêu tháng? (Cách tính: 7 tháng hoàn thành 70% => 100% mất 10 tháng. Muộn hơn = 10 - 7 = 3 tháng.) Question #de8f12 (Source: 23, 30) Công ty TCIOS đã thu thập được bảng đánh giá KPI tốc độ lập trình của các thành viên như sau: - Kiên: Python 180 dòng/ngày, Java 150 dòng/ngày - Thành: Python 200 dòng/ngày, Java 50 dòng/ngày - Tiến: Python 120 dòng/ngày, Java 200 dòng/ngày - Thống kê lỗi bình quân: Python 4 lỗi/100 lệnh, Java 3 lỗi/100 lệnh Vậy tất cả thành viên này cùng lập trình một dự án nào đó trong 30 ngày bằng ngôn ngữ Python thì ước lượng dự án này sẽ mắc bao nhiêu lỗi? (Cách tính: Tổng dòng lệnh/ngày Python = 180 + 200 + 120 = 500 dòng/ngày. Sau 30 ngày = 15,000 dòng. Số lỗi = 15,000 * 4 / 100 = 600 lỗi.) Question #389e15 (Source: 34, 39) Cho bảng các công việc cần làm của một dự án (Critical path): A (2, —), B (3, A), C (4, A), D (2, B), E (5, C,D), F (2, B,C), G (1, D,E), H (2, F,G), I (2, H). Hãy xác định số ngày làm việc của đường critical path? (Đường găng: A(2) -> C(4) -> E(5) -> G(1) -> H(2) -> I(2) = 16 ngày.) Question #e3498b (Source: 42, 70) Cho bảng các công việc cần làm của một dự án (Critical path): A (2, —), B (4, A), C (1, A), D (1, A,B), E (3, C), F (3, D,E), End (—, C,F). Hãy xác định số ngày làm việc của đường critical path? (Đường găng: A(2) -> B(4) -> D(1) -> F(3) = 10 ngày.) Question #abb56 / #a280a4 (Source: 2, 28, 44) Hãy giải thích tại sao Ước lượng dự án ở giai đoạn sau của dự án - Thiết kế hệ thống/System Design - có độ chính xác cao, nhưng thường ít ảnh hưởng tới kinh phí toàn bộ dự án? - Vì nhằm tính toán các công việc kỹ thuật, không phải tính kinh phí dự án. - Vì người thực hiện là các lập trình viên, không phải người có chuyên môn về kinh tế. *** Vì cần nhiều nguồn lực để thực hiện, nên thường xảy ra khi hợp đồng dự án đã được thực hiện, giá trị hợp đồng đã xác định. [ĐÁP ÁN ĐÚNG] *** Question #2799 (Source: 63) Hãy giải thích tại sao Ước lượng dự án ở giai đoạn đầu của dự án (Giới thiệu công việc/Business Talk) lại có độ chính xác thấp, nhưng vẫn phải thực hiện? *** Vì thời gian chuẩn bị rất ngắn, mọi thông tin đều rất sơ lược [ĐÁP ÁN ĐÚNG] *** - Vì người thực hiện không phải thành viên chủ chốt - Vì giai đoạn đầu bàn về kinh doanh/business, không cần ước lượng Question #ea7094 (Source: 5, 19) Một cửa hàng bán quần áo đề nghị công ty TCIOS xây dựng cho họ website giới thiệu sản phẩm. Công ty nhận thấy rằng trước đây đã từng làm website quần áo với giá 74 triệu. Do ảnh hưởng Covid-19, TCIOS cân nhắc giảm giá rồi đề xuất chi phí cho dự án này là 68 triệu. Đây là kỹ thuật ước lượng nào? - Bottom-up / Ước lượng chi tiết từ dưới lên *** Analogous / Ước lượng tương tự [ĐÁP ÁN ĐÚNG] *** - Parametric / Ước lượng có tham số hiệu chỉnh - Three-point estimating / PERT / Ước lượng 3 điểm Question #9cb742 (Source: 71) Một cửa hàng bán máy tính đề nghị công ty TCIOS xây dựng cho họ website giới thiệu sản phẩm. Công ty TCIOS phân tích rất kỳ công từng tính năng, vẽ các loại sơ đồ UML rất chi tiết... rồi dựa vào đó tính toán giá thành sản phẩm cho chính xác và chặt chẽ. Cuối cùng TCIOS chốt lại giá trị hợp đồng là 96 triệu. Kỹ thuật ước lượng này là gì? *** Bottom-up / Ước lượng chi tiết từ dưới lên [ĐÁP ÁN ĐÚNG] *** - Analogous / Ước lượng tương tự - Parametric / Ước lượng có tham số hiệu chỉnh - Three-point estimating / PERT / Ước lượng 3 điểm Question #152664 (Source: 3, 18) Công ty TCIOS phát triển một phần mềm được đặt hàng dành riêng cho 1 khách hàng. Khi chuẩn bị hoàn thiện sản phẩm, TCIOS gửi phiên bản alpha1 cho khách hàng để đánh giá và dùng thử, khách hàng gửi về 50 lỗi. TCIOS sửa lỗi rồi lại gửi phần mềm phiên bản alpha2 cho khách hàng dùng thử, khách lại gửi về 46 lỗi. Hỏi nguồn lực được sử dụng để khắc phục các lỗi nói trên thuộc về giai đoạn nào của quản lý dự án? *** Thực hiện [ĐÁP ÁN ĐÚNG] *** - Giám sát và Điều khiển - Khởi tạo dự án - Đóng - Lập kế hoạch Question #707764 (Source: 3, 26) Loại chi phí nào KHÔNG liên quan khi ước lượng chi phí phát triển sản phẩm phần mềm? - Chi phí máy móc thiết bị *** Chi phí quảng cáo tiếp thị [ĐÁP ÁN ĐÚNG] *** - Chi phí đào tạo kỹ năng liên quan cho các lập trình viên - Chi phí vận chuyển bàn giao sản phẩm Question #e07a55 / #763607 (Source: 12, 13, 20, 50, 58) Công ty TCIOS đã xây dựng được hệ thống nhận dạng ảnh CCCD, Thẻ sinh viên... \"Cứ trong 10000 ảnh, mà nhận dạng sai 2 bức ảnh thì chúng tôi sẽ bồi thường 20 triệu cho mỗi lần sai.\" Biên bản trên cho thấy TCIOS đang áp dụng kỹ thuật đối phó rủi ro nào? - Avoid / Tránh - Mitigate / Giảm *** Accept / Chấp nhận [ĐÁP ÁN ĐÚNG] *** - Transfer / Chuyển Question (Unlabeled Risk Response) (Source: 54) Triển khai 2 hệ thống đồng thời kiểu fail-over để sẵn sàng chuyển truy cập sang hệ thống dự phòng khi có sự cố. Đây là kỹ thuật đối phó rủi ro nào? - Transfer / Chuyển - Accept / Chấp nhận *** Mitigate / Giảm [ĐÁP ÁN ĐÚNG] *** - Avoid / Tránh Question #565fed (Source: 24)",
+    "text": "Trong kỹ năng giao tiếp, phương pháp trình bày D.E.S.C gợi ý 4 yếu tố: Describe/Mô tả; Express/Giải thích; Specify/Nêu ý kiến; Choose (Consequences)/Phân tích ưu nhược điểm về ý kiến. Đoạn hội thoại ngắn sau đây cho thấy một lỗi phổ biến mà bạn Chiến đã mắc phải. Bạn Chiến bị thiếu 2 yếu tố là gì? (Sếp: Nhiệm vụ phát triển sản phẩm X tôi giao cho cậu làm đến đâu rồi? Chiến: \"Việc 1 và 2 em đã làm xong. Việc 3 đang kẹt vì thiếu tiền, thiếu nhân sự, kỹ thuật hiểm, vậy phải làm thế nào?\" Sếp: \"Cậu chỉ có thể là thực thi công việc, chứ không thể trở thành người quản lý được.\") (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q3_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q3",
+        "label": "A",
+        "text": "thiếu Describe",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q3_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q3",
+        "label": "B",
+        "text": "thiếu Express",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q3_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q3",
+        "label": "C",
+        "text": "thiếu Specify",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q3_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q3",
+        "label": "D",
+        "text": "thiếu Consequences",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q4",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 4,
+    "text": "Công ty TCIOS thực hiện một dự án IT có 3 module BACK-END (O = 5, M = 7, P = 9 ngày), FRONT-END (O = 4, M = 6, P = 8 ngày), và IOT (O = 3, M = 5, P = 7 ngày). Biết chi phí lao động là 500000 vnđ/ngày. Hãy tính toán chi phí ước lượng của dự án này bằng phương pháp ước lượng 3 điểm (PERT). (Chỉ viết đáp án dạng số nguyên) (Fill in the blank)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-24T10:10:39.166Z",
-    "updatedAt": "2026-12-24T10:10:39.166Z"
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
   },
   {
-    "id": "exam_project_managment_qtda_ck_2023_2_q1",
+    "id": "exam_project_managment_qtda_ck_2023_2_q5",
     "examId": "exam_project_managment_qtda_ck_2023_2",
     "documentId": "doc_project_managment_qtda_ck_2023_2",
-    "questionNumber": 1,
-    "text": "Bổ sung thêm 2 ngày tập huấn sử dụng phần mềm. Sự kiện này nghĩa là gì? *** Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] *** - Khách hàng đã thay đổi phạm vi sản phẩm",
-    "type": "multiple_choice",
+    "questionNumber": 5,
+    "text": "Công ty TCIOS tính toán chi phí cho dự án web xephang.online. Tình huống bình thường cần 200 triệu. Nếu may mắn kế thừa được từ dự án trước, giảm được 50 triệu chi phí văn phòng/lương và trích tạo thưởng 30 triệu cho dev. Nếu dự án muộn, phải trả thêm 80 triệu. Hỏi chi phí dự án theo ước lượng 3 điểm là bao nhiêu triệu? (Fill in the blank)",
+    "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
-    "verificationStatus": "unverified",
-    "hasAnswerKey": false,
-    "createdAt": "2026-12-24T10:10:39.166Z",
-    "updatedAt": "2026-12-24T10:10:39.166Z"
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
   },
   {
-    "id": "exam_project_managment_qtda_ck_2023_2_q2",
+    "id": "exam_project_managment_qtda_ck_2023_2_q6",
     "examId": "exam_project_managment_qtda_ck_2023_2",
     "documentId": "doc_project_managment_qtda_ck_2023_2",
-    "questionNumber": 2,
-    "text": "Thực hiện bổ sung 300 testcase. Sự kiện này nghĩa là gì? *** Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] *** - Khách hàng đã thay đổi phạm vi sản phẩm Question #16d0fa / #3c755c (Source: 57, 61)",
-    "type": "multiple_choice",
+    "questionNumber": 6,
+    "text": "Công ty TCIOS tính toán chi phí cho dự án web xephang.online. Tình huống bình thường cần 180 triệu. Nếu may mắn kế thừa được từ dự án trước, giảm được 40 triệu chi phí văn phòng/lương và trích tạo thưởng 30 triệu cho dev. Nếu dự án muộn, phải trả thêm 70 triệu. Hỏi chi phí dự án theo ước lượng 3 điểm là bao nhiêu triệu? (Fill in the blank)",
+    "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
-    "verificationStatus": "unverified",
-    "hasAnswerKey": false,
-    "createdAt": "2026-12-24T10:10:39.166Z",
-    "updatedAt": "2026-12-24T10:10:39.166Z"
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
   },
   {
-    "id": "exam_project_managment_qtda_ck_2023_2_q1",
+    "id": "exam_project_managment_qtda_ck_2023_2_q7",
     "examId": "exam_project_managment_qtda_ck_2023_2",
     "documentId": "doc_project_managment_qtda_ck_2023_2",
-    "questionNumber": 1,
-    "text": "Bổ sung thêm các báo cáo chi tiết về các lần kiểm thử, mô tả lỗi và cách giải quyết. Sự kiện này nghĩa là gì? *** Khách hàng đã thay đổi phạm vi quản lý dự án [ĐÁP ÁN ĐÚNG] *** - Khách hàng đã thay đổi phạm vi sản phẩm",
-    "type": "multiple_choice",
+    "questionNumber": 7,
+    "text": "Công ty TCIOS thực hiện dự án IT kế hoạch 8 tháng, dự toán 600 triệu vnđ. Sau 4 tháng, đã chi 300 triệu vnđ và hoàn thành 40% công việc (giả định tuyến tính). Hỏi chi phí dự kiến khi kết thúc cả dự án sẽ vượt ngân sách ban đầu bao nhiêu triệu vnđ? (Fill in the blank)",
+    "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
-    "verificationStatus": "unverified",
-    "hasAnswerKey": false,
-    "createdAt": "2026-12-24T10:10:39.166Z",
-    "updatedAt": "2026-12-24T10:10:39.166Z"
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
   },
   {
-    "id": "exam_project_managment_qtda_ck_2023_2_q2",
+    "id": "exam_project_managment_qtda_ck_2023_2_q8",
     "examId": "exam_project_managment_qtda_ck_2023_2",
     "documentId": "doc_project_managment_qtda_ck_2023_2",
-    "questionNumber": 2,
-    "text": "Làm cho sản phẩm chạy đa nền tảng. Sự kiện này nghĩa là gì? - Khách hàng đã thay đổi phạm vi quản lý dự án *** Khách hàng đã thay đổi phạm vi sản phẩm [ĐÁP ÁN ĐÚNG] *** Question #5f6be4 (Source: 10, 30) Một số người biết python, số còn lại biết java. Nhóm dự án quyết định: Lựa chọn ngôn ngữ java. Thành viên nào chưa biết thì tự học thêm. Đây là giải quyết mâu thuẫn kiểu nào? - Phục tùng - Tránh - Thỏa hiệp *** Cạnh tranh [ĐÁP ÁN ĐÚNG] *** (Hoặc Thỏa hiệp nếu xét theo ngữ cảnh buộc một phía theo; trong PMBOK ép buộc dùng 1 lựa chọn của 1 bên là Forcing/Cạnh tranh) - Pha trộn, hợp tác Question #746876 (Source: 62, 64) Lớp lõi thuật toán viết bằng python, lớp vỏ giao diện viết bằng java để phù hợp về nhân sự. Đây là giải quyết mâu thuẫn kiểu nào? *** Pha trộn, hợp tác [ĐÁP ÁN ĐÚNG] *** - Cạnh tranh - Phục tùng - Tránh - Thỏa hiệp Question #c48335 & #c58189 (Source: 33, 36, 53, 65) SMART là viết tắt của các chữ cái nào? *** - S: Specific [ĐÁP ÁN ĐÚNG] *** *** - M: Measurable [ĐÁP ÁN ĐÚNG] *** *** - A: Attainable / Achievable [ĐÁP ÁN ĐÚNG] *** *** - R: Realistic / Relevant [ĐÁP ÁN ĐÚNG] *** *** - T: Time-bound [ĐÁP ÁN ĐÚNG] *** Question #1497 (Source: 2, 31) Yếu tố cơ hội trong dự án là (SWOT - Opportunities - yếu tố BÊN NGOÀI tích cực): *** Chưa ai cung cấp sản phẩm hay dịch vụ cụ thể này ra thị trường [ĐÁP ÁN ĐÚNG] *** *** Ít đối thủ cạnh tranh mạnh trong lĩnh vực [ĐÁP ÁN ĐÚNG] *** *** Nhu cầu mới nổi cho sản phẩm hoặc dịch vụ mà doanh nghiệp đã biết được [ĐÁP ÁN ĐÚNG] *** - Quản lý dự án giỏi, có khả năng tuyển người trong thời gian ngắn (Strengths - bên trong) - Lượng khách hàng trung thành tạo tiền đề cho sự mở rộng và phát triển (Strengths - bên trong) Question #c86462 (Source: 49, 67) Yếu tố điểm mạnh trong dự án là (SWOT - Strengths - yếu tố BÊN TRONG tích cực): *** Những việc doanh nghiệp bạn làm tốt [ĐÁP ÁN ĐÚNG] *** *** Những tố chất khiến bạn nổi bật hơn đối thủ [ĐÁP ÁN ĐÚNG] *** *** Nguồn lực nội bộ như kỹ năng nghề nghiệp, kiến thức chuyên môn [ĐÁP ÁN ĐÚNG] *** *** Các tài sản hữu hình như máy móc, thiết bị tiên tiến [ĐÁP ÁN ĐÚNG] *** *** Các tài sản vô hình như kỹ thuật độc quyền, bằng phát minh, sáng chế [ĐÁP ÁN ĐÚNG] *** Question #fd5bcf (Source: 56) Yếu tố điểm yếu trong dự án là (SWOT - Weaknesses - yếu tố BÊN TRONG tiêu cực): *** Những khía cạnh hay chuyên môn doanh nghiệp làm chưa tốt [ĐÁP ÁN ĐÚNG] *** *** Những việc đối thủ làm tốt hơn bạn [ĐÁP ÁN ĐÚNG] *** *** Những nguồn lực bị giới hạn so với đối thủ [ĐÁP ÁN ĐÚNG] *** *** Những yếu điểm trong nội bộ [ĐÁP ÁN ĐÚNG] *** *** Những điểm cần cải thiện của đội ngũ [ĐÁP ÁN ĐÚNG] *** - Những điều khoản hợp đồng mua bán chưa rõ ràng (Rủi ro/Threats) Question #6da782 (Source: 28, 35) Yếu tố nguy cơ trong dự án là (SWOT - Threats - yếu tố BÊN NGOÀI tiêu cực): *** Có những đối thủ mạnh, đối thủ mới nổi [ĐÁP ÁN ĐÚNG] *** *** Nhu cầu mới nổi cho sản phẩm hoặc dịch vụ nhưng không nắm bắt [ĐÁP ÁN ĐÚNG] *** - Nguồn lực hữu hạn khó đảm bảo thực thi dự án (Weakness) - Nguy cơ thiếu vốn (Weakness/Risk nội bộ) *** Khả năng chấp nhận sản phẩm của dự án trong thị trường [ĐÁP ÁN ĐÚNG] *** - Khả năng về trình độ kỹ thuật, khoa học công nghệ để đảm bảo chất lượng của sản phẩm *** Sản phẩm có thể lỗi thời trước khi ra thị trường [ĐÁP ÁN ĐÚNG] *** Question #d55 / #a8b582 (Source: 3, 29, 31, 68) Khởi tạo dự án: *** Là quy trình đầu tiên trong dự án [ĐÁP ÁN ĐÚNG] *** *** Cần xác định mục đích của dự án [ĐÁP ÁN ĐÚNG] *** *** Cần xác định tuyên ngôn của dự án [ĐÁP ÁN ĐÚNG] *** *** Có sự giao tiếp giữa các bên liên quan trong dự án [ĐÁP ÁN ĐÚNG] *** Question #56 (Source: 29, 31, 32) Khởi tạo dự án là tiến trình để dự án được xét duyệt có đầu vào là: *** Quy trình nghiệp vụ [ĐÁP ÁN ĐÚNG] *** *** Môi trường doanh nghiệp [ĐÁP ÁN ĐÚNG] *** *** Điều kiện làm việc [ĐÁP ÁN ĐÚNG] *** *** Quy trình tổ chức [ĐÁP ÁN ĐÚNG] *** - Công cụ, kĩ thuật Question #34fd07 / #2c3703 (Source: 35, 39, 43) Khởi tạo dự án: *** Thực hiện việc định nghĩa một dự án mới hoặc một phát sinh (hoặc trộn lẫn) mới của một dự án có sẵn [ĐÁP ÁN ĐÚNG] *** *** Cần xác định yêu cầu dự án [ĐÁP ÁN ĐÚNG] *** *** Cần xác định mức độ ưu tiên của dự án [ĐÁP ÁN ĐÚNG] *** *** Phân tích các yêu cầu đầu tư [ĐÁP ÁN ĐÚNG] *** *** Phân công trách nhiệm cho các bộ phận thực hiện [ĐÁP ÁN ĐÚNG] *** Question #d26b8c / #8689e1 (Source: 6, 38, 56) Lập kế hoạch dự án: *** Thiết lập phạm vi công việc của dự án [ĐÁP ÁN ĐÚNG] *** *** Cần xác định yêu cầu dự án [ĐÁP ÁN ĐÚNG] *** - Điều chỉnh mục tiêu của dự án *** Xác định đường đi tới mục tiêu của dự án [ĐÁP ÁN ĐÚNG] *** Question #a (Triển khai dự án) (Source: 48, 52) Triển khai dự án: *** Thực hiện hoàn thành các công việc [ĐÁP ÁN ĐÚNG] *** *** Mục đích đảm bảo các yêu cầu của dự án [ĐÁP ÁN ĐÚNG] *** *** Cần có việc giám sát và kiểm soát trong quá trình triển khai [ĐÁP ÁN ĐÚNG] *** *** Triển khai dự án cần rà soát và điều chỉnh lại tiến độ [ĐÁP ÁN ĐÚNG] *** Question #6 (Source: 17, 29, 32) Dự án có đặc điểm nào sau đây: *** Có tính tạm thời [ĐÁP ÁN ĐÚNG] *** *** Tạo ra một sản phẩm hoặc dịch vụ hoặc kết quả [ĐÁP ÁN ĐÚNG] *** *** Có tính đơn nhất [ĐÁP ÁN ĐÚNG] *** - Các dự án khác nhau có mục đích và phạm vi khác nhau Question #200008 (Source: 57) Các dự án khác nhau có thể vì lý do nào: *** Người thực hiện mới [ĐÁP ÁN ĐÚNG] *** *** Thời gian bắt đầu và kết thúc khác nhau [ĐÁP ÁN ĐÚNG] *** *** Có mục đích và hoạt động khác nhau [ĐÁP ÁN ĐÚNG] *** *** Có sản phẩm mới [ĐÁP ÁN ĐÚNG] *** Question #329874 (Source: 9, 37) Tiểu dự án và dự án có những đặc điểm nào: *** Đều có mục tiêu và kết quả đầu ra [ĐÁP ÁN ĐÚNG] *** *** Đều có phạm vi, nguồn nhân lực [ĐÁP ÁN ĐÚNG] *** *** Đều có lịch trình, chi phí [ĐÁP ÁN ĐÚNG] *** - Ước lượng rủi ro sẽ được thực hiện ở tiểu dự án, phân tích rủi ro sẽ được thực hiện ở dự án Question #ecf0cc (Source: 9, 23) Lựa chọn mục tiêu của dự án dựa trên yếu tố (SWOT): *** Điểm mạnh cần được sử dụng làm nền tảng [ĐÁP ÁN ĐÚNG] *** *** Điểm yếu cần được sửa chữa, thay thế hoặc chấm dứt [ĐÁP ÁN ĐÚNG] *** *** Các cơ hội cần được tận dụng, ưu tiên và nắm bắt kịp thời [ĐÁP ÁN ĐÚNG] *** *** Các nguy cơ cần được lên phương án giải quyết [ĐÁP ÁN ĐÚNG] *** Question #20aca3 (Source: 7, 22, 36) Tuyên ngôn dự án bao gồm: *** Mục đích [ĐÁP ÁN ĐÚNG] *** *** Các mục tiêu cụ thể [ĐÁP ÁN ĐÚNG] *** *** Các yêu cầu [ĐÁP ÁN ĐÚNG] *** *** Các mốc thời gian [ĐÁP ÁN ĐÚNG] *** - Bản kế hoạch Question #7696fa / #d9cedc (Source: 12, 13, 33, 66, 69) Các mục tiêu của dự án: *** Được xác định và viết rõ ràng trong tuyên ngôn dự án [ĐÁP ÁN ĐÚNG] *** *** Các mục tiêu có sự hỗ trợ lẫn nhau [ĐÁP ÁN ĐÚNG] *** *** Mục tiêu là cụ thể và phải thực hiện được [ĐÁP ÁN ĐÚNG] *** *** Có mốc thời gian cụ thể [ĐÁP ÁN ĐÚNG] *** Question #527400 / #00a5e5 (Source: 17, 27, 53) Quản lý dự án giúp cho việc: - Xây dựng một nhóm thực hiện và một đội thực hiện dự án. - Xác định và đánh giá yêu cầu. *** Xây dựng các cấu trúc phân chia công việc [ĐÁP ÁN ĐÚNG] *** *** Lập dự toán dự án và tiến độ dự án. [ĐÁP ÁN ĐÚNG] *** *** Tạo ra kế hoạch dự án. [ĐÁP ÁN ĐÚNG] *** *** Quản lý kiểm soát thay đổi của dự án. [ĐÁP ÁN ĐÚNG] *** - Hoàn thành dự án với chiến lược chặt chẽ. Question #5e2955 / #998200 (Source: 14, 38, 63) Chọn phát biểu đúng về quản lý dự án: *** Người quản lý dự án là trung tâm kết nối [ĐÁP ÁN ĐÚNG] *** *** Quản lý dự án là một công việc toàn thời gian [ĐÁP ÁN ĐÚNG] *** *** Người quản lý dự án phải biết về vòng đời dự án [ĐÁP ÁN ĐÚNG] *** - Vai trò của người quản lý dự án trong việc thực hiện dự án trong các giai đoạn vòng đời là khác nhau - Người lãnh đạo thay người quản lý phải nhận ra sự phức tạp của môi trường *** Các dự án thất bại chủ yếu đến từ nguyên nhân quản lý [ĐÁP ÁN ĐÚNG] *** Question #194361 / #611d87 (Source: 8, 20, 46) Người quản lý dự án cần: *** Giữ đúng kế hoạch [ĐÁP ÁN ĐÚNG] *** *** Bắt buộc hoàn thành sản phẩm trong phạm vi ngân sách [ĐÁP ÁN ĐÚNG] *** *** Đáp ứng yêu cầu của khách hàng [ĐÁP ÁN ĐÚNG] *** - Tập trung vào chất lượng của sản phẩm - Chú trọng đến kết quả kinh doanh sản phẩm Question #7bcd45 (Source: 6, 47) Kỹ năng lãnh đạo là: *** Đưa ra mục tiêu và tập hợp các cá nhân để hoàn thành mục tiêu đó [ĐÁP ÁN ĐÚNG] *** *** Tìm ra những nhân tố đặc thù [ĐÁP ÁN ĐÚNG] *** *** Định hướng về tương lai [ĐÁP ÁN ĐÚNG] *** *** Hợp nhất các thành viên [ĐÁP ÁN ĐÚNG] *** Question #eafbee (Source: 11, 24) Kỹ năng quản lý là: *** Hiểu và kiểm soát các thành viên [ĐÁP ÁN ĐÚNG] *** *** Quản lý thành viên và nhiệm vụ cần thực hiện [ĐÁP ÁN ĐÚNG] *** *** Tuân theo các bước \"Plan-Do-Check-Act\" [ĐÁP ÁN ĐÚNG] *** - Tìm ra đặc trưng ở các thành viên và khai thác chúng Question #3c1c49 / #63c1c4 (Source: 10, 40, 45) Phát biểu nào là đúng về người lãnh đạo và người quản lý: *** Người lãnh đạo hướng về tương lai còn người quản lý hướng về hiện tại [ĐÁP ÁN ĐÚNG] *** *** Người lãnh đạo chú trọng đến tầm nhìn còn người quản lý chú trọng về phần hỗ trợ [ĐÁP ÁN ĐÚNG] *** *** Lãnh đạo là sáng tạo, truyền cảm hứng còn quản lý là phân tích và gỡ rối [ĐÁP ÁN ĐÚNG] *** - Lãnh đạo cần tư duy có cấu trúc, quản lý cần có tư duy tiến bộ Question #d5bf3b / #bf3bfd (Source: 47, 51, 53) Các nhân tố được vận dụng trong quản lý: *** Là chân lý và kết quả thông qua kinh nghiệm và học tập [ĐÁP ÁN ĐÚNG] *** *** Được đo lường kĩ năng bằng hành động [ĐÁP ÁN ĐÚNG] *** - Là tài năng dựa trên bản năng và hành vi *** Giúp nhận biết các rủi ro để có cách hành xử phù hợp [ĐÁP ÁN ĐÚNG] *** Question #e37718 (Source: 8, 16, 20) Sự phân lớp của thành công theo mức độ từ cao xuống thấp: *** Thành công về cơ hội phát triển - Thành công về kinh tế, lợi nhuận - Thành công về kinh nghiệm, tri thức - Thành công về chất lượng, giá thành và chuyển giao [ĐÁP ÁN ĐÚNG] *** Question #865599 (Source: 65) Thành công của dự án và các bên liên quan: *** Đáp ứng nhu cầu của các bên liên quan [ĐÁP ÁN ĐÚNG] *** *** Đáp ứng các kỳ vọng của các bên liên quan trong phạm vi, chi phí, thời gian và chất lượng [ĐÁP ÁN ĐÚNG] *** *** Đạt được mục tiêu trong thời gian và ngân sách được phân bổ để làm hài lòng tất cả các bên liên quan [ĐÁP ÁN ĐÚNG] *** - Đáp ứng các yêu cầu đã xác định lẫn các yêu cầu chưa xác định của dự án Question #2a9ee5 / #e52a9e (Source: 16, 25, 54) Trong 5 giai đoạn/tiến trình của quản lý dự án theo PMBOK, giai đoạn nào thường tiêu tốn nhiều ngân sách (tiền) nhất? *** Executing - Thực hiện [ĐÁP ÁN ĐÚNG] *** Question #c25fda (Source: 25) Trong 5 giai đoạn/tiến trình của quản lý dự án theo PMBOK, giai đoạn nào có thời gian thực hiện lâu nhất? *** Monitoring and Controlling - Giám sát và Điều khiển [ĐÁP ÁN ĐÚNG] *** Question #90b766 / #26770f (Source: 46, 61) Trong 5 giai đoạn tiến trình của quản lý dự án theo PMBOK, giai đoạn nào tiềm ẩn rủi ro nhiều nhất? *** Executing - Thực hiện [ĐÁP ÁN ĐÚNG] *** (Hoặc Initiation ở góc độ bất định cao nhất; trong bài tập PMBOK/đề thi, giai đoạn Thực hiện (Executing) tiêu tốn nguồn lực lớn nhất và rủi ro xảy ra nhiều nhất khi triển khai) Question #2a8a20 (Source: 37) Khẳng định nào sau đây là sai: *** Chương trình thường tạo ra một kết quả đầu ra và sau đó sẽ kết thúc [ĐÁP ÁN ĐÚNG] *** Question #b05f6 / #1fe03b (Source: 45, 48, 52) Khẳng định nào sau đây là đúng: *** Chương trình (programme) là một nhóm các dự án [ĐÁP ÁN ĐÚNG] *** *** Các thành phần trong chương trình được quản lý theo cách phối hợp để thu được lợi ích lớn nhất [ĐÁP ÁN ĐÚNG] *** - Việc quản lý các thành phần trong chương trình có thể thực hiện riêng lẻ tùy theo phạm vi của chương trình *** Lợi ích và vấn đề kiểm soát là các vấn đề quan trọng đối với một chương trình [ĐÁP ÁN ĐÚNG] *** Question #a0ef94 (Source: 40, 41) Chọn phát biểu đúng về danh mục dự án: *** Tập hợp các dự án mà một tổ chức hoặc một nhóm các bên liên quan đang thực hiện [ĐÁP ÁN ĐÚNG] *** *** Trong danh mục, các dự án thường khác nhau về loại hình, độ phức tạp, chi phí, yêu cầu thời gian [ĐÁP ÁN ĐÚNG] *** - Mức độ rủi ro, mức độ ưu tiên của các dự án trong danh mục phụ thuộc chặt chẽ với nhau *** Có danh mục đầu tư có thể đang trong các giai đoạn bắt đầu, lập kế hoạch và thực hiện khác nhau ở các dự án khác nhau [ĐÁP ÁN ĐÚNG] *** Question #a532c8 (Source: 18, 27) Thông số nào được coi là Thước đo cho chất lượng của dự án? *** Số lỗi; Tỷ lệ lỗi [ĐÁP ÁN ĐÚNG] *** - Thời gian thực hiện dự án - Năng lực người tham gia, của lập trình viên - Số testcase; Độ phủ testcase Question #5914fc / #a9fc3c (Source: 51, 62) Xác định các tác nhân và tổ chức ảnh hưởng: *** Cần đầu vào là tuyên ngôn dự án [ĐÁP ÁN ĐÚNG] *** *** Việc phân tích các tổ chức hoặc cá nhân có thể được thực hiện bởi các công cụ hoặc các chuyên gia [ĐÁP ÁN ĐÚNG] *** *** Đầu ra là chiến lược quản lý các đối tượng có ảnh hưởng đến dự án [ĐÁP ÁN ĐÚNG] *** - Các nhân tố ảnh hưởng đến dự án sẽ quyết định đến việc xây dựng đội ngũ dự án Question #b63f48 (Source: 69) Các bên liên quan (Project Stakeholders) của dự án: *** Là cá nhân, nhóm, tổ chức có ảnh hưởng hoặc bị ảnh hưởng bởi các quyết định, các hoạt động, đầu ra của dự án [ĐÁP ÁN ĐÚNG] *** *** Có thể có mục tiêu khác nhau nên có thể nảy sinh mâu thuẫn, thách thức [ĐÁP ÁN ĐÚNG] *** *** Cần được xác định nhu cầu và kì vọng [ĐÁP ÁN ĐÚNG] *** *** Có vai trò và trách nhiệm khác nhau [ĐÁP ÁN ĐÚNG] *** Question #930f3d / #0cdb6b (Source: 55, 71) Mô hình (Đầu vào - Công cụ và Kĩ thuật - Đầu ra) có: *** Đầu vào là danh sách các hành động [ĐÁP ÁN ĐÚNG] *** - Công cụ và Kĩ thuật để quyết định chuyên môn dựa trên việc ước lượng và phân tích - Đầu ra là thời lượng hành động *** Phạm vi yêu cầu được xác định trong quá trình cập nhật tài liệu ở đầu ra [ĐÁP ÁN ĐÚNG] *** Question #4fd609 / #410609 (Source: 48, 49, 59) Quản lý dự án có các lĩnh vực: *** Quản lý hợp nhất [ĐÁP ÁN ĐÚNG] *** *** Quản lý phạm vi [ĐÁP ÁN ĐÚNG] *** *** Quản lý thời gian [ĐÁP ÁN ĐÚNG] *** *** Quản lý chi phí [ĐÁP ÁN ĐÚNG] *** *** Quản lý nguồn nhân lực [ĐÁP ÁN ĐÚNG] *** *** Quản lý giao tiếp [ĐÁP ÁN ĐÚNG] *** *** Quản lý rủi ro [ĐÁP ÁN ĐÚNG] *** *** Quản lý mua sắm [ĐÁP ÁN ĐÚNG] *** Question #8088de / #0c9808 (Source: 21, 26, 52) Trong số các cách đặt mục tiêu học tập sau, cách viết nào hiệu quả? - Cố gắng chăm chỉ hơn nữa *** Mỗi học kỳ không bị nợ quá 2 môn. [ĐÁP ÁN ĐÚNG] *** (Vì đây là mục tiêu duy nhất thỏa mãn tiêu chí SMART: cụ thể, đo lường được) - Nâng cao hiểu biết, học tập sâu rộng ở nhiều lĩnh vực - Dành thời gian học càng nhiều càng tốt Question #52fe71 (Source: 21, 26) Nếu bị điểm kém ở môn học này, bạn nghĩ nguyên nhân là do đâu? *** Cũng phải. Mình chểnh mảng, học không cẩn thận môn này [ĐÁP ÁN ĐÚNG] *** (Câu hỏi phản ánh tư duy chịu trách nhiệm cá nhân/kiểm soát nội tại - Internal Locus of Control) - Môn này không phù hợp, không thích. Chỉ cần đạt/qua môn là ổn. - Đen quá. Ôn mà không trúng tủ - Lỗi là do giáo viên dạy nói kém. Chẳng hiểu gì cả.",
-    "type": "multiple_choice",
+    "questionNumber": 8,
+    "text": "(Tiếp theo tình huống câu 7) Dự án kế hoạch 8 tháng, sau 4 tháng hoàn thành được 40% tổng công việc (giả định tuyến tính). Dự án sẽ hoàn thành muộn hơn so với kế hoạch ban đầu bao nhiêu tháng? (Fill in the blank)",
+    "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
-    "verificationStatus": "unverified",
-    "hasAnswerKey": false,
-    "createdAt": "2026-12-24T10:10:39.166Z",
-    "updatedAt": "2026-12-24T10:10:39.166Z"
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q9",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 9,
+    "text": "Công ty TCIOS thực hiện dự án IT kế hoạch 7 tháng, dự toán 600 triệu vnđ. Sau đúng 7 tháng, đã chi 350 triệu vnđ và hoàn thành 70% công việc (giả định tuyến tính). Chi phí dự kiến khi kết thúc cả dự án sẽ tiết kiệm/thấp hơn ngân sách ban đầu bao nhiêu triệu vnđ? (Fill in the blank)",
+    "type": "fill_blank",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q10",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 10,
+    "text": "(Tiếp theo tình huống câu 9) Dự án kế hoạch 7 tháng, sau 7 tháng hoàn thành 70% công việc (giả định tuyến tính). Dự án sẽ hoàn thành muộn hơn so với kế hoạch ban đầu bao nhiêu tháng? (Fill in the blank)",
+    "type": "fill_blank",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q11",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 11,
+    "text": "KPI tốc độ lập trình: Kiên (Python 180 dòng/ngày, Java 150), Thành (Python 200, Java 50), Tiến (Python 120, Java 200). Thống kê lỗi bình quân: Python 4 lỗi/100 lệnh, Java 3 lỗi/100 lệnh. Tất cả cùng lập trình trong 30 ngày bằng Python thì ước lượng dự án mắc bao nhiêu lỗi? (Fill in the blank)",
+    "type": "fill_blank",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q12",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 12,
+    "text": "Cho bảng các công việc của một dự án: A (2, —), B (3, A), C (4, A), D (2, B), E (5, C,D), F (2, B,C), G (1, D,E), H (2, F,G), I (2, H). Hãy xác định số ngày làm việc của đường critical path? (Fill in the blank)",
+    "type": "fill_blank",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q13",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 13,
+    "text": "Cho bảng các công việc của một dự án: A (2, —), B (4, A), C (1, A), D (1, A,B), E (3, C), F (3, D,E), End (—, C,F). Hãy xác định số ngày làm việc của đường critical path? (Fill in the blank)",
+    "type": "fill_blank",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q14",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 14,
+    "text": "Hãy giải thích tại sao Ước lượng dự án ở giai đoạn sau của dự án - Thiết kế hệ thống/System Design - có độ chính xác cao, nhưng thường ít ảnh hưởng tới kinh phí toàn bộ dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q14_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q14",
+        "label": "A",
+        "text": "Vì nhằm tính toán các công việc kỹ thuật, không phải tính kinh phí dự án.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q14_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q14",
+        "label": "B",
+        "text": "Vì người thực hiện là các lập trình viên, không phải người có chuyên môn về kinh tế.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q14_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q14",
+        "label": "C",
+        "text": "Vì cần nhiều nguồn lực để thực hiện, nên thường xảy ra khi hợp đồng dự án đã được thực hiện, giá trị hợp đồng đã xác định.",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q15",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 15,
+    "text": "Hãy giải thích tại sao Ước lượng dự án ở giai đoạn đầu của dự án (Giới thiệu công việc/Business Talk) lại có độ chính xác thấp, nhưng vẫn phải thực hiện? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q15_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q15",
+        "label": "A",
+        "text": "Vì thời gian chuẩn bị rất ngắn, mọi thông tin đều rất sơ lược",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q15_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q15",
+        "label": "B",
+        "text": "Vì người thực hiện không phải thành viên chủ chốt",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q15_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q15",
+        "label": "C",
+        "text": "Vì giai đoạn đầu bàn về kinh doanh/business, không cần ước lượng",
+        "orderIndex": 2
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q16",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 16,
+    "text": "Một cửa hàng bán quần áo đề nghị công ty TCIOS xây dựng website giới thiệu sản phẩm. Công ty nhận thấy trước đây từng làm website quần áo giá 74 triệu. Do ảnh hưởng Covid-19, TCIOS giảm giá còn 68 triệu. Đây là kỹ thuật ước lượng nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q16_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q16",
+        "label": "A",
+        "text": "Bottom-up / Ước lượng chi tiết từ dưới lên",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q16_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q16",
+        "label": "B",
+        "text": "Analogous / Ước lượng tương tự",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q16_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q16",
+        "label": "C",
+        "text": "Parametric / Ước lượng có tham số hiệu chỉnh",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q16_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q16",
+        "label": "D",
+        "text": "Three-point estimating / PERT / Ước lượng 3 điểm",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q17",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 17,
+    "text": "Một cửa hàng bán máy tính đề nghị TCIOS xây dựng website giới thiệu sản phẩm. TCIOS phân tích rất kỳ công từng tính năng, vẽ sơ đồ UML chi tiết... rồi dựa vào đó tính giá thành và chốt 96 triệu. Kỹ thuật ước lượng này là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q17_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q17",
+        "label": "A",
+        "text": "Bottom-up / Ước lượng chi tiết từ dưới lên",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q17_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q17",
+        "label": "B",
+        "text": "Analogous / Ước lượng tương tự",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q17_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q17",
+        "label": "C",
+        "text": "Parametric / Ước lượng có tham số hiệu chỉnh",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q17_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q17",
+        "label": "D",
+        "text": "Three-point estimating / PERT / Ước lượng 3 điểm",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q18",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 18,
+    "text": "Khi chuẩn bị hoàn thiện sản phẩm, TCIOS gửi phiên bản alpha1 cho khách hàng đánh giá và nhận về 50 lỗi. Sửa lỗi xong gửi alpha2 lại nhận về 46 lỗi. Nguồn lực khắc phục các lỗi trên thuộc giai đoạn nào của quản lý dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q18_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q18",
+        "label": "A",
+        "text": "Thực hiện",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q18_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q18",
+        "label": "B",
+        "text": "Giám sát và Điều khiển",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q18_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q18",
+        "label": "C",
+        "text": "Khởi tạo dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q18_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q18",
+        "label": "D",
+        "text": "Đóng",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q18_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q18",
+        "label": "E",
+        "text": "Lập kế hoạch",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q19",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 19,
+    "text": "Loại chi phí nào KHÔNG liên quan khi ước lượng chi phí phát triển sản phẩm phần mềm? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q19_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q19",
+        "label": "A",
+        "text": "Chi phí máy móc thiết bị",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q19_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q19",
+        "label": "B",
+        "text": "Chi phí quảng cáo tiếp thị",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q19_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q19",
+        "label": "C",
+        "text": "Chi phí đào tạo kỹ năng liên quan cho các lập trình viên",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q19_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q19",
+        "label": "D",
+        "text": "Chi phí vận chuyển bàn giao sản phẩm",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q20",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 20,
+    "text": "TCIOS xây dựng hệ thống nhận dạng ảnh CCCD, Thẻ sinh viên với điều khoản: \"Cứ trong 10000 ảnh mà nhận dạng sai 2 bức ảnh thì chúng tôi sẽ bồi thường 20 triệu cho mỗi lần sai.\" TCIOS đang áp dụng kỹ thuật đối phó rủi ro nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q20_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q20",
+        "label": "A",
+        "text": "Avoid / Tránh",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q20_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q20",
+        "label": "B",
+        "text": "Mitigate / Giảm",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q20_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q20",
+        "label": "C",
+        "text": "Accept / Chấp nhận",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q20_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q20",
+        "label": "D",
+        "text": "Transfer / Chuyển",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q21",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 21,
+    "text": "Triển khai 2 hệ thống đồng thời kiểu fail-over để sẵn sàng chuyển truy cập sang hệ thống dự phòng khi có sự cố. Đây là kỹ thuật đối phó rủi ro nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q21_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q21",
+        "label": "A",
+        "text": "Transfer / Chuyển",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q21_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q21",
+        "label": "B",
+        "text": "Accept / Chấp nhận",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q21_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q21",
+        "label": "C",
+        "text": "Mitigate / Giảm",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q21_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q21",
+        "label": "D",
+        "text": "Avoid / Tránh",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q22",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 22,
+    "text": "Bổ sung thêm 2 ngày tập huấn sử dụng phần mềm và thực hiện bổ sung 300 testcase. Sự kiện này nghĩa là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q22_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q22",
+        "label": "A",
+        "text": "Khách hàng đã thay đổi phạm vi quản lý dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q22_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q22",
+        "label": "B",
+        "text": "Khách hàng đã thay đổi phạm vi sản phẩm",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q23",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 23,
+    "text": "Bổ sung thêm các báo cáo chi tiết về các lần kiểm thử, mô tả lỗi và cách giải quyết. Sự kiện này nghĩa là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q23_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q23",
+        "label": "A",
+        "text": "Khách hàng đã thay đổi phạm vi quản lý dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q23_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q23",
+        "label": "B",
+        "text": "Khách hàng đã thay đổi phạm vi sản phẩm",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q24",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 24,
+    "text": "Yêu cầu làm cho sản phẩm chạy đa nền tảng. Sự kiện này nghĩa là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q24_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q24",
+        "label": "A",
+        "text": "Khách hàng đã thay đổi phạm vi quản lý dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q24_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q24",
+        "label": "B",
+        "text": "Khách hàng đã thay đổi phạm vi sản phẩm",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q25",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 25,
+    "text": "Một số người biết python, số còn lại biết java. Nhóm dự án quyết định: Lựa chọn ngôn ngữ java, thành viên nào chưa biết thì tự học thêm. Đây là giải quyết mâu thuẫn kiểu nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q25_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q25",
+        "label": "A",
+        "text": "Phục tùng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q25_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q25",
+        "label": "B",
+        "text": "Tránh",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q25_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q25",
+        "label": "C",
+        "text": "Thỏa hiệp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q25_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q25",
+        "label": "D",
+        "text": "Cạnh tranh",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q25_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q25",
+        "label": "E",
+        "text": "Pha trộn, hợp tác",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q26",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 26,
+    "text": "Lớp lõi thuật toán viết bằng python, lớp vỏ giao diện viết bằng java để phù hợp về nhân sự. Đây là giải quyết mâu thuẫn kiểu nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q26_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q26",
+        "label": "A",
+        "text": "Pha trộn, hợp tác",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q26_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q26",
+        "label": "B",
+        "text": "Cạnh tranh",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q26_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q26",
+        "label": "C",
+        "text": "Phục tùng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q26_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q26",
+        "label": "D",
+        "text": "Tránh",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q26_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q26",
+        "label": "E",
+        "text": "Thỏa hiệp",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q27",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 27,
+    "text": "SMART là viết tắt của các chữ cái nào? (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q27_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q27",
+        "label": "A",
+        "text": "S: Specific",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q27_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q27",
+        "label": "B",
+        "text": "M: Measurable",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q27_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q27",
+        "label": "C",
+        "text": "A: Attainable / Achievable",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q27_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q27",
+        "label": "D",
+        "text": "R: Realistic / Relevant",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q27_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q27",
+        "label": "E",
+        "text": "T: Time-bound",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q28",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 28,
+    "text": "Yếu tố cơ hội trong dự án là (SWOT - Opportunities - yếu tố BÊN NGOÀI tích cực): (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q28_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q28",
+        "label": "A",
+        "text": "Chưa ai cung cấp sản phẩm hay dịch vụ cụ thể này ra thị trường",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q28_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q28",
+        "label": "B",
+        "text": "Ít đối thủ cạnh tranh mạnh trong lĩnh vực",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q28_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q28",
+        "label": "C",
+        "text": "Nhu cầu mới nổi cho sản phẩm hoặc dịch vụ mà doanh nghiệp đã biết được",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q28_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q28",
+        "label": "D",
+        "text": "Quản lý dự án giỏi, có khả năng tuyển người trong thời gian ngắn",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q28_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q28",
+        "label": "E",
+        "text": "Lượng khách hàng trung thành tạo tiền đề cho sự mở rộng và phát triển",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q29",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 29,
+    "text": "Yếu tố điểm mạnh trong dự án là (SWOT - Strengths - yếu tố BÊN TRONG tích cực): (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q29_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q29",
+        "label": "A",
+        "text": "Những việc doanh nghiệp bạn làm tốt",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q29_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q29",
+        "label": "B",
+        "text": "Những tố chất khiến bạn nổi bật hơn đối thủ",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q29_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q29",
+        "label": "C",
+        "text": "Nguồn lực nội bộ như kỹ năng nghề nghiệp, kiến thức chuyên môn",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q29_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q29",
+        "label": "D",
+        "text": "Các tài sản hữu hình như máy móc, thiết bị tiên tiến",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q29_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q29",
+        "label": "E",
+        "text": "Các tài sản vô hình như kỹ thuật độc quyền, bằng phát minh, sáng chế",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q30",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 30,
+    "text": "Yếu tố điểm yếu trong dự án là (SWOT - Weaknesses - yếu tố BÊN TRONG tiêu cực): (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q30_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q30",
+        "label": "A",
+        "text": "Những khía cạnh hay chuyên môn doanh nghiệp làm chưa tốt",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q30_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q30",
+        "label": "B",
+        "text": "Những việc đối thủ làm tốt hơn bạn",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q30_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q30",
+        "label": "C",
+        "text": "Những nguồn lực bị giới hạn so với đối thủ",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q30_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q30",
+        "label": "D",
+        "text": "Những yếu điểm trong nội bộ",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q30_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q30",
+        "label": "E",
+        "text": "Những điểm cần cải thiện của đội ngũ",
+        "orderIndex": 4
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q30_opt_f",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q30",
+        "label": "F",
+        "text": "Những điều khoản hợp đồng mua bán chưa rõ ràng",
+        "orderIndex": 5
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q31",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 31,
+    "text": "Yếu tố nguy cơ trong dự án là (SWOT - Threats - yếu tố BÊN NGOÀI tiêu cực): (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q31_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q31",
+        "label": "A",
+        "text": "Có những đối thủ mạnh, đối thủ mới nổi",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q31_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q31",
+        "label": "B",
+        "text": "Nhu cầu mới nổi cho sản phẩm hoặc dịch vụ nhưng không nắm bắt",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q31_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q31",
+        "label": "C",
+        "text": "Nguồn lực hữu hạn khó đảm bảo thực thi dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q31_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q31",
+        "label": "D",
+        "text": "Nguy cơ thiếu vốn",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q31_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q31",
+        "label": "E",
+        "text": "Khả năng chấp nhận sản phẩm của dự án trong thị trường",
+        "orderIndex": 4
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q31_opt_f",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q31",
+        "label": "F",
+        "text": "Khả năng về trình độ kỹ thuật, khoa học công nghệ để đảm bảo chất lượng của sản phẩm",
+        "orderIndex": 5
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q31_opt_g",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q31",
+        "label": "G",
+        "text": "Sản phẩm có thể lỗi thời trước khi ra thị trường",
+        "orderIndex": 6
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q32",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 32,
+    "text": "Khởi tạo dự án: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q32_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q32",
+        "label": "A",
+        "text": "Là quy trình đầu tiên trong dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q32_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q32",
+        "label": "B",
+        "text": "Cần xác định mục đích của dự án",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q32_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q32",
+        "label": "C",
+        "text": "Cần xác định tuyên ngôn của dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q32_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q32",
+        "label": "D",
+        "text": "Có sự giao tiếp giữa các bên liên quan trong dự án",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q33",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 33,
+    "text": "Khởi tạo dự án là tiến trình để dự án được xét duyệt có đầu vào là: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q33_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q33",
+        "label": "A",
+        "text": "Quy trình nghiệp vụ",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q33_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q33",
+        "label": "B",
+        "text": "Môi trường doanh nghiệp",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q33_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q33",
+        "label": "C",
+        "text": "Điều kiện làm việc",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q33_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q33",
+        "label": "D",
+        "text": "Quy trình tổ chức",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q33_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q33",
+        "label": "E",
+        "text": "Công cụ, kĩ thuật",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q34",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 34,
+    "text": "Khởi tạo dự án (phát biểu mở rộng): (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q34_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q34",
+        "label": "A",
+        "text": "Thực hiện việc định nghĩa một dự án mới hoặc một phát sinh (hoặc trộn lẫn) mới của một dự án có sẵn",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q34_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q34",
+        "label": "B",
+        "text": "Cần xác định yêu cầu dự án",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q34_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q34",
+        "label": "C",
+        "text": "Cần xác định mức độ ưu tiên của dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q34_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q34",
+        "label": "D",
+        "text": "Phân tích các yêu cầu đầu tư",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q34_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q34",
+        "label": "E",
+        "text": "Phân công trách nhiệm cho các bộ phận thực hiện",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q35",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 35,
+    "text": "Lập kế hoạch dự án: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q35_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q35",
+        "label": "A",
+        "text": "Thiết lập phạm vi công việc của dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q35_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q35",
+        "label": "B",
+        "text": "Cần xác định yêu cầu dự án",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q35_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q35",
+        "label": "C",
+        "text": "Điều chỉnh mục tiêu của dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q35_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q35",
+        "label": "D",
+        "text": "Xác định đường đi tới mục tiêu của dự án",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q36",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 36,
+    "text": "Triển khai dự án: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q36_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q36",
+        "label": "A",
+        "text": "Thực hiện hoàn thành các công việc",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q36_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q36",
+        "label": "B",
+        "text": "Mục đích đảm bảo các yêu cầu của dự án",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q36_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q36",
+        "label": "C",
+        "text": "Cần có việc giám sát và kiểm soát trong quá trình triển khai",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q36_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q36",
+        "label": "D",
+        "text": "Triển khai dự án cần rà soát và điều chỉnh lại tiến độ",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q37",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 37,
+    "text": "Dự án có đặc điểm nào sau đây: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q37_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q37",
+        "label": "A",
+        "text": "Có tính tạm thời",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q37_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q37",
+        "label": "B",
+        "text": "Tạo ra một sản phẩm hoặc dịch vụ hoặc kết quả",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q37_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q37",
+        "label": "C",
+        "text": "Có tính đơn nhất",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q37_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q37",
+        "label": "D",
+        "text": "Các dự án khác nhau có mục đích và phạm vi khác nhau",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q38",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 38,
+    "text": "Các dự án khác nhau có thể vì lý do nào: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q38_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q38",
+        "label": "A",
+        "text": "Người thực hiện mới",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q38_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q38",
+        "label": "B",
+        "text": "Thời gian bắt đầu và kết thúc khác nhau",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q38_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q38",
+        "label": "C",
+        "text": "Có mục đích và hoạt động khác nhau",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q38_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q38",
+        "label": "D",
+        "text": "Có sản phẩm mới",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q39",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 39,
+    "text": "Tiểu dự án và dự án có những đặc điểm nào: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q39_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q39",
+        "label": "A",
+        "text": "Đều có mục tiêu và kết quả đầu ra",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q39_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q39",
+        "label": "B",
+        "text": "Đều có phạm vi, nguồn nhân lực",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q39_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q39",
+        "label": "C",
+        "text": "Đều có lịch trình, chi phí",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q39_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q39",
+        "label": "D",
+        "text": "Ước lượng rủi ro sẽ được thực hiện ở tiểu dự án, phân tích rủi ro sẽ được thực hiện ở dự án",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q40",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 40,
+    "text": "Lựa chọn mục tiêu của dự án dựa trên yếu tố (SWOT): (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q40_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q40",
+        "label": "A",
+        "text": "Điểm mạnh cần được sử dụng làm nền tảng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q40_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q40",
+        "label": "B",
+        "text": "Điểm yếu cần được sửa chữa, thay thế hoặc chấm dứt",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q40_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q40",
+        "label": "C",
+        "text": "Các cơ hội cần được tận dụng, ưu tiên và nắm bắt kịp thời",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q40_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q40",
+        "label": "D",
+        "text": "Các nguy cơ cần được lên phương án giải quyết",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q41",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 41,
+    "text": "Tuyên ngôn dự án bao gồm: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q41_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q41",
+        "label": "A",
+        "text": "Mục đích",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q41_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q41",
+        "label": "B",
+        "text": "Các mục tiêu cụ thể",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q41_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q41",
+        "label": "C",
+        "text": "Các yêu cầu",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q41_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q41",
+        "label": "D",
+        "text": "Các mốc thời gian",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q41_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q41",
+        "label": "E",
+        "text": "Bản kế hoạch",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q42",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 42,
+    "text": "Các mục tiêu của dự án: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q42_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q42",
+        "label": "A",
+        "text": "Được xác định và viết rõ ràng trong tuyên ngôn dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q42_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q42",
+        "label": "B",
+        "text": "Các mục tiêu có sự hỗ trợ lẫn nhau",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q42_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q42",
+        "label": "C",
+        "text": "Mục tiêu là cụ thể và phải thực hiện được",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q42_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q42",
+        "label": "D",
+        "text": "Có mốc thời gian cụ thể",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q43",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 43,
+    "text": "Quản lý dự án giúp cho việc: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q43_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q43",
+        "label": "A",
+        "text": "Xây dựng một nhóm thực hiện và một đội thực hiện dự án.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q43_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q43",
+        "label": "B",
+        "text": "Xác định và đánh giá yêu cầu.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q43_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q43",
+        "label": "C",
+        "text": "Xây dựng các cấu trúc phân chia công việc",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q43_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q43",
+        "label": "D",
+        "text": "Lập dự toán dự án và tiến độ dự án.",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q43_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q43",
+        "label": "E",
+        "text": "Tạo ra kế hoạch dự án.",
+        "orderIndex": 4
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q43_opt_f",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q43",
+        "label": "F",
+        "text": "Quản lý kiểm soát thay đổi của dự án.",
+        "orderIndex": 5
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q43_opt_g",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q43",
+        "label": "G",
+        "text": "Hoàn thành dự án với chiến lược chặt chẽ.",
+        "orderIndex": 6
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q44",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 44,
+    "text": "Chọn phát biểu đúng về quản lý dự án: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q44_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q44",
+        "label": "A",
+        "text": "Người quản lý dự án là trung tâm kết nối",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q44_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q44",
+        "label": "B",
+        "text": "Quản lý dự án là một công việc toàn thời gian",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q44_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q44",
+        "label": "C",
+        "text": "Người quản lý dự án phải biết về vòng đời dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q44_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q44",
+        "label": "D",
+        "text": "Vai trò của người quản lý dự án trong việc thực hiện dự án trong các giai đoạn vòng đời là khác nhau",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q44_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q44",
+        "label": "E",
+        "text": "Người lãnh đạo thay người quản lý phải nhận ra sự phức tạp của môi trường",
+        "orderIndex": 4
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q44_opt_f",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q44",
+        "label": "F",
+        "text": "Các dự án thất bại chủ yếu đến từ nguyên nhân quản lý",
+        "orderIndex": 5
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q45",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 45,
+    "text": "Người quản lý dự án cần: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q45_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q45",
+        "label": "A",
+        "text": "Giữ đúng kế hoạch",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q45_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q45",
+        "label": "B",
+        "text": "Bắt buộc hoàn thành sản phẩm trong phạm vi ngân sách",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q45_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q45",
+        "label": "C",
+        "text": "Đáp ứng yêu cầu của khách hàng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q45_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q45",
+        "label": "D",
+        "text": "Tập trung vào chất lượng của sản phẩm",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q45_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q45",
+        "label": "E",
+        "text": "Chú trọng đến kết quả kinh doanh sản phẩm",
+        "orderIndex": 4
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q46",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 46,
+    "text": "Kỹ năng lãnh đạo là: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q46_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q46",
+        "label": "A",
+        "text": "Đưa ra mục tiêu và tập hợp các cá nhân để hoàn thành mục tiêu đó",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q46_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q46",
+        "label": "B",
+        "text": "Tìm ra những nhân tố đặc thù",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q46_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q46",
+        "label": "C",
+        "text": "Định hướng về tương lai",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q46_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q46",
+        "label": "D",
+        "text": "Hợp nhất các thành viên",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q47",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 47,
+    "text": "Kỹ năng quản lý là: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q47_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q47",
+        "label": "A",
+        "text": "Hiểu và kiểm soát các thành viên",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q47_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q47",
+        "label": "B",
+        "text": "Quản lý thành viên và nhiệm vụ cần thực hiện",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q47_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q47",
+        "label": "C",
+        "text": "Tuân theo các bước \"Plan-Do-Check-Act\"",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q47_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q47",
+        "label": "D",
+        "text": "Tìm ra đặc trưng ở các thành viên và khai thác chúng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q48",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 48,
+    "text": "Phát biểu nào là đúng về người lãnh đạo và người quản lý: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q48_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q48",
+        "label": "A",
+        "text": "Người lãnh đạo hướng về tương lai còn người quản lý hướng về hiện tại",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q48_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q48",
+        "label": "B",
+        "text": "Người lãnh đạo chú trọng đến tầm nhìn còn người quản lý chú trọng về phần hỗ trợ",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q48_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q48",
+        "label": "C",
+        "text": "Lãnh đạo là sáng tạo, truyền cảm hứng còn quản lý là phân tích và gỡ rối",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q48_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q48",
+        "label": "D",
+        "text": "Lãnh đạo cần tư duy có cấu trúc, quản lý cần có tư duy tiến bộ",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q49",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 49,
+    "text": "Các nhân tố được vận dụng trong quản lý: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q49_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q49",
+        "label": "A",
+        "text": "Là chân lý và kết quả thông qua kinh nghiệm và học tập",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q49_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q49",
+        "label": "B",
+        "text": "Được đo lường kĩ năng bằng hành động",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q49_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q49",
+        "label": "C",
+        "text": "Là tài năng dựa trên bản năng và hành vi",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q49_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q49",
+        "label": "D",
+        "text": "Giúp nhận biết các rủi ro để có cách hành xử phù hợp",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q50",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 50,
+    "text": "Sự phân lớp của thành công theo mức độ từ cao xuống thấp là gì? (Fill in the blank)",
+    "type": "fill_blank",
+    "options": [],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q51",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 51,
+    "text": "Thành công của dự án và các bên liên quan: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q51_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q51",
+        "label": "A",
+        "text": "Đáp ứng nhu cầu của các bên liên quan",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q51_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q51",
+        "label": "B",
+        "text": "Đáp ứng các kỳ vọng của các bên liên quan trong phạm vi, chi phí, thời gian và chất lượng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q51_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q51",
+        "label": "C",
+        "text": "Đạt được mục tiêu trong thời gian và ngân sách được phân bổ để làm hài lòng tất cả các bên liên quan",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q51_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q51",
+        "label": "D",
+        "text": "Đáp ứng các yêu cầu đã xác định lẫn các yêu cầu chưa xác định của dự án",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q52",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 52,
+    "text": "Trong 5 giai đoạn/tiến trình của quản lý dự án theo PMBOK, giai đoạn nào thường tiêu tốn nhiều ngân sách (tiền) nhất? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q52_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q52",
+        "label": "A",
+        "text": "Executing - Thực hiện",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q52_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q52",
+        "label": "B",
+        "text": "Planning - Lập kế hoạch",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q52_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q52",
+        "label": "C",
+        "text": "Monitoring and Controlling - Giám sát và Điều khiển",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q52_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q52",
+        "label": "D",
+        "text": "Initiating - Khởi tạo",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q53",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 53,
+    "text": "Trong 5 giai đoạn/tiến trình của quản lý dự án theo PMBOK, giai đoạn nào có thời gian thực hiện lâu nhất? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q53_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q53",
+        "label": "A",
+        "text": "Executing - Thực hiện",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q53_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q53",
+        "label": "B",
+        "text": "Monitoring and Controlling - Giám sát và Điều khiển",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q53_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q53",
+        "label": "C",
+        "text": "Planning - Lập kế hoạch",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q53_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q53",
+        "label": "D",
+        "text": "Closing - Đóng dự án",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q54",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 54,
+    "text": "Trong 5 giai đoạn tiến trình của quản lý dự án theo PMBOK, giai đoạn nào tiềm ẩn rủi ro nhiều nhất? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q54_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q54",
+        "label": "A",
+        "text": "Executing - Thực hiện",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q54_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q54",
+        "label": "B",
+        "text": "Planning - Lập kế hoạch",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q54_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q54",
+        "label": "C",
+        "text": "Closing - Đóng dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q54_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q54",
+        "label": "D",
+        "text": "Initiating - Khởi tạo",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q55",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 55,
+    "text": "Khẳng định nào sau đây là sai về chương trình (programme)? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q55_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q55",
+        "label": "A",
+        "text": "Chương trình thường tạo ra một kết quả đầu ra và sau đó sẽ kết thúc",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q55_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q55",
+        "label": "B",
+        "text": "Chương trình là một nhóm các dự án có liên quan",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q55_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q55",
+        "label": "C",
+        "text": "Các thành phần trong chương trình được quản lý phối hợp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q55_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q55",
+        "label": "D",
+        "text": "Lợi ích và kiểm soát là vấn đề quan trọng của chương trình",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q56",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 56,
+    "text": "Khẳng định nào sau đây là đúng về chương trình (programme): (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q56_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q56",
+        "label": "A",
+        "text": "Chương trình (programme) là một nhóm các dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q56_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q56",
+        "label": "B",
+        "text": "Các thành phần trong chương trình được quản lý theo cách phối hợp để thu được lợi ích lớn nhất",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q56_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q56",
+        "label": "C",
+        "text": "Việc quản lý các thành phần trong chương trình có thể thực hiện riêng lẻ tùy theo phạm vi của chương trình",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q56_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q56",
+        "label": "D",
+        "text": "Lợi ích và vấn đề kiểm soát là các vấn đề quan trọng đối với một chương trình",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q57",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 57,
+    "text": "Chọn phát biểu đúng về danh mục dự án: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q57_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q57",
+        "label": "A",
+        "text": "Tập hợp các dự án mà một tổ chức hoặc một nhóm các bên liên quan đang thực hiện",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q57_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q57",
+        "label": "B",
+        "text": "Trong danh mục, các dự án thường khác nhau về loại hình, độ phức tạp, chi phí, yêu cầu thời gian",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q57_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q57",
+        "label": "C",
+        "text": "Mức độ rủi ro, mức độ ưu tiên của các dự án trong danh mục phụ thuộc chặt chẽ với nhau",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q57_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q57",
+        "label": "D",
+        "text": "Có danh mục đầu tư có thể đang trong các giai đoạn bắt đầu, lập kế hoạch và thực hiện khác nhau ở các dự án khác nhau",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q58",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 58,
+    "text": "Thông số nào được coi là Thước đo cho chất lượng của dự án? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q58_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q58",
+        "label": "A",
+        "text": "Số lỗi; Tỷ lệ lỗi",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q58_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q58",
+        "label": "B",
+        "text": "Thời gian thực hiện dự án",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q58_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q58",
+        "label": "C",
+        "text": "Năng lực người tham gia, của lập trình viên",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q58_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q58",
+        "label": "D",
+        "text": "Số testcase; Độ phủ testcase",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q59",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 59,
+    "text": "Xác định các tác nhân và tổ chức ảnh hưởng: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q59_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q59",
+        "label": "A",
+        "text": "Cần đầu vào là tuyên ngôn dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q59_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q59",
+        "label": "B",
+        "text": "Việc phân tích các tổ chức hoặc cá nhân có thể được thực hiện bởi các công cụ hoặc các chuyên gia",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q59_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q59",
+        "label": "C",
+        "text": "Đầu ra là chiến lược quản lý các đối tượng có ảnh hưởng đến dự án",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q59_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q59",
+        "label": "D",
+        "text": "Các nhân tố ảnh hưởng đến dự án sẽ quyết định đến việc xây dựng đội ngũ dự án",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q60",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 60,
+    "text": "Các bên liên quan (Project Stakeholders) của dự án: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q60_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q60",
+        "label": "A",
+        "text": "Là cá nhân, nhóm, tổ chức có ảnh hưởng hoặc bị ảnh hưởng bởi các quyết định, các hoạt động, đầu ra của dự án",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q60_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q60",
+        "label": "B",
+        "text": "Có thể có mục tiêu khác nhau nên có thể nảy sinh mâu thuẫn, thách thức",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q60_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q60",
+        "label": "C",
+        "text": "Cần được xác định nhu cầu và kì vọng",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q60_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q60",
+        "label": "D",
+        "text": "Có vai trò và trách nhiệm khác nhau",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q61",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 61,
+    "text": "Mô hình (Đầu vào - Công cụ và Kĩ thuật - Đầu ra) có: (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q61_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q61",
+        "label": "A",
+        "text": "Đầu vào là danh sách các hành động",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q61_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q61",
+        "label": "B",
+        "text": "Công cụ và Kĩ thuật để quyết định chuyên môn dựa trên việc ước lượng và phân tích",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q61_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q61",
+        "label": "C",
+        "text": "Đầu ra là thời lượng hành động",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q61_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q61",
+        "label": "D",
+        "text": "Phạm vi yêu cầu được xác định trong quá trình cập nhật tài liệu ở đầu ra",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q62",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 62,
+    "text": "Quản lý dự án có các lĩnh vực nào sau đây? (Select multiple)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q62_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q62",
+        "label": "A",
+        "text": "Quản lý hợp nhất",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q62_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q62",
+        "label": "B",
+        "text": "Quản lý phạm vi",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q62_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q62",
+        "label": "C",
+        "text": "Quản lý thời gian",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q62_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q62",
+        "label": "D",
+        "text": "Quản lý chi phí",
+        "orderIndex": 3
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q62_opt_e",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q62",
+        "label": "E",
+        "text": "Quản lý nguồn nhân lực",
+        "orderIndex": 4
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q62_opt_f",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q62",
+        "label": "F",
+        "text": "Quản lý giao tiếp",
+        "orderIndex": 5
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q62_opt_g",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q62",
+        "label": "G",
+        "text": "Quản lý rủi ro",
+        "orderIndex": 6
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q62_opt_h",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q62",
+        "label": "H",
+        "text": "Quản lý mua sắm",
+        "orderIndex": 7
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q63",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 63,
+    "text": "Trong số các cách đặt mục tiêu học tập sau, cách viết nào hiệu quả? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q63_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q63",
+        "label": "A",
+        "text": "Cố gắng chăm chỉ hơn nữa",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q63_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q63",
+        "label": "B",
+        "text": "Mỗi học kỳ không bị nợ quá 2 môn.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q63_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q63",
+        "label": "C",
+        "text": "Nâng cao hiểu biết, học tập sâu rộng ở nhiều lĩnh vực",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q63_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q63",
+        "label": "D",
+        "text": "Dành thời gian học càng nhiều càng tốt",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
+  },
+  {
+    "id": "exam_project_managment_qtda_ck_2023_2_q64",
+    "examId": "exam_project_managment_qtda_ck_2023_2",
+    "documentId": "doc_project_managment_qtda_ck_2023_2",
+    "questionNumber": 64,
+    "text": "Nếu bị điểm kém ở môn học này, bạn nghĩ nguyên nhân là do đâu? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q64_opt_a",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q64",
+        "label": "A",
+        "text": "Cũng phải. Mình chểnh mảng, học không cẩn thận môn này",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q64_opt_b",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q64",
+        "label": "B",
+        "text": "Môn này không phù hợp, không thích. Chỉ cần đạt/qua môn là ổn.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q64_opt_c",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q64",
+        "label": "C",
+        "text": "Đen quá. Ôn mà không trúng tủ",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_project_managment_qtda_ck_2023_2_q64_opt_d",
+        "questionId": "exam_project_managment_qtda_ck_2023_2_q64",
+        "label": "D",
+        "text": "Lỗi là do giáo viên dạy nói kém. Chẳng hiểu gì cả.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-27T15:58:17.036Z",
+    "updatedAt": "2026-12-27T15:58:17.036Z"
   },
   {
     "id": "exam_software_engineering_cnpm_on_tap_2026_1_q1",
@@ -31705,25 +34209,822 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "verifiedAt": "2026-12-22T08:29:59.196Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
+  "exam_project_managment_qtda_ck_2023_2_q1": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q1",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q1",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q1_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q1_opt_d"
+    ],
+    "explanation": "Nam đã mô tả tình hình (Describe) và giải thích mình bận hơn (Express), nhưng chưa đưa ra đề xuất cụ thể (Specify) và chưa phân tích hệ quả/ưu nhược điểm (Consequences).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q2": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q2",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q2",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q2_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q2_opt_d"
+    ],
+    "explanation": "Đức đã mô tả trạng thái \"em bận quá\" (Describe) và nêu yêu cầu \"giao người khác\" (Specify), nhưng thiếu giải thích lý do/cảm xúc cụ thể (Express) và hệ quả (Consequences).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
   "exam_project_managment_qtda_ck_2023_2_q3": {
     "id": "sol_exam_project_managment_qtda_ck_2023_2_q3",
     "questionId": "exam_project_managment_qtda_ck_2023_2_q3",
-    "correctOptionIds": [],
-    "acceptedTextAnswers": [
-      "9000000 vnd",
-      "210",
-      "190",
-      "150",
-      "2",
-      "100",
-      "3",
-      "600",
-      "16",
-      "10"
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q3_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q3_opt_d"
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-24T10:10:39.166Z",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q4": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q4",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q4",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "9000000"
+    ],
+    "explanation": "E_BE = (5 + 4*7 + 9)/6 = 7 ngày; E_FE = (4 + 4*6 + 8)/6 = 6 ngày; E_IOT = (3 + 4*5 + 7)/6 = 5 ngày. Tổng thời gian = 18 ngày. Tổng chi phí = 18 * 500,000 = 9,000,000 vnđ.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q5": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q5",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q5",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "210"
+    ],
+    "explanation": "M = 200; O = 200 - 50 + 30 = 180; P = 200 + 80 = 280. Theo PERT (Beta distribution): E = (180 + 4*200 + 280)/6 = 1260/6 = 210 triệu.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q6": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q6",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q6",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "190"
+    ],
+    "explanation": "M = 180; O = 180 - 40 + 30 = 170; P = 180 + 70 = 250. E = (170 + 4*180 + 250)/6 = 1140/6 = 190 triệu.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q7": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q7",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q7",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "150"
+    ],
+    "explanation": "BAC = 600, AC = 300, EV = 40% * 600 = 240. CPI = EV/AC = 0.8. EAC = BAC/CPI = 600/0.8 = 750 triệu. Vượt ngân sách = 750 - 600 = 150 triệu.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q8": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q8",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q8",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "2"
+    ],
+    "explanation": "4 tháng hoàn thành 40% => 100% mất 4 / 0.4 = 10 tháng. Muộn hơn kế hoạch = 10 - 8 = 2 tháng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q9": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q9",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q9",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "100"
+    ],
+    "explanation": "EAC = 350 / 0.7 = 500 triệu. Tiết kiệm = 600 - 500 = 100 triệu.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q10": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q10",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q10",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "3"
+    ],
+    "explanation": "7 tháng hoàn thành 70% => 100% mất 10 tháng. Muộn hơn = 10 - 7 = 3 tháng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q11": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q11",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q11",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "600"
+    ],
+    "explanation": "Tổng dòng lệnh/ngày Python = 180 + 200 + 120 = 500 dòng/ngày. Sau 30 ngày = 15,000 dòng. Số lỗi = 15,000 * 4 / 100 = 600 lỗi.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q12": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q12",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q12",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "16"
+    ],
+    "explanation": "Đường găng: A(2) -> C(4) -> E(5) -> G(1) -> H(2) -> I(2) = 16 ngày.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q13": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q13",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q13",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "10"
+    ],
+    "explanation": "Đường găng: A(2) -> B(4) -> D(1) -> F(3) = 10 ngày.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q14": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q14",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q14",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q14_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q15": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q15",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q15",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q15_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q16": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q16",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q16",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q16_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q17": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q17",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q17",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q17_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q18": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q18",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q18",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q18_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q19": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q19",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q19",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q19_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q20": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q20",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q20",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q20_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q21": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q21",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q21",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q21_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q22": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q22",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q22",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q22_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q23": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q23",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q23",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q23_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q24": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q24",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q24",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q24_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q25": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q25",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q25",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q25_opt_d"
+    ],
+    "explanation": "Trong PMBOK, việc áp đặt lựa chọn của một bên buộc bên còn lại làm theo là Forcing/Cạnh tranh.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q26": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q26",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q26",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q26_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q27": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q27",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q27",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q27_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q27_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q27_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q27_opt_d",
+      "exam_project_managment_qtda_ck_2023_2_q27_opt_e"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q28": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q28",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q28",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q28_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q28_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q28_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q29": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q29",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q29",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q29_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q29_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q29_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q29_opt_d",
+      "exam_project_managment_qtda_ck_2023_2_q29_opt_e"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q30": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q30",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q30",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q30_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q30_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q30_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q30_opt_d",
+      "exam_project_managment_qtda_ck_2023_2_q30_opt_e"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q31": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q31",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q31",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q31_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q31_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q31_opt_e",
+      "exam_project_managment_qtda_ck_2023_2_q31_opt_g"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q32": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q32",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q32",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q32_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q32_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q32_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q32_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q33": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q33",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q33",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q33_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q33_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q33_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q33_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q34": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q34",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q34",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q34_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q34_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q34_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q34_opt_d",
+      "exam_project_managment_qtda_ck_2023_2_q34_opt_e"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q35": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q35",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q35",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q35_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q35_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q35_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q36": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q36",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q36",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q36_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q36_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q36_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q36_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q37": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q37",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q37",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q37_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q37_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q37_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q38": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q38",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q38",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q38_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q38_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q38_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q38_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q39": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q39",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q39",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q39_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q39_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q39_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q40": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q40",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q40",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q40_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q40_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q40_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q40_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q41": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q41",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q41",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q41_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q41_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q41_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q41_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q42": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q42",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q42",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q42_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q42_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q42_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q42_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q43": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q43",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q43",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q43_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q43_opt_d",
+      "exam_project_managment_qtda_ck_2023_2_q43_opt_e",
+      "exam_project_managment_qtda_ck_2023_2_q43_opt_f"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q44": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q44",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q44",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q44_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q44_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q44_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q44_opt_f"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q45": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q45",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q45",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q45_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q45_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q45_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q46": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q46",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q46",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q46_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q46_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q46_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q46_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q47": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q47",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q47",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q47_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q47_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q47_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q48": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q48",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q48",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q48_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q48_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q48_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q49": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q49",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q49",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q49_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q49_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q49_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q50": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q50",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q50",
+    "correctOptionIds": [],
+    "acceptedTextAnswers": [
+      "Thành công về cơ hội phát triển - Thành công về kinh tế, lợi nhuận - Thành công về kinh nghiệm, tri thức - Thành công về chất lượng, giá thành và chuyển giao"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q51": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q51",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q51",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q51_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q51_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q51_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q52": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q52",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q52",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q52_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q53": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q53",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q53",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q53_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q54": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q54",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q54",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q54_opt_a"
+    ],
+    "explanation": "Ở góc độ triển khai thực tế và ngân hàng đề, giai đoạn Thực hiện (Executing) tiêu tốn nguồn lực lớn nhất và rủi ro xảy ra nhiều nhất.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q55": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q55",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q55",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q55_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q56": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q56",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q56",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q56_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q56_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q56_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q57": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q57",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q57",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q57_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q57_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q57_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q58": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q58",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q58",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q58_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q59": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q59",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q59",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q59_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q59_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q59_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q60": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q60",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q60",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q60_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q60_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q60_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q60_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q61": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q61",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q61",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q61_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q61_opt_d"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q62": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q62",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q62",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q62_opt_a",
+      "exam_project_managment_qtda_ck_2023_2_q62_opt_b",
+      "exam_project_managment_qtda_ck_2023_2_q62_opt_c",
+      "exam_project_managment_qtda_ck_2023_2_q62_opt_d",
+      "exam_project_managment_qtda_ck_2023_2_q62_opt_e",
+      "exam_project_managment_qtda_ck_2023_2_q62_opt_f",
+      "exam_project_managment_qtda_ck_2023_2_q62_opt_g",
+      "exam_project_managment_qtda_ck_2023_2_q62_opt_h"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q63": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q63",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q63",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q63_opt_b"
+    ],
+    "explanation": "Đây là mục tiêu duy nhất thỏa mãn tiêu chí SMART (cụ thể, đo lường được).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_project_managment_qtda_ck_2023_2_q64": {
+    "id": "sol_exam_project_managment_qtda_ck_2023_2_q64",
+    "questionId": "exam_project_managment_qtda_ck_2023_2_q64",
+    "correctOptionIds": [
+      "exam_project_managment_qtda_ck_2023_2_q64_opt_a"
+    ],
+    "explanation": "Phản ánh tư duy chịu trách nhiệm cá nhân/kiểm soát nội tại (Internal Locus of Control).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-27T15:58:17.036Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_cnpm_on_tap_2026_1_q1": {
