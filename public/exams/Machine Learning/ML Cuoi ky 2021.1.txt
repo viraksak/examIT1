@@ -412,11 +412,11 @@ c. Giải thuật học láng giềng gần nhất sẽ có xu hướng học qu
 
 Câu 36: Một mạng nơ-ron nhân tạo có thể được coi là một hàm phi tuyến. Hàm phi tuyến đó theo gì? (Select one)
 
-a. Cả tín hiệu vào $x$ và bộ trọng số $w$
+*** a. Cả tín hiệu vào $x$ và bộ trọng số $w$ [ĐÁP ÁN ĐÚNG] ***
 
 b. Bộ trọng số $w$
 
-*** c. Tín hiệu đầu vào $x$ [ĐÁP ÁN ĐÚNG] ***
+c. Tín hiệu đầu vào $x$ 
 
 
 
