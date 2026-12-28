@@ -202,8 +202,8 @@ d. Biên soạn tài liệu đi kèm với mã nguồn
 Câu 34: Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây (Select one)
 [img: images/q34.png]
 a. Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 và A2
-*** b. Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 [ĐÁP ÁN ĐÚNG] ***
-c. Một thể hiện không trực tiếp của lớp A có thể liên kết với một thể hiện của lớp A2
+b. Tồn tại các thể hiện của lớp B không liên kết với bất kỳ một thể hiện nào của lớp A1 [ĐÁP ÁN ĐÚNG] ***
+*** c. Một thể hiện không trực tiếp của lớp A có thể liên kết với một thể hiện của lớp A2
 d. Một đối tượng của lớp A1 có quan hệ với lớp A thông qua quan hệ ”là một phần”
 
 Câu 35: Hình vẽ sau mô tả loại mô hình chế thử nào? (Select one)
