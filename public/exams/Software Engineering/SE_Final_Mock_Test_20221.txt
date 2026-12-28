@@ -1,14 +1,14 @@
 Câu 1: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)
-a. Quản lý các phiển bản của hệ thống (versions)
-*** b. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***
+*** a. Quản lý các phiên bản của hệ thống (versions) [ĐÁP ÁN ĐÚNG] ***
+b. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan
 c. Quản lý tất cả các yếu tố trên
 d. Là quản lý con người
 
 Câu 2: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)
-a. Mũi tên
+*** a. Mũi tên [ĐÁP ÁN ĐÚNG] ***
 b. Hình chữ nhật
 c. Tam giác
-*** d. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***
+d. Khoanh tròn
 
 Câu 3: Git Pull là sự kết hợp của: (Select one)
 a. commit và merge
@@ -155,9 +155,9 @@ c. LST
 
 Câu 27: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)
 a. Quản lý tất cả các yếu tố trên
-b. Quản lý các phiển bản của hệ thống (versions)
-*** c. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***
-d. Là quản lý con ngừoi
+*** b. Quản lý các phiên bản của hệ thống (versions) [ĐÁP ÁN ĐÚNG] ***
+c. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan
+d. Là quản lý con người
 
 Câu 28: Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one)
 [img: images/thithu20221_q28.svg]
@@ -216,8 +216,8 @@ d. Giao diện người dùng được đánh giá lặp qua nhiều vòng
 
 Câu 37: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)
 a. Hình chữ nhật
-b. Mũi tên
-*** c. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***
+*** b. Mũi tên [ĐÁP ÁN ĐÚNG] ***
+c. Khoanh tròn
 d. Tam giác
 
 Câu 38: Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)
@@ -239,9 +239,9 @@ b. Là người quản lý dự án (PM)
 d. Là QA Leader
 
 Câu 41: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)
-*** a. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***
+a. Khoanh tròn
 b. Tam giác
-c. Mũi tên
+*** c. Mũi tên [ĐÁP ÁN ĐÚNG] ***
 d. Hình chữ nhật
 
 Câu 42: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)
@@ -309,10 +309,10 @@ a. Đúng
 *** b. Sai [ĐÁP ÁN ĐÚNG] ***
 
 Câu 53: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)
-a. Là quản lý con ngừoi
-*** b. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***
+a. Là quản lý con người
+b. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan
 c. Quản lý tất cả các yếu tố trên
-d. Quản lý các phiển bản của hệ thống (versions)
+*** d. Quản lý các phiên bản của hệ thống (versions) [ĐÁP ÁN ĐÚNG] ***
 
 Câu 54: Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)
 a. Đánh giá tuần tự

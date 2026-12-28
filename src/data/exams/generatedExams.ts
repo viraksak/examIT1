@@ -592,12 +592,12 @@ export const GENERATED_EXAMS: Exam[] = [
         "examId": "exam_software_engineering_se_final_mock_test_20221",
         "fileName": "SE_Final_Mock_Test_20221.txt",
         "mimeType": "text/plain",
-        "fileSize": 20071,
+        "fileSize": 20070,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Software%20Engineering/SE_Final_Mock_Test_20221.txt",
-        "uploadedAt": "2026-12-28T02:46:54.783Z"
+        "uploadedAt": "2026-12-28T05:11:45.317Z"
       }
     ],
     "pages": [
@@ -605,11 +605,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_software_engineering_se_final_mock_test_20221_p1",
         "documentId": "doc_software_engineering_se_final_mock_test_20221",
         "pageNumber": 1,
-        "extractedText": "Câu 1: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)\r\na. Quản lý các phiển bản của hệ thống (versions)\r\n*** b. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***\r\nc. Quản lý tất cả các yếu tố trên\r\nd. Là quản lý con người\r\n\r\nCâu 2: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)\r\na. Mũi tên\r\nb. Hình chữ nhật\r\nc. Tam giác\r\n*** d. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 3: Git Pull là sự kết hợp của: (Select one)\r\na. commit và merge\r\nb. branch và checkout\r\nc. add và commit\r\n*** d. fetch và merge [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 4: Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)\r\na. Windows, Office, Unikey\r\nb. MySQL, Access, Python\r\nc. Tất cả các lựa chọn trên đều đúng\r\n*** d. Windows, Partition Magic, Antivirus, File Management [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 5: Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả? (Select one)\r\na. Kiểm thử đơn vị\r\nb. Tái cấu trúc mã nguồn\r\nc. Gỡ lỗi mã nguồn\r\n*** d. Rà soát mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 6: Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one)\r\n[img: images/thithu20221_q6.png]\r\na. Kiến trúc lấy dữ liệu làm trung tâm\r\n*** b. Kiến trúc luồng dữ liệu (đường ống và bộ lọc) [ĐÁP ÁN ĐÚNG] ***\r\nc. Kiến trúc gọi và trả về\r\nd. Kiến trúc phân lớp\r\n\r\nCâu 7: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)\r\na. Là người quản lý dự án (PM)\r\nb. Là QA Leader\r\n*** c. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***\r\nd. Là đại diện từ phía khách hàng\r\n\r\nCâu 8: Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)\r\na. Waterfall\r\n*** b. Spiral [ĐÁP ÁN ĐÚNG] ***\r\nc. Prototype\r\nd. RAD\r\n\r\nCâu 9: Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one)\r\n[img: images/thithu20221_q9.png]\r\na. A và B cùng thực hiện Y cùng nhau\r\nb. A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z\r\n*** c. A và B có thể thực hiện Z một cách riêng biệt [ĐÁP ÁN ĐÚNG] ***\r\nd. A và B thực hiện Z đồng thời\r\n\r\nCâu 10: Rủi ro của quá trình phát triển phần mềm đến từ việc (Select one)\r\n*** a. Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu [ĐÁP ÁN ĐÚNG] ***\r\nb. Giao diện của phần mềm gây khó hiểu cho người dùng\r\nc. Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng\r\nd. Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm\r\n\r\nCâu 11: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)\r\n*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***\r\nb. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác\r\nc. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm\r\nd. Phần mềm thường xuyên phải đối mặt với sự thay đổi\r\n\r\nCâu 12: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)\r\na. Waterfall & RAD\r\nb. Waterfall & Spiral\r\nc. Incremental & Prototype\r\n*** d. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 13: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)\r\na. Đúng\r\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 14: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)\r\n*** a. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***\r\nb. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại\r\nc. Một tài liệu kiến trúc giải pháp\r\nd. Các wireframes thiết kế giao diện người dùng\r\n\r\nCâu 15: Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? (Select one)\r\na. Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc\r\nb. Chỉ cần ước lượng về thời gian hoàn thành các công việc\r\nc. Đồ thị mạng và ma trận trách nhiệm của các thành viên\r\n*** d. Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram) [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 16: Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)\r\na. Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả\r\n*** b. Chú thích cho từng dòng lệnh trong mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\nc. Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết\r\nd. Mỗi function/method phải có một nhiệm vụ rõ ràng\r\n\r\nCâu 17: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)\r\n*** a. -b [ĐÁP ÁN ĐÚNG] ***\r\nb. -new\r\nc. -n\r\nd. -new-branch\r\n\r\nCâu 18: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)\r\n*** a. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***\r\nb. Đảm bảo chất lượng\r\nc. Quản lý chất lượng\r\nd. Verification - Xác minh\r\n\r\nCâu 19: Lựa chọn đáp án không phải là ràng buộc của một dự án. (Select one)\r\n*** a. Đội nhóm phát triển [ĐÁP ÁN ĐÚNG] ***\r\nb. Phạm vi dự án\r\nc. Ngân sách dự án\r\nd. Tài nguyên dự án\r\n\r\nCâu 20: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)\r\na. EFT\r\nb. LST\r\nc. EST\r\n*** d. LFT [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 21: Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là: (Select one)\r\na. Kiểm tra độ chính xác của chương trình so với yêu cầu\r\nb. Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình\r\n*** c. Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì [ĐÁP ÁN ĐÚNG] ***\r\nd. Trực quan hóa các module chương trình\r\n\r\nCâu 22: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)\r\na. Waterfall & RAD\r\n*** b. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***\r\nc. Waterfall & Spiral\r\nd. Incremental & Prototype\r\n\r\nCâu 23: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)\r\na. Đúng\r\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 24: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)\r\n*** a. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***\r\nb. Verification - Xác minh\r\nc. Quản lý chất lượng\r\nd. Đảm bảo chất lượng\r\n\r\nCâu 25: Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one)\r\n[img: images/thithu20221_q25.svg]\r\n*** a. A và B có thể thực hiện Z một cách riêng biệt [ĐÁP ÁN ĐÚNG] ***\r\nb. A và B cùng thực hiện Y cùng nhau\r\nc. A và B thực hiện Z đồng thời\r\nd. A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z\r\n\r\nCâu 26: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)\r\na. EFT\r\nb. EST\r\nc. LST\r\n*** d. LFT [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 27: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)\r\na. Quản lý tất cả các yếu tố trên\r\nb. Quản lý các phiển bản của hệ thống (versions)\r\n*** c. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***\r\nd. Là quản lý con ngừoi\r\n\r\nCâu 28: Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one)\r\n[img: images/thithu20221_q28.svg]\r\na. Kiến trúc lấy dữ liệu làm trung tâm\r\nb. Kiến trúc phân lớp\r\n*** c. Kiến trúc luồng dữ liệu (đường ống và bộ lọc) [ĐÁP ÁN ĐÚNG] ***\r\nd. Kiến trúc gọi và trả về\r\n\r\nCâu 29: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)\r\n*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***\r\nb. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác\r\nc. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm\r\nd. Phần mềm thường xuyên phải đối mặt với sự thay đổi\r\n\r\nCâu 30: Git Pull là sự kết hợp của: (Select one)\r\n*** a. fetch và merge [ĐÁP ÁN ĐÚNG] ***\r\nb. branch và checkout\r\nc. commit và merge\r\nd. add và commit\r\n\r\nCâu 31: Kiểm thử chấp nhận được thực hiện ở phía khách hàng, tại môi trường làm việc của khách hàng được gọi là (Select one)\r\n*** a. Kiểm thử beta [ĐÁP ÁN ĐÚNG] ***\r\nb. Kiểm thử hộp xám\r\nc. Kiểm thử hồi quy\r\nd. Kiểm thử hộp trắng\r\n\r\nCâu 32: Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: (Select one)\r\na. Giao diện\r\nb. Kiến trúc\r\n*** c. Tất cả các đáp án [ĐÁP ÁN ĐÚNG] ***\r\nd. Dữ liệu\r\n\r\nCâu 33: Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả? (Select one)\r\n*** a. Rà soát mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\nb. Kiểm thử đơn vị\r\nc. Tái cấu trúc mã nguồn\r\nd. Gỡ lỗi mã nguồn\r\n\r\nCâu 34: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)\r\na. -new-branch\r\nb. -n\r\nc. -new\r\n*** d. -b [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 35: Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)\r\n*** a. Chú thích cho từng dòng lệnh trong mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\nb. Mỗi function/method phải có một nhiệm vụ rõ ràng\r\nc. Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả\r\nd. Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết\r\n\r\nCâu 36: Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)\r\na. Tuần tự và lặp kiểu tăng trưởng\r\n*** b. Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng [ĐÁP ÁN ĐÚNG] ***\r\nc. Đánh giá tuần tự\r\nd. Giao diện người dùng được đánh giá lặp qua nhiều vòng\r\n\r\nCâu 37: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)\r\na. Hình chữ nhật\r\nb. Mũi tên\r\n*** c. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***\r\nd. Tam giác\r\n\r\nCâu 38: Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)\r\na. Tăng dần - Incremental\r\nb. Tuyến tính - Linear\r\n*** c. Incremental & Iterative [ĐÁP ÁN ĐÚNG] ***\r\nd. Lặp - Iterative\r\n\r\nCâu 39: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)\r\na. Một tài liệu kiến trúc giải pháp\r\nb. Các wireframes thiết kế giao diện người dùng\r\n*** c. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***\r\nd. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại\r\n\r\nCâu 40: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)\r\na. Là đại diện từ phía khách hàng\r\nb. Là người quản lý dự án (PM)\r\n*** c. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***\r\nd. Là QA Leader\r\n\r\nCâu 41: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)\r\n*** a. Khoanh tròn [ĐÁP ÁN ĐÚNG] ***\r\nb. Tam giác\r\nc. Mũi tên\r\nd. Hình chữ nhật\r\n\r\nCâu 42: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)\r\n*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***\r\nb. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác\r\nc. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm\r\nd. Phần mềm thường xuyên phải đối mặt với sự thay đổi\r\n\r\nCâu 43: Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: (Select one)\r\na. Kiến trúc\r\nb. Giao diện\r\n*** c. Tất cả các đáp án [ĐÁP ÁN ĐÚNG] ***\r\nd. Dữ liệu\r\n\r\nCâu 44: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)\r\n*** a. LFT [ĐÁP ÁN ĐÚNG] ***\r\nb. EST\r\nc. EFT\r\nd. LST\r\n\r\nCâu 45: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)\r\na. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại\r\n*** b. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***\r\nc. Các wireframes thiết kế giao diện người dùng\r\nd. Một tài liệu kiến trúc giải pháp\r\n\r\nCâu 46: Đâu là bước đầu tiên trong quá trình phân tích yêu cầu phần mềm? (Select one)\r\na. Thu thập các yêu cầu\r\nb. Tất cả các lựa chọn trên đều đúng\r\nc. Liệt kê các yêu cầu\r\n*** d. Xác định các bên liên quan trong hệ thống [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 47: Git Pull là sự kết hợp của: (Select one)\r\na. branch và checkout\r\n*** b. fetch và merge [ĐÁP ÁN ĐÚNG] ***\r\nc. add và commit\r\nd. commit và merge\r\n\r\nCâu 48: Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? (Select one)\r\na. Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc\r\nb. Đồ thị mạng và ma trận trách nhiệm của các thành viên\r\nc. Chỉ cần ước lượng về thời gian hoàn thành các công việc\r\n*** d. Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram) [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 49: Lựa chọn đáp án không phải là ràng buộc của một dự án. (Select one)\r\na. Phạm vi dự án\r\nb. Tài nguyên dự án\r\nc. Ngân sách dự án\r\n*** d. Đội nhóm phát triển [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 50: Rủi ro của quá trình phát triển phần mềm đến từ việc ....... (Select one)\r\na. Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm\r\nb. Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng\r\nc. Giao diện của phần mềm gây khó hiểu cho người dùng\r\n*** d. Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 51: Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)\r\na. Tăng dần - Incremental\r\nb. Lặp - Iterative\r\n*** c. Incremental & Iterative [ĐÁP ÁN ĐÚNG] ***\r\nd. Tuyến tính - Linear\r\n\r\nCâu 52: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)\r\na. Đúng\r\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 53: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)\r\na. Là quản lý con ngừoi\r\n*** b. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan [ĐÁP ÁN ĐÚNG] ***\r\nc. Quản lý tất cả các yếu tố trên\r\nd. Quản lý các phiển bản của hệ thống (versions)\r\n\r\nCâu 54: Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)\r\na. Đánh giá tuần tự\r\nb. Tuần tự và lặp kiểu tăng trưởng\r\n*** c. Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng [ĐÁP ÁN ĐÚNG] ***\r\nd. Giao diện người dùng được đánh giá lặp qua nhiều vòng\r\n\r\nCâu 55: Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)\r\na. MySQL, Access, Python\r\nb. Tất cả các lựa chọn trên đều đúng\r\n*** c. Windows, Partition Magic, Antivirus, File Management [ĐÁP ÁN ĐÚNG] ***\r\nd. Windows, Office, Unikey\r\n\r\nCâu 56: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)\r\n*** a. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***\r\nb. Waterfall & RAD\r\nc. Incremental & Prototype\r\nd. Waterfall & Spiral\r\n\r\nCâu 57: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)\r\na. Đảm bảo chất lượng\r\nb. Verification - Xác minh\r\n*** c. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***\r\nd. Quản lý chất lượng\r\n\r\nCâu 58: Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)\r\n*** a. Spiral [ĐÁP ÁN ĐÚNG] ***\r\nb. Prototype\r\nc. RAD\r\nd. Waterfall\r\n\r\nCâu 59: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)\r\na. Là QA Leader\r\n*** b. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***\r\nc. Là người quản lý dự án (PM)\r\nd. Là đại diện từ phía khách hàng\r\n\r\nCâu 60: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)\r\n*** a. -b [ĐÁP ÁN ĐÚNG] ***\r\nb. -new\r\nc. -n\r\nd. -new-branch"
+        "extractedText": "Câu 1: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)\r\n*** a. Quản lý các phiên bản của hệ thống (versions) [ĐÁP ÁN ĐÚNG] ***\r\nb. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan\r\nc. Quản lý tất cả các yếu tố trên\r\nd. Là quản lý con người\r\n\r\nCâu 2: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)\r\n*** a. Mũi tên [ĐÁP ÁN ĐÚNG] ***\r\nb. Hình chữ nhật\r\nc. Tam giác\r\nd. Khoanh tròn\r\n\r\nCâu 3: Git Pull là sự kết hợp của: (Select one)\r\na. commit và merge\r\nb. branch và checkout\r\nc. add và commit\r\n*** d. fetch và merge [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 4: Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)\r\na. Windows, Office, Unikey\r\nb. MySQL, Access, Python\r\nc. Tất cả các lựa chọn trên đều đúng\r\n*** d. Windows, Partition Magic, Antivirus, File Management [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 5: Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả? (Select one)\r\na. Kiểm thử đơn vị\r\nb. Tái cấu trúc mã nguồn\r\nc. Gỡ lỗi mã nguồn\r\n*** d. Rà soát mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 6: Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one)\r\n[img: images/thithu20221_q6.png]\r\na. Kiến trúc lấy dữ liệu làm trung tâm\r\n*** b. Kiến trúc luồng dữ liệu (đường ống và bộ lọc) [ĐÁP ÁN ĐÚNG] ***\r\nc. Kiến trúc gọi và trả về\r\nd. Kiến trúc phân lớp\r\n\r\nCâu 7: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)\r\na. Là người quản lý dự án (PM)\r\nb. Là QA Leader\r\n*** c. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***\r\nd. Là đại diện từ phía khách hàng\r\n\r\nCâu 8: Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)\r\na. Waterfall\r\n*** b. Spiral [ĐÁP ÁN ĐÚNG] ***\r\nc. Prototype\r\nd. RAD\r\n\r\nCâu 9: Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one)\r\n[img: images/thithu20221_q9.png]\r\na. A và B cùng thực hiện Y cùng nhau\r\nb. A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z\r\n*** c. A và B có thể thực hiện Z một cách riêng biệt [ĐÁP ÁN ĐÚNG] ***\r\nd. A và B thực hiện Z đồng thời\r\n\r\nCâu 10: Rủi ro của quá trình phát triển phần mềm đến từ việc (Select one)\r\n*** a. Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu [ĐÁP ÁN ĐÚNG] ***\r\nb. Giao diện của phần mềm gây khó hiểu cho người dùng\r\nc. Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng\r\nd. Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm\r\n\r\nCâu 11: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)\r\n*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***\r\nb. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác\r\nc. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm\r\nd. Phần mềm thường xuyên phải đối mặt với sự thay đổi\r\n\r\nCâu 12: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)\r\na. Waterfall & RAD\r\nb. Waterfall & Spiral\r\nc. Incremental & Prototype\r\n*** d. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 13: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)\r\na. Đúng\r\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 14: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)\r\n*** a. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***\r\nb. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại\r\nc. Một tài liệu kiến trúc giải pháp\r\nd. Các wireframes thiết kế giao diện người dùng\r\n\r\nCâu 15: Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? (Select one)\r\na. Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc\r\nb. Chỉ cần ước lượng về thời gian hoàn thành các công việc\r\nc. Đồ thị mạng và ma trận trách nhiệm của các thành viên\r\n*** d. Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram) [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 16: Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)\r\na. Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả\r\n*** b. Chú thích cho từng dòng lệnh trong mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\nc. Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết\r\nd. Mỗi function/method phải có một nhiệm vụ rõ ràng\r\n\r\nCâu 17: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)\r\n*** a. -b [ĐÁP ÁN ĐÚNG] ***\r\nb. -new\r\nc. -n\r\nd. -new-branch\r\n\r\nCâu 18: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)\r\n*** a. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***\r\nb. Đảm bảo chất lượng\r\nc. Quản lý chất lượng\r\nd. Verification - Xác minh\r\n\r\nCâu 19: Lựa chọn đáp án không phải là ràng buộc của một dự án. (Select one)\r\n*** a. Đội nhóm phát triển [ĐÁP ÁN ĐÚNG] ***\r\nb. Phạm vi dự án\r\nc. Ngân sách dự án\r\nd. Tài nguyên dự án\r\n\r\nCâu 20: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)\r\na. EFT\r\nb. LST\r\nc. EST\r\n*** d. LFT [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 21: Mục tiêu của bước phân tích yêu cầu trong quy trình xây dựng phần mềm là: (Select one)\r\na. Kiểm tra độ chính xác của chương trình so với yêu cầu\r\nb. Chuyển các yêu cầu của hệ thống thành mã nguồn chương trình\r\n*** c. Xác định xem hệ thống hiện tại đã làm được những gì, làm như thế nào, còn tồn tại các vấn đề gì [ĐÁP ÁN ĐÚNG] ***\r\nd. Trực quan hóa các module chương trình\r\n\r\nCâu 22: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)\r\na. Waterfall & RAD\r\n*** b. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***\r\nc. Waterfall & Spiral\r\nd. Incremental & Prototype\r\n\r\nCâu 23: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)\r\na. Đúng\r\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 24: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)\r\n*** a. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***\r\nb. Verification - Xác minh\r\nc. Quản lý chất lượng\r\nd. Đảm bảo chất lượng\r\n\r\nCâu 25: Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one)\r\n[img: images/thithu20221_q25.svg]\r\n*** a. A và B có thể thực hiện Z một cách riêng biệt [ĐÁP ÁN ĐÚNG] ***\r\nb. A và B cùng thực hiện Y cùng nhau\r\nc. A và B thực hiện Z đồng thời\r\nd. A và B có thể thực hiện Y nhưng chỉ có A thực hiện được Z\r\n\r\nCâu 26: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)\r\na. EFT\r\nb. EST\r\nc. LST\r\n*** d. LFT [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 27: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)\r\na. Quản lý tất cả các yếu tố trên\r\n*** b. Quản lý các phiên bản của hệ thống (versions) [ĐÁP ÁN ĐÚNG] ***\r\nc. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan\r\nd. Là quản lý con người\r\n\r\nCâu 28: Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one)\r\n[img: images/thithu20221_q28.svg]\r\na. Kiến trúc lấy dữ liệu làm trung tâm\r\nb. Kiến trúc phân lớp\r\n*** c. Kiến trúc luồng dữ liệu (đường ống và bộ lọc) [ĐÁP ÁN ĐÚNG] ***\r\nd. Kiến trúc gọi và trả về\r\n\r\nCâu 29: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)\r\n*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***\r\nb. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác\r\nc. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm\r\nd. Phần mềm thường xuyên phải đối mặt với sự thay đổi\r\n\r\nCâu 30: Git Pull là sự kết hợp của: (Select one)\r\n*** a. fetch và merge [ĐÁP ÁN ĐÚNG] ***\r\nb. branch và checkout\r\nc. commit và merge\r\nd. add và commit\r\n\r\nCâu 31: Kiểm thử chấp nhận được thực hiện ở phía khách hàng, tại môi trường làm việc của khách hàng được gọi là (Select one)\r\n*** a. Kiểm thử beta [ĐÁP ÁN ĐÚNG] ***\r\nb. Kiểm thử hộp xám\r\nc. Kiểm thử hồi quy\r\nd. Kiểm thử hộp trắng\r\n\r\nCâu 32: Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: (Select one)\r\na. Giao diện\r\nb. Kiến trúc\r\n*** c. Tất cả các đáp án [ĐÁP ÁN ĐÚNG] ***\r\nd. Dữ liệu\r\n\r\nCâu 33: Lựa chọn nào là quá trình mà mã nguồn (và cả thiết kế) được xem xét lại bởi một người (hoặc một nhóm người) khác thay vì chính tác giả? (Select one)\r\n*** a. Rà soát mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\nb. Kiểm thử đơn vị\r\nc. Tái cấu trúc mã nguồn\r\nd. Gỡ lỗi mã nguồn\r\n\r\nCâu 34: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)\r\na. -new-branch\r\nb. -n\r\nc. -new\r\n*** d. -b [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 35: Lựa chọn nào sau đây không phải là một quy tắc cơ bản của phong cách lập trình tốt? (Select one)\r\n*** a. Chú thích cho từng dòng lệnh trong mã nguồn [ĐÁP ÁN ĐÚNG] ***\r\nb. Mỗi function/method phải có một nhiệm vụ rõ ràng\r\nc. Tuân thủ quy tắc đặt tên nhất quán, gợi nhớ, có tính miêu tả\r\nd. Cấu trúc chương trình rõ ràng, dễ hiểu, khúc triết\r\n\r\nCâu 36: Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)\r\na. Tuần tự và lặp kiểu tăng trưởng\r\n*** b. Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng [ĐÁP ÁN ĐÚNG] ***\r\nc. Đánh giá tuần tự\r\nd. Giao diện người dùng được đánh giá lặp qua nhiều vòng\r\n\r\nCâu 37: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)\r\na. Hình chữ nhật\r\n*** b. Mũi tên [ĐÁP ÁN ĐÚNG] ***\r\nc. Khoanh tròn\r\nd. Tam giác\r\n\r\nCâu 38: Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)\r\na. Tăng dần - Incremental\r\nb. Tuyến tính - Linear\r\n*** c. Incremental & Iterative [ĐÁP ÁN ĐÚNG] ***\r\nd. Lặp - Iterative\r\n\r\nCâu 39: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)\r\na. Một tài liệu kiến trúc giải pháp\r\nb. Các wireframes thiết kế giao diện người dùng\r\n*** c. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***\r\nd. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại\r\n\r\nCâu 40: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)\r\na. Là đại diện từ phía khách hàng\r\nb. Là người quản lý dự án (PM)\r\n*** c. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***\r\nd. Là QA Leader\r\n\r\nCâu 41: Trong lược đồ DFDs, các tương tác giữa người dùng với hệ thống được biểu thị bằng: (Select one)\r\na. Khoanh tròn\r\nb. Tam giác\r\n*** c. Mũi tên [ĐÁP ÁN ĐÚNG] ***\r\nd. Hình chữ nhật\r\n\r\nCâu 42: Lựa chọn nào sau đây không phải là đặc trưng của sản phẩm phần mềm? (Select one)\r\n*** a. Phần mềm có chi phí phát triển rất cao [ĐÁP ÁN ĐÚNG] ***\r\nb. Phần mềm không bị thoái hoá như phần cứng và các thiết bị vật lý khác\r\nc. Phần mềm là hàng hoá vô hình, được phát triển theo nhóm\r\nd. Phần mềm thường xuyên phải đối mặt với sự thay đổi\r\n\r\nCâu 43: Các kết quả trong giai đoạn thiết kế biểu diễn một bức tranh hoàn chỉnh của phần mềm, bao gồm: (Select one)\r\na. Kiến trúc\r\nb. Giao diện\r\n*** c. Tất cả các đáp án [ĐÁP ÁN ĐÚNG] ***\r\nd. Dữ liệu\r\n\r\nCâu 44: Thời gian muộn nhất có thể mà một hoạt động có thể hoàn thành mà không làm chậm dự án được gọi là: (Select one)\r\n*** a. LFT [ĐÁP ÁN ĐÚNG] ***\r\nb. EST\r\nc. EFT\r\nd. LST\r\n\r\nCâu 45: Sản phẩm nào được bàn giao vào cuối mỗi sprint trong mô hình Agile? (Select one)\r\na. Một tài liệu chứa các trường hợp kiểm thử của sprint hiện tại\r\n*** b. Một thành phần gia tăng của phần mềm đang phát triển [ĐÁP ÁN ĐÚNG] ***\r\nc. Các wireframes thiết kế giao diện người dùng\r\nd. Một tài liệu kiến trúc giải pháp\r\n\r\nCâu 46: Đâu là bước đầu tiên trong quá trình phân tích yêu cầu phần mềm? (Select one)\r\na. Thu thập các yêu cầu\r\nb. Tất cả các lựa chọn trên đều đúng\r\nc. Liệt kê các yêu cầu\r\n*** d. Xác định các bên liên quan trong hệ thống [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 47: Git Pull là sự kết hợp của: (Select one)\r\na. branch và checkout\r\n*** b. fetch và merge [ĐÁP ÁN ĐÚNG] ***\r\nc. add và commit\r\nd. commit và merge\r\n\r\nCâu 48: Yếu tố nào là cần thiết cho việc xây dựng được đường trọng yếu (critical path) trong quản lý dự án? (Select one)\r\na. Ngày kết thúc dự án và ước lượng thời gian hoàn thành công việc\r\nb. Đồ thị mạng và ma trận trách nhiệm của các thành viên\r\nc. Chỉ cần ước lượng về thời gian hoàn thành các công việc\r\n*** d. Ước lượng thời gian hoàn thành các công việc và đồ thị mạng (Network diagram) [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 49: Lựa chọn đáp án không phải là ràng buộc của một dự án. (Select one)\r\na. Phạm vi dự án\r\nb. Tài nguyên dự án\r\nc. Ngân sách dự án\r\n*** d. Đội nhóm phát triển [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 50: Rủi ro của quá trình phát triển phần mềm đến từ việc ....... (Select one)\r\na. Một yếu tố đến từ việc thay đổi hoặc cập nhật của các công cụ hoặc thư viện được sử dụng trong quá trình phát triển phần mềm\r\nb. Phần mềm đáp ứng chậm với một yêu cầu (request) của người dùng\r\nc. Giao diện của phần mềm gây khó hiểu cho người dùng\r\n*** d. Một chức năng nào đó của phần mềm không chạy đúng như trong đặc tả yêu cầu của khách hàng hoặc một tác vụ nào đó vượt quá thời gian dự đoán ban đầu [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 51: Mô hình Agile dựa trên các mô hình nào sau đây? (Select one)\r\na. Tăng dần - Incremental\r\nb. Lặp - Iterative\r\n*** c. Incremental & Iterative [ĐÁP ÁN ĐÚNG] ***\r\nd. Tuyến tính - Linear\r\n\r\nCâu 52: Kỹ thuật kiểm thử dựa trên bao phủ các câu lệnh mã nguồn cho phép kiểm chứng được tất cả mọi câu lệnh trong chương trình hay không? (Select one)\r\na. Đúng\r\n*** b. Sai [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 53: Nhiệm vụ Quản lý cấu hình phần mềm (Software Configuration Management (SCM)) (Select one)\r\na. Là quản lý con người\r\nb. Quản lý các hệ thống đang phát triển và kiểm soát các chi phí liên quan\r\nc. Quản lý tất cả các yếu tố trên\r\n*** d. Quản lý các phiên bản của hệ thống (versions) [ĐÁP ÁN ĐÚNG] ***\r\n\r\nCâu 54: Đâu là mô tả đúng về qui trình đánh giá giao diện người dùng? (Select one)\r\na. Đánh giá tuần tự\r\nb. Tuần tự và lặp kiểu tăng trưởng\r\n*** c. Đánh giá bởi các kỹ thuật khác nhau tùy theo giai đoạn xây dựng giao diện người dùng [ĐÁP ÁN ĐÚNG] ***\r\nd. Giao diện người dùng được đánh giá lặp qua nhiều vòng\r\n\r\nCâu 55: Trong các liệt kê sau, liệt kê nào chỉ chứa các ứng dụng hệ thống? (Select one)\r\na. MySQL, Access, Python\r\nb. Tất cả các lựa chọn trên đều đúng\r\n*** c. Windows, Partition Magic, Antivirus, File Management [ĐÁP ÁN ĐÚNG] ***\r\nd. Windows, Office, Unikey\r\n\r\nCâu 56: Hai mô hình phần mềm cho phép các yêu cầu phần mềm chưa cần xác định rõ ràng ở các giai đoạn sớm của dự án? (Select one)\r\n*** a. Spiral & Prototype [ĐÁP ÁN ĐÚNG] ***\r\nb. Waterfall & RAD\r\nc. Incremental & Prototype\r\nd. Waterfall & Spiral\r\n\r\nCâu 57: Một hoạt động cho phép kiểm tra xem liệu chúng ta đã phát triển một sản phẩm đúng hay không. (Select one)\r\na. Đảm bảo chất lượng\r\nb. Verification - Xác minh\r\n*** c. Validation - Kiểm chứng [ĐÁP ÁN ĐÚNG] ***\r\nd. Quản lý chất lượng\r\n\r\nCâu 58: Mô hình phần mềm nào sau đây nên được lựa chọn nếu đội phát triển có ít kinh nghiệm về dự án tương tự? (Select one)\r\n*** a. Spiral [ĐÁP ÁN ĐÚNG] ***\r\nb. Prototype\r\nc. RAD\r\nd. Waterfall\r\n\r\nCâu 59: Phát biểu nào sau đây đúng về Scrum Master trong mô hình Agile Scrum khi phát triển phần mềm (Select one)\r\na. Là QA Leader\r\n*** b. Là một thành viên của đội dự án, có am hiểu về quy trình Agile Scrum, đóng vai trò điều phối, tương tác với các thành viên khác để hoàn thành kế hoạch [ĐÁP ÁN ĐÚNG] ***\r\nc. Là người quản lý dự án (PM)\r\nd. Là đại diện từ phía khách hàng\r\n\r\nCâu 60: Tuỳ lệnh cho phép khi chuyển đến một nhánh, nếu nhánh đó không tồn tại thì tạo nhánh mới tương ứng? (Select one)\r\n*** a. -b [ĐÁP ÁN ĐÚNG] ***\r\nb. -new\r\nc. -n\r\nd. -new-branch"
       }
     ],
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   }
 ]
 
@@ -26871,7 +26871,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_se_final_mock_test_20221_q1_opt_a",
         "questionId": "exam_software_engineering_se_final_mock_test_20221_q1",
         "label": "A",
-        "text": "Quản lý các phiển bản của hệ thống (versions)",
+        "text": "Quản lý các phiên bản của hệ thống (versions)",
         "orderIndex": 0
       },
       {
@@ -26900,8 +26900,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q2",
@@ -26944,8 +26944,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q3",
@@ -26988,8 +26988,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q4",
@@ -27032,8 +27032,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q5",
@@ -27076,8 +27076,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q6",
@@ -27120,8 +27120,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q7",
@@ -27164,8 +27164,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q8",
@@ -27208,8 +27208,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q9",
@@ -27252,8 +27252,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q10",
@@ -27296,8 +27296,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q11",
@@ -27340,8 +27340,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q12",
@@ -27384,8 +27384,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q13",
@@ -27414,8 +27414,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q14",
@@ -27458,8 +27458,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q15",
@@ -27502,8 +27502,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q16",
@@ -27546,8 +27546,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q17",
@@ -27590,8 +27590,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q18",
@@ -27634,8 +27634,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q19",
@@ -27678,8 +27678,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q20",
@@ -27722,8 +27722,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q21",
@@ -27766,8 +27766,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q22",
@@ -27810,8 +27810,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q23",
@@ -27840,8 +27840,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q24",
@@ -27884,8 +27884,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q25",
@@ -27928,8 +27928,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q26",
@@ -27972,8 +27972,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q27",
@@ -27994,7 +27994,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_se_final_mock_test_20221_q27_opt_b",
         "questionId": "exam_software_engineering_se_final_mock_test_20221_q27",
         "label": "B",
-        "text": "Quản lý các phiển bản của hệ thống (versions)",
+        "text": "Quản lý các phiên bản của hệ thống (versions)",
         "orderIndex": 1
       },
       {
@@ -28008,7 +28008,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_se_final_mock_test_20221_q27_opt_d",
         "questionId": "exam_software_engineering_se_final_mock_test_20221_q27",
         "label": "D",
-        "text": "Là quản lý con ngừoi",
+        "text": "Là quản lý con người",
         "orderIndex": 3
       }
     ],
@@ -28016,8 +28016,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q28",
@@ -28060,8 +28060,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q29",
@@ -28104,8 +28104,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q30",
@@ -28148,8 +28148,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q31",
@@ -28192,8 +28192,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q32",
@@ -28236,8 +28236,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q33",
@@ -28280,8 +28280,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q34",
@@ -28324,8 +28324,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q35",
@@ -28368,8 +28368,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q36",
@@ -28412,8 +28412,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q37",
@@ -28456,8 +28456,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q38",
@@ -28500,8 +28500,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q39",
@@ -28544,8 +28544,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q40",
@@ -28588,8 +28588,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q41",
@@ -28632,8 +28632,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q42",
@@ -28676,8 +28676,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q43",
@@ -28720,8 +28720,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q44",
@@ -28764,8 +28764,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q45",
@@ -28808,8 +28808,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q46",
@@ -28852,8 +28852,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q47",
@@ -28896,8 +28896,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q48",
@@ -28940,8 +28940,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q49",
@@ -28984,8 +28984,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q50",
@@ -29028,8 +29028,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q51",
@@ -29072,8 +29072,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q52",
@@ -29102,8 +29102,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q53",
@@ -29117,7 +29117,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_se_final_mock_test_20221_q53_opt_a",
         "questionId": "exam_software_engineering_se_final_mock_test_20221_q53",
         "label": "A",
-        "text": "Là quản lý con ngừoi",
+        "text": "Là quản lý con người",
         "orderIndex": 0
       },
       {
@@ -29138,7 +29138,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_software_engineering_se_final_mock_test_20221_q53_opt_d",
         "questionId": "exam_software_engineering_se_final_mock_test_20221_q53",
         "label": "D",
-        "text": "Quản lý các phiển bản của hệ thống (versions)",
+        "text": "Quản lý các phiên bản của hệ thống (versions)",
         "orderIndex": 3
       }
     ],
@@ -29146,8 +29146,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q54",
@@ -29190,8 +29190,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q55",
@@ -29234,8 +29234,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q56",
@@ -29278,8 +29278,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q57",
@@ -29322,8 +29322,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q58",
@@ -29366,8 +29366,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q59",
@@ -29410,8 +29410,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   },
   {
     "id": "exam_software_engineering_se_final_mock_test_20221_q60",
@@ -29454,8 +29454,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-28T02:46:54.783Z",
-    "updatedAt": "2026-12-28T02:46:54.783Z"
+    "createdAt": "2026-12-28T05:11:45.317Z",
+    "updatedAt": "2026-12-28T05:11:45.317Z"
   }
 ]
 
@@ -36791,22 +36791,22 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "id": "sol_exam_software_engineering_se_final_mock_test_20221_q1",
     "questionId": "exam_software_engineering_se_final_mock_test_20221_q1",
     "correctOptionIds": [
-      "exam_software_engineering_se_final_mock_test_20221_q1_opt_b"
+      "exam_software_engineering_se_final_mock_test_20221_q1_opt_a"
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q2": {
     "id": "sol_exam_software_engineering_se_final_mock_test_20221_q2",
     "questionId": "exam_software_engineering_se_final_mock_test_20221_q2",
     "correctOptionIds": [
-      "exam_software_engineering_se_final_mock_test_20221_q2_opt_d"
+      "exam_software_engineering_se_final_mock_test_20221_q2_opt_a"
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q3": {
@@ -36817,7 +36817,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q4": {
@@ -36828,7 +36828,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q5": {
@@ -36839,7 +36839,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q6": {
@@ -36850,7 +36850,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q7": {
@@ -36861,7 +36861,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q8": {
@@ -36872,7 +36872,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q9": {
@@ -36883,7 +36883,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q10": {
@@ -36894,7 +36894,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q11": {
@@ -36905,7 +36905,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q12": {
@@ -36916,7 +36916,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q13": {
@@ -36927,7 +36927,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q14": {
@@ -36938,7 +36938,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q15": {
@@ -36949,7 +36949,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q16": {
@@ -36960,7 +36960,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q17": {
@@ -36971,7 +36971,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q18": {
@@ -36982,7 +36982,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q19": {
@@ -36993,7 +36993,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q20": {
@@ -37004,7 +37004,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q21": {
@@ -37015,7 +37015,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q22": {
@@ -37026,7 +37026,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q23": {
@@ -37037,7 +37037,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q24": {
@@ -37048,7 +37048,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q25": {
@@ -37059,7 +37059,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q26": {
@@ -37070,18 +37070,18 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q27": {
     "id": "sol_exam_software_engineering_se_final_mock_test_20221_q27",
     "questionId": "exam_software_engineering_se_final_mock_test_20221_q27",
     "correctOptionIds": [
-      "exam_software_engineering_se_final_mock_test_20221_q27_opt_c"
+      "exam_software_engineering_se_final_mock_test_20221_q27_opt_b"
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q28": {
@@ -37092,7 +37092,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q29": {
@@ -37103,7 +37103,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q30": {
@@ -37114,7 +37114,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q31": {
@@ -37125,7 +37125,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q32": {
@@ -37136,7 +37136,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q33": {
@@ -37147,7 +37147,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q34": {
@@ -37158,7 +37158,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q35": {
@@ -37169,7 +37169,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q36": {
@@ -37180,18 +37180,18 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q37": {
     "id": "sol_exam_software_engineering_se_final_mock_test_20221_q37",
     "questionId": "exam_software_engineering_se_final_mock_test_20221_q37",
     "correctOptionIds": [
-      "exam_software_engineering_se_final_mock_test_20221_q37_opt_c"
+      "exam_software_engineering_se_final_mock_test_20221_q37_opt_b"
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q38": {
@@ -37202,7 +37202,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q39": {
@@ -37213,7 +37213,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q40": {
@@ -37224,18 +37224,18 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q41": {
     "id": "sol_exam_software_engineering_se_final_mock_test_20221_q41",
     "questionId": "exam_software_engineering_se_final_mock_test_20221_q41",
     "correctOptionIds": [
-      "exam_software_engineering_se_final_mock_test_20221_q41_opt_a"
+      "exam_software_engineering_se_final_mock_test_20221_q41_opt_c"
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q42": {
@@ -37246,7 +37246,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q43": {
@@ -37257,7 +37257,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q44": {
@@ -37268,7 +37268,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q45": {
@@ -37279,7 +37279,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q46": {
@@ -37290,7 +37290,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q47": {
@@ -37301,7 +37301,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q48": {
@@ -37312,7 +37312,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q49": {
@@ -37323,7 +37323,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q50": {
@@ -37334,7 +37334,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q51": {
@@ -37345,7 +37345,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q52": {
@@ -37356,18 +37356,18 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q53": {
     "id": "sol_exam_software_engineering_se_final_mock_test_20221_q53",
     "questionId": "exam_software_engineering_se_final_mock_test_20221_q53",
     "correctOptionIds": [
-      "exam_software_engineering_se_final_mock_test_20221_q53_opt_b"
+      "exam_software_engineering_se_final_mock_test_20221_q53_opt_d"
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q54": {
@@ -37378,7 +37378,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q55": {
@@ -37389,7 +37389,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q56": {
@@ -37400,7 +37400,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q57": {
@@ -37411,7 +37411,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q58": {
@@ -37422,7 +37422,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q59": {
@@ -37433,7 +37433,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_software_engineering_se_final_mock_test_20221_q60": {
@@ -37444,7 +37444,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-28T02:46:54.783Z",
+    "verifiedAt": "2026-12-28T05:11:45.317Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   }
 }
