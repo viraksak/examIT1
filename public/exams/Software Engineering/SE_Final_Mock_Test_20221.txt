@@ -141,7 +141,7 @@ c. Quản lý chất lượng
 d. Đảm bảo chất lượng
 
 Câu 25: Hãy lựa chọn phát biểu đúng cho biểu đồ sau đây. (Select one)
-[img: images/thithu20221_q25.png]
+[img: images/thithu20221_q25.svg]
 *** a. A và B có thể thực hiện Z một cách riêng biệt [ĐÁP ÁN ĐÚNG] ***
 b. A và B cùng thực hiện Y cùng nhau
 c. A và B thực hiện Z đồng thời
@@ -160,7 +160,7 @@ b. Quản lý các phiển bản của hệ thống (versions)
 d. Là quản lý con ngừoi
 
 Câu 28: Hình ảnh sau đây tương ứng với kiểu kiến trúc hệ thống nào? (Select one)
-[img: images/thithu20221_q28.png]
+[img: images/thithu20221_q28.svg]
 a. Kiến trúc lấy dữ liệu làm trung tâm
 b. Kiến trúc phân lớp
 *** c. Kiến trúc luồng dữ liệu (đường ống và bộ lọc) [ĐÁP ÁN ĐÚNG] ***

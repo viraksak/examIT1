@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="960" height="300" role="img" aria-label="Pipe and Filter Data Flow Architecture Diagram">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#4B79D6"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="640" height="200" rx="10" fill="#FFFFFF"/>
+
+  <!-- Incoming arrow -->
+  <line x1="18" y1="100" x2="72" y2="100" stroke="#4B79D6" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Split arrows from Filter 1 -->
+  <line x1="164" y1="100" x2="210" y2="52" stroke="#4B79D6" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="164" y1="100" x2="210" y2="148" stroke="#4B79D6" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Horizontal arrows between parallel filters -->
+  <line x1="296" y1="48" x2="342" y2="48" stroke="#4B79D6" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="296" y1="152" x2="342" y2="152" stroke="#4B79D6" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Merge arrows into final Filter -->
+  <line x1="430" y1="52" x2="476" y2="100" stroke="#4B79D6" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="430" y1="148" x2="476" y2="100" stroke="#4B79D6" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Outgoing arrow -->
+  <line x1="566" y1="100" x2="620" y2="100" stroke="#4B79D6" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Filter boxes -->
+  <g font-family="Inter, Arial, sans-serif" font-size="18" font-weight="500" fill="#2F5CC1" text-anchor="middle" dominant-baseline="central">
+    <!-- Left Filter -->
+    <rect x="76" y="79" width="88" height="42" rx="3" fill="#FFFFFF" stroke="#4B79D6" stroke-width="2.2"/>
+    <text x="120" y="100">Filter</text>
+
+    <!-- Top-left Filter -->
+    <rect x="210" y="27" width="86" height="42" rx="3" fill="#FFFFFF" stroke="#4B79D6" stroke-width="2.2"/>
+    <text x="253" y="48">Filter</text>
+
+    <!-- Top-right Filter -->
+    <rect x="344" y="27" width="86" height="42" rx="3" fill="#FFFFFF" stroke="#4B79D6" stroke-width="2.2"/>
+    <text x="387" y="48">Filter</text>
+
+    <!-- Bottom-left Filter -->
+    <rect x="210" y="131" width="86" height="42" rx="3" fill="#FFFFFF" stroke="#4B79D6" stroke-width="2.2"/>
+    <text x="253" y="152">Filter</text>
+
+    <!-- Bottom-right Filter -->
+    <rect x="344" y="131" width="86" height="42" rx="3" fill="#FFFFFF" stroke="#4B79D6" stroke-width="2.2"/>
+    <text x="387" y="152">Filter</text>
+
+    <!-- Right Filter -->
+    <rect x="478" y="79" width="88" height="42" rx="3" fill="#FFFFFF" stroke="#4B79D6" stroke-width="2.2"/>
+    <text x="522" y="100">Filter</text>
+  </g>
+</svg>
