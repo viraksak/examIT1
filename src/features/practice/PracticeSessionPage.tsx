@@ -12,6 +12,7 @@ import {
   Printer,
   RotateCcw,
   Send,
+  Shuffle,
   XCircle,
 } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -24,7 +25,7 @@ import { Button } from '@/components/ui/Button'
 import { Card } from '@/components/ui/Card'
 import { Input } from '@/components/ui/Input'
 import { Modal } from '@/components/ui/Modal'
-import { formatDuration } from '@/lib/utils'
+import { formatDuration, shuffleArray } from '@/lib/utils'
 import type { Question } from '@/types/exam'
 
 export function PracticeSessionPage() {
@@ -49,6 +50,7 @@ export function PracticeSessionPage() {
   const [confirmSubmitOpen, setConfirmSubmitOpen] = useState(false)
   const [copiedQuestionId, setCopiedQuestionId] = useState<string | null>(null)
   const [showAllAnswers, setShowAllAnswers] = useState(false)
+  const [shuffledIds, setShuffledIds] = useState<string[] | null>(null)
   const submittedRef = useRef(false)
 
   // Redirect if already completed
@@ -91,7 +93,14 @@ export function PracticeSessionPage() {
     () => (session?.questionIds ?? []).filter((id) => questionMap.has(id)),
     [session?.questionIds, questionMap],
   )
-  const totalQuestions = validQuestionIds.length
+  const orderedQuestionIds = useMemo(() => {
+    if (!shuffledIds) return validQuestionIds
+    const validSet = new Set(validQuestionIds)
+    const kept = shuffledIds.filter((id) => validSet.has(id))
+    const missing = validQuestionIds.filter((id) => !kept.includes(id))
+    return [...kept, ...missing]
+  }, [shuffledIds, validQuestionIds])
+  const totalQuestions = orderedQuestionIds.length
   const safeIndex = Math.min(Math.max(0, currentIndex), Math.max(0, totalQuestions - 1))
 
   if (!session) {
@@ -196,6 +205,12 @@ export function PracticeSessionPage() {
     }
   }
 
+  const handleShuffleQuestions = () => {
+    setShuffledIds(shuffleArray(orderedQuestionIds))
+    setCurrentIndex(0)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
   const handleExportPdf = async () => {
     const imgs = Array.from(document.querySelectorAll('section[id^="exam-q-"] img')) as HTMLImageElement[]
     await Promise.all(
@@ -263,6 +278,15 @@ export function PracticeSessionPage() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <Button
+              size="xs"
+              variant="outline"
+              onClick={handleShuffleQuestions}
+              title="Shuffle question order"
+            >
+              <Shuffle className="h-3.5 w-3.5" /> Shuffle
+            </Button>
+
             <Button
               size="xs"
               variant="outline"
@@ -341,7 +365,7 @@ export function PracticeSessionPage() {
       {/* Main Split: Continuous Vertical Exam Sheet + Question Navigator */}
       <div className="grid lg:grid-cols-12 gap-4 items-start print:block">
         <div className="lg:col-span-8 print:col-span-12 rounded-xl border border-[var(--border)] print:border-0 bg-[var(--panel)] min-w-0 shadow-[var(--shadow-soft)] print:shadow-none">
-          {validQuestionIds.map((qId, idx) => {
+          {orderedQuestionIds.map((qId, idx) => {
             const q = questionMap.get(qId)
             if (!q) return null
 
@@ -631,7 +655,7 @@ export function PracticeSessionPage() {
         <Card padding="sm" className="print:hidden lg:col-span-4 lg:sticky lg:top-[185px] space-y-3">
           <h2 className="font-display font-semibold text-sm">Question Navigator</h2>
           <div className="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5">
-            {validQuestionIds.map((qId, idx) => {
+            {orderedQuestionIds.map((qId, idx) => {
               const rec = session.answers[qId]
               const isAnswered =
                 (rec?.selectedOptionIds?.length ?? 0) > 0 ||
