@@ -472,12 +472,12 @@ export const GENERATED_EXAMS: Exam[] = [
         "examId": "exam_network_security_attt_quiz_4",
         "fileName": "ATTT quiz 4.txt",
         "mimeType": "text/plain",
-        "fileSize": 9838,
+        "fileSize": 9853,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Network%20Security/ATTT%20quiz%204.txt",
-        "uploadedAt": "2026-12-29T01:30:48.280Z"
+        "uploadedAt": "2026-12-29T01:33:34.894Z"
       }
     ],
     "pages": [
@@ -485,11 +485,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_network_security_attt_quiz_4_p1",
         "documentId": "doc_network_security_attt_quiz_4",
         "pageNumber": 1,
-        "extractedText": "Câu 1: [Chọn nhiều đáp án] Từ mô tả hình thức $roles(s_i) \\subseteq \\{r \\mid (user(s_i), r) \\in UA\\}$ ta có thể rút ra điều gì?\n*** a. Một session sẽ được gán các vai trò của NSD (user) đã khởi tạo nó nhưng có thể không phải tất cả. [ĐÁP ÁN ĐÚNG] ***\n*** b. Các vai trò được gán cho một session phải thuộc về các vai trò đã được gán cho NSD (user) khởi tạo nó, xác định thông qua hàm user() với đầu vào là ID của session. [ĐÁP ÁN ĐÚNG] ***\nc. UA là quan hệ xác định sự ghép cặp giữa vai trò và session\nd. Tập vai trò của một session có thể được xác định gián tiếp thông qua tập vai trò của NSD; 2 tập này vì vậy có thể coi như một.\nGiải thích: Biểu thức $roles(s_i) \\subseteq \\{r \\mid (user(s_i), r) \\in UA\\}$ cho biết tập vai trò của phiên làm việc $s_i$ là tập con ($\\subseteq$) của tập vai trò đã gán cho người dùng tạo ra phiên đó qua quan hệ $UA$ (User Assignment). Do đó, phiên có thể chỉ kích hoạt một phần vai trò của user và không thể coi hai tập là một. $UA$ là quan hệ giữa user và role, không phải giữa role và session.\n\nCâu 2: [Chọn một đáp án] Với các khái niệm Vai trò và Phiên trong mô hình điều khiển truy nhập RBAC, những mệnh đề nào dưới đây là sai:\n*** a. Hai khái niệm có thể thay thế cho nhau [ĐÁP ÁN ĐÚNG] ***\nb. Một Phiên có thể có nhiều vai trò\nc. Một vai trò có thể dùng trong nhiều Phiên\nd. Tập quyền truy nhập (permission) ứng với một mã phiên cho trước được xác định thông qua các vai trò liên kết\nGiải thích: Vai trò (Role) là tập hợp các quyền/chức năng công việc, còn Phiên (Session) là một phiên làm việc cụ thể do người dùng khởi tạo để kích hoạt một tập con các vai trò. Hai khái niệm này khác nhau và không thể thay thế cho nhau.\n\nCâu 3: [Chọn nhiều đáp án] Khi liên hệ khái niệm đăng nhập với xác thực, ta có thể thấy rằng:\na. Giao thức khóa Needham-Schroeder là để thiết lập khóa phiên thông qua bên trung gian thứ ba và không thực sự liên quan gì đến xác thực danh tính\n*** b. Thủ tục đăng nhập thường được thực hiện thông qua kiểm tra mật khẩu, nhưng cũng có thể thực hiện thông qua các cơ chế kiểm tra khác, trong đó có thể vận dụng sinh trắc học. [ĐÁP ÁN ĐÚNG] ***\n*** c. Quá trình thực hiện thủ tục đăng nhập luôn bao hàm xác thực danh tính, cho nên có thể nói xác thực danh tính gắn liền với thủ tục đăng nhập. [ĐÁP ÁN ĐÚNG] ***\nd. Thủ tục đăng nhập thường được thực hiện thông qua kiểm tra mật khẩu, nhưng nếu có thể thực hiện xác thực OTP thì sẽ không cần thiết xác thực mật khẩu nữa.\n*** e. Thủ tục đăng nhập là dành cho việc kết nối một NSD với một hệ thống (chẳng hạn như máy chủ) nhưng khi hai hệ thống (ví dụ 2 máy chủ) cần thiết lập một phiên làm việc liên lạc với nhau thì thủ tục đăng nhập là không cần thiết, tuy nhiên thủ tục xác thực vẫn cần thiết. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Đăng nhập luôn bao hàm xác thực danh tính và có thể dùng nhiều cơ chế khác ngoài mật khẩu (như sinh trắc học). Khi hai máy chủ giao tiếp với nhau, chúng không đăng nhập như người dùng nhưng vẫn cần xác thực lẫn nhau. Giao thức Needham-Schroeder có chức năng xác thực danh tính, và OTP thường là yếu tố bổ sung trong MFA chứ không mặc nhiên thay thế mật khẩu.\n\nCâu 4: [Chọn một đáp án] Giả sử H là một hàm băm với kích thước đầu ra là 96 bits. Giả sử Scorp-i (i = 1-9) là một con chip có khả năng thực hiện $10^i \\times 1000$ phép băm H trong một giây (ví dụ, Scorp-2 có thể thực hiện 100,000 phép băm trong một giây). Đây là con chip có tốc độ nhanh nhất và kinh tế nhất trong cùng loại trên thị trường với đơn giá $i^{i/2} \\times \\$1000$ (VD: Scorp-2 có giá \\$2000, Scorp-3 giá \\$5200, Scorp-4 giá \\$16000, ...).\nTại công ty A, một hệ thống xác thực yêu cầu người dùng chọn mật khẩu có 8 ký tự trên bảng chữ kích thước 60. Hệ thống có một tệp đặc biệt lưu giá trị băm H của tất cả các mật khẩu người dùng. Một kẻ thù địch muốn thực hiện một kế hoạch tấn công từ điển để phá mật khẩu của một User quan trọng trong hệ thống trong vòng 1 tháng với hy vọng thành công ít nhất là 80%. Kẻ địch sẽ phải đầu tư ít nhất bao nhiêu tiền để làm được điều này; giả thiết kẻ địch có thể xâm nhập được vào tệp lưu băm mật khẩu nói trên.\na. \\$56000USD\n*** b. \\$96000USD [ĐÁP ÁN ĐÚNG] ***\nc. \\$5200USD\nd. \\$216000USD\nGiải thích: Không gian mật khẩu là $60^8 \\approx 1.679616 \\times 10^{14}$. Để đạt xác suất thành công 80%, số phép băm cần thực hiện là $0.8 \\times 60^8 \\approx 1.3436928 \\times 10^{14}$. Trong 1 tháng ($30 \\times 24 \\times 3600 = 2,592,000$ giây), tốc độ yêu cầu là $51.84 \\times 10^6$ phép băm/giây. Dùng chip Scorp-4 ($10^7$ phép băm/giây, giá \\$16,000), cần tối thiểu $\\lceil 51.84 / 10 \\rceil = 6$ chip, tổng chi phí là $6 \\times 16,000 = \\$96,000\\text{ USD}$.\n\nCâu 5: [Chọn một đáp án] Tại công ty B, một hệ thống mật khẩu tương tự nhưng tân tiến hơn đã được sử dụng từ đầu năm 2025, trong đó người ta sử dụng cơ chế băm chậm với salt là 11bits, cụ thể là hệ thống tính và lưu giá trị băm mật khẩu theo công thức: $H^{1000}(\\text{password} \\| \\text{salt})$ với $H^k(X)$ là giá trị chuỗi băm sinh ra từ việc áp dụng liên tục k lần với đầu vào X: $H^k(X) = H(H^{k-1}(X))$. Đầu tháng 12, một kẻ tấn công tên gọi Malory tình cờ lấy được một từ điển 1 triệu mật khẩu yếu, với xác suất thử thành công cho một người sử dụng bất kỳ là 40%. Kẻ này có một chip Scorp-2 và hy vọng lấy được mật khẩu của một User quan trọng nhưng sẽ chỉ làm ở công ty B đến hết năm 2025 (còn gần 30 ngày là đóng tài khoản). Hãy cho biết cơ hội thành công của kẻ này:\na. 2%\n*** b. 10% [ĐÁP ÁN ĐÚNG] ***\nc. 15%\nd. 5%\nGiải thích: Chip Scorp-2 có tốc độ $100,000$ phép băm/giây. Do hệ thống băm chậm $1,000$ lần mỗi mật khẩu, tốc độ thử là $100$ mật khẩu/giây. Trong 30 ngày ($2,592,000$ giây), Malory thử được $259,200$ mật khẩu, tương ứng $25.92\\%$ từ điển $1$ triệu từ. Nhân với xác suất mật khẩu nằm trong từ điển ($40\\%$), cơ hội thành công là $0.2592 \\times 0.4 \\approx 10\\%$.\n\nCâu 6: [Chọn nhiều đáp án] Trong tấn công DDoS các điều sau thường xảy ra:\n*** a. Kẻ địch tìm cách gửi tràn ngập gói tin SYN đến máy chủ nạn nhân, khiến cho nó bị cạn kiệt tài nguyên và ngừng trệ hoạt động [ĐÁP ÁN ĐÚNG] ***\n*** b. Phát tán sâu độc có thể là hình thức khởi đầu để kẻ địch có thể xây dựng một đội quân tay sai lớn [ĐÁP ÁN ĐÚNG] ***\n*** c. Một dòng thác lớn các gói tin vô nghĩa hoặc địa chỉ giả mạo được tạo ra và chuyển tới máy chủ nạn nhân [ĐÁP ÁN ĐÚNG] ***\nd. Nói chung các gói tin tấn công đều mang địa chỉ IP nguồn giả mạo nên tất nhiên máy nạn nhân không thể truy tìm được nguồn gốc máy đã phát đi.\n*** e. Tấn công DoS càng nguy hiểm khi kẻ địch sử dụng cơ chế phản xạ, gián tiếp làm cho máy nạn nhân bị tấn công từ các máy tính hoàn toàn \"vô tội\", không phải tay say và không chứa mã độc. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: SYN Flood, phát tán sâu mạng tạo botnet, flooding lưu lượng lớn và tấn công phản xạ (Reflection/Amplification) đều là các đặc điểm phổ biến của DDoS. Tuy nhiên, không phải mọi cuộc tấn công DDoS đều giả mạo IP nguồn và vẫn có các phương pháp truy vết nguồn gốc.\n\nCâu 7: [Chọn nhiều đáp án] Trong một chương trình viết bằng ngôn ngữ C, các biến cục bộ của một hàm được khai báo như sau. Nếu lỗi tràn bộ đệm xảy ra khi thực thi dòng lệnh 5, những giá trị nào có thể bị ghi đè? (Chọn 3 đáp án)\n```c\nint count = 0;\nchar password[12];\nchar username[32];\ngets(password);\n```\n*** a. Giá trị của biến password [ĐÁP ÁN ĐÚNG] ***\nb. Giá trị của biến username\n*** c. Giá trị lưu của con trỏ khung ngăn xếp (EBP/RBP) [ĐÁP ÁN ĐÚNG] ***\n*** d. Địa chỉ trả về của hàm (RIP/EIP) [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Khi hàm `gets(password)` không kiểm tra độ dài dữ liệu nhập vào, dữ liệu tràn lên vùng địa chỉ cao hơn trên stack có thể ghi đè lên các vùng nằm phía trên `password`, bao gồm con trỏ khung ngăn xếp đã lưu (`EBP/RBP`) và địa chỉ trả về của hàm (`RIP/EIP`), cùng chính vùng nhớ của biến `password`. (Đáp án theo hệ thống chấm: chọn 3 ý `a`, `c`, `d`.)\n"
+        "extractedText": "Câu 1: [Chọn nhiều đáp án] Từ mô tả hình thức $roles(s_i) \\subseteq \\{r \\mid (user(s_i), r) \\in UA\\}$ ta có thể rút ra điều gì?\n\n*** a. Một session sẽ được gán các vai trò của NSD (user) đã khởi tạo nó nhưng có thể không phải tất cả. [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Các vai trò được gán cho một session phải thuộc về các vai trò đã được gán cho NSD (user) khởi tạo nó, xác định thông qua hàm user() với đầu vào là ID của session. [ĐÁP ÁN ĐÚNG] ***\n\nc. UA là quan hệ xác định sự ghép cặp giữa vai trò và session\n\nd. Tập vai trò của một session có thể được xác định gián tiếp thông qua tập vai trò của NSD; 2 tập này vì vậy có thể coi như một.\n\nGiải thích: Biểu thức $roles(s_i) \\subseteq \\{r \\mid (user(s_i), r) \\in UA\\}$ cho biết tập vai trò của phiên làm việc $s_i$ là tập con ($\\subseteq$) của tập vai trò đã gán cho người dùng tạo ra phiên đó qua quan hệ $UA$ (User Assignment). Do đó, phiên có thể chỉ kích hoạt một phần vai trò của user và không thể coi hai tập là một. $UA$ là quan hệ giữa user và role, không phải giữa role và session.\n\n\n\nCâu 2: [Chọn một đáp án] Với các khái niệm Vai trò và Phiên trong mô hình điều khiển truy nhập RBAC, những mệnh đề nào dưới đây là sai:\n\n*** a. Hai khái niệm có thể thay thế cho nhau [ĐÁP ÁN ĐÚNG] ***\n\nb. Một Phiên có thể có nhiều vai trò\n\nc. Một vai trò có thể dùng trong nhiều Phiên\n\nd. Tập quyền truy nhập (permission) ứng với một mã phiên cho trước được xác định thông qua các vai trò liên kết\n\nGiải thích: Vai trò (Role) là tập hợp các quyền/chức năng công việc, còn Phiên (Session) là một phiên làm việc cụ thể do người dùng khởi tạo để kích hoạt một tập con các vai trò. Hai khái niệm này khác nhau và không thể thay thế cho nhau.\n\n\n\nCâu 3: [Chọn nhiều đáp án] Khi liên hệ khái niệm đăng nhập với xác thực, ta có thể thấy rằng:\n\na. Giao thức khóa Needham-Schroeder là để thiết lập khóa phiên thông qua bên trung gian thứ ba và không thực sự liên quan gì đến xác thực danh tính\n\n*** b. Thủ tục đăng nhập thường được thực hiện thông qua kiểm tra mật khẩu, nhưng cũng có thể thực hiện thông qua các cơ chế kiểm tra khác, trong đó có thể vận dụng sinh trắc học. [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Quá trình thực hiện thủ tục đăng nhập luôn bao hàm xác thực danh tính, cho nên có thể nói xác thực danh tính gắn liền với thủ tục đăng nhập. [ĐÁP ÁN ĐÚNG] ***\n\nd. Thủ tục đăng nhập thường được thực hiện thông qua kiểm tra mật khẩu, nhưng nếu có thể thực hiện xác thực OTP thì sẽ không cần thiết xác thực mật khẩu nữa.\n\n*** e. Thủ tục đăng nhập là dành cho việc kết nối một NSD với một hệ thống (chẳng hạn như máy chủ) nhưng khi hai hệ thống (ví dụ 2 máy chủ) cần thiết lập một phiên làm việc liên lạc với nhau thì thủ tục đăng nhập là không cần thiết, tuy nhiên thủ tục xác thực vẫn cần thiết. [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Đăng nhập luôn bao hàm xác thực danh tính và có thể dùng nhiều cơ chế khác ngoài mật khẩu (như sinh trắc học). Khi hai máy chủ giao tiếp với nhau, chúng không đăng nhập như người dùng nhưng vẫn cần xác thực lẫn nhau. Giao thức Needham-Schroeder có chức năng xác thực danh tính, và OTP thường là yếu tố bổ sung trong MFA chứ không mặc nhiên thay thế mật khẩu.\n\n\n\nCâu 4: [Chọn một đáp án] Giả sử H là một hàm băm với kích thước đầu ra là 96 bits. Giả sử Scorp-i (i = 1-9) là một con chip có khả năng thực hiện $10^i \\times 1000$ phép băm H trong một giây (ví dụ, Scorp-2 có thể thực hiện 100,000 phép băm trong một giây). Đây là con chip có tốc độ nhanh nhất và kinh tế nhất trong cùng loại trên thị trường với đơn giá $i^{i/2} \\times \\$1000$ (VD: Scorp-2 có giá \\$2000, Scorp-3 giá \\$5200, Scorp-4 giá \\$16000, ...). Tại công ty A, một hệ thống xác thực yêu cầu người dùng chọn mật khẩu có 8 ký tự trên bảng chữ kích thước 60. Hệ thống có một tệp đặc biệt lưu giá trị băm H của tất cả các mật khẩu người dùng. Một kẻ thù địch muốn thực hiện một kế hoạch tấn công từ điển để phá mật khẩu của một User quan trọng trong hệ thống trong vòng 1 tháng với hy vọng thành công ít nhất là 80%. Kẻ địch sẽ phải đầu tư ít nhất bao nhiêu tiền để làm được điều này; giả thiết kẻ địch có thể xâm nhập được vào tệp lưu băm mật khẩu nói trên.\n\na. \\$56000USD\n\n*** b. \\$96000USD [ĐÁP ÁN ĐÚNG] ***\n\nc. \\$5200USD\n\nd. \\$216000USD\n\nGiải thích: Không gian mật khẩu là $60^8 \\approx 1.679616 \\times 10^{14}$. Để đạt xác suất thành công 80%, số phép băm cần thực hiện là $0.8 \\times 60^8 \\approx 1.3436928 \\times 10^{14}$. Trong 1 tháng ($30 \\times 24 \\times 3600 = 2,592,000$ giây), tốc độ yêu cầu là $51.84 \\times 10^6$ phép băm/giây. Dùng chip Scorp-4 ($10^7$ phép băm/giây, giá \\$16,000), cần tối thiểu $\\lceil 51.84 / 10 \\rceil = 6$ chip, tổng chi phí là $6 \\times \\$16,000 = \\$96,000\\text{ USD}$.\n\n\n\nCâu 5: [Chọn một đáp án] Tại công ty B, một hệ thống mật khẩu tương tự nhưng tân tiến hơn đã được sử dụng từ đầu năm 2025, trong đó người ta sử dụng cơ chế băm chậm với salt là 11bits, cụ thể là hệ thống tính và lưu giá trị băm mật khẩu theo công thức: $H^{1000}(\\text{password} \\| \\text{salt})$ với $H^k(X)$ là giá trị chuỗi băm sinh ra từ việc áp dụng liên tục k lần với đầu vào X: $H^k(X) = H(H^{k-1}(X))$. Đầu tháng 12, một kẻ tấn công tên gọi Malory tình cờ lấy được một từ điển 1 triệu mật khẩu yếu, với xác suất thử thành công cho một người sử dụng bất kỳ là 40%. Kẻ này có một chip Scorp-2 và hy vọng lấy được mật khẩu của một User quan trọng nhưng sẽ chỉ làm ở công ty B đến hết năm 2025 (còn gần 30 ngày là đóng tài khoản). Hãy cho biết cơ hội thành công của kẻ này:\n\na. 2%\n\n*** b. 10% [ĐÁP ÁN ĐÚNG] ***\n\nc. 15%\n\nd. 5%\n\nGiải thích: Chip Scorp-2 có tốc độ $100,000$ phép băm/giây. Do hệ thống băm chậm $1,000$ lần mỗi mật khẩu, tốc độ thử là $100$ mật khẩu/giây. Trong 30 ngày ($2,592,000$ giây), Malory thử được $259,200$ mật khẩu, tương ứng $25.92\\%$ từ điển $1$ triệu từ. Nhân với xác suất mật khẩu nằm trong từ điển ($40\\%$), cơ hội thành công là $0.2592 \\times 0.4 \\approx 10\\%$.\n\n\n\nCâu 6: [Chọn nhiều đáp án] Trong tấn công DDoS các điều sau thường xảy ra:\n\n*** a. Kẻ địch tìm cách gửi tràn ngập gói tin SYN đến máy chủ nạn nhân, khiến cho nó bị cạn kiệt tài nguyên và ngừng trệ hoạt động [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Phát tán sâu độc có thể là hình thức khởi đầu để kẻ địch có thể xây dựng một đội quân tay sai lớn [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Một dòng thác lớn các gói tin vô nghĩa hoặc địa chỉ giả mạo được tạo ra và chuyển tới máy chủ nạn nhân [ĐÁP ÁN ĐÚNG] ***\n\nd. Nói chung các gói tin tấn công đều mang địa chỉ IP nguồn giả mạo nên tất nhiên máy nạn nhân không thể truy tìm được nguồn gốc máy đã phát đi.\n\n*** e. Tấn công DoS càng nguy hiểm khi kẻ địch sử dụng cơ chế phản xạ, gián tiếp làm cho máy nạn nhân bị tấn công từ các máy tính hoàn toàn \"vô tội\", không phải tay say và không chứa mã độc. [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: SYN Flood, phát tán sâu mạng tạo botnet, flooding lưu lượng lớn và tấn công phản xạ (Reflection/Amplification) đều là các đặc điểm phổ biến của DDoS. Tuy nhiên, không phải mọi cuộc tấn công DDoS đều giả mạo IP nguồn và vẫn có các phương pháp truy vết nguồn gốc.\n\n\n\nCâu 7: [Chọn nhiều đáp án] Trong một chương trình viết bằng ngôn ngữ C, các biến cục bộ của một hàm được khai báo như sau. Nếu lỗi tràn bộ đệm xảy ra khi thực thi dòng lệnh `gets(password);`, những giá trị nào có thể bị ghi đè? (Chọn 3 đáp án)\n\n```c\n\nint count = 0;\n\nchar password[12];\n\nchar username[32];\n\ngets(password);\n\n```\n\na. Giá trị của biến password\n\n*** b. Giá trị của biến username [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Giá trị lưu của con trỏ khung ngăn xếp (EBP/RBP) [ĐÁP ÁN ĐÚNG] ***\n\n*** d. Địa chỉ trả về của hàm (RIP/EIP) [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: `password` là bộ đệm đích nhận dữ liệu ban đầu, còn khi dữ liệu tràn vượt quá giới hạn của `password`, các giá trị ở vùng nhớ cao hơn trên stack có thể bị ghi đè bao gồm `username` (tùy cách trình biên dịch sắp xếp stack), con trỏ khung ngăn xếp đã lưu (`EBP/RBP`), và địa chỉ trả về (`RIP/EIP`)."
       }
     ],
-    "createdAt": "2026-12-29T01:30:48.280Z",
-    "updatedAt": "2026-12-29T01:30:48.280Z"
+    "createdAt": "2026-12-29T01:33:34.894Z",
+    "updatedAt": "2026-12-29T01:33:34.894Z"
   },
   {
     "id": "exam_project_managment_qtda_ck_2023_2",
@@ -17854,8 +17854,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:30:48.280Z",
-    "updatedAt": "2026-12-29T01:30:48.280Z"
+    "createdAt": "2026-12-29T01:33:34.894Z",
+    "updatedAt": "2026-12-29T01:33:34.894Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q2",
@@ -17898,8 +17898,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:30:48.280Z",
-    "updatedAt": "2026-12-29T01:30:48.280Z"
+    "createdAt": "2026-12-29T01:33:34.894Z",
+    "updatedAt": "2026-12-29T01:33:34.894Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q3",
@@ -17949,8 +17949,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:30:48.280Z",
-    "updatedAt": "2026-12-29T01:30:48.280Z"
+    "createdAt": "2026-12-29T01:33:34.894Z",
+    "updatedAt": "2026-12-29T01:33:34.894Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q4",
@@ -17993,8 +17993,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:30:48.280Z",
-    "updatedAt": "2026-12-29T01:30:48.280Z"
+    "createdAt": "2026-12-29T01:33:34.894Z",
+    "updatedAt": "2026-12-29T01:33:34.894Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q5",
@@ -18037,8 +18037,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:30:48.280Z",
-    "updatedAt": "2026-12-29T01:30:48.280Z"
+    "createdAt": "2026-12-29T01:33:34.894Z",
+    "updatedAt": "2026-12-29T01:33:34.894Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q6",
@@ -18088,15 +18088,15 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:30:48.280Z",
-    "updatedAt": "2026-12-29T01:30:48.280Z"
+    "createdAt": "2026-12-29T01:33:34.894Z",
+    "updatedAt": "2026-12-29T01:33:34.894Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q7",
     "examId": "exam_network_security_attt_quiz_4",
     "documentId": "doc_network_security_attt_quiz_4",
     "questionNumber": 7,
-    "text": "[Chọn nhiều đáp án] Trong một chương trình viết bằng ngôn ngữ C, các biến cục bộ của một hàm được khai báo như sau. Nếu lỗi tràn bộ đệm xảy ra khi thực thi dòng lệnh 5, những giá trị nào có thể bị ghi đè? (Chọn 3 đáp án)\n```c\nint count = 0;\nchar password[12];\nchar username[32];\ngets(password);\n```",
+    "text": "[Chọn nhiều đáp án] Trong một chương trình viết bằng ngôn ngữ C, các biến cục bộ của một hàm được khai báo như sau. Nếu lỗi tràn bộ đệm xảy ra khi thực thi dòng lệnh `gets(password);`, những giá trị nào có thể bị ghi đè? (Chọn 3 đáp án)\n```c\nint count = 0;\nchar password[12];\nchar username[32];\ngets(password);\n```",
     "type": "multiple_select",
     "options": [
       {
@@ -18132,8 +18132,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:30:48.280Z",
-    "updatedAt": "2026-12-29T01:30:48.280Z"
+    "createdAt": "2026-12-29T01:33:34.894Z",
+    "updatedAt": "2026-12-29T01:33:34.894Z"
   },
   {
     "id": "exam_project_managment_qtda_ck_2023_2_q1",
@@ -34581,7 +34581,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Biểu thức $roles(s_i) \\subseteq \\{r \\mid (user(s_i), r) \\in UA\\}$ cho biết tập vai trò của phiên làm việc $s_i$ là tập con ($\\subseteq$) của tập vai trò đã gán cho người dùng tạo ra phiên đó qua quan hệ $UA$ (User Assignment). Do đó, phiên có thể chỉ kích hoạt một phần vai trò của user và không thể coi hai tập là một. $UA$ là quan hệ giữa user và role, không phải giữa role và session.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:30:48.280Z",
+    "verifiedAt": "2026-12-29T01:33:34.894Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q2": {
@@ -34593,7 +34593,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Vai trò (Role) là tập hợp các quyền/chức năng công việc, còn Phiên (Session) là một phiên làm việc cụ thể do người dùng khởi tạo để kích hoạt một tập con các vai trò. Hai khái niệm này khác nhau và không thể thay thế cho nhau.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:30:48.280Z",
+    "verifiedAt": "2026-12-29T01:33:34.894Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q3": {
@@ -34607,7 +34607,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Đăng nhập luôn bao hàm xác thực danh tính và có thể dùng nhiều cơ chế khác ngoài mật khẩu (như sinh trắc học). Khi hai máy chủ giao tiếp với nhau, chúng không đăng nhập như người dùng nhưng vẫn cần xác thực lẫn nhau. Giao thức Needham-Schroeder có chức năng xác thực danh tính, và OTP thường là yếu tố bổ sung trong MFA chứ không mặc nhiên thay thế mật khẩu.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:30:48.280Z",
+    "verifiedAt": "2026-12-29T01:33:34.894Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q4": {
@@ -34616,10 +34616,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_network_security_attt_quiz_4_q4_opt_b"
     ],
-    "explanation": "Không gian mật khẩu là $60^8 \\approx 1.679616 \\times 10^{14}$. Để đạt xác suất thành công 80%, số phép băm cần thực hiện là $0.8 \\times 60^8 \\approx 1.3436928 \\times 10^{14}$. Trong 1 tháng ($30 \\times 24 \\times 3600 = 2,592,000$ giây), tốc độ yêu cầu là $51.84 \\times 10^6$ phép băm/giây. Dùng chip Scorp-4 ($10^7$ phép băm/giây, giá \\$16,000), cần tối thiểu $\\lceil 51.84 / 10 \\rceil = 6$ chip, tổng chi phí là $6 \\times 16,000 = \\$96,000\\text{ USD}$.",
+    "explanation": "Không gian mật khẩu là $60^8 \\approx 1.679616 \\times 10^{14}$. Để đạt xác suất thành công 80%, số phép băm cần thực hiện là $0.8 \\times 60^8 \\approx 1.3436928 \\times 10^{14}$. Trong 1 tháng ($30 \\times 24 \\times 3600 = 2,592,000$ giây), tốc độ yêu cầu là $51.84 \\times 10^6$ phép băm/giây. Dùng chip Scorp-4 ($10^7$ phép băm/giây, giá \\$16,000), cần tối thiểu $\\lceil 51.84 / 10 \\rceil = 6$ chip, tổng chi phí là $6 \\times \\$16,000 = \\$96,000\\text{ USD}$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:30:48.280Z",
+    "verifiedAt": "2026-12-29T01:33:34.894Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q5": {
@@ -34631,7 +34631,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Chip Scorp-2 có tốc độ $100,000$ phép băm/giây. Do hệ thống băm chậm $1,000$ lần mỗi mật khẩu, tốc độ thử là $100$ mật khẩu/giây. Trong 30 ngày ($2,592,000$ giây), Malory thử được $259,200$ mật khẩu, tương ứng $25.92\\%$ từ điển $1$ triệu từ. Nhân với xác suất mật khẩu nằm trong từ điển ($40\\%$), cơ hội thành công là $0.2592 \\times 0.4 \\approx 10\\%$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:30:48.280Z",
+    "verifiedAt": "2026-12-29T01:33:34.894Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q6": {
@@ -34646,21 +34646,21 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "SYN Flood, phát tán sâu mạng tạo botnet, flooding lưu lượng lớn và tấn công phản xạ (Reflection/Amplification) đều là các đặc điểm phổ biến của DDoS. Tuy nhiên, không phải mọi cuộc tấn công DDoS đều giả mạo IP nguồn và vẫn có các phương pháp truy vết nguồn gốc.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:30:48.280Z",
+    "verifiedAt": "2026-12-29T01:33:34.894Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q7": {
     "id": "sol_exam_network_security_attt_quiz_4_q7",
     "questionId": "exam_network_security_attt_quiz_4_q7",
     "correctOptionIds": [
-      "exam_network_security_attt_quiz_4_q7_opt_a",
+      "exam_network_security_attt_quiz_4_q7_opt_b",
       "exam_network_security_attt_quiz_4_q7_opt_c",
       "exam_network_security_attt_quiz_4_q7_opt_d"
     ],
-    "explanation": "Khi hàm `gets(password)` không kiểm tra độ dài dữ liệu nhập vào, dữ liệu tràn lên vùng địa chỉ cao hơn trên stack có thể ghi đè lên các vùng nằm phía trên `password`, bao gồm con trỏ khung ngăn xếp đã lưu (`EBP/RBP`) và địa chỉ trả về của hàm (`RIP/EIP`), cùng chính vùng nhớ của biến `password`. (Đáp án theo hệ thống chấm: chọn 3 ý `a`, `c`, `d`.)",
+    "explanation": "`password` là bộ đệm đích nhận dữ liệu ban đầu, còn khi dữ liệu tràn vượt quá giới hạn của `password`, các giá trị ở vùng nhớ cao hơn trên stack có thể bị ghi đè bao gồm `username` (tùy cách trình biên dịch sắp xếp stack), con trỏ khung ngăn xếp đã lưu (`EBP/RBP`), và địa chỉ trả về (`RIP/EIP`).",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:30:48.280Z",
+    "verifiedAt": "2026-12-29T01:33:34.894Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_project_managment_qtda_ck_2023_2_q1": {
