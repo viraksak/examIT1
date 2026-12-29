@@ -12,6 +12,46 @@ export const GENERATED_SUBJECTS: string[] = [
 
 export const GENERATED_EXAMS: Exam[] = [
   {
+    "id": "exam_database_database_cuoi_ky_2020_2",
+    "ownerId": "project",
+    "title": "database cuoi ky 2020.2",
+    "university": "examIT1",
+    "subject": "Database",
+    "academicYear": "2020",
+    "semester": "Main",
+    "examType": "Final",
+    "description": "",
+    "processingStatus": "verified",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 22,
+    "verifiedCount": 22,
+    "documents": [
+      {
+        "id": "doc_database_database_cuoi_ky_2020_2",
+        "examId": "exam_database_database_cuoi_ky_2020_2",
+        "fileName": "database cuoi ky 2020.2.txt",
+        "mimeType": "text/plain",
+        "fileSize": 16225,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Database/database%20cuoi%20ky%202020.2.txt",
+        "uploadedAt": "2026-12-29T15:49:29.429Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_database_database_cuoi_ky_2020_2_p1",
+        "documentId": "doc_database_database_cuoi_ky_2020_2",
+        "pageNumber": 1,
+        "extractedText": "Câu 1: [Chọn một đáp án] Cho 2 quan hệ $r(ABC)$ và $t(ABE)$:\n| A | B | C |\n| 1 | 5 | 8 |\n| 9 | 9 | 9 |\n| 6 | 5 | 7 |\n| 2 | 6 | 7 |\n| A | B | E |\n| 1 | 5 | 5 |\n| 1 | 5 | 6 |\n| 9 | 9 | 7 |\n| 2 | 6 | 5 |\n| 9 | 9 | 6 |\nKết quả của biểu thức đại số quan hệ $r * t$ là?\na. (A, B, C, E): (1, 5, 8, 5), (9, 9, 9, 7), (9, 9, 9, 6), (2, 6, 7, 5)\n*** b. (A, B, C, E): (1, 5, 8, 5), (1, 5, 8, 6), (9, 9, 9, 7), (9, 9, 9, 6), (2, 6, 7, 5) [ĐÁP ÁN ĐÚNG] ***\nc. (A, B, C, E): (1, 5, 8, 5), (9, 9, 9, 7), (2, 6, 7, 5)\nd. (A, B, C, E): (1, 5, 8, 5)\nGiải thích: Phép nối tự nhiên $r * t$ ghép theo hai thuộc tính chung $(A, B)$: bộ $(1,5)$ khớp 2 dòng ở $t$, $(9,9)$ khớp 2 dòng ở $t$, $(6,5)$ không khớp dòng nào, $(2,6)$ khớp 1 dòng ở $t$, tạo ra tổng cộng 5 bộ kết quả.\n\nCâu 2: [Chọn một đáp án] Cho 1 bảng $R(A1, A2, A3)$. Giả sử câu truy vấn `\"select * from R where A3 >= 5 and A3 <= 15\"` được thực hiện thường xuyên trên $R$ có số lượng bản ghi lớn. Lựa chọn nào dưới đây là hợp lý để cải tiến thời gian thực thi câu truy vấn?\n*** a. Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***\nb. Đánh chỉ mục trên A3 dùng hàm băm\nc. Dùng tệp đồng.\nd. Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)\nGiải thích: Truy vấn theo khoảng (`>= 5 and <= 15`) được tối ưu tốt bằng chỉ mục B-tree nhờ duy trì thứ tự khóa, trong khi hàm băm chỉ hỗ trợ tốt phép so sánh bằng.\n\nCâu 3: [Chọn một đáp án] Cho tổ chức tệp băm $h(x) = x \\bmod y$ như sau:\n[img: images/hash_20202_q3.svg]\nHỏi $y$ bằng mấy?\na. 4\n*** b. 5 [ĐÁP ÁN ĐÚNG] ***\nc. 6\nd. Đáp án khác\nGiải thích: Có 5 bucket được đánh số từ $0$ đến $4$ (ví dụ $10 \\bmod 5 = 0$, $12 \\bmod 5 = 2$, $17 \\bmod 5 = 2$, $18 \\bmod 5 = 3$), nên $y = 5$.\n\nCâu 4: [Chọn một đáp án] Cho CSDL gồm các quan hệ: `Kháchhàng(MãKH, Họtên, Sốđiệnthoại, Cơquan)`, `Nhàchothuê(MãN, Địachỉ, Giáthuê, Tênchủnhà)`, `Hợp đồng(MãN, MãKH, Ngàybắtđầu, Ngàykếtthúc)`. Các lệnh tạo các bảng trên như sau:\n```sql\nCREATE TABLE Kháchhàng(\n    MãKH char(8) primary key;\n    Họtên char(30) NOT NULL;\n    Sốđiệnthoại char(11);\n    Cơquan char(30);\n);\nCREATE TABLE Nhàchothuê(\n    MãN char(6) primary key,\n    Địachỉ varchar(70),\n    Giáthuê int,\n    Tênchủnhà char(30),\n);\nCREATE TABLE Hợp đồng(\n    MãN char(6) primary key,\n    MãKH char(8) primary key,\n    Ngàybắtđầu date,\n    Ngàykếtthúc date,\n    foreign key references Nhàchothuê(MãN),\n    foreign key references Kháchhàng(MãKH)\n);\n```\nHỏi lệnh tạo bảng nào có lỗi?\n*** a. Lệnh tạo bảng Kháchhàng và bảng Hợp đồng [ĐÁP ÁN ĐÚNG] ***\nb. Lệnh tạo bảng Kháchhàng\nc. Lệnh tạo bảng Nhàchothuê\nd. Lệnh tạo bảng Hợp đồng\nGiải thích: Bảng `Kháchhàng` dùng dấu chấm phẩy `;` thay vì dấu phẩy `,` giữa các cột; bảng `Hợp đồng` khai báo `primary key` hai lần trên từng cột thay vì khóa chính tổ hợp `PRIMARY KEY (MãN, MãKH)` và thiếu tên cột cục bộ trong `FOREIGN KEY (...) REFERENCES`.\n\nCâu 5: [Chọn một đáp án] Khẳng định nào sau đây là đúng?\na. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa phụ thuộc vào tập con thực sự của khóa chính.\nb. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa không phụ thuộc bắc cầu vào khóa chính.\nc. Trong quan hệ ở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khóa chính.\n*** d. Trong quan hệ ở dạng chuẩn 2, tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Theo định nghĩa dạng chuẩn 2 (2NF), lược đồ ở dạng 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính (không phụ thuộc vào tập con thực sự của khóa chính).\n\nCâu 6: [Chọn một đáp án] Phát biểu nào dưới đây là ĐÚNG?\na. Mỗi khóa ngoài chỉ có 1 thuộc tính\nb. Mỗi bảng chỉ có 1 khóa ngoài.\n*** c. Một trường trong bảng có thể tham gia vừa vào khóa chính và vừa vào khóa ngoài của bảng đó. [ĐÁP ÁN ĐÚNG] ***\nd. Các thuộc tính nằm trong khóa ngoài phải có tên trùng với tên của các thuộc tính mà nó tham chiếu đến.\nGiải thích: Một thuộc tính hoàn toàn có thể vừa là khóa ngoài tham chiếu bảng khác vừa tham gia vào khóa chính (rất phổ biến trong bảng liên kết N-M hoặc thực thể yếu).\n\nCâu 7: [Chọn nhiều đáp án] Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E,\\ E \\rightarrow C,\\ ABC \\rightarrow D,\\ D \\rightarrow B\\}$. Cho biết các khóa tối thiểu của lược đồ?\na. ED\n*** b. AD [ĐÁP ÁN ĐÚNG] ***\n*** c. AB [ĐÁP ÁN ĐÚNG] ***\nd. AC\nGiải thích: Ta có $(AB)^+ = \\{A, B, E, C, D\\}$ và $(AD)^+ = \\{A, D, B, E, C\\}$ đều chứa toàn bộ thuộc tính và tối thiểu; trong khi $(AC)^+ = \\{A, C\\}$ và $(ED)^+ = \\{E, D, B, C\\}$ thiếu thuộc tính nên không phải khóa.\n\nCâu 8: [Chọn một đáp án] Để chỉnh sửa giá trị dữ liệu bản ghi đã có trong bảng, sử dụng lệnh nào?\na. DELETE\nb. INSERT\n*** c. UPDATE [ĐÁP ÁN ĐÚNG] ***\nd. SELECT\nGiải thích: Lệnh `UPDATE` dùng để cập nhật/chỉnh sửa dữ liệu của các bản ghi đã tồn tại trong bảng.\n\nCâu 9: [Chọn một đáp án] Phát biểu nào dưới đây là chưa chính xác về khóa ngoài?\na. Mỗi bảng có thể có nhiều khóa ngoài.\nb. Một khóa ngoài có thể có nhiều thuộc tính.\n*** c. Một trường tham gia vào khóa ngoài thì không thể tham gia vào khóa chính của bảng. [ĐÁP ÁN ĐÚNG] ***\nd. Mỗi khóa ngoài của bảng này sẽ chỉ tham chiếu đến khóa chính của duy nhất 1 bảng khác.\nGiải thích: Phát biểu c sai vì một cột có thể đồng thời tham gia vào cả khóa ngoài và khóa chính của bảng.\n\nCâu 10: [Chọn một đáp án] Cho 2 quan hệ $R$ ($n$ bản ghi), $S$ ($m$ bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên $R * S$ là:\n*** a. Đáp án khác [ĐÁP ÁN ĐÚNG] ***\nb. Nhỏ hơn $\\min(n, m)$\nc. $n + m$\nd. Nhỏ hơn hoặc bằng $\\min(n, m)$\nGiải thích: Số bản ghi của phép kết nối tự nhiên $R * S$ nằm trong khoảng từ $0$ đến $n \\times m$, do đó các phương án b, c, d đều không chính xác.\n\nCâu 11: [Chọn một đáp án] Cho biết phát biểu nào dưới đây là đúng?\n*** a. Trigger được tự động kích hoạt khi có sự kiện xảy ra [ĐÁP ÁN ĐÚNG] ***\nb. Trigger được thực thi ở phía ứng dụng (client).\nc. Trigger được gọi tường minh bởi người phát triển hệ thống.\nd. Các xử lý trong trigger không làm thay đổi dữ liệu ở các bảng.\nGiải thích: Trigger là thủ tục lưu ở phía máy chủ CSDL (server) và được hệ quản trị CSDL tự động kích hoạt khi có sự kiện (INSERT, UPDATE, DELETE, ...) xảy ra trên bảng/view.\n\nCâu 12: [Chọn một đáp án] Cho một cơ sở dữ liệu gồm các quan hệ: `NhânViên(MaNV, TênNV, ĐịaChỉ, NămSinh, MãPh, MãCV)`, `Phòng(MãPh, TênPh, ĐịaChỉ, Tel)`, `CôngViệc(MãCV, TênCV, Cấp, KinhPhí)`. Chọn biểu diễn SQL của yêu cầu: Đưa ra tên của các phòng mà không có một nhân viên nào có địa chỉ ở 'Hà Nội'.\na. `SELECT TênPh FROM Phòng WHERE MãPh NOT IN (SELECT MãPh FROM NhânViên WHERE ĐịaChỉ <> 'Hà Nội')`\n*** b. `SELECT TênPh FROM Phòng WHERE MãPh NOT IN (SELECT MãPh FROM NhânViên WHERE ĐịaChỉ = 'Hà Nội')` [ĐÁP ÁN ĐÚNG] ***\nc. `SELECT TênPh FROM Phòng NATURAL JOIN NhânViên WHERE ĐịaChỉ = 'Hà Nội'`\nd. `SELECT TênPh FROM Phòng WHERE MãPh IN (SELECT MãPh FROM NhânViên WHERE ĐịaChỉ = 'Hà Nội')`\nGiải thích: Truy vấn con lấy danh sách `MãPh` của các phòng có nhân viên ở `'Hà Nội'`, sau đó `NOT IN` lọc ra các phòng không nằm trong danh sách đó.\n\nCâu 13: [Chọn một đáp án] Cho cơ sở dữ liệu gồm các bảng: `Acc(AccID, Password, AccID_parent)`, `Object(ObjectID, name, type, AccID)`, `Permission(AccID, ObjectID, type, expired_date)`. Cho biết kết quả của câu lệnh sau:\n```sql\nDelete from Acc where not exists(select * from Permission p where Acc.AccID = p.AccID);\n```\na. Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.\n*** b. Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào. [ĐÁP ÁN ĐÚNG] ***\nc. Lỗi cú pháp\nd. Không bao giờ có bản ghi nào được xóa.\nGiải thích: Mệnh đề `NOT EXISTS` chọn ra các dòng trong `Acc` không có dòng nào tương ứng trong bảng `Permission`, rồi thực hiện xóa chúng.\n\nCâu 14: [Chọn nhiều đáp án] Cho lược đồ quan hệ $R(ABEIJGH)$ và tập phụ thuộc hàm $F = \\{AB \\rightarrow E;\\ AC \\rightarrow J;\\ BH \\rightarrow I;\\ B \\rightarrow G;\\ GA \\rightarrow HB\\}$. Có thể suy ra những phụ thuộc hàm nào?\n*** a. $ABG \\rightarrow EHI$ [ĐÁP ÁN ĐÚNG] ***\nb. $AB \\rightarrow EHIC$\n*** c. $AB \\rightarrow EI$ [ĐÁP ÁN ĐÚNG] ***\nd. $B \\rightarrow GE$\nGiải thích: Ta có $(AB)^+ = \\{A, B, E, G, H, I\\}$ (từ $AB \\rightarrow E$, $B \\rightarrow G$, $GA \\rightarrow HB$, $BH \\rightarrow I$), do đó suy ra được $AB \\rightarrow EI$ và $ABG \\rightarrow EHI$; còn $B^+ = \\{B, G\\}$ không chứa $E$ và $C$ không nằm trong $(AB)^+$.\n\nCâu 15: [Chọn một đáp án] Cho sơ đồ quan hệ $s(U)$ với $U = \\{A, B, C, D, E, F\\}$ và $F = \\{A \\rightarrow B,\\ C \\rightarrow D,\\ CD \\rightarrow EF\\}$. Phủ tối thiểu của $F$ là:\na. $F_C = \\{A \\rightarrow B,\\ C \\rightarrow D,\\ C \\rightarrow EF\\}$\nb. $F_C = \\{A \\rightarrow B,\\ C \\rightarrow E,\\ C \\rightarrow F\\}$\nc. $F_C = \\{A \\rightarrow B,\\ C \\rightarrow D,\\ CD \\rightarrow E,\\ CD \\rightarrow F\\}$\n*** d. $F_C = \\{A \\rightarrow B,\\ C \\rightarrow D,\\ C \\rightarrow E,\\ C \\rightarrow F\\}$ [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Tách vế phải $CD \\rightarrow EF$ thành $CD \\rightarrow E$ và $CD \\rightarrow F$; do có $C \\rightarrow D$ nên $D$ dư thừa ở vế trái, rút gọn thành $C \\rightarrow E$ và $C \\rightarrow F$.\n\nCâu 16: [Chọn một đáp án] Cho cơ sở dữ liệu gồm các bảng `Acc(AccID, Password, AccID_parent)`, `Object(ObjectID, name, type, AccID)`, `Permission(AccID, ObjectID, type, expired_date)`, trong đó `AccID_parent` là khóa ngoài tham chiếu đến `AccID` của bảng `Acc`. Lệnh nào dưới đây để tạo ràng buộc khóa ngoài cho bảng `Acc`?\na. `alter table Object add constraint fk_acc foreign key (AccID) references Acc(AccID_parent);`\nb. `alter table Acc add constraint fk_acc foreign key (AccID) references Acc(AccID_parent);`\n*** c. `alter table Acc add constraint fk_acc foreign key (AccID_parent) references Acc(AccID);` [ĐÁP ÁN ĐÚNG] ***\nd. `alter table Object add constraint kf_acc foreign key (AccID_parent) references Acc(AccID);`\nGiải thích: Khóa ngoài tự tham chiếu được khai báo trên bảng `Acc` với cột cục bộ là `AccID_parent` tham chiếu tới khóa chính `Acc(AccID)`.\n\nCâu 17: [Chọn một đáp án] Để tạo 1 bảng, dùng câu lệnh:\n*** a. `CREATE TABLE` [ĐÁP ÁN ĐÚNG] ***\nb. `CREAT TABLE`\nc. `ALTER TABLE`\nd. `SELECT TABLE`\nGiải thích: `CREATE TABLE` là câu lệnh SQL DDL chuẩn để tạo một bảng mới.\n\nCâu 18: [Chọn một đáp án] Cho CSDL gồm `Kháchhàng(MãKH, Họtên, Sốđiệnthoại, Cơquan)`, `Nhàchothuê(MãN, Địachỉ, Giáthuê, Tênchủnhà)`, `Hợp đồng(MãN, MãKH, Ngàybắtđầu, Ngàykếtthúc)`. Chỉ ra câu lệnh tạo khung nhìn tên là `KH` chứa thông tin gồm Mã khách hàng, họ tên và số điện thoại của những khách hàng thuê nhà có giá thuê cao hơn 50 triệu đồng (đơn vị tính là triệu đồng).\na. `CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) AS SELECT MãKH, Họtên, Sốđiệnthoại FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Giáthuê > 50)`\n*** b. `CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) AS SELECT MãKH, Họtên, Sốđiệnthoại FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Hợp đồng.MãN = Nhàchothuê.MãN AND Giáthuê > 50)` [ĐÁP ÁN ĐÚNG] ***\nc. `CREATE VIEW KH(MãKH, Họtên, Sốđiệnthoại) FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Hợp đồng.MãN = Nhàchothuê.MãN AND Giáthuê > 50)`\nd. `CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) SELECT MãKH, Họtên, Sốđiệnthoại FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Hợp đồng.MãN = Nhàchothuê.MãN AND Giáthuê > 50)`\nGiải thích: Câu lệnh đúng phải có từ khóa `AS` trong cú pháp `CREATE VIEW ... AS SELECT ...` và có điều kiện kết nối `Hợp đồng.MãN = Nhàchothuê.MãN` giữa hai bảng trong truy vấn con.\n\nCâu 19: [Chọn một đáp án] Cho sơ đồ thực thể liên kết sau:\n[img: images/erd_20202_q19.svg]\nLiệt kê các thuộc tính của bảng tương ứng với tập thực thể `Doituong`:\n*** a. DTuongID, Ten, TKID, ThoiGianTao [ĐÁP ÁN ĐÚNG] ***\nb. DTuongID, Ten\nc. DTuongID, Ten, TKID, ThoiGianTao, TKID_quyen, ThoiHan\nd. DTuongID, Ten, TKID\nGiải thích: Do liên kết `Sở hữu` giữa `TaiKhoan` (1) và `Doituong` (n) là liên kết 1-n, khóa chính `TKID` của `TaiKhoan` và thuộc tính `ThoiGianTao` của liên kết được chuyển sang bảng `Doituong` (phía n).\n\nCâu 20: [Chọn một đáp án] Câu lệnh sau sẽ thực hiện việc gì?\n```sql\nSELECT * FROM fruit\n```\na. Chọn bảng fruit từ bảng `*`\nb. Chọn bảng `*` từ bảng fruit\n*** c. Chọn tất cả dữ liệu hiện có trong bảng fruit [ĐÁP ÁN ĐÚNG] ***\nd. Chọn cột `*` từ bảng fruit\nGiải thích: Ký tự `*` đại diện cho tất cả các cột trong bảng `fruit`, trả về toàn bộ dữ liệu hiện có của bảng.\n\nCâu 21: [Chọn một đáp án] Lược đồ $R(A, B, C)$, $F = \\{A \\rightarrow B;\\ B \\rightarrow C;\\ C \\rightarrow A\\}$ được tách thành $R_1(AB)$ và $R_2(BC)$. Phép tách này có tính chất gì?\na. Bảo toàn tập phụ thuộc hàm\n*** b. Bảo toàn tập phụ thuộc hàm và không làm mất mát thông tin [ĐÁP ÁN ĐÚNG] ***\nc. Làm mất mát thông tin\nd. Không bảo toàn tập phụ thuộc hàm\nGiải thích: Giao hai lược đồ là $R_1 \\cap R_2 = B$, ta có $B^+ = \\{B, C, A\\}$ là siêu khóa nên phép tách không mất mát thông tin; đồng thời phủ tối thiểu $\\{A \\rightarrow B, B \\rightarrow C\\}$ được bảo toàn hoàn toàn trong $R_1$ và $R_2$.\n\nCâu 22: [Chọn một đáp án] Chọn câu truy vấn SELECT trả về tất cả các mặt hàng mà tên chứa chuỗi kí tự `'choco'`. Ghi chú: Ở đây, dấu `%` thay thế cho 1 chuỗi ký tự bất kỳ, dấu `_` thay thế cho 1 ký tự bất kỳ.\na. `SELECT * FROM items WHERE name LIKE 'choco%'`\n*** b. `SELECT * FROM items WHERE name LIKE '%choco%'` [ĐÁP ÁN ĐÚNG] ***\nc. `SELECT * FROM items WHERE name = '%choco%'`\nd. `SELECT * FROM items WHERE name LIKE '_choco_'`\nGiải thích: Để khớp chuỗi con `'choco'` ở bất kỳ vị trí nào trong `name`, cần dùng toán tử `LIKE` kèm ký tự đại diện `%` ở cả trước và sau (`'%choco%'`)."
+      }
+    ],
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
     "id": "exam_database_database_cuoi_ky_2023_1",
     "ownerId": "project",
     "title": "database cuoi ky 2023.1",
@@ -412,6 +452,86 @@ export const GENERATED_EXAMS: Exam[] = [
     "updatedAt": "2026-12-24T10:04:38.150Z"
   },
   {
+    "id": "exam_machine_learning_on_tap1_2026_1",
+    "ownerId": "project",
+    "title": "on tap1 2026.1",
+    "university": "examIT1",
+    "subject": "Machine Learning",
+    "academicYear": "2026",
+    "semester": "Main",
+    "examType": "Practice",
+    "description": "",
+    "processingStatus": "verified",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 40,
+    "verifiedCount": 40,
+    "documents": [
+      {
+        "id": "doc_machine_learning_on_tap1_2026_1",
+        "examId": "exam_machine_learning_on_tap1_2026_1",
+        "fileName": "on tap1 2026.1.txt",
+        "mimeType": "text/plain",
+        "fileSize": 19149,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Machine%20Learning/on%20tap1%202026.1.txt",
+        "uploadedAt": "2026-12-29T15:44:24.610Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_machine_learning_on_tap1_2026_1_p1",
+        "documentId": "doc_machine_learning_on_tap1_2026_1",
+        "pageNumber": 1,
+        "extractedText": "Câu 1: Định lý \"Không có bữa trưa miễn phí\" (No-free-lunch theorem) của Wolpert và Macready (1997) khẳng định điều gì? (Select one)\na. Luôn tồn tại một thuật toán học máy vượt trội hơn tất cả các thuật toán khác trên mọi miền ứng dụng.\n*** b. Nếu một thuật toán thể hiện tốt trên một lớp bài toán nhất định thì nó phải trả giá bằng việc giảm hiệu năng trên tập tất cả các bài toán còn lại (Không thuật toán nào đánh bại thuật toán khác trên mọi miền). [ĐÁP ÁN ĐÚNG] ***\nc. Mọi thuật toán học máy đều đạt lỗi thực nghiệm bằng 0 nếu tập dữ liệu đủ lớn.\nd. Độ phức tạp tính toán của mọi giải thuật học máy là như nhau.\n\nCâu 2: Dữ liệu hình ảnh 2D/3D, video, tín hiệu âm thanh (spectrograms) và chuỗi DNA được xếp vào loại cấu trúc dữ liệu nào trong bài giảng? (Select one)\na. Dữ liệu có cấu trúc (relational / table-like)\n*** b. Dữ liệu phi cấu trúc (unstructured data) [ĐÁP ÁN ĐÚNG] ***\nc. Dữ liệu bảng tính rời rạc\nd. Dữ liệu quan hệ CSDL SQL\n\nCâu 3: Nguyên lý định lý No-free-lunch nhắc nhở chúng ta điều gì khi thiết kế một hệ thống học máy? (Select one)\na. Chỉ cần chọn thuật toán phức tạp nhất để giải quyết mọi bài toán.\n*** b. Không thể có một thuật toán học máy duy nhất luôn đạt hiệu quả tốt nhất trên mọi tập dữ liệu và bài toán khác nhau. [ĐÁP ÁN ĐÚNG] ***\nc. Tất cả các thuật toán phân loại đều cho kết quả giống nhau trên cùng một tập dữ liệu.\nd. Không cần thử nghiệm chọn mô hình vì các mô hình có độ chính xác như nhau.\n\nCâu 4: Khi xem xét các vấn đề trong Học máy, đâu là các yếu tố ảnh hưởng trực tiếp từ Tập các ví dụ học (Training examples)? (Select one or more)\n*** a. Kích thước tập huấn luyện có đủ lớn hay không. [ĐÁP ÁN ĐÚNG] ***\n*** b. Ảnh hưởng của nhiễu (noise) và giá trị bị thiếu (missing values) đến độ chính xác của mô hình. [ĐÁP ÁN ĐÚNG] ***\nc. Tốc độ lan truyền ngược gradient trong mạng nơ-ron.\nd. Việc chọn hàm kích hoạt ReLU hay Sigmoid.\n\nCâu 5: Phát biểu nào sau đây đúng về định nghĩa Học máy (Machine Learning) theo Tom Mitchell (2006)? (Select one)\n*** a. Xây dựng các hệ thống máy tính có khả năng tự động cải thiện hiệu năng thông qua kinh nghiệm (dữ liệu). [ĐÁP ÁN ĐÚNG] ***\nb. Lập trình thủ công các quy tắc lô-gíc cứng để máy tính xử lý dữ liệu.\nc. Tăng tốc độ tính toán phần cứng của máy tính bằng các lệnh tối ưu.\nd. Lưu trữ tất cả dữ liệu vào cơ sở dữ liệu quan hệ mà không cần dự đoán.\n\nCâu 6: Theo sơ đồ quy trình thực hiện hướng sản phẩm (Business understanding -> Data preparation -> Modeling -> Evaluation -> Deployment), bước nào trực tiếp nhận phản hồi từ người dùng sau khi triển khai? (Select one)\na. Analytic approach\nb. Data collection\n*** c. Feedback [ĐÁP ÁN ĐÚNG] ***\nd. Data requirements\n\nCâu 7: Tác vụ \"Gán nhãn cho ảnh\" (Image tagging - ví dụ nhận diện ảnh có `birds`, `nest`, `tree`) thuộc loại bài toán phân loại nào? (Select one)\na. Phân loại nhị phân (Binary classification)\nb. Phân loại nhiều lớp (Multi-class classification)\n*** c. Phân loại đa nhãn (Multi-label classification) [ĐÁP ÁN ĐÚNG] ***\nd. Hồi quy tuyến tính (Linear regression)\n\nCâu 8: Tác vụ Lọc thư rác (Spam filtering) với đầu ra $y \\in \\{\\text{spam}, \\text{normal}\\}$ thuộc bài toán nào? (Select one)\n*** a. Phân loại nhiều lớp / nhị phân (Multi-class / Binary classification) [ĐÁP ÁN ĐÚNG] ***\nb. Phân loại đa nhãn (Multi-label classification)\nc. Hồi quy phi tuyến\nd. Phân cụm không giám sát\n\nCâu 9: Hiện tượng Quá khớp (Overfitting) xảy ra khi nào? (Select one)\na. Hàm $h$ học được có độ chính xác thấp trên tập huấn luyện và độ chính xác thấp trên tập thử nghiệm.\n*** b. Hàm $h$ đạt độ chính xác rất cao trên tập huấn luyện nhưng dự đoán kém chính xác trên tập dữ liệu tương lai (unseen test data). [ĐÁP ÁN ĐÚNG] ***\nc. Hàm $h$ đơn giản hơn nhiều so với phân bố dữ liệu thực tế.\nd. Hàm $h$ không thể hội tụ trong quá trình huấn luyện.\n\nCâu 10: Nguyên nhân nào sau đây có thể gây ra hiện tượng Quá khớp (Overfitting)? (Select one or more)\n*** a. Hàm mục tiêu giả thuyết $h$ quá phức tạp. [ĐÁP ÁN ĐÚNG] ***\n*** b. Nhiễu (error/noise) xuất hiện trong tập dữ liệu huấn luyện do quá trình thu thập. [ĐÁP ÁN ĐÚNG] ***\n*** c. Số lượng ví dụ học quá nhỏ, không đại diện cho toàn bộ phân bố của bài toán. [ĐÁP ÁN ĐÚNG] ***\nd. Áp dụng kỹ thuật Regularization phạt độ lớn trọng số.\n\nCâu 11: Đồ thị minh họa lỗi huấn luyện (Training error) và lỗi kiểm thử (Test error) theo độ phức tạp của mô hình thể hiện điều gì ở vùng Overfitting? (Select one)\na. Training error cao và Test error thấp.\nb. Cả Training error và Test error đều rất cao.\n*** c. Training error tiếp tục giảm xuống rất thấp nhưng Test error lại tăng lên. [ĐÁP ÁN ĐÚNG] ***\nd. Cả Training error và Test error đều giảm về 0.\n\nCâu 12: Mục tiêu chính của kỹ thuật Hiệu chỉnh (Regularization) trong học máy là gì? (Select one)\na. Tăng số lượng nút của cây quyết định lên tối đa.\n*** b. Hạn chế không gian chứa hàm $f$ để ngăn ngừa quá khớp và nâng cao khả năng tổng quát hóa với dữ liệu tương lai. [ĐÁP ÁN ĐÚNG] ***\nc. Tăng độ phức tạp của mô hình để đạt lỗi huấn luyện bằng 0.\nd. Xóa bỏ hoàn toàn các thuộc tính kiểu số thực.\n\nCâu 13: Trong bài toán Hồi quy tuyến tính, lỗi thực nghiệm $RSS(f)$ (Residual Sum of Squares) được tính bằng công thức nào? (Select one)\n*** a. $RSS(f) = \\sum_{i=1}^M (y_i - f(x_i))^2 = \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\dots - w_n x_{in})^2$ [ĐÁP ÁN ĐÚNG] ***\nb. $RSS(f) = \\sum_{i=1}^M |y_i - f(x_i)|$\nc. $RSS(f) = \\max_i |y_i - f(x_i)|$\nd. $RSS(f) = \\sum_{i=1}^M (y_i - f(x_i))^2 + \\lambda \\|w\\|_2^2$\n\nCâu 14: Công thức nghiệm ma trận của phương pháp Bình phương tối thiểu (OLS) để tìm véctơ trọng số $w^*$ là: (Select one)\na. $w^* = (A A^T)^{-1} A y$\n*** b. $w^* = (A^T A)^{-1} A^T y$ (với giả thuyết $A^T A$ tồn tại nghịch đảo) [ĐÁP ÁN ĐÚNG] ***\nc. $w^* = (A^T A + \\lambda I)^{-1} y$\nd. $w^* = A^T (A A^T)^{-1} y$\n\nCâu 15: Nhược điểm chính của phương pháp Bình phương tối thiểu (OLS) là gì? (Select one or more)\n*** a. Không thể tính toán nếu ma trận $A^T A$ bị suy biến (không tồn tại nghịch đảo). [ĐÁP ÁN ĐÚNG] ***\n*** b. Độ phức tạp tính toán lớn do phải nghịch đảo ma trận khi số chiều $n$ lớn. [ĐÁP ÁN ĐÚNG] ***\n*** c. Dễ bị quá khớp (overfitting) vì chỉ tối thiểu lỗi trên tập dữ liệu đang có. [ĐÁP ÁN ĐÚNG] ***\nd. Không thể dùng cho bài toán hồi quy 1 chiều.\n\nCâu 16: Trong Hồi quy Ridge, nghiệm $w^*$ được xác định bằng công thức ma trận nào sau đây? (Select one)\na. $w^* = (A^T A)^{-1} A^T y$\n*** b. $w^* = (A^T A + \\lambda I_{n+1})^{-1} A^T y$ với $\\lambda > 0$ [ĐÁP ÁN ĐÚNG] ***\nc. $w^* = (A A^T + \\lambda I)^{-1} y$\nd. $w^* = \\lambda (A^T A)^{-1} y$\n\nCâu 17: Tại sao Hồi quy Ridge lại khắc phục được nhược điểm của phương pháp Bình phương tối thiểu (OLS)? (Select one)\n*** a. Ma trận $(A^T A + \\lambda I_{n+1})$ luôn luôn tồn tại nghịch đảo với $\\lambda > 0$, giúp thuật toán luôn hoạt động được và giảm overfitting. [ĐÁP ÁN ĐÚNG] ***\nb. Ridge xóa bỏ hoàn toàn các thuộc tính nhiễu khỏi tập dữ liệu.\nc. Ridge làm giảm thời gian tính toán nghịch đảo ma trận về 0.\nd. Ridge không cần sử dụng dữ liệu huấn luyện.\n\nCâu 18: Sự khác biệt về mặt toán học giữa Hồi quy Ridge và LASSO nằm ở thành phần hiệu chỉnh nào? (Select one)\na. Ridge dùng chuẩn $L^1$ ($\\|w\\|_1$), LASSO dùng chuẩn $L^2$ ($\\|w\\|_2^2$).\n*** b. Ridge dùng chuẩn $L^2$ ($\\|w\\|_2^2 = \\sum w_j^2$), LASSO dùng chuẩn $L^1$ ($\\|w\\|_1 = \\sum |w_j|$). [ĐÁP ÁN ĐÚNG] ***\nc. Ridge dùng hàm mất mát Hinge, LASSO dùng hàm mất mát Entropy.\nd. Cả hai phương pháp đều dùng chuẩn $L^0$.\n\nCâu 19: Trong giải thuật K-means, công thức cập nhật điểm trung tâm (centroid) $m_i$ của cụm $C_i$ là: (Select one)\n*** a. $m_i = \\frac{1}{|C_i|} \\sum_{x \\in C_i} x$ [ĐÁP ÁN ĐÚNG] ***\nb. $m_i = \\max_{x \\in C_i} x$\nc. $m_i = \\min_{x \\in C_i} x$\nd. $m_i = \\sum_{x \\in C_i} x^2$\n\nCâu 20: Độ phức tạp tính toán tại mỗi bước lặp của giải thuật K-means (với $r$ là số mẫu, $k$ là số cụm, $n$ là số chiều) là: (Select one)\n*** a. $O(r \\cdot k \\cdot n)$ [ĐÁP ÁN ĐÚNG] ***\nb. $O(r^3)$\nc. $O(2^k)$\nd. $O(k!)$\n\nCâu 21: Phương pháp K-means++ cải tiến K-means tiêu chuẩn ở bước nào? (Select one)\na. Thay đổi hàm khoảng cách Euclidean thành khoảng cách Manhattan.\n*** b. Khởi tạo $k$ tâm cụm ban đầu bằng cách chọn các hạt nhân tiếp theo sao cho càng xa các hạt nhân đã chọn càng tốt. [ĐÁP ÁN ĐÚNG] ***\nc. Tự động loại bỏ các cụm có ít hơn 5 phần tử.\nd. Sử dụng mạng nơ-ron để tìm tâm cụm.\n\nCâu 22: Nhược điểm của K-means khi làm việc với các tập dữ liệu có dạng hình học phức tạp (như hai vòng tròn đồng tâm hoặc dạng xoắn ốc) là gì? (Select one)\na. K-means không thể hội tụ.\n*** b. K-means (với khoảng cách Euclidean) chỉ phù hợp với các cụm có dạng hình cầu, nên phân cụm không tốt trên cấu trúc phi hình cầu. [ĐÁP ÁN ĐÚNG] ***\nc. K-means yêu cầu phải có nhãn lớp cho trước.\nd. K-means tính toán chậm hơn thuật toán di truyền.\n\nCâu 23: Trong đánh giá hiệu năng bộ phân loại nhị phân, các chỉ số $TP, FP, TN, FN$ được tổng hợp trong ma trận nào? (Select one)\na. Ma trận nghịch đảo (Inverse matrix)\n*** b. Ma trận nhầm lẫn (Confusion matrix / Contingency table) [ĐÁP ÁN ĐÚNG] ***\nc. Ma trận Covariance\nd. Ma trận Laplacian\n\nCâu 24: Công thức tính $Precision$ và $Recall$ đối với một lớp $c_i$ là: (Select one)\n*** a. $Precision(c_i) = \\frac{TP_i}{TP_i + FP_i}$ và $Recall(c_i) = \\frac{TP_i}{TP_i + FN_i}$ [ĐÁP ÁN ĐÚNG] ***\nb. $Precision(c_i) = \\frac{TP_i}{TP_i + FN_i}$ và $Recall(c_i) = \\frac{TP_i}{TP_i + FP_i}$\nc. $Precision(c_i) = \\frac{TN_i}{TN_i + FP_i}$ và $Recall(c_i) = \\frac{TP_i}{TP_i + TN_i}$\nd. $Precision(c_i) = \\frac{TP_i + TN_i}{TP_i + TN_i + FP_i + FN_i}$\n\nCâu 25: Chỉ số $F_1$-score được tính toán dựa trên Precision và Recall theo dạng trung bình nào? (Select one)\na. Trung bình cộng (Arithmetic mean)\nb. Trung bình nhân (Geometric mean)\n*** c. Trung bình điều hòa (Harmonic mean): $F_1 = \\frac{2 \\cdot Precision \\cdot Recall}{Precision + Recall}$ [ĐÁP ÁN ĐÚNG] ***\nd. Trung bình trọng số tuyến tính\n\nCâu 26: Phương pháp lấy mẫu Bootstrap (Bootstrap sampling) tạo tập huấn luyện $D_{train}$ kích thước $n$ từ tập $D$ kích thước $n$ bằng cách lấy mẫu có lặp lại. Tỷ lệ các mẫu độc nhất từ $D$ xuất hiện trong $D_{train}$ xấp xỉ là bao nhiêu? (Select one)\na. $50\\%$\n*** b. $63.2\\%$ (vì $(1 - \\frac{1}{n})^n \\approx e^{-1} \\approx 0.368$ mẫu nằm ở tập kiểm thử) [ĐÁP ÁN ĐÚNG] ***\nc. $99.9\\%$\nd. $100\\%$\n\nCâu 27: Giá trị Entropy của một tập $S$ gồm các mẫu thuộc 2 lớp sẽ đạt giá trị bằng $1$ khi nào? (Select one)\na. Tất cả các mẫu trong $S$ đều thuộc về cùng 1 lớp.\n*** b. Số lượng các mẫu thuộc lớp 1 bằng đúng số lượng các mẫu thuộc lớp 2 ($p_1 = p_2 = 0.5$). [ĐÁP ÁN ĐÚNG] ***\nc. Tập $S$ không chứa mẫu nào.\nd. Độ lẫn tạp của tập $S$ bằng 0.\n\nCâu 28: Công thức tính Information Gain $Gain(S, A)$ của thuộc tính $A$ trên tập $S$ là: (Select one)\n*** a. $Gain(S, A) = Entropy(S) - \\sum_{v \\in Values(A)} \\frac{|S_v|}{|S|} Entropy(S_v)$ [ĐÁP ÁN ĐÚNG] ***\nb. $Gain(S, A) = Entropy(S) + \\sum_{v \\in Values(A)} Entropy(S_v)$\nc. $Gain(S, A) = \\frac{Entropy(S)}{SplitInformation(S, A)}$\nd. $Gain(S, A) = \\sum_{v \\in Values(A)} \\frac{|S_v|}{|S|} Entropy(S_v)$\n\nCâu 29: Kỹ thuật tỉa cây Reduced-Error Pruning thực hiện như thế nào? (Select one)\n*** a. Cắt tỉa các nút trên cây phát triển đầy đủ nếu việc cắt tỉa nút đó không làm giảm hiệu năng của cây trên tập kiểm chứng (validation set). [ĐÁP ÁN ĐÚNG] ***\nb. Dừng phát triển cây ngay khi Entropy bằng 0.5.\nc. Xóa bỏ tất cả các nút lá của cây.\nd. Chuyển tất cả các thuộc tính liên tục thành định danh trước khi phát triển cây.\n\nCâu 30: Trong thuật toán Random Forest, mỗi cây quyết định thành phần được xây dựng dựa trên những yếu tố ngẫu nhiên nào? (Select one or more)\n*** a. Lấy mẫu ngẫu nhiên có trùng lặp từ tập dữ liệu huấn luyện (Bagging / Bootstrap sampling). [ĐÁP ÁN ĐÚNG] ***\n*** b. Chọn ngẫu nhiên một tập con các thuộc tính tại mỗi nút để tìm thuộc tính phân nhánh tốt nhất. [ĐÁP ÁN ĐÚNG] ***\nc. Khởi tạo ngẫu nhiên các trọng số liên kết giống mạng nơ-ron.\nd. Chọn ngẫu nhiên hàm kích hoạt cho các nút lá.\n\nCâu 31: Phương pháp Naïve Bayes đưa ra giả thuyết đơn giản hóa quan trọng nào về các thuộc tính $x_1, x_2, \\dots, x_n$? (Select one)\na. Tất cả các thuộc tính có cùng khoảng giá trị $[0, 1]$.\n*** b. Các thuộc tính hoàn toàn độc lập với nhau khi biết trước nhãn lớp $c$ ($P(x|c) = \\prod_{k=1}^V P(x_k|c)$). [ĐÁP ÁN ĐÚNG] ***\nc. Tất cả các thuộc tính đều tuân theo phân phối chuẩn Gaussian với phương sai bằng 1.\nd. Các thuộc tính có quan hệ tuyến tính chặt chẽ với nhau.\n\nCâu 32: Hàm kích hoạt Sigmoid (Logistic function) có công thức toán học là: (Select one)\n*** a. $Out(Net) = \\frac{1}{1 + e^{-\\alpha(Net + \\theta)}}$ [ĐÁP ÁN ĐÚNG] ***\nb. $Out(Net) = \\max(0, Net)$\nc. $Out(Net) = \\tanh(Net)$\nd. $Out(Net) = \\text{sign}(Net)$\n\nCâu 33: Đạo hàm của hàm Sigmoid $y = \\sigma(x)$ có tính chất đặc biệt nào thuận lợi cho việc tính toán lan truyền ngược? (Select one)\na. Đạo hàm của nó luôn bằng 1.\n*** b. Đạo hàm có thể biểu diễn qua chính giá trị hàm Sigmoid: $\\sigma'(x) = \\sigma(x)(1 - \\sigma(x))$. [ĐÁP ÁN ĐÚNG] ***\nc. Đạo hàm bằng 0 tại mọi điểm $x > 0$.\nd. Đạo hàm không tồn tại tại $x = 0$.\n\nCâu 34: Một Mạng nơ-ron lan truyền tiến nhiều tầng (Multi-layer Feedforward Neural Network) sử dụng các hàm kích hoạt phi tuyến có khả năng xấp xỉ các hàm nào? (Select one or more)\n*** a. Bất kỳ hàm nhị phân (Boolean function) nào sử dụng 1 tầng ẩn. [ĐÁP ÁN ĐÚNG] ***\n*** b. Bất kỳ hàm liên tục bị giới hạn (bounded continuous function) nào sử dụng 1 tầng ẩn. [ĐÁP ÁN ĐÚNG] ***\nc. Chỉ các hàm số tuyến tính đơn giản.\nd. Không xấp xỉ được các hàm phi tuyến phức tạp.\n\nCâu 35: Kỹ thuật \"Momentum\" trong huấn luyện mạng nơ-ron (với công thức $\\Delta w^{(t)} = -\\eta \\nabla E^{(t)} + \\alpha \\Delta w^{(t-1)}$) có tác dụng gì? (Select one)\na. Tăng số lượng nơ-ron ở tầng ẩn.\n*** b. Giúp giảm dao động và tăng tốc độ hội tụ của giải thuật Gradient Descent. [ĐÁP ÁN ĐÚNG] ***\nc. Tự động tỉa bỏ các nơ-ron không hoạt động.\nd. Chuyển bài toán mạng nơ-ron thành bài toán cây quyết định.\n\nCâu 36: Khoảng cách lề (margin) giữa hai siêu phẳng song song $H_+: \\langle w \\cdot x \\rangle + b = 1$ và $H_-: \\langle w \\cdot x \\rangle + b = -1$ trong Hard-margin SVM được tính bằng: (Select one)\na. $\\frac{1}{\\|w\\|}$\n*** b. $\\frac{2}{\\|w\\|}$ [ĐÁP ÁN ĐÚNG] ***\nc. $\\|w\\|^2$\nd. $2 \\|w\\|$\n\nCâu 37: Hàm mục tiêu tối ưu trong Hard-margin SVM tương đương với việc cực tiểu hóa biểu thức nào? (Select one)\n*** a. $\\frac{1}{2} \\|w\\|^2 = \\frac{1}{2} \\langle w \\cdot w \\rangle$ với ràng buộc $y_i(\\langle w \\cdot x_i \\rangle + b) \\ge 1, \\forall i$ [ĐÁP ÁN ĐÚNG] ***\nb. $\\sum_{i=1}^r \\xi_i$\nc. $\\frac{1}{2} \\|w\\|_1$\nd. $\\max_i (\\langle w \\cdot x_i \\rangle + b)$\n\nCâu 38: Trong bài toán khai phá luật kết hợp $X \\rightarrow Y$, tính chất Apriori khẳng định rằng: (Select one)\n*** a. Mọi tập con của một tập mục thường xuyên đều là tập mục thường xuyên. [ĐÁP ÁN ĐÚNG] ***\nb. Mọi tập cha của một tập mục thường xuyên đều là tập mục thường xuyên.\nc. Độ tin cậy của luật luôn lớn hơn độ hỗ trợ.\nd. Tập ứng viên $C_k$ luôn có kích thước nhỏ hơn tập $F_k$.\n\nCâu 39: Nếu tập $A = \\{1, 2\\}$ không phải là tập mục thường xuyên ($support(A) < minsup$), thì tập $B = \\{1, 2, 3\\}$ có thể là tập mục thường xuyên hay không? (Select one)\na. Có thể, nếu item 3 xuất hiện rất nhiều lần.\n*** b. Không thể, vì theo tính chất Apriori, tập cha của một tập không thường xuyên chắc chắn không phải là tập thường xuyên. [ĐÁP ÁN ĐÚNG] ***\nc. Luôn luôn là tập thường xuyên.\nd. Phụ thuộc vào giá trị $minconf$.\n\nCâu 40: Thuật toán khai phá luật kết hợp Apriori gồm 2 bước chính là: (Select one)\n*** a. Bước 1: Tìm tất cả các tập mục thường xuyên (đạt ngưỡng $minsup$); Bước 2: Sinh các luật kết hợp mạnh (đạt ngưỡng $minconf$) từ các tập mục thường xuyên đó. [ĐÁP ÁN ĐÚNG] ***\nb. Bước 1: Phân cụm dữ liệu K-means; Bước 2: Huấn luyện mạng nơ-ron lan truyền ngược.\nc. Bước 1: Chuẩn hóa dữ liệu; Bước 2: Tìm các điểm ngoại lai (outliers).\nd. Bước 1: Xây dựng cây quyết định ID3; Bước 2: Cắt tỉa các luật."
+      }
+    ],
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1",
+    "ownerId": "project",
+    "title": "on tap2 2026.1",
+    "university": "examIT1",
+    "subject": "Machine Learning",
+    "academicYear": "2026",
+    "semester": "Main",
+    "examType": "Practice",
+    "description": "",
+    "processingStatus": "verified",
+    "isPublic": true,
+    "isSample": false,
+    "questionCount": 40,
+    "verifiedCount": 40,
+    "documents": [
+      {
+        "id": "doc_machine_learning_on_tap2_2026_1",
+        "examId": "exam_machine_learning_on_tap2_2026_1",
+        "fileName": "on tap2 2026.1.txt",
+        "mimeType": "text/plain",
+        "fileSize": 19814,
+        "pageCount": 1,
+        "isScanned": false,
+        "ocrApplied": false,
+        "storageUrl": "/exams/Machine%20Learning/on%20tap2%202026.1.txt",
+        "uploadedAt": "2026-12-29T15:39:17.386Z"
+      }
+    ],
+    "pages": [
+      {
+        "id": "doc_machine_learning_on_tap2_2026_1_p1",
+        "documentId": "doc_machine_learning_on_tap2_2026_1",
+        "pageNumber": 1,
+        "extractedText": "Câu 1: Hai nhiệm vụ trọng tâm của Machine Learning (Học máy) và Data Mining (Khai phá dữ liệu) được định nghĩa như thế nào trong bài giảng? (Select one)\na. Machine Learning nhằm khai phá tri thức mới từ dữ liệu lớn; Data Mining nhằm xây dựng hệ thống tự cải thiện từ kinh nghiệm.\n*** b. Machine Learning nhằm xây dựng hệ thống tự cải thiện từ dữ liệu; Data Mining nhằm tìm ra tri thức mới và hữu dụng từ các tập dữ liệu lớn. [ĐÁP ÁN ĐÚNG] ***\nc. Machine Learning chỉ làm việc với dữ liệu có cấu trúc; Data Mining chỉ làm việc với dữ liệu phi cấu trúc.\nd. Cả hai lĩnh vực hoàn toàn trùng lặp về mục tiêu và các hội thảo khoa học công bố.\n\nCâu 2: Dữ liệu bảng biểu dạng quan hệ dưới đây thuộc loại cấu trúc dữ liệu nào? (Select one)\nCountry | Region | Population | Under15 | Over60 | Fertil | LifeExp\nZimbabwe | Africa | 13724 | 40.24 | 5.68 | 3.64 | 54\nZambia | Africa | 14075 | 46.73 | 3.95 | 5.77 | 55\nYemen | Eastern M | 23852 | 40.72 | 4.54 | 4.35 | 64\nViet Nam | Western P | 90796 | 22.87 | 9.32 | 1.79 | 75\nVenezuela (Bo | Americas | 29955 | 28.84 | 9.17 | 2.44 | 75\n*** a. Dữ liệu có cấu trúc (relational / table-like) [ĐÁP ÁN ĐÚNG] ***\nb. Dữ liệu phi cấu trúc (unstructured text)\nc. Dữ liệu tín hiệu đồ thị 2D/3D\nd. Dữ liệu chuỗi DNA/Genomics\n\nCâu 3: Trong quy trình khai phá dữ liệu hướng tìm tri thức, các giai đoạn (Data collection, Data processing, Data visualization & Grasping) thường chiếm bao nhiêu phần trăm tổng thời gian thực hiện? (Select one)\na. $10-20\\%$ tổng thời gian\nb. $30-50\\%$ tổng thời gian\n*** c. $70-90\\%$ tổng thời gian [ĐÁP ÁN ĐÚNG] ***\nd. $100\\%$ tổng thời gian\n\nCâu 4: Khi học mô hình từ tập quan sát trong quá khứ $\\{\\{x_1, \\ldots, x_N\\}; \\{y_1, \\ldots, y_N\\}\\}$, biến $y_h$ đại diện cho yếu tố nào tương ứng với $x_h$? (Select one or more)\n*** a. Nhãn (label) [ĐÁP ÁN ĐÚNG] ***\n*** b. Phản hồi (response) [ĐÁP ÁN ĐÚNG] ***\n*** c. Đầu ra (output) [ĐÁP ÁN ĐÚNG] ***\nd. Thuộc tính đầu vào (input feature)\n\nCâu 5: Phát biểu nào sau đây phân biệt đúng giữa bài toán Phân loại (Classification) và Hồi quy (Regression) trong Học có giám sát? (Select one)\na. Phân loại dự đoán giá trị số thực; Hồi quy dự đoán nhãn thuộc tập rời rạc.\n*** b. Phân loại dự đoán giá trị đầu ra $y$ thuộc tập rời rạc hữu hạn; Hồi quy dự đoán giá trị đầu ra $y$ nhận giá trị số thực. [ĐÁP ÁN ĐÚNG] ***\nc. Phân loại là học không giám sát; Hồi quy là học có giám sát.\nd. Cả hai bài toán đều dự đoán các cấu trúc ẩn không có nhãn.\n\nCâu 6: Những tác vụ nào sau đây thuộc bài toán Học không giám sát (Unsupervised learning)? (Select one or more)\n*** a. Gom nhóm dữ liệu vào các cụm (Clustering) [ĐÁP ÁN ĐÚNG] ***\n*** b. Phát hiện cộng đồng trong mạng xã hội (Community detection) [ĐÁP ÁN ĐÚNG] ***\n*** c. Phát hiện xu hướng và nhu cầu tương lai của người dùng (Trends detection) [ĐÁP ÁN ĐÚNG] ***\nd. Dự đoán giá cổ phiếu chứng khoán theo thời gian\n\nCâu 7: Kỹ thuật LASSO (sử dụng chuẩn $L^1$) có đặc điểm nổi bật nào so với Hồi quy Ridge (sử dụng chuẩn $L^2$)? (Select one)\na. LASSO luôn tạo ra nghiệm trơn và không bao giờ triệt tiêu trọng số $w$.\n*** b. LASSO tạo ra nghiệm thưa (nhiều thành phần của $w$ có giá trị bằng 0), qua đó thực hiện đồng thời việc hạn chế và lựa chọn đặc trưng. [ĐÁP ÁN ĐÚNG] ***\nc. LASSO giúp giải bài toán tối ưu dễ dàng hơn do hàm mục tiêu hoàn toàn trơn.\nd. LASSO chỉ áp dụng được cho dữ liệu phân loại nhị phân.\n\nCâu 8: Trong thuật toán Online K-means, quy tắc cập nhật tâm cụm $w_t$ khi nhận được quan sát mới $x_t$ tại bước $t$ là: (Select one)\na. $w_{t+1} = w_t + (x_t - w_t)$\n*** b. $w_{t+1} = w_t + \\gamma_t (x_t - w_t)$ với $\\gamma_t$ là tốc độ học [ĐÁP ÁN ĐÚNG] ***\nc. $w_{t+1} = \\frac{1}{t} \\sum_{i=1}^t x_i$\nd. $w_{t+1} = w_t - \\gamma_t (x_t + w_t)$\n\nCâu 9: Tốc độ học $\\gamma_t = (t + \\tau)^{-\\kappa}$ trong Online K-means sử dụng tham số $\\kappa \\in (0.5, 1]$. Ý nghĩa của hằng số $\\kappa$ là gì? (Select one)\n*** a. Tốc độ lãng quên; $\\kappa$ càng lớn thì mô hình càng nhớ quá khứ lâu và các quan sát mới càng ít đóng góp hơn. [ĐÁP ÁN ĐÚNG] ***\nb. Số lượng cụm $K$ cần phân chia tự động.\nc. Khoảng cách Euclidean giữa các hạt nhân ban đầu.\nd. Hệ số phạt $L^2$ chống overfitting.\n\nCâu 10: Theo lý thuyết của Kontorovich & Weiss (2015), thuật toán $k$-NN với bao nhiêu láng giềng gần nhất có thể đạt đến mức lỗi tối ưu Bayes dưới các điều kiện phù hợp? (Select one)\n*** a. $k = 1$ láng giềng [ĐÁP ÁN ĐÚNG] ***\nb. $k = 100$ láng giềng\nc. $k = N$ (toàn bộ tập học)\nd. $k$-NN không bao giờ đạt mức lỗi tối ưu Bayes\n\nCâu 11: Cho điểm dữ liệu $z$ cần phân loại như hình vẽ bên dưới. Nếu chỉ xét $1$ láng giềng gần nhất thì $z$ thuộc lớp $c_2$, nhưng nếu xét $3$ hoặc $5$ láng giềng gần nhất thì $z$ thuộc lớp nào? (Select one)\n[img: images/knn_example.png]\na. Lớp $c_2$\n*** b. Lớp $c_1$ [ĐÁP ÁN ĐÚNG] ***\nc. Không xác định\nd. Lớp ngoại lai (Outlier)\n\nCâu 12: Biểu thức ranh giới quyết định phân loại của siêu phẳng SVM tuyến tính được tính theo các Vector hỗ trợ ($SV$) là: (Select one)\na. $f(x) = \\sum_{i=1}^r \\alpha_i x_i + b = 0$\n*** b. $\\langle w^* \\cdot x \\rangle + b^* = \\sum_{x_i \\in SV} \\alpha_i y_i \\langle x_i \\cdot x \\rangle + b^* = 0$ [ĐÁP ÁN ĐÚNG] ***\nc. $f(x) = \\prod_{i=1}^r \\alpha_i y_i x_i = 0$\nd. $f(x) = \\sum_{i=1}^r \\xi_i y_i + b^* = 0$\n\nCâu 13: Trong thuật toán SVM, lý do khiến biểu thức quyết định chỉ cần tính toán trên các Vector hỗ trợ ($x_i \\in SV$) là vì: (Select one)\na. Tất cả các mẫu dữ liệu huấn luyện đều có $\\alpha_i > 0$.\n*** b. Rất nhiều ví dụ học $x_i$ nằm ngoài khoảng lề có giá trị nhân tử Lagrange $\\alpha_i = 0$ (đặc điểm thưa thớt - sparsity). [ĐÁP ÁN ĐÚNG] ***\nc. SVM xóa bỏ toàn bộ các mẫu nằm trong khoảng lề.\nd. Các mẫu không phải Support Vector có trọng số $w_i = \\infty$.\n\nCâu 14: Phát biểu nào sau đây đúng về các mẫu dữ liệu trong thuật toán Linear SVM? (Select one or more)\n*** a. Siêu phẳng phân tách được xác định hoàn toàn dựa trên tập các vector hỗ trợ. [ĐÁP ÁN ĐÚNG] ***\n*** b. Chỉ đối với các vector hỗ trợ thì hệ số nhân Lagrange $\\alpha_i$ mới khác 0. [ĐÁP ÁN ĐÚNG] ***\n*** c. Trong biểu thức đối ngẫu $L_D$, các ví dụ huấn luyện chỉ xuất hiện bên trong các tích vô hướng (dot-products) của các vector. [ĐÁP ÁN ĐÚNG] ***\nd. Số lượng vector hỗ trợ luôn bằng tổng số mẫu dữ liệu $M$.\n\nCâu 15: Cho tập dữ liệu 2D gồm $A(0, 2)$, $B(0, 1)$ và $C(1, 0)$. Khởi tạo 2 tâm cụm K-means tại $A$ và $B$. Khi hội tụ, hai tâm cụm mới thu được là: (Select one)\na. $A$ và $C$\nb. $A$ và $B$\n*** c. $A$ và trung điểm $BC$ (tọa độ $(0.5, 0.5)$) [ĐÁP ÁN ĐÚNG] ***\nd. $C$ và trung điểm $AB$\n\nCâu 16: Trong mạng nơ-ron nhân tạo, hàm kích hoạt ReLU ($Out = \\max(0, Net)$) có ưu điểm gì so với Sigmoid? (Select one)\n*** a. Giúp tính toán lan truyền ngược gradient nhanh hơn và tránh triệt tiêu gradient. [ĐÁP ÁN ĐÚNG] ***\nb. Giới hạn đầu ra nằm trong khoảng $(0, 1)$.\nc. Có đạo hàm liên tục tại mọi điểm trên toàn bộ trục số thực.\nd. Chỉ có thể dùng cho các tầng ẩn của mô hình phân cụm.\n\nCâu 17: Cây quyết định (Decision Tree) là phương pháp thuộc lớp học máy nào? (Select one)\na. Học không giám sát (Unsupervised learning)\n*** b. Học có giám sát (Supervised learning) [ĐÁP ÁN ĐÚNG] ***\nc. Học bán giám sát (Semi-supervised learning)\nd. Học tăng cường (Reinforcement learning)\n\nCâu 18: Trong các biến cố xác suất, định nghĩa của một \"Biến quan sát được\" (Observed variable) là gì? (Select one)\na. Bất kỳ thành phần ẩn nào trong mô hình.\nb. Một sự kiện không thể đo đạc trong thực tế.\n*** c. Một sự kiện mà có thể quan sát hoặc thu thập được trong thực tế. [ĐÁP ÁN ĐÚNG] ***\nd. Một tham số toàn cục của mô hình Bayes.\n\nCâu 19: Để chọn thuộc tính kiểm tra cho nút trung gian của Cây quyết định khi thuộc tính định danh có rất nhiều giá trị có thể (như thuộc tính `Date`), độ đo nào được áp dụng để khắc phục nhược điểm của Information Gain? (Select one)\na. Entropy\n*** b. Gain Ratio [ĐÁP ÁN ĐÚNG] ***\nc. Variance\nd. Euclidean Distance\n\nCâu 20: Cho trước tập dữ liệu không nhãn $N$ điểm. Chạy K-means 50 lần với các khởi tạo ngẫu nhiên khác nhau (cùng $K$). Cách gợi ý để chọn kết quả tốt nhất là: (Select one)\n*** a. Chọn kết quả mà tổng bình phương khoảng cách $\\frac{1}{N} \\sum_{i=1}^N \\|x_i - m_{z_i}\\|^2$ đạt giá trị nhỏ nhất. [ĐÁP ÁN ĐÚNG] ***\nb. Luôn chọn kết quả ở lần chạy thứ 50.\nc. Chọn kết quả có số lượng vòng lặp lớn nhất.\nd. Không thể chọn nếu dữ liệu không có nhãn.\n\nCâu 21: Định nghĩa chính xác về hiện tượng Quá khớp (Overfitting) là: (Select one)\na. Mô hình đạt độ chính xác kém trên tập huấn luyện nhưng đạt độ chính xác cao trên tập dữ liệu tương lai.\nb. Mô hình đạt độ chính xác kém trên cả tập huấn luyện và tập dữ liệu tương lai.\n*** c. Mô hình đạt độ chính xác cao (xấp xỉ chính xác hơn) trên tập huấn luyện, nhưng đạt độ chính xác thấp (kém chính xác hơn) khi phán đoán dữ liệu trong tương lai. [ĐÁP ÁN ĐÚNG] ***\nd. Mô hình không thể hội tụ trong quá trình huấn luyện.\n\nCâu 22: Phương pháp Bình phương tối thiểu (OLS) có thể áp dụng khi hệ số góc/độ lệch (slope/bias) của hàm hồi quy nhận giá trị âm hay không? (Select one)\na. Đúng (chỉ áp dụng khi độ lệch dương)\n*** b. Sai (áp dụng cho mọi giá trị độ lệch số thực) [ĐÁP ÁN ĐÚNG] ***\n\nCâu 23: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ tập học kích thước $m$? (Select one or more)\n*** a. Số lượng vector hỗ trợ hoàn toàn độc lập với $m$. [ĐÁP ÁN ĐÚNG] ***\n*** b. Luôn luôn không có vector hỗ trợ nào được tạo ra. [ĐÁP ÁN ĐÚNG] ***\nc. Số lượng vector hỗ trợ phụ thuộc vào hằng số phạt $C$.\nd. Số lượng vector hỗ trợ phụ thuộc vào kích thước tập học $m$.\n\nCâu 24: Với Soft-margin SVM, những mẫu dữ liệu nào sẽ có giá trị nhân tử Lagrange $\\alpha_i \\neq 0$ hoặc biến bù lỗi $\\xi_i \\neq 0$? (Select one or more)\n*** a. Tất cả các mẫu nằm bên trong lề. [ĐÁP ÁN ĐÚNG] ***\n*** b. Tất cả các mẫu bị phân loại sai lớp. [ĐÁP ÁN ĐÚNG] ***\nc. Tất cả các mẫu nằm đúng phía bên ngoài lề.\nd. Tất cả các mẫu có tọa độ bằng 0.\n\nCâu 25: Trong hồi quy tuyến tính, ta tìm hàm $f(x; w) = w_0 + w_1x_1 + \\dots + w_nx_n$ từ không gian hàm $F$, với $w \\in W$ (không gian tham số). Mối quan hệ giữa $F$ và $W$ là: (Select one)\na. $F$ và $W$ là hai không gian trùng nhau.\n*** b. $F$ và $W$ không giao nhau vì chứa các đối tượng toán học thuộc bản chất khác nhau. [ĐÁP ÁN ĐÚNG] ***\nc. $F$ là tập con của $W$.\nd. $F$ và $W$ luôn giao nhau tại điểm gốc.\n\nCâu 26: Mô hình hồi quy $f(x) = w_0 + w_1x_1 + \\dots + w_nx_n$ thuộc lớp mô hình nào? (Select one)\n*** a. Mô hình tuyến tính [ĐÁP ÁN ĐÚNG] ***\nb. Mô hình phi tuyến\nc. Mô hình phi tham số\nd. Mô hình đồ thị vô hướng\n\nCâu 27: Định nghĩa đại lượng \"Mode\" trong thống kê mô tả dữ liệu là: (Select one)\n*** a. Giá trị xuất hiện với tần suất nhiều nhất trong tập dữ liệu. [ĐÁP ÁN ĐÚNG] ***\nb. Giá trị trung bình cộng của các điểm dữ liệu.\nc. Giá trị trung vị nằm ở giữa dãy số đã sắp xếp.\nd. Khoảng biến thiên giữa giá trị lớn nhất và nhỏ nhất.\n\nCâu 28: Khi huấn luyện mạng nơ-ron sâu, nếu thấy lỗi huấn luyện giảm liên tục nhưng lỗi trên tập dữ liệu mới (test error) tăng cao bất thường, giải pháp nào sau đây giúp khắc phục? (Select one or more)\n*** a. Thu thập thêm dữ liệu huấn luyện lớn hơn. [ĐÁP ÁN ĐÚNG] ***\n*** b. Bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu và thử nghiệm tốc độ học thích hợp. [ĐÁP ÁN ĐÚNG] ***\nc. Tăng thêm nhiều tầng ẩn và nhiều nơ-ron hơn mà không thêm dữ liệu.\nd. Đặt tất cả các trọng số ban đầu bằng 0.\n\nCâu 29: Trong phương pháp Hồi quy Ridge với hàm mục tiêu $\\sum_{i=1}^M (y_i - A_i w)^2 + \\lambda \\|w\\|_2^2$, điều gì xảy ra khi $\\lambda \\to +\\infty$ và khi $\\lambda \\to 0$? (Select one or more)\n*** a. Khi $\\lambda \\to +\\infty$, mô hình có xu hướng bị kém khớp (Underfitting). [ĐÁP ÁN ĐÚNG] ***\n*** b. Khi $\\lambda \\to 0$, mô hình có xu hướng bị quá khớp (Overfitting). [ĐÁP ÁN ĐÚNG] ***\nc. Khi $\\lambda \\to +\\infty$, mô hình bị quá khớp nặng.\nd. Tham số $\\lambda$ không ảnh hưởng đến độ phức tạp của mô hình.\n\nCâu 30: Ưu điểm của phương pháp Lấy mẫu phân tầng (Stratified Sampling) so với phương pháp chia Hold-out ngẫu nhiên là gì? (Select one)\na. Tăng tốc độ tính toán gấp đôi.\n*** b. Giữ nguyên tỷ lệ phân bố giữa các lớp trong cả tập huấn luyện và tập kiểm thử, tránh ảnh hưởng xấu của sự mất cân bằng lớp. [ĐÁP ÁN ĐÚNG] ***\nc. Tự động sửa các giá trị dữ liệu bị khuyết.\nd. Loại bỏ hoàn toàn các điểm dữ liệu ngoại lai.\n\nCâu 31: Xét tập dữ liệu $2D$ sau đây ($c_1, c_2$ là các nhãn lớp):\nx1 | x2 | Class\n-1 | 1 | $c_2$\n0 | 1 | $c_1$\n0 | 2 | $c_2$\n1 | -1 | $c_2$\n1 | 0 | $c_1$\n1 | 2 | $c_1$\n2 | 2 | $c_2$\n2 | 3 | $c_1$\n\nÁp dụng thuật toán $k$-NN với khoảng cách Euclidean và $k = 7$, nhãn dự đoán cho điểm mới $Z(1, 1)$ là: (Select one)\n*** a. $c_1$ [ĐÁP ÁN ĐÚNG] ***\nb. $c_2$\nc. Không xác định\nd. Cả $c_1$ và $c_2$ có khoảng cách bằng nhau\n\nCâu 32: Thuật toán $k$-NN có đặc điểm gì về chi phí tính toán trong hai giai đoạn Huấn luyện (Training) và Dự đoán (Prediction)? (Select one)\n*** a. Không tốn chi phí xây dựng mô hình ở giai đoạn huấn luyện, nhưng tốn nhiều chi phí tính toán ở giai đoạn dự đoán. [ĐÁP ÁN ĐÚNG] ***\nb. Tốn rất nhiều chi phí ở giai đoạn huấn luyện, dự đoán không tốn chi phí.\nc. Chi phí tính toán ở hai giai đoạn hoàn toàn bằng nhau.\nd. Không tốn chi phí tính toán ở cả hai giai đoạn.\n\nCâu 33: Phát biểu nào sau đây là SAI về phương pháp Cực đại hóa xác suất hậu nghiệm (MAP)? (Select one or more)\n*** a. MAP không cần biết bất kỳ tri thức tiên nghiệm nào về tham số của mô hình. [ĐÁP ÁN ĐÚNG] ***\n*** b. MAP ước lượng phân bố hậu nghiệm đầy đủ thay vì chỉ tìm điểm tham số cực đại. [ĐÁP ÁN ĐÚNG] ***\nc. MAP cần tri thức về phân bố tiên nghiệm $P(\\theta)$.\nd. MAP có thể được dùng để học tham số mô hình từ dữ liệu.\n\nCâu 34: Giả sử một cơ sở dữ liệu siêu thị chứa thông tin tên mặt hàng và giá tiền của từng mặt hàng. Thông tin giá tiền có làm thay đổi kết quả tập mục thường xuyên của thuật toán Apriori tiêu chuẩn không? (Select one)\na. Có, làm thay đổi hoàn toàn tập ứng viên $C_k$.\n*** b. Không, thuật toán Apriori tiêu chuẩn chỉ tính toán dựa trên tần suất xuất hiện của các tập mục trong giao dịch. [ĐÁP ÁN ĐÚNG] ***\n\nCâu 35: Tại sao bước tìm tập mục thường xuyên kích thước 2 ($2$-itemsets) trong thuật toán Apriori thường yêu cầu nhiều tài nguyên nhất? (Select one)\na. Vì bước này luôn yêu cầu số lần duyệt dữ liệu nhiều nhất.\n*** b. Vì với xác suất cao, số lượng tập ứng viên $C_2$ sinh ra từ $F_1$ là lớn nhất, đòi hỏi bộ nhớ lớn nhất để lưu trữ và đếm tần suất. [ĐÁP ÁN ĐÚNG] ***\nc. Vì thuộc tính Apriori không thể áp dụng cho các tập mục kích thước 2.\nd. Vì độ hỗ trợ $minsup$ tự động tăng lên ở bước này.\n\nCâu 36: Hàm đánh giá Information Gain trong cây quyết định ID3 có xu hướng ưu tiên các thuộc tính nào? (Select one)\na. Các thuộc tính có ít giá trị rời rạc.\n*** b. Các thuộc tính có nhiều giá trị, giúp làm giảm nhiều nhất độ hỗn tạp (Entropy) của tập dữ liệu khi phân chia. [ĐÁP ÁN ĐÚNG] ***\nc. Các thuộc tính có giá trị liên tục kiểu số thực.\nd. Các thuộc tính có tỉ lệ dữ liệu khuyết cao.\n\nCâu 37: Quá trình Rời rạc hóa dữ liệu (Data Discretization) được hiểu là: (Select one)\n*** a. Chuyển đổi dữ liệu từ dạng thuộc tính liên tục (số thực) sang dạng thuộc tính rời rạc (các khoảng/khoảng giá trị). [ĐÁP ÁN ĐÚNG] ***\nb. Chuyển đổi dữ liệu từ định danh sang số thực liên tục.\nc. Xóa bỏ các tập mục không đạt ngưỡng $minsup$.\nd. Chuẩn hóa dữ liệu về khoảng $[0, 1]$.\n\nCâu 38: Mạng Nơ-ron Nhân tạo (ANN) có thể biểu diễn một hàm phi tuyến theo yếu tố nào? (Select one)\na. Chỉ theo bộ trọng số $w$.\n*** b. Theo tín hiệu đầu vào $x$. [ĐÁP ÁN ĐÚNG] ***\nc. Theo hằng số phạt $C$.\nd. Theo số lượng giao dịch $M$.\n\nCâu 39: Trong phân tích luật kết hợp $X \\rightarrow Y$, chỉ số Độ tin cậy ($Confidence$) được tính theo công thức xác suất nào? (Select one)\na. $Pr(X)$\n*** b. $Pr(Y|X) = \\frac{Support(X \\cup Y)}{Support(X)}$ [ĐÁP ÁN ĐÚNG] ***\nc. $Pr(X, Y) = \\frac{Support(X \\cup Y)}{|T|}$\nd. $Pr(X|Y)$\n\nCâu 40: Cho tập dữ liệu phân loại khách hàng mua máy tính (*Buy a computer*):\nAge | Income | Buy a computer\nYoung | Low | No\nYoung | High | Yes\nMedium | Low | Yes\nOld | Low | No\nOld | High | Yes\nOld | High | Yes\nMedium | High | Yes\nYoung | Low | No\nYoung | High | Yes\nOld | Low | No\n\nThuộc tính nào được chọn làm nút gốc khi áp dụng thuật toán ID3? (Select one)\n*** a. Income [ĐÁP ÁN ĐÚNG] ***\nb. Age"
+      }
+    ],
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
     "id": "exam_network_security_attt_cuoi_ky_2024_1",
     "ownerId": "project",
     "title": "attt  cuoi ky 2024.1",
@@ -461,23 +581,23 @@ export const GENERATED_EXAMS: Exam[] = [
     "semester": "Main",
     "examType": "Quiz",
     "description": "",
-    "processingStatus": "verified",
+    "processingStatus": "extracted",
     "isPublic": true,
     "isSample": false,
     "questionCount": 7,
-    "verifiedCount": 7,
+    "verifiedCount": 6,
     "documents": [
       {
         "id": "doc_network_security_attt_quiz_4",
         "examId": "exam_network_security_attt_quiz_4",
         "fileName": "ATTT quiz 4.txt",
         "mimeType": "text/plain",
-        "fileSize": 9853,
+        "fileSize": 9784,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Network%20Security/ATTT%20quiz%204.txt",
-        "uploadedAt": "2026-12-29T01:33:34.894Z"
+        "uploadedAt": "2026-12-29T15:12:44.166Z"
       }
     ],
     "pages": [
@@ -485,11 +605,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_network_security_attt_quiz_4_p1",
         "documentId": "doc_network_security_attt_quiz_4",
         "pageNumber": 1,
-        "extractedText": "Câu 1: [Chọn nhiều đáp án] Từ mô tả hình thức $roles(s_i) \\subseteq \\{r \\mid (user(s_i), r) \\in UA\\}$ ta có thể rút ra điều gì?\n\n*** a. Một session sẽ được gán các vai trò của NSD (user) đã khởi tạo nó nhưng có thể không phải tất cả. [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Các vai trò được gán cho một session phải thuộc về các vai trò đã được gán cho NSD (user) khởi tạo nó, xác định thông qua hàm user() với đầu vào là ID của session. [ĐÁP ÁN ĐÚNG] ***\n\nc. UA là quan hệ xác định sự ghép cặp giữa vai trò và session\n\nd. Tập vai trò của một session có thể được xác định gián tiếp thông qua tập vai trò của NSD; 2 tập này vì vậy có thể coi như một.\n\nGiải thích: Biểu thức $roles(s_i) \\subseteq \\{r \\mid (user(s_i), r) \\in UA\\}$ cho biết tập vai trò của phiên làm việc $s_i$ là tập con ($\\subseteq$) của tập vai trò đã gán cho người dùng tạo ra phiên đó qua quan hệ $UA$ (User Assignment). Do đó, phiên có thể chỉ kích hoạt một phần vai trò của user và không thể coi hai tập là một. $UA$ là quan hệ giữa user và role, không phải giữa role và session.\n\n\n\nCâu 2: [Chọn một đáp án] Với các khái niệm Vai trò và Phiên trong mô hình điều khiển truy nhập RBAC, những mệnh đề nào dưới đây là sai:\n\n*** a. Hai khái niệm có thể thay thế cho nhau [ĐÁP ÁN ĐÚNG] ***\n\nb. Một Phiên có thể có nhiều vai trò\n\nc. Một vai trò có thể dùng trong nhiều Phiên\n\nd. Tập quyền truy nhập (permission) ứng với một mã phiên cho trước được xác định thông qua các vai trò liên kết\n\nGiải thích: Vai trò (Role) là tập hợp các quyền/chức năng công việc, còn Phiên (Session) là một phiên làm việc cụ thể do người dùng khởi tạo để kích hoạt một tập con các vai trò. Hai khái niệm này khác nhau và không thể thay thế cho nhau.\n\n\n\nCâu 3: [Chọn nhiều đáp án] Khi liên hệ khái niệm đăng nhập với xác thực, ta có thể thấy rằng:\n\na. Giao thức khóa Needham-Schroeder là để thiết lập khóa phiên thông qua bên trung gian thứ ba và không thực sự liên quan gì đến xác thực danh tính\n\n*** b. Thủ tục đăng nhập thường được thực hiện thông qua kiểm tra mật khẩu, nhưng cũng có thể thực hiện thông qua các cơ chế kiểm tra khác, trong đó có thể vận dụng sinh trắc học. [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Quá trình thực hiện thủ tục đăng nhập luôn bao hàm xác thực danh tính, cho nên có thể nói xác thực danh tính gắn liền với thủ tục đăng nhập. [ĐÁP ÁN ĐÚNG] ***\n\nd. Thủ tục đăng nhập thường được thực hiện thông qua kiểm tra mật khẩu, nhưng nếu có thể thực hiện xác thực OTP thì sẽ không cần thiết xác thực mật khẩu nữa.\n\n*** e. Thủ tục đăng nhập là dành cho việc kết nối một NSD với một hệ thống (chẳng hạn như máy chủ) nhưng khi hai hệ thống (ví dụ 2 máy chủ) cần thiết lập một phiên làm việc liên lạc với nhau thì thủ tục đăng nhập là không cần thiết, tuy nhiên thủ tục xác thực vẫn cần thiết. [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: Đăng nhập luôn bao hàm xác thực danh tính và có thể dùng nhiều cơ chế khác ngoài mật khẩu (như sinh trắc học). Khi hai máy chủ giao tiếp với nhau, chúng không đăng nhập như người dùng nhưng vẫn cần xác thực lẫn nhau. Giao thức Needham-Schroeder có chức năng xác thực danh tính, và OTP thường là yếu tố bổ sung trong MFA chứ không mặc nhiên thay thế mật khẩu.\n\n\n\nCâu 4: [Chọn một đáp án] Giả sử H là một hàm băm với kích thước đầu ra là 96 bits. Giả sử Scorp-i (i = 1-9) là một con chip có khả năng thực hiện $10^i \\times 1000$ phép băm H trong một giây (ví dụ, Scorp-2 có thể thực hiện 100,000 phép băm trong một giây). Đây là con chip có tốc độ nhanh nhất và kinh tế nhất trong cùng loại trên thị trường với đơn giá $i^{i/2} \\times \\$1000$ (VD: Scorp-2 có giá \\$2000, Scorp-3 giá \\$5200, Scorp-4 giá \\$16000, ...). Tại công ty A, một hệ thống xác thực yêu cầu người dùng chọn mật khẩu có 8 ký tự trên bảng chữ kích thước 60. Hệ thống có một tệp đặc biệt lưu giá trị băm H của tất cả các mật khẩu người dùng. Một kẻ thù địch muốn thực hiện một kế hoạch tấn công từ điển để phá mật khẩu của một User quan trọng trong hệ thống trong vòng 1 tháng với hy vọng thành công ít nhất là 80%. Kẻ địch sẽ phải đầu tư ít nhất bao nhiêu tiền để làm được điều này; giả thiết kẻ địch có thể xâm nhập được vào tệp lưu băm mật khẩu nói trên.\n\na. \\$56000USD\n\n*** b. \\$96000USD [ĐÁP ÁN ĐÚNG] ***\n\nc. \\$5200USD\n\nd. \\$216000USD\n\nGiải thích: Không gian mật khẩu là $60^8 \\approx 1.679616 \\times 10^{14}$. Để đạt xác suất thành công 80%, số phép băm cần thực hiện là $0.8 \\times 60^8 \\approx 1.3436928 \\times 10^{14}$. Trong 1 tháng ($30 \\times 24 \\times 3600 = 2,592,000$ giây), tốc độ yêu cầu là $51.84 \\times 10^6$ phép băm/giây. Dùng chip Scorp-4 ($10^7$ phép băm/giây, giá \\$16,000), cần tối thiểu $\\lceil 51.84 / 10 \\rceil = 6$ chip, tổng chi phí là $6 \\times \\$16,000 = \\$96,000\\text{ USD}$.\n\n\n\nCâu 5: [Chọn một đáp án] Tại công ty B, một hệ thống mật khẩu tương tự nhưng tân tiến hơn đã được sử dụng từ đầu năm 2025, trong đó người ta sử dụng cơ chế băm chậm với salt là 11bits, cụ thể là hệ thống tính và lưu giá trị băm mật khẩu theo công thức: $H^{1000}(\\text{password} \\| \\text{salt})$ với $H^k(X)$ là giá trị chuỗi băm sinh ra từ việc áp dụng liên tục k lần với đầu vào X: $H^k(X) = H(H^{k-1}(X))$. Đầu tháng 12, một kẻ tấn công tên gọi Malory tình cờ lấy được một từ điển 1 triệu mật khẩu yếu, với xác suất thử thành công cho một người sử dụng bất kỳ là 40%. Kẻ này có một chip Scorp-2 và hy vọng lấy được mật khẩu của một User quan trọng nhưng sẽ chỉ làm ở công ty B đến hết năm 2025 (còn gần 30 ngày là đóng tài khoản). Hãy cho biết cơ hội thành công của kẻ này:\n\na. 2%\n\n*** b. 10% [ĐÁP ÁN ĐÚNG] ***\n\nc. 15%\n\nd. 5%\n\nGiải thích: Chip Scorp-2 có tốc độ $100,000$ phép băm/giây. Do hệ thống băm chậm $1,000$ lần mỗi mật khẩu, tốc độ thử là $100$ mật khẩu/giây. Trong 30 ngày ($2,592,000$ giây), Malory thử được $259,200$ mật khẩu, tương ứng $25.92\\%$ từ điển $1$ triệu từ. Nhân với xác suất mật khẩu nằm trong từ điển ($40\\%$), cơ hội thành công là $0.2592 \\times 0.4 \\approx 10\\%$.\n\n\n\nCâu 6: [Chọn nhiều đáp án] Trong tấn công DDoS các điều sau thường xảy ra:\n\n*** a. Kẻ địch tìm cách gửi tràn ngập gói tin SYN đến máy chủ nạn nhân, khiến cho nó bị cạn kiệt tài nguyên và ngừng trệ hoạt động [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Phát tán sâu độc có thể là hình thức khởi đầu để kẻ địch có thể xây dựng một đội quân tay sai lớn [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Một dòng thác lớn các gói tin vô nghĩa hoặc địa chỉ giả mạo được tạo ra và chuyển tới máy chủ nạn nhân [ĐÁP ÁN ĐÚNG] ***\n\nd. Nói chung các gói tin tấn công đều mang địa chỉ IP nguồn giả mạo nên tất nhiên máy nạn nhân không thể truy tìm được nguồn gốc máy đã phát đi.\n\n*** e. Tấn công DoS càng nguy hiểm khi kẻ địch sử dụng cơ chế phản xạ, gián tiếp làm cho máy nạn nhân bị tấn công từ các máy tính hoàn toàn \"vô tội\", không phải tay say và không chứa mã độc. [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: SYN Flood, phát tán sâu mạng tạo botnet, flooding lưu lượng lớn và tấn công phản xạ (Reflection/Amplification) đều là các đặc điểm phổ biến của DDoS. Tuy nhiên, không phải mọi cuộc tấn công DDoS đều giả mạo IP nguồn và vẫn có các phương pháp truy vết nguồn gốc.\n\n\n\nCâu 7: [Chọn nhiều đáp án] Trong một chương trình viết bằng ngôn ngữ C, các biến cục bộ của một hàm được khai báo như sau. Nếu lỗi tràn bộ đệm xảy ra khi thực thi dòng lệnh `gets(password);`, những giá trị nào có thể bị ghi đè? (Chọn 3 đáp án)\n\n```c\n\nint count = 0;\n\nchar password[12];\n\nchar username[32];\n\ngets(password);\n\n```\n\na. Giá trị của biến password\n\n*** b. Giá trị của biến username [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Giá trị lưu của con trỏ khung ngăn xếp (EBP/RBP) [ĐÁP ÁN ĐÚNG] ***\n\n*** d. Địa chỉ trả về của hàm (RIP/EIP) [ĐÁP ÁN ĐÚNG] ***\n\nGiải thích: `password` là bộ đệm đích nhận dữ liệu ban đầu, còn khi dữ liệu tràn vượt quá giới hạn của `password`, các giá trị ở vùng nhớ cao hơn trên stack có thể bị ghi đè bao gồm `username` (tùy cách trình biên dịch sắp xếp stack), con trỏ khung ngăn xếp đã lưu (`EBP/RBP`), và địa chỉ trả về (`RIP/EIP`)."
+        "extractedText": "Câu 1: [Chọn nhiều đáp án] Từ mô tả hình thức $roles(s_i) \\subseteq \\{r \\mid (user(s_i), r) \\in UA\\}$ ta có thể rút ra điều gì?\n*** a. Một session sẽ được gán các vai trò của NSD (user) đã khởi tạo nó nhưng có thể không phải tất cả. [ĐÁP ÁN ĐÚNG] ***\n*** b. Các vai trò được gán cho một session phải thuộc về các vai trò đã được gán cho NSD (user) khởi tạo nó, xác định thông qua hàm user() với đầu vào là ID của session. [ĐÁP ÁN ĐÚNG] ***\nc. UA là quan hệ xác định sự ghép cặp giữa vai trò và session\nd. Tập vai trò của một session có thể được xác định gián tiếp thông qua tập vai trò của NSD; 2 tập này vì vậy có thể coi như một.\nGiải thích: Biểu thức $roles(s_i) \\subseteq \\{r \\mid (user(s_i), r) \\in UA\\}$ cho biết tập vai trò của phiên làm việc $s_i$ là tập con ($\\subseteq$) của tập vai trò đã gán cho người dùng tạo ra phiên đó qua quan hệ $UA$ (User Assignment). Do đó, phiên có thể chỉ kích hoạt một phần vai trò của user và không thể coi hai tập là một. $UA$ là quan hệ giữa user và role, không phải giữa role và session.\n\nCâu 2: [Chọn một đáp án] Với các khái niệm Vai trò và Phiên trong mô hình điều khiển truy nhập RBAC, những mệnh đề nào dưới đây là sai:\n*** a. Hai khái niệm có thể thay thế cho nhau [ĐÁP ÁN ĐÚNG] ***\nb. Một Phiên có thể có nhiều vai trò\nc. Một vai trò có thể dùng trong nhiều Phiên\nd. Tập quyền truy nhập (permission) ứng với một mã phiên cho trước được xác định thông qua các vai trò liên kết\nGiải thích: Vai trò (Role) là tập hợp các quyền/chức năng công việc, còn Phiên (Session) là một phiên làm việc cụ thể do người dùng khởi tạo để kích hoạt một tập con các vai trò. Hai khái niệm này khác nhau và không thể thay thế cho nhau.\n\nCâu 3: [Chọn nhiều đáp án] Khi liên hệ khái niệm đăng nhập với xác thực, ta có thể thấy rằng:\na. Giao thức khóa Needham-Schroeder là để thiết lập khóa phiên thông qua bên trung gian thứ ba và không thực sự liên quan gì đến xác thực danh tính\n*** b. Thủ tục đăng nhập thường được thực hiện thông qua kiểm tra mật khẩu, nhưng cũng có thể thực hiện thông qua các cơ chế kiểm tra khác, trong đó có thể vận dụng sinh trắc học. [ĐÁP ÁN ĐÚNG] ***\n*** c. Quá trình thực hiện thủ tục đăng nhập luôn bao hàm xác thực danh tính, cho nên có thể nói xác thực danh tính gắn liền với thủ tục đăng nhập. [ĐÁP ÁN ĐÚNG] ***\nd. Thủ tục đăng nhập thường được thực hiện thông qua kiểm tra mật khẩu, nhưng nếu có thể thực hiện xác thực OTP thì sẽ không cần thiết xác thực mật khẩu nữa.\n*** e. Thủ tục đăng nhập là dành cho việc kết nối một NSD với một hệ thống (chẳng hạn như máy chủ) nhưng khi hai hệ thống (ví dụ 2 máy chủ) cần thiết lập một phiên làm việc liên lạc với nhau thì thủ tục đăng nhập là không cần thiết, tuy nhiên thủ tục xác thực vẫn cần thiết. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: Đăng nhập luôn bao hàm xác thực danh tính và có thể dùng nhiều cơ chế khác ngoài mật khẩu (như sinh trắc học). Khi hai máy chủ giao tiếp với nhau, chúng không đăng nhập như người dùng nhưng vẫn cần xác thực lẫn nhau. Giao thức Needham-Schroeder có chức năng xác thực danh tính, và OTP thường là yếu tố bổ sung trong MFA chứ không mặc nhiên thay thế mật khẩu.\n\nCâu 4: [Chọn một đáp án] Giả sử H là một hàm băm với kích thước đầu ra là 96 bits. Giả sử Scorp-i (i = 1-9) là một con chip có khả năng thực hiện $10^i \\times 1000$ phép băm H trong một giây (ví dụ, Scorp-2 có thể thực hiện 100,000 phép băm trong một giây). Đây là con chip có tốc độ nhanh nhất và kinh tế nhất trong cùng loại trên thị trường với đơn giá $i^{i/2} \\times \\$1000$ (VD: Scorp-2 có giá \\$2000, Scorp-3 giá \\$5200, Scorp-4 giá \\$16000, ...). Tại công ty A, một hệ thống xác thực yêu cầu người dùng chọn mật khẩu có 8 ký tự trên bảng chữ kích thước 60. Hệ thống có một tệp đặc biệt lưu giá trị băm H của tất cả các mật khẩu người dùng. Một kẻ thù địch muốn thực hiện một kế hoạch tấn công từ điển để phá mật khẩu của một User quan trọng trong hệ thống trong vòng 1 tháng với hy vọng thành công ít nhất là 80%. Kẻ địch sẽ phải đầu tư ít nhất bao nhiêu tiền để làm được điều này; giả thiết kẻ địch có thể xâm nhập được vào tệp lưu băm mật khẩu nói trên.\na. \\$56000USD\n*** b. \\$96000USD [ĐÁP ÁN ĐÚNG] ***\nc. \\$5200USD\nd. \\$216000USD\nGiải thích: Không gian mật khẩu là $60^8 \\approx 1.679616 \\times 10^{14}$. Để đạt xác suất thành công 80%, số phép băm cần thực hiện là $0.8 \\times 60^8 \\approx 1.3436928 \\times 10^{14}$. Trong 1 tháng ($30 \\times 24 \\times 3600 = 2,592,000$ giây), tốc độ yêu cầu là $51.84 \\times 10^6$ phép băm/giây. Dùng chip Scorp-4 ($10^7$ phép băm/giây, giá \\$16,000), cần tối thiểu $\\lceil 51.84 / 10 \\rceil = 6$ chip, tổng chi phí là $6 \\times \\$16,000 = \\$96,000\\text{ USD}$.\n\nCâu 5: [Chọn một đáp án] Tại công ty B, một hệ thống mật khẩu tương tự nhưng tân tiến hơn đã được sử dụng từ đầu năm 2025, trong đó người ta sử dụng cơ chế băm chậm với salt là 11bits, cụ thể là hệ thống tính và lưu giá trị băm mật khẩu theo công thức: $H^{1000}(\\text{password} \\| \\text{salt})$ với $H^k(X)$ là giá trị chuỗi băm sinh ra từ việc áp dụng liên tục k lần với đầu vào X: $H^k(X) = H(H^{k-1}(X))$. Đầu tháng 12, một kẻ tấn công tên gọi Malory tình cờ lấy được một từ điển 1 triệu mật khẩu yếu, với xác suất thử thành công cho một người sử dụng bất kỳ là 40%. Kẻ này có một chip Scorp-2 và hy vọng lấy được mật khẩu của một User quan trọng nhưng sẽ chỉ làm ở công ty B đến hết năm 2025 (còn gần 30 ngày là đóng tài khoản). Hãy cho biết cơ hội thành công của kẻ này:\na. 2%\n*** b. 10% [ĐÁP ÁN ĐÚNG] ***\nc. 15%\nd. 5%\nGiải thích: Chip Scorp-2 có tốc độ $100,000$ phép băm/giây. Do hệ thống băm chậm $1,000$ lần mỗi mật khẩu, tốc độ thử là $100$ mật khẩu/giây. Trong 30 ngày ($2,592,000$ giây), Malory thử được $259,200$ mật khẩu, tương ứng $25.92\\%$ từ điển $1$ triệu từ. Nhân với xác suất mật khẩu nằm trong từ điển ($40\\%$), cơ hội thành công là $0.2592 \\times 0.4 \\approx 10\\%$.\n\nCâu 6: [Chọn nhiều đáp án] Trong tấn công DDoS các điều sau thường xảy ra:\n*** a. Kẻ địch tìm cách gửi tràn ngập gói tin SYN đến máy chủ nạn nhân, khiến cho nó bị cạn kiệt tài nguyên và ngừng trệ hoạt động [ĐÁP ÁN ĐÚNG] ***\n*** b. Phát tán sâu độc có thể là hình thức khởi đầu để kẻ địch có thể xây dựng một đội quân tay sai lớn [ĐÁP ÁN ĐÚNG] ***\n*** c. Một dòng thác lớn các gói tin vô nghĩa hoặc địa chỉ giả mạo được tạo ra và chuyển tới máy chủ nạn nhân [ĐÁP ÁN ĐÚNG] ***\nd. Nói chung các gói tin tấn công đều mang địa chỉ IP nguồn giả mạo nên tất nhiên máy nạn nhân không thể truy tìm được nguồn gốc máy đã phát đi.\n*** e. Tấn công DoS càng nguy hiểm khi kẻ địch sử dụng cơ chế phản xạ, gián tiếp làm cho máy nạn nhân bị tấn công từ các máy tính hoàn toàn \"vô tội\", không phải tay say và không chứa mã độc. [ĐÁP ÁN ĐÚNG] ***\nGiải thích: SYN Flood, phát tán sâu mạng tạo botnet, flooding lưu lượng lớn và tấn công phản xạ (Reflection/Amplification) đều là các đặc điểm phổ biến của DDoS. Tuy nhiên, không phải mọi cuộc tấn công DDoS đều giả mạo IP nguồn và vẫn có các phương pháp truy vết nguồn gốc.\n\nCâu 7: [Chọn nhiều đáp án] Trong một chương trình viết bằng ngôn ngữ C, các biến cục bộ của một hàm được khai báo như sau. Nếu lỗi tràn bộ đệm xảy ra khi thực thi dòng lệnh `gets(password);`, những giá trị nào có thể bị ghi đè? (Chọn 3 đáp án)\n```c\nint count = 0;\nchar password[12];\nchar username[32];\ngets(password);\na. Giá trị của biến password\n*** b. Giá trị của biến username [ĐÁP ÁN ĐÚNG] ***\n*** c. Giá trị lưu của con trỏ khung ngăn xếp (EBP/RBP) [ĐÁP ÁN ĐÚNG] ***\n*** d. Địa chỉ trả về của hàm (RIP/EIP) [ĐÁP ÁN ĐÚNG] ***\nGiải thích: password là bộ đệm đích nhận dữ liệu ban đầu, còn khi dữ liệu tràn vượt quá giới hạn của password, các giá trị ở vùng nhớ cao hơn trên stack có thể bị ghi đè bao gồm username (tùy cách trình biên dịch sắp xếp stack), con trỏ khung ngăn xếp đã lưu (EBP/RBP), và địa chỉ trả về (RIP/EIP)."
       }
     ],
-    "createdAt": "2026-12-29T01:33:34.894Z",
-    "updatedAt": "2026-12-29T01:33:34.894Z"
+    "createdAt": "2026-12-29T15:12:44.166Z",
+    "updatedAt": "2026-12-29T15:12:44.166Z"
   },
   {
     "id": "exam_project_managment_qtda_ck_2023_2",
@@ -654,6 +774,974 @@ export const GENERATED_EXAMS: Exam[] = [
 ]
 
 export const GENERATED_QUESTIONS: Question[] = [
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q1",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 1,
+    "text": "[Chọn một đáp án] Cho 2 quan hệ $r(ABC)$ và $t(ABE)$: $$\\begin{array}{c|c|c} \\text{A} & \\text{B} & \\text{C} \\\\ \\hline \\text{1} & \\text{5} & \\text{8} \\\\ \\text{9} & \\text{9} & \\text{9} \\\\ \\text{6} & \\text{5} & \\text{7} \\\\ \\text{2} & \\text{6} & \\text{7} \\\\ \\text{A} & \\text{B} & \\text{E} \\\\ \\text{1} & \\text{5} & \\text{5} \\\\ \\text{1} & \\text{5} & \\text{6} \\\\ \\text{9} & \\text{9} & \\text{7} \\\\ \\text{2} & \\text{6} & \\text{5} \\\\ \\text{9} & \\text{9} & \\text{6} \\end{array}$$ Kết quả của biểu thức đại số quan hệ $r * t$ là?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q1_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q1",
+        "label": "A",
+        "text": "(A, B, C, E): (1, 5, 8, 5), (9, 9, 9, 7), (9, 9, 9, 6), (2, 6, 7, 5)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q1_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q1",
+        "label": "B",
+        "text": "(A, B, C, E): (1, 5, 8, 5), (1, 5, 8, 6), (9, 9, 9, 7), (9, 9, 9, 6), (2, 6, 7, 5)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q1_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q1",
+        "label": "C",
+        "text": "(A, B, C, E): (1, 5, 8, 5), (9, 9, 9, 7), (2, 6, 7, 5)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q1_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q1",
+        "label": "D",
+        "text": "(A, B, C, E): (1, 5, 8, 5)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q2",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 2,
+    "text": "[Chọn một đáp án] Cho 1 bảng $R(A1, A2, A3)$. Giả sử câu truy vấn `\"select * from R where A3 >= 5 and A3 <= 15\"` được thực hiện thường xuyên trên $R$ có số lượng bản ghi lớn. Lựa chọn nào dưới đây là hợp lý để cải tiến thời gian thực thi câu truy vấn?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q2_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q2",
+        "label": "A",
+        "text": "Đánh chỉ mục trên A3 dùng B-tree",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q2_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q2",
+        "label": "B",
+        "text": "Đánh chỉ mục trên A3 dùng hàm băm",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q2_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q2",
+        "label": "C",
+        "text": "Dùng tệp đồng.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q2_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q2",
+        "label": "D",
+        "text": "Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q3",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 3,
+    "text": "[Chọn một đáp án] Cho tổ chức tệp băm $h(x) = x \\bmod y$ như sau: ![Exam diagram](/exams/Database/images/hash_20202_q3.svg) Hỏi $y$ bằng mấy?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q3_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q3",
+        "label": "A",
+        "text": "4",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q3_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q3",
+        "label": "B",
+        "text": "5",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q3_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q3",
+        "label": "C",
+        "text": "6",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q3_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q3",
+        "label": "D",
+        "text": "Đáp án khác",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q4",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 4,
+    "text": "[Chọn một đáp án] Cho CSDL gồm các quan hệ: `Kháchhàng(MãKH, Họtên, Sốđiệnthoại, Cơquan)`, `Nhàchothuê(MãN, Địachỉ, Giáthuê, Tênchủnhà)`, `Hợp đồng(MãN, MãKH, Ngàybắtđầu, Ngàykếtthúc)`. Các lệnh tạo các bảng trên như sau:\n```sql\nCREATE TABLE Kháchhàng(\nMãKH char(8) primary key;\nHọtên char(30) NOT NULL;\nSốđiệnthoại char(11);\nCơquan char(30);\n);\nCREATE TABLE Nhàchothuê(\nMãN char(6) primary key,\nĐịachỉ varchar(70),\nGiáthuê int,\nTênchủnhà char(30),\n);\nCREATE TABLE Hợp đồng(\nMãN char(6) primary key,\nMãKH char(8) primary key,\nNgàybắtđầu date,\nNgàykếtthúc date,\nforeign key references Nhàchothuê(MãN),\nforeign key references Kháchhàng(MãKH)\n);\n```\nHỏi lệnh tạo bảng nào có lỗi?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q4_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q4",
+        "label": "A",
+        "text": "Lệnh tạo bảng Kháchhàng và bảng Hợp đồng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q4_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q4",
+        "label": "B",
+        "text": "Lệnh tạo bảng Kháchhàng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q4_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q4",
+        "label": "C",
+        "text": "Lệnh tạo bảng Nhàchothuê",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q4_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q4",
+        "label": "D",
+        "text": "Lệnh tạo bảng Hợp đồng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q5",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 5,
+    "text": "[Chọn một đáp án] Khẳng định nào sau đây là đúng?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q5_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q5",
+        "label": "A",
+        "text": "Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa phụ thuộc vào tập con thực sự của khóa chính.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q5_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q5",
+        "label": "B",
+        "text": "Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa không phụ thuộc bắc cầu vào khóa chính.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q5_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q5",
+        "label": "C",
+        "text": "Trong quan hệ ở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khóa chính.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q5_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q5",
+        "label": "D",
+        "text": "Trong quan hệ ở dạng chuẩn 2, tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q6",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 6,
+    "text": "[Chọn một đáp án] Phát biểu nào dưới đây là ĐÚNG?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q6_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q6",
+        "label": "A",
+        "text": "Mỗi khóa ngoài chỉ có 1 thuộc tính",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q6_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q6",
+        "label": "B",
+        "text": "Mỗi bảng chỉ có 1 khóa ngoài.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q6_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q6",
+        "label": "C",
+        "text": "Một trường trong bảng có thể tham gia vừa vào khóa chính và vừa vào khóa ngoài của bảng đó.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q6_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q6",
+        "label": "D",
+        "text": "Các thuộc tính nằm trong khóa ngoài phải có tên trùng với tên của các thuộc tính mà nó tham chiếu đến.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q7",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 7,
+    "text": "[Chọn nhiều đáp án] Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \\{AB \\rightarrow E,\\ E \\rightarrow C,\\ ABC \\rightarrow D,\\ D \\rightarrow B\\}$. Cho biết các khóa tối thiểu của lược đồ?",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q7_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q7",
+        "label": "A",
+        "text": "ED",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q7_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q7",
+        "label": "B",
+        "text": "AD",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q7_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q7",
+        "label": "C",
+        "text": "AB",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q7_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q7",
+        "label": "D",
+        "text": "AC",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q8",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 8,
+    "text": "[Chọn một đáp án] Để chỉnh sửa giá trị dữ liệu bản ghi đã có trong bảng, sử dụng lệnh nào?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q8_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q8",
+        "label": "A",
+        "text": "DELETE",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q8_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q8",
+        "label": "B",
+        "text": "INSERT",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q8_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q8",
+        "label": "C",
+        "text": "UPDATE",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q8_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q8",
+        "label": "D",
+        "text": "SELECT",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q9",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 9,
+    "text": "[Chọn một đáp án] Phát biểu nào dưới đây là chưa chính xác về khóa ngoài?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q9_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q9",
+        "label": "A",
+        "text": "Mỗi bảng có thể có nhiều khóa ngoài.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q9_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q9",
+        "label": "B",
+        "text": "Một khóa ngoài có thể có nhiều thuộc tính.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q9_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q9",
+        "label": "C",
+        "text": "Một trường tham gia vào khóa ngoài thì không thể tham gia vào khóa chính của bảng.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q9_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q9",
+        "label": "D",
+        "text": "Mỗi khóa ngoài của bảng này sẽ chỉ tham chiếu đến khóa chính của duy nhất 1 bảng khác.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q10",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 10,
+    "text": "[Chọn một đáp án] Cho 2 quan hệ $R$ ($n$ bản ghi), $S$ ($m$ bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên $R * S$ là:",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q10_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q10",
+        "label": "A",
+        "text": "Đáp án khác",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q10_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q10",
+        "label": "B",
+        "text": "Nhỏ hơn $\\min(n, m)$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q10_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q10",
+        "label": "C",
+        "text": "$n + m$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q10_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q10",
+        "label": "D",
+        "text": "Nhỏ hơn hoặc bằng $\\min(n, m)$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q11",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 11,
+    "text": "[Chọn một đáp án] Cho biết phát biểu nào dưới đây là đúng?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q11_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q11",
+        "label": "A",
+        "text": "Trigger được tự động kích hoạt khi có sự kiện xảy ra",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q11_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q11",
+        "label": "B",
+        "text": "Trigger được thực thi ở phía ứng dụng (client).",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q11_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q11",
+        "label": "C",
+        "text": "Trigger được gọi tường minh bởi người phát triển hệ thống.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q11_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q11",
+        "label": "D",
+        "text": "Các xử lý trong trigger không làm thay đổi dữ liệu ở các bảng.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q12",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 12,
+    "text": "[Chọn một đáp án] Cho một cơ sở dữ liệu gồm các quan hệ: `NhânViên(MaNV, TênNV, ĐịaChỉ, NămSinh, MãPh, MãCV)`, `Phòng(MãPh, TênPh, ĐịaChỉ, Tel)`, `CôngViệc(MãCV, TênCV, Cấp, KinhPhí)`. Chọn biểu diễn SQL của yêu cầu: Đưa ra tên của các phòng mà không có một nhân viên nào có địa chỉ ở 'Hà Nội'.",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q12_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q12",
+        "label": "A",
+        "text": "`SELECT TênPh FROM Phòng WHERE MãPh NOT IN (SELECT MãPh FROM NhânViên WHERE ĐịaChỉ <> 'Hà Nội')`",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q12_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q12",
+        "label": "B",
+        "text": "`SELECT TênPh FROM Phòng WHERE MãPh NOT IN (SELECT MãPh FROM NhânViên WHERE ĐịaChỉ = 'Hà Nội')`",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q12_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q12",
+        "label": "C",
+        "text": "`SELECT TênPh FROM Phòng NATURAL JOIN NhânViên WHERE ĐịaChỉ = 'Hà Nội'`",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q12_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q12",
+        "label": "D",
+        "text": "`SELECT TênPh FROM Phòng WHERE MãPh IN (SELECT MãPh FROM NhânViên WHERE ĐịaChỉ = 'Hà Nội')`",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q13",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 13,
+    "text": "[Chọn một đáp án] Cho cơ sở dữ liệu gồm các bảng: `Acc(AccID, Password, AccID_parent)`, `Object(ObjectID, name, type, AccID)`, `Permission(AccID, ObjectID, type, expired_date)`. Cho biết kết quả của câu lệnh sau:\n```sql\nDelete from Acc where not exists(select * from Permission p where Acc.AccID = p.AccID);\n```",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q13_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q13",
+        "label": "A",
+        "text": "Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q13_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q13",
+        "label": "B",
+        "text": "Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q13_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q13",
+        "label": "C",
+        "text": "Lỗi cú pháp",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q13_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q13",
+        "label": "D",
+        "text": "Không bao giờ có bản ghi nào được xóa.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q14",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 14,
+    "text": "[Chọn nhiều đáp án] Cho lược đồ quan hệ $R(ABEIJGH)$ và tập phụ thuộc hàm $F = \\{AB \\rightarrow E;\\ AC \\rightarrow J;\\ BH \\rightarrow I;\\ B \\rightarrow G;\\ GA \\rightarrow HB\\}$. Có thể suy ra những phụ thuộc hàm nào?",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q14_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q14",
+        "label": "A",
+        "text": "$ABG \\rightarrow EHI$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q14_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q14",
+        "label": "B",
+        "text": "$AB \\rightarrow EHIC$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q14_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q14",
+        "label": "C",
+        "text": "$AB \\rightarrow EI$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q14_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q14",
+        "label": "D",
+        "text": "$B \\rightarrow GE$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q15",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 15,
+    "text": "[Chọn một đáp án] Cho sơ đồ quan hệ $s(U)$ với $U = \\{A, B, C, D, E, F\\}$ và $F = \\{A \\rightarrow B,\\ C \\rightarrow D,\\ CD \\rightarrow EF\\}$. Phủ tối thiểu của $F$ là:",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q15_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q15",
+        "label": "A",
+        "text": "$F_C = \\{A \\rightarrow B,\\ C \\rightarrow D,\\ C \\rightarrow EF\\}$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q15_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q15",
+        "label": "B",
+        "text": "$F_C = \\{A \\rightarrow B,\\ C \\rightarrow E,\\ C \\rightarrow F\\}$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q15_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q15",
+        "label": "C",
+        "text": "$F_C = \\{A \\rightarrow B,\\ C \\rightarrow D,\\ CD \\rightarrow E,\\ CD \\rightarrow F\\}$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q15_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q15",
+        "label": "D",
+        "text": "$F_C = \\{A \\rightarrow B,\\ C \\rightarrow D,\\ C \\rightarrow E,\\ C \\rightarrow F\\}$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q16",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 16,
+    "text": "[Chọn một đáp án] Cho cơ sở dữ liệu gồm các bảng `Acc(AccID, Password, AccID_parent)`, `Object(ObjectID, name, type, AccID)`, `Permission(AccID, ObjectID, type, expired_date)`, trong đó `AccID_parent` là khóa ngoài tham chiếu đến `AccID` của bảng `Acc`. Lệnh nào dưới đây để tạo ràng buộc khóa ngoài cho bảng `Acc`?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q16_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q16",
+        "label": "A",
+        "text": "`alter table Object add constraint fk_acc foreign key (AccID) references Acc(AccID_parent);`",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q16_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q16",
+        "label": "B",
+        "text": "`alter table Acc add constraint fk_acc foreign key (AccID) references Acc(AccID_parent);`",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q16_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q16",
+        "label": "C",
+        "text": "`alter table Acc add constraint fk_acc foreign key (AccID_parent) references Acc(AccID);`",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q16_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q16",
+        "label": "D",
+        "text": "`alter table Object add constraint kf_acc foreign key (AccID_parent) references Acc(AccID);`",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q17",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 17,
+    "text": "[Chọn một đáp án] Để tạo 1 bảng, dùng câu lệnh:",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q17_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q17",
+        "label": "A",
+        "text": "`CREATE TABLE`",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q17_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q17",
+        "label": "B",
+        "text": "`CREAT TABLE`",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q17_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q17",
+        "label": "C",
+        "text": "`ALTER TABLE`",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q17_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q17",
+        "label": "D",
+        "text": "`SELECT TABLE`",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q18",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 18,
+    "text": "[Chọn một đáp án] Cho CSDL gồm `Kháchhàng(MãKH, Họtên, Sốđiệnthoại, Cơquan)`, `Nhàchothuê(MãN, Địachỉ, Giáthuê, Tênchủnhà)`, `Hợp đồng(MãN, MãKH, Ngàybắtđầu, Ngàykếtthúc)`. Chỉ ra câu lệnh tạo khung nhìn tên là `KH` chứa thông tin gồm Mã khách hàng, họ tên và số điện thoại của những khách hàng thuê nhà có giá thuê cao hơn 50 triệu đồng (đơn vị tính là triệu đồng).",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q18_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q18",
+        "label": "A",
+        "text": "`CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) AS SELECT MãKH, Họtên, Sốđiệnthoại FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Giáthuê > 50)`",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q18_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q18",
+        "label": "B",
+        "text": "`CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) AS SELECT MãKH, Họtên, Sốđiệnthoại FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Hợp đồng.MãN = Nhàchothuê.MãN AND Giáthuê > 50)`",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q18_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q18",
+        "label": "C",
+        "text": "`CREATE VIEW KH(MãKH, Họtên, Sốđiệnthoại) FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Hợp đồng.MãN = Nhàchothuê.MãN AND Giáthuê > 50)`",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q18_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q18",
+        "label": "D",
+        "text": "`CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) SELECT MãKH, Họtên, Sốđiệnthoại FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Hợp đồng.MãN = Nhàchothuê.MãN AND Giáthuê > 50)`",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q19",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 19,
+    "text": "[Chọn một đáp án] Cho sơ đồ thực thể liên kết sau: ![Exam diagram](/exams/Database/images/erd_20202_q19.svg) Liệt kê các thuộc tính của bảng tương ứng với tập thực thể `Doituong`:",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q19_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q19",
+        "label": "A",
+        "text": "DTuongID, Ten, TKID, ThoiGianTao",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q19_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q19",
+        "label": "B",
+        "text": "DTuongID, Ten",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q19_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q19",
+        "label": "C",
+        "text": "DTuongID, Ten, TKID, ThoiGianTao, TKID_quyen, ThoiHan",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q19_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q19",
+        "label": "D",
+        "text": "DTuongID, Ten, TKID",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q20",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 20,
+    "text": "[Chọn một đáp án] Câu lệnh sau sẽ thực hiện việc gì?\n```sql\nSELECT * FROM fruit\n```",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q20_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q20",
+        "label": "A",
+        "text": "Chọn bảng fruit từ bảng `*`",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q20_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q20",
+        "label": "B",
+        "text": "Chọn bảng `*` từ bảng fruit",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q20_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q20",
+        "label": "C",
+        "text": "Chọn tất cả dữ liệu hiện có trong bảng fruit",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q20_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q20",
+        "label": "D",
+        "text": "Chọn cột `*` từ bảng fruit",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q21",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 21,
+    "text": "[Chọn một đáp án] Lược đồ $R(A, B, C)$, $F = \\{A \\rightarrow B;\\ B \\rightarrow C;\\ C \\rightarrow A\\}$ được tách thành $R_1(AB)$ và $R_2(BC)$. Phép tách này có tính chất gì?",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q21_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q21",
+        "label": "A",
+        "text": "Bảo toàn tập phụ thuộc hàm",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q21_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q21",
+        "label": "B",
+        "text": "Bảo toàn tập phụ thuộc hàm và không làm mất mát thông tin",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q21_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q21",
+        "label": "C",
+        "text": "Làm mất mát thông tin",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q21_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q21",
+        "label": "D",
+        "text": "Không bảo toàn tập phụ thuộc hàm",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
+  {
+    "id": "exam_database_database_cuoi_ky_2020_2_q22",
+    "examId": "exam_database_database_cuoi_ky_2020_2",
+    "documentId": "doc_database_database_cuoi_ky_2020_2",
+    "questionNumber": 22,
+    "text": "[Chọn một đáp án] Chọn câu truy vấn SELECT trả về tất cả các mặt hàng mà tên chứa chuỗi kí tự `'choco'`. Ghi chú: Ở đây, dấu `%` thay thế cho 1 chuỗi ký tự bất kỳ, dấu `_` thay thế cho 1 ký tự bất kỳ.",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q22_opt_a",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q22",
+        "label": "A",
+        "text": "`SELECT * FROM items WHERE name LIKE 'choco%'`",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q22_opt_b",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q22",
+        "label": "B",
+        "text": "`SELECT * FROM items WHERE name LIKE '%choco%'`",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q22_opt_c",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q22",
+        "label": "C",
+        "text": "`SELECT * FROM items WHERE name = '%choco%'`",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_database_database_cuoi_ky_2020_2_q22_opt_d",
+        "questionId": "exam_database_database_cuoi_ky_2020_2_q22",
+        "label": "D",
+        "text": "`SELECT * FROM items WHERE name LIKE '_choco_'`",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:49:29.429Z",
+    "updatedAt": "2026-12-29T15:49:29.429Z"
+  },
   {
     "id": "exam_database_database_cuoi_ky_2023_1_q1",
     "examId": "exam_database_database_cuoi_ky_2023_1",
@@ -16486,6 +17574,3484 @@ export const GENERATED_QUESTIONS: Question[] = [
     "updatedAt": "2026-12-24T10:04:38.150Z"
   },
   {
+    "id": "exam_machine_learning_on_tap1_2026_1_q1",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 1,
+    "text": "Định lý \"Không có bữa trưa miễn phí\" (No-free-lunch theorem) của Wolpert và Macready (1997) khẳng định điều gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q1_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q1",
+        "label": "A",
+        "text": "Luôn tồn tại một thuật toán học máy vượt trội hơn tất cả các thuật toán khác trên mọi miền ứng dụng.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q1_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q1",
+        "label": "B",
+        "text": "Nếu một thuật toán thể hiện tốt trên một lớp bài toán nhất định thì nó phải trả giá bằng việc giảm hiệu năng trên tập tất cả các bài toán còn lại (Không thuật toán nào đánh bại thuật toán khác trên mọi miền).",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q1_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q1",
+        "label": "C",
+        "text": "Mọi thuật toán học máy đều đạt lỗi thực nghiệm bằng 0 nếu tập dữ liệu đủ lớn.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q1_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q1",
+        "label": "D",
+        "text": "Độ phức tạp tính toán của mọi giải thuật học máy là như nhau.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q2",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 2,
+    "text": "Dữ liệu hình ảnh 2D/3D, video, tín hiệu âm thanh (spectrograms) và chuỗi DNA được xếp vào loại cấu trúc dữ liệu nào trong bài giảng? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q2_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q2",
+        "label": "A",
+        "text": "Dữ liệu có cấu trúc (relational / table-like)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q2_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q2",
+        "label": "B",
+        "text": "Dữ liệu phi cấu trúc (unstructured data)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q2_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q2",
+        "label": "C",
+        "text": "Dữ liệu bảng tính rời rạc",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q2_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q2",
+        "label": "D",
+        "text": "Dữ liệu quan hệ CSDL SQL",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q3",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 3,
+    "text": "Nguyên lý định lý No-free-lunch nhắc nhở chúng ta điều gì khi thiết kế một hệ thống học máy? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q3_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q3",
+        "label": "A",
+        "text": "Chỉ cần chọn thuật toán phức tạp nhất để giải quyết mọi bài toán.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q3_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q3",
+        "label": "B",
+        "text": "Không thể có một thuật toán học máy duy nhất luôn đạt hiệu quả tốt nhất trên mọi tập dữ liệu và bài toán khác nhau.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q3_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q3",
+        "label": "C",
+        "text": "Tất cả các thuật toán phân loại đều cho kết quả giống nhau trên cùng một tập dữ liệu.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q3_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q3",
+        "label": "D",
+        "text": "Không cần thử nghiệm chọn mô hình vì các mô hình có độ chính xác như nhau.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q4",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 4,
+    "text": "Khi xem xét các vấn đề trong Học máy, đâu là các yếu tố ảnh hưởng trực tiếp từ Tập các ví dụ học (Training examples)? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q4_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q4",
+        "label": "A",
+        "text": "Kích thước tập huấn luyện có đủ lớn hay không.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q4_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q4",
+        "label": "B",
+        "text": "Ảnh hưởng của nhiễu (noise) và giá trị bị thiếu (missing values) đến độ chính xác của mô hình.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q4_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q4",
+        "label": "C",
+        "text": "Tốc độ lan truyền ngược gradient trong mạng nơ-ron.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q4_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q4",
+        "label": "D",
+        "text": "Việc chọn hàm kích hoạt ReLU hay Sigmoid.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q5",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 5,
+    "text": "Phát biểu nào sau đây đúng về định nghĩa Học máy (Machine Learning) theo Tom Mitchell (2006)? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q5_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q5",
+        "label": "A",
+        "text": "Xây dựng các hệ thống máy tính có khả năng tự động cải thiện hiệu năng thông qua kinh nghiệm (dữ liệu).",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q5_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q5",
+        "label": "B",
+        "text": "Lập trình thủ công các quy tắc lô-gíc cứng để máy tính xử lý dữ liệu.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q5_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q5",
+        "label": "C",
+        "text": "Tăng tốc độ tính toán phần cứng của máy tính bằng các lệnh tối ưu.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q5_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q5",
+        "label": "D",
+        "text": "Lưu trữ tất cả dữ liệu vào cơ sở dữ liệu quan hệ mà không cần dự đoán.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q6",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 6,
+    "text": "Theo sơ đồ quy trình thực hiện hướng sản phẩm (Business understanding -> Data preparation -> Modeling -> Evaluation -> Deployment), bước nào trực tiếp nhận phản hồi từ người dùng sau khi triển khai? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q6_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q6",
+        "label": "A",
+        "text": "Analytic approach",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q6_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q6",
+        "label": "B",
+        "text": "Data collection",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q6_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q6",
+        "label": "C",
+        "text": "Feedback",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q6_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q6",
+        "label": "D",
+        "text": "Data requirements",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q7",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 7,
+    "text": "Tác vụ \"Gán nhãn cho ảnh\" (Image tagging - ví dụ nhận diện ảnh có `birds`, `nest`, `tree`) thuộc loại bài toán phân loại nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q7_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q7",
+        "label": "A",
+        "text": "Phân loại nhị phân (Binary classification)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q7_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q7",
+        "label": "B",
+        "text": "Phân loại nhiều lớp (Multi-class classification)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q7_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q7",
+        "label": "C",
+        "text": "Phân loại đa nhãn (Multi-label classification)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q7_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q7",
+        "label": "D",
+        "text": "Hồi quy tuyến tính (Linear regression)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q8",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 8,
+    "text": "Tác vụ Lọc thư rác (Spam filtering) với đầu ra $y \\in \\{\\text{spam}, \\text{normal}\\}$ thuộc bài toán nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q8_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q8",
+        "label": "A",
+        "text": "Phân loại nhiều lớp / nhị phân (Multi-class / Binary classification)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q8_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q8",
+        "label": "B",
+        "text": "Phân loại đa nhãn (Multi-label classification)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q8_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q8",
+        "label": "C",
+        "text": "Hồi quy phi tuyến",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q8_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q8",
+        "label": "D",
+        "text": "Phân cụm không giám sát",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q9",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 9,
+    "text": "Hiện tượng Quá khớp (Overfitting) xảy ra khi nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q9_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q9",
+        "label": "A",
+        "text": "Hàm $h$ học được có độ chính xác thấp trên tập huấn luyện và độ chính xác thấp trên tập thử nghiệm.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q9_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q9",
+        "label": "B",
+        "text": "Hàm $h$ đạt độ chính xác rất cao trên tập huấn luyện nhưng dự đoán kém chính xác trên tập dữ liệu tương lai (unseen test data).",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q9_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q9",
+        "label": "C",
+        "text": "Hàm $h$ đơn giản hơn nhiều so với phân bố dữ liệu thực tế.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q9_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q9",
+        "label": "D",
+        "text": "Hàm $h$ không thể hội tụ trong quá trình huấn luyện.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q10",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 10,
+    "text": "Nguyên nhân nào sau đây có thể gây ra hiện tượng Quá khớp (Overfitting)? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q10_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q10",
+        "label": "A",
+        "text": "Hàm mục tiêu giả thuyết $h$ quá phức tạp.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q10_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q10",
+        "label": "B",
+        "text": "Nhiễu (error/noise) xuất hiện trong tập dữ liệu huấn luyện do quá trình thu thập.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q10_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q10",
+        "label": "C",
+        "text": "Số lượng ví dụ học quá nhỏ, không đại diện cho toàn bộ phân bố của bài toán.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q10_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q10",
+        "label": "D",
+        "text": "Áp dụng kỹ thuật Regularization phạt độ lớn trọng số.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q11",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 11,
+    "text": "Đồ thị minh họa lỗi huấn luyện (Training error) và lỗi kiểm thử (Test error) theo độ phức tạp của mô hình thể hiện điều gì ở vùng Overfitting? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q11_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q11",
+        "label": "A",
+        "text": "Training error cao và Test error thấp.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q11_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q11",
+        "label": "B",
+        "text": "Cả Training error và Test error đều rất cao.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q11_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q11",
+        "label": "C",
+        "text": "Training error tiếp tục giảm xuống rất thấp nhưng Test error lại tăng lên.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q11_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q11",
+        "label": "D",
+        "text": "Cả Training error và Test error đều giảm về 0.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q12",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 12,
+    "text": "Mục tiêu chính của kỹ thuật Hiệu chỉnh (Regularization) trong học máy là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q12_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q12",
+        "label": "A",
+        "text": "Tăng số lượng nút của cây quyết định lên tối đa.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q12_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q12",
+        "label": "B",
+        "text": "Hạn chế không gian chứa hàm $f$ để ngăn ngừa quá khớp và nâng cao khả năng tổng quát hóa với dữ liệu tương lai.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q12_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q12",
+        "label": "C",
+        "text": "Tăng độ phức tạp của mô hình để đạt lỗi huấn luyện bằng 0.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q12_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q12",
+        "label": "D",
+        "text": "Xóa bỏ hoàn toàn các thuộc tính kiểu số thực.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q13",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 13,
+    "text": "Trong bài toán Hồi quy tuyến tính, lỗi thực nghiệm $RSS(f)$ (Residual Sum of Squares) được tính bằng công thức nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q13_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q13",
+        "label": "A",
+        "text": "$RSS(f) = \\sum_{i=1}^M (y_i - f(x_i))^2 = \\sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \\dots - w_n x_{in})^2$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q13_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q13",
+        "label": "B",
+        "text": "$RSS(f) = \\sum_{i=1}^M |y_i - f(x_i)|$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q13_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q13",
+        "label": "C",
+        "text": "$RSS(f) = \\max_i |y_i - f(x_i)|$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q13_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q13",
+        "label": "D",
+        "text": "$RSS(f) = \\sum_{i=1}^M (y_i - f(x_i))^2 + \\lambda \\|w\\|_2^2$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q14",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 14,
+    "text": "Công thức nghiệm ma trận của phương pháp Bình phương tối thiểu (OLS) để tìm véctơ trọng số $w^*$ là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q14_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q14",
+        "label": "A",
+        "text": "$w^* = (A A^T)^{-1} A y$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q14_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q14",
+        "label": "B",
+        "text": "$w^* = (A^T A)^{-1} A^T y$ (với giả thuyết $A^T A$ tồn tại nghịch đảo)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q14_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q14",
+        "label": "C",
+        "text": "$w^* = (A^T A + \\lambda I)^{-1} y$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q14_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q14",
+        "label": "D",
+        "text": "$w^* = A^T (A A^T)^{-1} y$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q15",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 15,
+    "text": "Nhược điểm chính của phương pháp Bình phương tối thiểu (OLS) là gì? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q15_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q15",
+        "label": "A",
+        "text": "Không thể tính toán nếu ma trận $A^T A$ bị suy biến (không tồn tại nghịch đảo).",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q15_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q15",
+        "label": "B",
+        "text": "Độ phức tạp tính toán lớn do phải nghịch đảo ma trận khi số chiều $n$ lớn.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q15_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q15",
+        "label": "C",
+        "text": "Dễ bị quá khớp (overfitting) vì chỉ tối thiểu lỗi trên tập dữ liệu đang có.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q15_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q15",
+        "label": "D",
+        "text": "Không thể dùng cho bài toán hồi quy 1 chiều.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q16",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 16,
+    "text": "Trong Hồi quy Ridge, nghiệm $w^*$ được xác định bằng công thức ma trận nào sau đây? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q16_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q16",
+        "label": "A",
+        "text": "$w^* = (A^T A)^{-1} A^T y$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q16_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q16",
+        "label": "B",
+        "text": "$w^* = (A^T A + \\lambda I_{n+1})^{-1} A^T y$ với $\\lambda > 0$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q16_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q16",
+        "label": "C",
+        "text": "$w^* = (A A^T + \\lambda I)^{-1} y$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q16_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q16",
+        "label": "D",
+        "text": "$w^* = \\lambda (A^T A)^{-1} y$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q17",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 17,
+    "text": "Tại sao Hồi quy Ridge lại khắc phục được nhược điểm của phương pháp Bình phương tối thiểu (OLS)? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q17_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q17",
+        "label": "A",
+        "text": "Ma trận $(A^T A + \\lambda I_{n+1})$ luôn luôn tồn tại nghịch đảo với $\\lambda > 0$, giúp thuật toán luôn hoạt động được và giảm overfitting.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q17_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q17",
+        "label": "B",
+        "text": "Ridge xóa bỏ hoàn toàn các thuộc tính nhiễu khỏi tập dữ liệu.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q17_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q17",
+        "label": "C",
+        "text": "Ridge làm giảm thời gian tính toán nghịch đảo ma trận về 0.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q17_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q17",
+        "label": "D",
+        "text": "Ridge không cần sử dụng dữ liệu huấn luyện.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q18",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 18,
+    "text": "Sự khác biệt về mặt toán học giữa Hồi quy Ridge và LASSO nằm ở thành phần hiệu chỉnh nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q18_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q18",
+        "label": "A",
+        "text": "Ridge dùng chuẩn $L^1$ ($\\|w\\|_1$), LASSO dùng chuẩn $L^2$ ($\\|w\\|_2^2$).",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q18_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q18",
+        "label": "B",
+        "text": "Ridge dùng chuẩn $L^2$ ($\\|w\\|_2^2 = \\sum w_j^2$), LASSO dùng chuẩn $L^1$ ($\\|w\\|_1 = \\sum |w_j|$).",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q18_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q18",
+        "label": "C",
+        "text": "Ridge dùng hàm mất mát Hinge, LASSO dùng hàm mất mát Entropy.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q18_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q18",
+        "label": "D",
+        "text": "Cả hai phương pháp đều dùng chuẩn $L^0$.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q19",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 19,
+    "text": "Trong giải thuật K-means, công thức cập nhật điểm trung tâm (centroid) $m_i$ của cụm $C_i$ là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q19_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q19",
+        "label": "A",
+        "text": "$m_i = \\frac{1}{|C_i|} \\sum_{x \\in C_i} x$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q19_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q19",
+        "label": "B",
+        "text": "$m_i = \\max_{x \\in C_i} x$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q19_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q19",
+        "label": "C",
+        "text": "$m_i = \\min_{x \\in C_i} x$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q19_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q19",
+        "label": "D",
+        "text": "$m_i = \\sum_{x \\in C_i} x^2$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q20",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 20,
+    "text": "Độ phức tạp tính toán tại mỗi bước lặp của giải thuật K-means (với $r$ là số mẫu, $k$ là số cụm, $n$ là số chiều) là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q20_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q20",
+        "label": "A",
+        "text": "$O(r \\cdot k \\cdot n)$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q20_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q20",
+        "label": "B",
+        "text": "$O(r^3)$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q20_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q20",
+        "label": "C",
+        "text": "$O(2^k)$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q20_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q20",
+        "label": "D",
+        "text": "$O(k!)$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q21",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 21,
+    "text": "Phương pháp K-means++ cải tiến K-means tiêu chuẩn ở bước nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q21_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q21",
+        "label": "A",
+        "text": "Thay đổi hàm khoảng cách Euclidean thành khoảng cách Manhattan.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q21_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q21",
+        "label": "B",
+        "text": "Khởi tạo $k$ tâm cụm ban đầu bằng cách chọn các hạt nhân tiếp theo sao cho càng xa các hạt nhân đã chọn càng tốt.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q21_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q21",
+        "label": "C",
+        "text": "Tự động loại bỏ các cụm có ít hơn 5 phần tử.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q21_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q21",
+        "label": "D",
+        "text": "Sử dụng mạng nơ-ron để tìm tâm cụm.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q22",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 22,
+    "text": "Nhược điểm của K-means khi làm việc với các tập dữ liệu có dạng hình học phức tạp (như hai vòng tròn đồng tâm hoặc dạng xoắn ốc) là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q22_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q22",
+        "label": "A",
+        "text": "K-means không thể hội tụ.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q22_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q22",
+        "label": "B",
+        "text": "K-means (với khoảng cách Euclidean) chỉ phù hợp với các cụm có dạng hình cầu, nên phân cụm không tốt trên cấu trúc phi hình cầu.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q22_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q22",
+        "label": "C",
+        "text": "K-means yêu cầu phải có nhãn lớp cho trước.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q22_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q22",
+        "label": "D",
+        "text": "K-means tính toán chậm hơn thuật toán di truyền.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q23",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 23,
+    "text": "Trong đánh giá hiệu năng bộ phân loại nhị phân, các chỉ số $TP, FP, TN, FN$ được tổng hợp trong ma trận nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q23_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q23",
+        "label": "A",
+        "text": "Ma trận nghịch đảo (Inverse matrix)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q23_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q23",
+        "label": "B",
+        "text": "Ma trận nhầm lẫn (Confusion matrix / Contingency table)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q23_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q23",
+        "label": "C",
+        "text": "Ma trận Covariance",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q23_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q23",
+        "label": "D",
+        "text": "Ma trận Laplacian",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q24",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 24,
+    "text": "Công thức tính $Precision$ và $Recall$ đối với một lớp $c_i$ là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q24_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q24",
+        "label": "A",
+        "text": "$Precision(c_i) = \\frac{TP_i}{TP_i + FP_i}$ và $Recall(c_i) = \\frac{TP_i}{TP_i + FN_i}$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q24_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q24",
+        "label": "B",
+        "text": "$Precision(c_i) = \\frac{TP_i}{TP_i + FN_i}$ và $Recall(c_i) = \\frac{TP_i}{TP_i + FP_i}$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q24_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q24",
+        "label": "C",
+        "text": "$Precision(c_i) = \\frac{TN_i}{TN_i + FP_i}$ và $Recall(c_i) = \\frac{TP_i}{TP_i + TN_i}$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q24_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q24",
+        "label": "D",
+        "text": "$Precision(c_i) = \\frac{TP_i + TN_i}{TP_i + TN_i + FP_i + FN_i}$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q25",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 25,
+    "text": "Chỉ số $F_1$-score được tính toán dựa trên Precision và Recall theo dạng trung bình nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q25_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q25",
+        "label": "A",
+        "text": "Trung bình cộng (Arithmetic mean)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q25_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q25",
+        "label": "B",
+        "text": "Trung bình nhân (Geometric mean)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q25_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q25",
+        "label": "C",
+        "text": "Trung bình điều hòa (Harmonic mean): $F_1 = \\frac{2 \\cdot Precision \\cdot Recall}{Precision + Recall}$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q25_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q25",
+        "label": "D",
+        "text": "Trung bình trọng số tuyến tính",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q26",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 26,
+    "text": "Phương pháp lấy mẫu Bootstrap (Bootstrap sampling) tạo tập huấn luyện $D_{train}$ kích thước $n$ từ tập $D$ kích thước $n$ bằng cách lấy mẫu có lặp lại. Tỷ lệ các mẫu độc nhất từ $D$ xuất hiện trong $D_{train}$ xấp xỉ là bao nhiêu? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q26_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q26",
+        "label": "A",
+        "text": "$50\\%$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q26_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q26",
+        "label": "B",
+        "text": "$63.2\\%$ (vì $(1 - \\frac{1}{n})^n \\approx e^{-1} \\approx 0.368$ mẫu nằm ở tập kiểm thử)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q26_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q26",
+        "label": "C",
+        "text": "$99.9\\%$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q26_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q26",
+        "label": "D",
+        "text": "$100\\%$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q27",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 27,
+    "text": "Giá trị Entropy của một tập $S$ gồm các mẫu thuộc 2 lớp sẽ đạt giá trị bằng $1$ khi nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q27_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q27",
+        "label": "A",
+        "text": "Tất cả các mẫu trong $S$ đều thuộc về cùng 1 lớp.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q27_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q27",
+        "label": "B",
+        "text": "Số lượng các mẫu thuộc lớp 1 bằng đúng số lượng các mẫu thuộc lớp 2 ($p_1 = p_2 = 0.5$).",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q27_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q27",
+        "label": "C",
+        "text": "Tập $S$ không chứa mẫu nào.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q27_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q27",
+        "label": "D",
+        "text": "Độ lẫn tạp của tập $S$ bằng 0.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q28",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 28,
+    "text": "Công thức tính Information Gain $Gain(S, A)$ của thuộc tính $A$ trên tập $S$ là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q28_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q28",
+        "label": "A",
+        "text": "$Gain(S, A) = Entropy(S) - \\sum_{v \\in Values(A)} \\frac{|S_v|}{|S|} Entropy(S_v)$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q28_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q28",
+        "label": "B",
+        "text": "$Gain(S, A) = Entropy(S) + \\sum_{v \\in Values(A)} Entropy(S_v)$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q28_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q28",
+        "label": "C",
+        "text": "$Gain(S, A) = \\frac{Entropy(S)}{SplitInformation(S, A)}$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q28_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q28",
+        "label": "D",
+        "text": "$Gain(S, A) = \\sum_{v \\in Values(A)} \\frac{|S_v|}{|S|} Entropy(S_v)$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q29",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 29,
+    "text": "Kỹ thuật tỉa cây Reduced-Error Pruning thực hiện như thế nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q29_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q29",
+        "label": "A",
+        "text": "Cắt tỉa các nút trên cây phát triển đầy đủ nếu việc cắt tỉa nút đó không làm giảm hiệu năng của cây trên tập kiểm chứng (validation set).",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q29_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q29",
+        "label": "B",
+        "text": "Dừng phát triển cây ngay khi Entropy bằng 0.5.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q29_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q29",
+        "label": "C",
+        "text": "Xóa bỏ tất cả các nút lá của cây.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q29_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q29",
+        "label": "D",
+        "text": "Chuyển tất cả các thuộc tính liên tục thành định danh trước khi phát triển cây.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q30",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 30,
+    "text": "Trong thuật toán Random Forest, mỗi cây quyết định thành phần được xây dựng dựa trên những yếu tố ngẫu nhiên nào? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q30_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q30",
+        "label": "A",
+        "text": "Lấy mẫu ngẫu nhiên có trùng lặp từ tập dữ liệu huấn luyện (Bagging / Bootstrap sampling).",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q30_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q30",
+        "label": "B",
+        "text": "Chọn ngẫu nhiên một tập con các thuộc tính tại mỗi nút để tìm thuộc tính phân nhánh tốt nhất.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q30_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q30",
+        "label": "C",
+        "text": "Khởi tạo ngẫu nhiên các trọng số liên kết giống mạng nơ-ron.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q30_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q30",
+        "label": "D",
+        "text": "Chọn ngẫu nhiên hàm kích hoạt cho các nút lá.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q31",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 31,
+    "text": "Phương pháp Naïve Bayes đưa ra giả thuyết đơn giản hóa quan trọng nào về các thuộc tính $x_1, x_2, \\dots, x_n$? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q31_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q31",
+        "label": "A",
+        "text": "Tất cả các thuộc tính có cùng khoảng giá trị $[0, 1]$.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q31_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q31",
+        "label": "B",
+        "text": "Các thuộc tính hoàn toàn độc lập với nhau khi biết trước nhãn lớp $c$ ($P(x|c) = \\prod_{k=1}^V P(x_k|c)$).",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q31_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q31",
+        "label": "C",
+        "text": "Tất cả các thuộc tính đều tuân theo phân phối chuẩn Gaussian với phương sai bằng 1.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q31_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q31",
+        "label": "D",
+        "text": "Các thuộc tính có quan hệ tuyến tính chặt chẽ với nhau.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q32",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 32,
+    "text": "Hàm kích hoạt Sigmoid (Logistic function) có công thức toán học là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q32_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q32",
+        "label": "A",
+        "text": "$Out(Net) = \\frac{1}{1 + e^{-\\alpha(Net + \\theta)}}$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q32_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q32",
+        "label": "B",
+        "text": "$Out(Net) = \\max(0, Net)$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q32_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q32",
+        "label": "C",
+        "text": "$Out(Net) = \\tanh(Net)$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q32_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q32",
+        "label": "D",
+        "text": "$Out(Net) = \\text{sign}(Net)$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q33",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 33,
+    "text": "Đạo hàm của hàm Sigmoid $y = \\sigma(x)$ có tính chất đặc biệt nào thuận lợi cho việc tính toán lan truyền ngược? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q33_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q33",
+        "label": "A",
+        "text": "Đạo hàm của nó luôn bằng 1.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q33_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q33",
+        "label": "B",
+        "text": "Đạo hàm có thể biểu diễn qua chính giá trị hàm Sigmoid: $\\sigma'(x) = \\sigma(x)(1 - \\sigma(x))$.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q33_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q33",
+        "label": "C",
+        "text": "Đạo hàm bằng 0 tại mọi điểm $x > 0$.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q33_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q33",
+        "label": "D",
+        "text": "Đạo hàm không tồn tại tại $x = 0$.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q34",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 34,
+    "text": "Một Mạng nơ-ron lan truyền tiến nhiều tầng (Multi-layer Feedforward Neural Network) sử dụng các hàm kích hoạt phi tuyến có khả năng xấp xỉ các hàm nào? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q34_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q34",
+        "label": "A",
+        "text": "Bất kỳ hàm nhị phân (Boolean function) nào sử dụng 1 tầng ẩn.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q34_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q34",
+        "label": "B",
+        "text": "Bất kỳ hàm liên tục bị giới hạn (bounded continuous function) nào sử dụng 1 tầng ẩn.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q34_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q34",
+        "label": "C",
+        "text": "Chỉ các hàm số tuyến tính đơn giản.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q34_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q34",
+        "label": "D",
+        "text": "Không xấp xỉ được các hàm phi tuyến phức tạp.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q35",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 35,
+    "text": "Kỹ thuật \"Momentum\" trong huấn luyện mạng nơ-ron (với công thức $\\Delta w^{(t)} = -\\eta \\nabla E^{(t)} + \\alpha \\Delta w^{(t-1)}$) có tác dụng gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q35_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q35",
+        "label": "A",
+        "text": "Tăng số lượng nơ-ron ở tầng ẩn.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q35_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q35",
+        "label": "B",
+        "text": "Giúp giảm dao động và tăng tốc độ hội tụ của giải thuật Gradient Descent.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q35_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q35",
+        "label": "C",
+        "text": "Tự động tỉa bỏ các nơ-ron không hoạt động.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q35_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q35",
+        "label": "D",
+        "text": "Chuyển bài toán mạng nơ-ron thành bài toán cây quyết định.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q36",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 36,
+    "text": "Khoảng cách lề (margin) giữa hai siêu phẳng song song $H_+: \\langle w \\cdot x \\rangle + b = 1$ và $H_-: \\langle w \\cdot x \\rangle + b = -1$ trong Hard-margin SVM được tính bằng: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q36_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q36",
+        "label": "A",
+        "text": "$\\frac{1}{\\|w\\|}$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q36_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q36",
+        "label": "B",
+        "text": "$\\frac{2}{\\|w\\|}$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q36_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q36",
+        "label": "C",
+        "text": "$\\|w\\|^2$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q36_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q36",
+        "label": "D",
+        "text": "$2 \\|w\\|$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q37",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 37,
+    "text": "Hàm mục tiêu tối ưu trong Hard-margin SVM tương đương với việc cực tiểu hóa biểu thức nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q37_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q37",
+        "label": "A",
+        "text": "$\\frac{1}{2} \\|w\\|^2 = \\frac{1}{2} \\langle w \\cdot w \\rangle$ với ràng buộc $y_i(\\langle w \\cdot x_i \\rangle + b) \\ge 1, \\forall i$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q37_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q37",
+        "label": "B",
+        "text": "$\\sum_{i=1}^r \\xi_i$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q37_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q37",
+        "label": "C",
+        "text": "$\\frac{1}{2} \\|w\\|_1$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q37_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q37",
+        "label": "D",
+        "text": "$\\max_i (\\langle w \\cdot x_i \\rangle + b)$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q38",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 38,
+    "text": "Trong bài toán khai phá luật kết hợp $X \\rightarrow Y$, tính chất Apriori khẳng định rằng: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q38_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q38",
+        "label": "A",
+        "text": "Mọi tập con của một tập mục thường xuyên đều là tập mục thường xuyên.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q38_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q38",
+        "label": "B",
+        "text": "Mọi tập cha của một tập mục thường xuyên đều là tập mục thường xuyên.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q38_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q38",
+        "label": "C",
+        "text": "Độ tin cậy của luật luôn lớn hơn độ hỗ trợ.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q38_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q38",
+        "label": "D",
+        "text": "Tập ứng viên $C_k$ luôn có kích thước nhỏ hơn tập $F_k$.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q39",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 39,
+    "text": "Nếu tập $A = \\{1, 2\\}$ không phải là tập mục thường xuyên ($support(A) < minsup$), thì tập $B = \\{1, 2, 3\\}$ có thể là tập mục thường xuyên hay không? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q39_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q39",
+        "label": "A",
+        "text": "Có thể, nếu item 3 xuất hiện rất nhiều lần.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q39_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q39",
+        "label": "B",
+        "text": "Không thể, vì theo tính chất Apriori, tập cha của một tập không thường xuyên chắc chắn không phải là tập thường xuyên.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q39_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q39",
+        "label": "C",
+        "text": "Luôn luôn là tập thường xuyên.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q39_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q39",
+        "label": "D",
+        "text": "Phụ thuộc vào giá trị $minconf$.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap1_2026_1_q40",
+    "examId": "exam_machine_learning_on_tap1_2026_1",
+    "documentId": "doc_machine_learning_on_tap1_2026_1",
+    "questionNumber": 40,
+    "text": "Thuật toán khai phá luật kết hợp Apriori gồm 2 bước chính là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q40_opt_a",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q40",
+        "label": "A",
+        "text": "Bước 1: Tìm tất cả các tập mục thường xuyên (đạt ngưỡng $minsup$); Bước 2: Sinh các luật kết hợp mạnh (đạt ngưỡng $minconf$) từ các tập mục thường xuyên đó.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q40_opt_b",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q40",
+        "label": "B",
+        "text": "Bước 1: Phân cụm dữ liệu K-means; Bước 2: Huấn luyện mạng nơ-ron lan truyền ngược.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q40_opt_c",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q40",
+        "label": "C",
+        "text": "Bước 1: Chuẩn hóa dữ liệu; Bước 2: Tìm các điểm ngoại lai (outliers).",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap1_2026_1_q40_opt_d",
+        "questionId": "exam_machine_learning_on_tap1_2026_1_q40",
+        "label": "D",
+        "text": "Bước 1: Xây dựng cây quyết định ID3; Bước 2: Cắt tỉa các luật.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:44:24.610Z",
+    "updatedAt": "2026-12-29T15:44:24.610Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q1",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 1,
+    "text": "Hai nhiệm vụ trọng tâm của Machine Learning (Học máy) và Data Mining (Khai phá dữ liệu) được định nghĩa như thế nào trong bài giảng? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q1_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q1",
+        "label": "A",
+        "text": "Machine Learning nhằm khai phá tri thức mới từ dữ liệu lớn; Data Mining nhằm xây dựng hệ thống tự cải thiện từ kinh nghiệm.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q1_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q1",
+        "label": "B",
+        "text": "Machine Learning nhằm xây dựng hệ thống tự cải thiện từ dữ liệu; Data Mining nhằm tìm ra tri thức mới và hữu dụng từ các tập dữ liệu lớn.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q1_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q1",
+        "label": "C",
+        "text": "Machine Learning chỉ làm việc với dữ liệu có cấu trúc; Data Mining chỉ làm việc với dữ liệu phi cấu trúc.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q1_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q1",
+        "label": "D",
+        "text": "Cả hai lĩnh vực hoàn toàn trùng lặp về mục tiêu và các hội thảo khoa học công bố.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q2",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 2,
+    "text": "Dữ liệu bảng biểu dạng quan hệ dưới đây thuộc loại cấu trúc dữ liệu nào? (Select one) $$\\begin{array}{c|c|c|c|c|c|c} \\text{Country} & \\text{Region} & \\text{Population} & \\text{Under15} & \\text{Over60} & \\text{Fertil} & \\text{LifeExp} \\\\ \\hline \\text{Zimbabwe} & \\text{Africa} & \\text{13724} & \\text{40.24} & \\text{5.68} & \\text{3.64} & \\text{54} \\\\ \\text{Zambia} & \\text{Africa} & \\text{14075} & \\text{46.73} & \\text{3.95} & \\text{5.77} & \\text{55} \\\\ \\text{Yemen} & \\text{Eastern M} & \\text{23852} & \\text{40.72} & \\text{4.54} & \\text{4.35} & \\text{64} \\\\ \\text{Viet Nam} & \\text{Western P} & \\text{90796} & \\text{22.87} & \\text{9.32} & \\text{1.79} & \\text{75} \\\\ \\text{Venezuela (Bo} & \\text{Americas} & \\text{29955} & \\text{28.84} & \\text{9.17} & \\text{2.44} & \\text{75} \\end{array}$$",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q2_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q2",
+        "label": "A",
+        "text": "Dữ liệu có cấu trúc (relational / table-like)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q2_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q2",
+        "label": "B",
+        "text": "Dữ liệu phi cấu trúc (unstructured text)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q2_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q2",
+        "label": "C",
+        "text": "Dữ liệu tín hiệu đồ thị 2D/3D",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q2_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q2",
+        "label": "D",
+        "text": "Dữ liệu chuỗi DNA/Genomics",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q3",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 3,
+    "text": "Trong quy trình khai phá dữ liệu hướng tìm tri thức, các giai đoạn (Data collection, Data processing, Data visualization & Grasping) thường chiếm bao nhiêu phần trăm tổng thời gian thực hiện? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q3_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q3",
+        "label": "A",
+        "text": "$10-20\\%$ tổng thời gian",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q3_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q3",
+        "label": "B",
+        "text": "$30-50\\%$ tổng thời gian",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q3_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q3",
+        "label": "C",
+        "text": "$70-90\\%$ tổng thời gian",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q3_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q3",
+        "label": "D",
+        "text": "$100\\%$ tổng thời gian",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q4",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 4,
+    "text": "Khi học mô hình từ tập quan sát trong quá khứ $\\{\\{x_1, \\ldots, x_N\\}; \\{y_1, \\ldots, y_N\\}\\}$, biến $y_h$ đại diện cho yếu tố nào tương ứng với $x_h$? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q4_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q4",
+        "label": "A",
+        "text": "Nhãn (label)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q4_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q4",
+        "label": "B",
+        "text": "Phản hồi (response)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q4_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q4",
+        "label": "C",
+        "text": "Đầu ra (output)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q4_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q4",
+        "label": "D",
+        "text": "Thuộc tính đầu vào (input feature)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q5",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 5,
+    "text": "Phát biểu nào sau đây phân biệt đúng giữa bài toán Phân loại (Classification) và Hồi quy (Regression) trong Học có giám sát? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q5_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q5",
+        "label": "A",
+        "text": "Phân loại dự đoán giá trị số thực; Hồi quy dự đoán nhãn thuộc tập rời rạc.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q5_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q5",
+        "label": "B",
+        "text": "Phân loại dự đoán giá trị đầu ra $y$ thuộc tập rời rạc hữu hạn; Hồi quy dự đoán giá trị đầu ra $y$ nhận giá trị số thực.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q5_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q5",
+        "label": "C",
+        "text": "Phân loại là học không giám sát; Hồi quy là học có giám sát.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q5_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q5",
+        "label": "D",
+        "text": "Cả hai bài toán đều dự đoán các cấu trúc ẩn không có nhãn.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q6",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 6,
+    "text": "Những tác vụ nào sau đây thuộc bài toán Học không giám sát (Unsupervised learning)? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q6_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q6",
+        "label": "A",
+        "text": "Gom nhóm dữ liệu vào các cụm (Clustering)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q6_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q6",
+        "label": "B",
+        "text": "Phát hiện cộng đồng trong mạng xã hội (Community detection)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q6_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q6",
+        "label": "C",
+        "text": "Phát hiện xu hướng và nhu cầu tương lai của người dùng (Trends detection)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q6_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q6",
+        "label": "D",
+        "text": "Dự đoán giá cổ phiếu chứng khoán theo thời gian",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q7",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 7,
+    "text": "Kỹ thuật LASSO (sử dụng chuẩn $L^1$) có đặc điểm nổi bật nào so với Hồi quy Ridge (sử dụng chuẩn $L^2$)? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q7_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q7",
+        "label": "A",
+        "text": "LASSO luôn tạo ra nghiệm trơn và không bao giờ triệt tiêu trọng số $w$.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q7_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q7",
+        "label": "B",
+        "text": "LASSO tạo ra nghiệm thưa (nhiều thành phần của $w$ có giá trị bằng 0), qua đó thực hiện đồng thời việc hạn chế và lựa chọn đặc trưng.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q7_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q7",
+        "label": "C",
+        "text": "LASSO giúp giải bài toán tối ưu dễ dàng hơn do hàm mục tiêu hoàn toàn trơn.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q7_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q7",
+        "label": "D",
+        "text": "LASSO chỉ áp dụng được cho dữ liệu phân loại nhị phân.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q8",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 8,
+    "text": "Trong thuật toán Online K-means, quy tắc cập nhật tâm cụm $w_t$ khi nhận được quan sát mới $x_t$ tại bước $t$ là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q8_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q8",
+        "label": "A",
+        "text": "$w_{t+1} = w_t + (x_t - w_t)$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q8_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q8",
+        "label": "B",
+        "text": "$w_{t+1} = w_t + \\gamma_t (x_t - w_t)$ với $\\gamma_t$ là tốc độ học",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q8_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q8",
+        "label": "C",
+        "text": "$w_{t+1} = \\frac{1}{t} \\sum_{i=1}^t x_i$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q8_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q8",
+        "label": "D",
+        "text": "$w_{t+1} = w_t - \\gamma_t (x_t + w_t)$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q9",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 9,
+    "text": "Tốc độ học $\\gamma_t = (t + \\tau)^{-\\kappa}$ trong Online K-means sử dụng tham số $\\kappa \\in (0.5, 1]$. Ý nghĩa của hằng số $\\kappa$ là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q9_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q9",
+        "label": "A",
+        "text": "Tốc độ lãng quên; $\\kappa$ càng lớn thì mô hình càng nhớ quá khứ lâu và các quan sát mới càng ít đóng góp hơn.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q9_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q9",
+        "label": "B",
+        "text": "Số lượng cụm $K$ cần phân chia tự động.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q9_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q9",
+        "label": "C",
+        "text": "Khoảng cách Euclidean giữa các hạt nhân ban đầu.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q9_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q9",
+        "label": "D",
+        "text": "Hệ số phạt $L^2$ chống overfitting.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q10",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 10,
+    "text": "Theo lý thuyết của Kontorovich & Weiss (2015), thuật toán $k$-NN với bao nhiêu láng giềng gần nhất có thể đạt đến mức lỗi tối ưu Bayes dưới các điều kiện phù hợp? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q10_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q10",
+        "label": "A",
+        "text": "$k = 1$ láng giềng",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q10_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q10",
+        "label": "B",
+        "text": "$k = 100$ láng giềng",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q10_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q10",
+        "label": "C",
+        "text": "$k = N$ (toàn bộ tập học)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q10_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q10",
+        "label": "D",
+        "text": "$k$-NN không bao giờ đạt mức lỗi tối ưu Bayes",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q11",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 11,
+    "text": "Cho điểm dữ liệu $z$ cần phân loại như hình vẽ bên dưới. Nếu chỉ xét $1$ láng giềng gần nhất thì $z$ thuộc lớp $c_2$, nhưng nếu xét $3$ hoặc $5$ láng giềng gần nhất thì $z$ thuộc lớp nào? (Select one) ![Exam diagram](/exams/Machine%20Learning/images/knn_example.png)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q11_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q11",
+        "label": "A",
+        "text": "Lớp $c_2$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q11_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q11",
+        "label": "B",
+        "text": "Lớp $c_1$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q11_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q11",
+        "label": "C",
+        "text": "Không xác định",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q11_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q11",
+        "label": "D",
+        "text": "Lớp ngoại lai (Outlier)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q12",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 12,
+    "text": "Biểu thức ranh giới quyết định phân loại của siêu phẳng SVM tuyến tính được tính theo các Vector hỗ trợ ($SV$) là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q12_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q12",
+        "label": "A",
+        "text": "$f(x) = \\sum_{i=1}^r \\alpha_i x_i + b = 0$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q12_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q12",
+        "label": "B",
+        "text": "$\\langle w^* \\cdot x \\rangle + b^* = \\sum_{x_i \\in SV} \\alpha_i y_i \\langle x_i \\cdot x \\rangle + b^* = 0$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q12_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q12",
+        "label": "C",
+        "text": "$f(x) = \\prod_{i=1}^r \\alpha_i y_i x_i = 0$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q12_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q12",
+        "label": "D",
+        "text": "$f(x) = \\sum_{i=1}^r \\xi_i y_i + b^* = 0$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q13",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 13,
+    "text": "Trong thuật toán SVM, lý do khiến biểu thức quyết định chỉ cần tính toán trên các Vector hỗ trợ ($x_i \\in SV$) là vì: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q13_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q13",
+        "label": "A",
+        "text": "Tất cả các mẫu dữ liệu huấn luyện đều có $\\alpha_i > 0$.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q13_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q13",
+        "label": "B",
+        "text": "Rất nhiều ví dụ học $x_i$ nằm ngoài khoảng lề có giá trị nhân tử Lagrange $\\alpha_i = 0$ (đặc điểm thưa thớt - sparsity).",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q13_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q13",
+        "label": "C",
+        "text": "SVM xóa bỏ toàn bộ các mẫu nằm trong khoảng lề.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q13_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q13",
+        "label": "D",
+        "text": "Các mẫu không phải Support Vector có trọng số $w_i = \\infty$.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q14",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 14,
+    "text": "Phát biểu nào sau đây đúng về các mẫu dữ liệu trong thuật toán Linear SVM? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q14_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q14",
+        "label": "A",
+        "text": "Siêu phẳng phân tách được xác định hoàn toàn dựa trên tập các vector hỗ trợ.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q14_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q14",
+        "label": "B",
+        "text": "Chỉ đối với các vector hỗ trợ thì hệ số nhân Lagrange $\\alpha_i$ mới khác 0.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q14_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q14",
+        "label": "C",
+        "text": "Trong biểu thức đối ngẫu $L_D$, các ví dụ huấn luyện chỉ xuất hiện bên trong các tích vô hướng (dot-products) của các vector.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q14_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q14",
+        "label": "D",
+        "text": "Số lượng vector hỗ trợ luôn bằng tổng số mẫu dữ liệu $M$.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q15",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 15,
+    "text": "Cho tập dữ liệu 2D gồm $A(0, 2)$, $B(0, 1)$ và $C(1, 0)$. Khởi tạo 2 tâm cụm K-means tại $A$ và $B$. Khi hội tụ, hai tâm cụm mới thu được là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q15_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q15",
+        "label": "A",
+        "text": "$A$ và $C$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q15_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q15",
+        "label": "B",
+        "text": "$A$ và $B$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q15_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q15",
+        "label": "C",
+        "text": "$A$ và trung điểm $BC$ (tọa độ $(0.5, 0.5)$)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q15_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q15",
+        "label": "D",
+        "text": "$C$ và trung điểm $AB$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q16",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 16,
+    "text": "Trong mạng nơ-ron nhân tạo, hàm kích hoạt ReLU ($Out = \\max(0, Net)$) có ưu điểm gì so với Sigmoid? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q16_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q16",
+        "label": "A",
+        "text": "Giúp tính toán lan truyền ngược gradient nhanh hơn và tránh triệt tiêu gradient.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q16_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q16",
+        "label": "B",
+        "text": "Giới hạn đầu ra nằm trong khoảng $(0, 1)$.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q16_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q16",
+        "label": "C",
+        "text": "Có đạo hàm liên tục tại mọi điểm trên toàn bộ trục số thực.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q16_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q16",
+        "label": "D",
+        "text": "Chỉ có thể dùng cho các tầng ẩn của mô hình phân cụm.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q17",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 17,
+    "text": "Cây quyết định (Decision Tree) là phương pháp thuộc lớp học máy nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q17_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q17",
+        "label": "A",
+        "text": "Học không giám sát (Unsupervised learning)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q17_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q17",
+        "label": "B",
+        "text": "Học có giám sát (Supervised learning)",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q17_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q17",
+        "label": "C",
+        "text": "Học bán giám sát (Semi-supervised learning)",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q17_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q17",
+        "label": "D",
+        "text": "Học tăng cường (Reinforcement learning)",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q18",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 18,
+    "text": "Trong các biến cố xác suất, định nghĩa của một \"Biến quan sát được\" (Observed variable) là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q18_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q18",
+        "label": "A",
+        "text": "Bất kỳ thành phần ẩn nào trong mô hình.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q18_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q18",
+        "label": "B",
+        "text": "Một sự kiện không thể đo đạc trong thực tế.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q18_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q18",
+        "label": "C",
+        "text": "Một sự kiện mà có thể quan sát hoặc thu thập được trong thực tế.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q18_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q18",
+        "label": "D",
+        "text": "Một tham số toàn cục của mô hình Bayes.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q19",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 19,
+    "text": "Để chọn thuộc tính kiểm tra cho nút trung gian của Cây quyết định khi thuộc tính định danh có rất nhiều giá trị có thể (như thuộc tính `Date`), độ đo nào được áp dụng để khắc phục nhược điểm của Information Gain? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q19_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q19",
+        "label": "A",
+        "text": "Entropy",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q19_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q19",
+        "label": "B",
+        "text": "Gain Ratio",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q19_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q19",
+        "label": "C",
+        "text": "Variance",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q19_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q19",
+        "label": "D",
+        "text": "Euclidean Distance",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q20",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 20,
+    "text": "Cho trước tập dữ liệu không nhãn $N$ điểm. Chạy K-means 50 lần với các khởi tạo ngẫu nhiên khác nhau (cùng $K$). Cách gợi ý để chọn kết quả tốt nhất là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q20_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q20",
+        "label": "A",
+        "text": "Chọn kết quả mà tổng bình phương khoảng cách $\\frac{1}{N} \\sum_{i=1}^N \\|x_i - m_{z_i}\\|^2$ đạt giá trị nhỏ nhất.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q20_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q20",
+        "label": "B",
+        "text": "Luôn chọn kết quả ở lần chạy thứ 50.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q20_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q20",
+        "label": "C",
+        "text": "Chọn kết quả có số lượng vòng lặp lớn nhất.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q20_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q20",
+        "label": "D",
+        "text": "Không thể chọn nếu dữ liệu không có nhãn.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q21",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 21,
+    "text": "Định nghĩa chính xác về hiện tượng Quá khớp (Overfitting) là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q21_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q21",
+        "label": "A",
+        "text": "Mô hình đạt độ chính xác kém trên tập huấn luyện nhưng đạt độ chính xác cao trên tập dữ liệu tương lai.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q21_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q21",
+        "label": "B",
+        "text": "Mô hình đạt độ chính xác kém trên cả tập huấn luyện và tập dữ liệu tương lai.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q21_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q21",
+        "label": "C",
+        "text": "Mô hình đạt độ chính xác cao (xấp xỉ chính xác hơn) trên tập huấn luyện, nhưng đạt độ chính xác thấp (kém chính xác hơn) khi phán đoán dữ liệu trong tương lai.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q21_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q21",
+        "label": "D",
+        "text": "Mô hình không thể hội tụ trong quá trình huấn luyện.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q22",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 22,
+    "text": "Phương pháp Bình phương tối thiểu (OLS) có thể áp dụng khi hệ số góc/độ lệch (slope/bias) của hàm hồi quy nhận giá trị âm hay không? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q22_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q22",
+        "label": "A",
+        "text": "Đúng (chỉ áp dụng khi độ lệch dương)",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q22_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q22",
+        "label": "B",
+        "text": "Sai (áp dụng cho mọi giá trị độ lệch số thực)",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q23",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 23,
+    "text": "Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ tập học kích thước $m$? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q23_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q23",
+        "label": "A",
+        "text": "Số lượng vector hỗ trợ hoàn toàn độc lập với $m$.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q23_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q23",
+        "label": "B",
+        "text": "Luôn luôn không có vector hỗ trợ nào được tạo ra.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q23_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q23",
+        "label": "C",
+        "text": "Số lượng vector hỗ trợ phụ thuộc vào hằng số phạt $C$.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q23_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q23",
+        "label": "D",
+        "text": "Số lượng vector hỗ trợ phụ thuộc vào kích thước tập học $m$.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q24",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 24,
+    "text": "Với Soft-margin SVM, những mẫu dữ liệu nào sẽ có giá trị nhân tử Lagrange $\\alpha_i \\neq 0$ hoặc biến bù lỗi $\\xi_i \\neq 0$? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q24_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q24",
+        "label": "A",
+        "text": "Tất cả các mẫu nằm bên trong lề.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q24_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q24",
+        "label": "B",
+        "text": "Tất cả các mẫu bị phân loại sai lớp.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q24_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q24",
+        "label": "C",
+        "text": "Tất cả các mẫu nằm đúng phía bên ngoài lề.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q24_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q24",
+        "label": "D",
+        "text": "Tất cả các mẫu có tọa độ bằng 0.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q25",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 25,
+    "text": "Trong hồi quy tuyến tính, ta tìm hàm $f(x; w) = w_0 + w_1x_1 + \\dots + w_nx_n$ từ không gian hàm $F$, với $w \\in W$ (không gian tham số). Mối quan hệ giữa $F$ và $W$ là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q25_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q25",
+        "label": "A",
+        "text": "$F$ và $W$ là hai không gian trùng nhau.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q25_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q25",
+        "label": "B",
+        "text": "$F$ và $W$ không giao nhau vì chứa các đối tượng toán học thuộc bản chất khác nhau.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q25_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q25",
+        "label": "C",
+        "text": "$F$ là tập con của $W$.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q25_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q25",
+        "label": "D",
+        "text": "$F$ và $W$ luôn giao nhau tại điểm gốc.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q26",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 26,
+    "text": "Mô hình hồi quy $f(x) = w_0 + w_1x_1 + \\dots + w_nx_n$ thuộc lớp mô hình nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q26_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q26",
+        "label": "A",
+        "text": "Mô hình tuyến tính",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q26_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q26",
+        "label": "B",
+        "text": "Mô hình phi tuyến",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q26_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q26",
+        "label": "C",
+        "text": "Mô hình phi tham số",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q26_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q26",
+        "label": "D",
+        "text": "Mô hình đồ thị vô hướng",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q27",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 27,
+    "text": "Định nghĩa đại lượng \"Mode\" trong thống kê mô tả dữ liệu là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q27_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q27",
+        "label": "A",
+        "text": "Giá trị xuất hiện với tần suất nhiều nhất trong tập dữ liệu.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q27_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q27",
+        "label": "B",
+        "text": "Giá trị trung bình cộng của các điểm dữ liệu.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q27_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q27",
+        "label": "C",
+        "text": "Giá trị trung vị nằm ở giữa dãy số đã sắp xếp.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q27_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q27",
+        "label": "D",
+        "text": "Khoảng biến thiên giữa giá trị lớn nhất và nhỏ nhất.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q28",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 28,
+    "text": "Khi huấn luyện mạng nơ-ron sâu, nếu thấy lỗi huấn luyện giảm liên tục nhưng lỗi trên tập dữ liệu mới (test error) tăng cao bất thường, giải pháp nào sau đây giúp khắc phục? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q28_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q28",
+        "label": "A",
+        "text": "Thu thập thêm dữ liệu huấn luyện lớn hơn.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q28_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q28",
+        "label": "B",
+        "text": "Bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu và thử nghiệm tốc độ học thích hợp.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q28_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q28",
+        "label": "C",
+        "text": "Tăng thêm nhiều tầng ẩn và nhiều nơ-ron hơn mà không thêm dữ liệu.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q28_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q28",
+        "label": "D",
+        "text": "Đặt tất cả các trọng số ban đầu bằng 0.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q29",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 29,
+    "text": "Trong phương pháp Hồi quy Ridge với hàm mục tiêu $\\sum_{i=1}^M (y_i - A_i w)^2 + \\lambda \\ | w\\ | _2^2$, điều gì xảy ra khi $\\lambda \\to +\\infty$ và khi $\\lambda \\to 0$? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q29_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q29",
+        "label": "A",
+        "text": "Khi $\\lambda \\to +\\infty$, mô hình có xu hướng bị kém khớp (Underfitting).",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q29_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q29",
+        "label": "B",
+        "text": "Khi $\\lambda \\to 0$, mô hình có xu hướng bị quá khớp (Overfitting).",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q29_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q29",
+        "label": "C",
+        "text": "Khi $\\lambda \\to +\\infty$, mô hình bị quá khớp nặng.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q29_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q29",
+        "label": "D",
+        "text": "Tham số $\\lambda$ không ảnh hưởng đến độ phức tạp của mô hình.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q30",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 30,
+    "text": "Ưu điểm của phương pháp Lấy mẫu phân tầng (Stratified Sampling) so với phương pháp chia Hold-out ngẫu nhiên là gì? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q30_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q30",
+        "label": "A",
+        "text": "Tăng tốc độ tính toán gấp đôi.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q30_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q30",
+        "label": "B",
+        "text": "Giữ nguyên tỷ lệ phân bố giữa các lớp trong cả tập huấn luyện và tập kiểm thử, tránh ảnh hưởng xấu của sự mất cân bằng lớp.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q30_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q30",
+        "label": "C",
+        "text": "Tự động sửa các giá trị dữ liệu bị khuyết.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q30_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q30",
+        "label": "D",
+        "text": "Loại bỏ hoàn toàn các điểm dữ liệu ngoại lai.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q31",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 31,
+    "text": "Xét tập dữ liệu $2D$ sau đây ($c_1, c_2$ là các nhãn lớp): $$\\begin{array}{c|c|c} \\text{x1} & \\text{x2} & \\text{Class} \\\\ \\hline \\text{-1} & \\text{1} & \\text{$c\\_2$} \\\\ \\text{0} & \\text{1} & \\text{$c\\_1$} \\\\ \\text{0} & \\text{2} & \\text{$c\\_2$} \\\\ \\text{1} & \\text{-1} & \\text{$c\\_2$} \\\\ \\text{1} & \\text{0} & \\text{$c\\_1$} \\\\ \\text{1} & \\text{2} & \\text{$c\\_1$} \\\\ \\text{2} & \\text{2} & \\text{$c\\_2$} \\\\ \\text{2} & \\text{3} & \\text{$c\\_1$} \\end{array}$$ Áp dụng thuật toán $k$-NN với khoảng cách Euclidean và $k = 7$, nhãn dự đoán cho điểm mới $Z(1, 1)$ là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q31_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q31",
+        "label": "A",
+        "text": "$c_1$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q31_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q31",
+        "label": "B",
+        "text": "$c_2$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q31_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q31",
+        "label": "C",
+        "text": "Không xác định",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q31_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q31",
+        "label": "D",
+        "text": "Cả $c_1$ và $c_2$ có khoảng cách bằng nhau",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q32",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 32,
+    "text": "Thuật toán $k$-NN có đặc điểm gì về chi phí tính toán trong hai giai đoạn Huấn luyện (Training) và Dự đoán (Prediction)? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q32_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q32",
+        "label": "A",
+        "text": "Không tốn chi phí xây dựng mô hình ở giai đoạn huấn luyện, nhưng tốn nhiều chi phí tính toán ở giai đoạn dự đoán.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q32_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q32",
+        "label": "B",
+        "text": "Tốn rất nhiều chi phí ở giai đoạn huấn luyện, dự đoán không tốn chi phí.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q32_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q32",
+        "label": "C",
+        "text": "Chi phí tính toán ở hai giai đoạn hoàn toàn bằng nhau.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q32_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q32",
+        "label": "D",
+        "text": "Không tốn chi phí tính toán ở cả hai giai đoạn.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q33",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 33,
+    "text": "Phát biểu nào sau đây là SAI về phương pháp Cực đại hóa xác suất hậu nghiệm (MAP)? (Select one or more)",
+    "type": "multiple_select",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q33_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q33",
+        "label": "A",
+        "text": "MAP không cần biết bất kỳ tri thức tiên nghiệm nào về tham số của mô hình.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q33_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q33",
+        "label": "B",
+        "text": "MAP ước lượng phân bố hậu nghiệm đầy đủ thay vì chỉ tìm điểm tham số cực đại.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q33_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q33",
+        "label": "C",
+        "text": "MAP cần tri thức về phân bố tiên nghiệm $P(\\theta)$.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q33_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q33",
+        "label": "D",
+        "text": "MAP có thể được dùng để học tham số mô hình từ dữ liệu.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q34",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 34,
+    "text": "Giả sử một cơ sở dữ liệu siêu thị chứa thông tin tên mặt hàng và giá tiền của từng mặt hàng. Thông tin giá tiền có làm thay đổi kết quả tập mục thường xuyên của thuật toán Apriori tiêu chuẩn không? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q34_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q34",
+        "label": "A",
+        "text": "Có, làm thay đổi hoàn toàn tập ứng viên $C_k$.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q34_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q34",
+        "label": "B",
+        "text": "Không, thuật toán Apriori tiêu chuẩn chỉ tính toán dựa trên tần suất xuất hiện của các tập mục trong giao dịch.",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q35",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 35,
+    "text": "Tại sao bước tìm tập mục thường xuyên kích thước 2 ($2$-itemsets) trong thuật toán Apriori thường yêu cầu nhiều tài nguyên nhất? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q35_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q35",
+        "label": "A",
+        "text": "Vì bước này luôn yêu cầu số lần duyệt dữ liệu nhiều nhất.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q35_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q35",
+        "label": "B",
+        "text": "Vì với xác suất cao, số lượng tập ứng viên $C_2$ sinh ra từ $F_1$ là lớn nhất, đòi hỏi bộ nhớ lớn nhất để lưu trữ và đếm tần suất.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q35_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q35",
+        "label": "C",
+        "text": "Vì thuộc tính Apriori không thể áp dụng cho các tập mục kích thước 2.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q35_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q35",
+        "label": "D",
+        "text": "Vì độ hỗ trợ $minsup$ tự động tăng lên ở bước này.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q36",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 36,
+    "text": "Hàm đánh giá Information Gain trong cây quyết định ID3 có xu hướng ưu tiên các thuộc tính nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q36_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q36",
+        "label": "A",
+        "text": "Các thuộc tính có ít giá trị rời rạc.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q36_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q36",
+        "label": "B",
+        "text": "Các thuộc tính có nhiều giá trị, giúp làm giảm nhiều nhất độ hỗn tạp (Entropy) của tập dữ liệu khi phân chia.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q36_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q36",
+        "label": "C",
+        "text": "Các thuộc tính có giá trị liên tục kiểu số thực.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q36_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q36",
+        "label": "D",
+        "text": "Các thuộc tính có tỉ lệ dữ liệu khuyết cao.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q37",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 37,
+    "text": "Quá trình Rời rạc hóa dữ liệu (Data Discretization) được hiểu là: (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q37_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q37",
+        "label": "A",
+        "text": "Chuyển đổi dữ liệu từ dạng thuộc tính liên tục (số thực) sang dạng thuộc tính rời rạc (các khoảng/khoảng giá trị).",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q37_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q37",
+        "label": "B",
+        "text": "Chuyển đổi dữ liệu từ định danh sang số thực liên tục.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q37_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q37",
+        "label": "C",
+        "text": "Xóa bỏ các tập mục không đạt ngưỡng $minsup$.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q37_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q37",
+        "label": "D",
+        "text": "Chuẩn hóa dữ liệu về khoảng $[0, 1]$.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q38",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 38,
+    "text": "Mạng Nơ-ron Nhân tạo (ANN) có thể biểu diễn một hàm phi tuyến theo yếu tố nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q38_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q38",
+        "label": "A",
+        "text": "Chỉ theo bộ trọng số $w$.",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q38_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q38",
+        "label": "B",
+        "text": "Theo tín hiệu đầu vào $x$.",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q38_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q38",
+        "label": "C",
+        "text": "Theo hằng số phạt $C$.",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q38_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q38",
+        "label": "D",
+        "text": "Theo số lượng giao dịch $M$.",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q39",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 39,
+    "text": "Trong phân tích luật kết hợp $X \\rightarrow Y$, chỉ số Độ tin cậy ($Confidence$) được tính theo công thức xác suất nào? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q39_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q39",
+        "label": "A",
+        "text": "$Pr(X)$",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q39_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q39",
+        "label": "B",
+        "text": "$Pr(Y|X) = \\frac{Support(X \\cup Y)}{Support(X)}$",
+        "orderIndex": 1
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q39_opt_c",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q39",
+        "label": "C",
+        "text": "$Pr(X, Y) = \\frac{Support(X \\cup Y)}{|T|}$",
+        "orderIndex": 2
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q39_opt_d",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q39",
+        "label": "D",
+        "text": "$Pr(X|Y)$",
+        "orderIndex": 3
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
+    "id": "exam_machine_learning_on_tap2_2026_1_q40",
+    "examId": "exam_machine_learning_on_tap2_2026_1",
+    "documentId": "doc_machine_learning_on_tap2_2026_1",
+    "questionNumber": 40,
+    "text": "Cho tập dữ liệu phân loại khách hàng mua máy tính (*Buy a computer*): $$\\begin{array}{c|c|c} \\text{Age} & \\text{Income} & \\text{Buy a computer} \\\\ \\hline \\text{Young} & \\text{Low} & \\text{No} \\\\ \\text{Young} & \\text{High} & \\text{Yes} \\\\ \\text{Medium} & \\text{Low} & \\text{Yes} \\\\ \\text{Old} & \\text{Low} & \\text{No} \\\\ \\text{Old} & \\text{High} & \\text{Yes} \\\\ \\text{Old} & \\text{High} & \\text{Yes} \\\\ \\text{Medium} & \\text{High} & \\text{Yes} \\\\ \\text{Young} & \\text{Low} & \\text{No} \\\\ \\text{Young} & \\text{High} & \\text{Yes} \\\\ \\text{Old} & \\text{Low} & \\text{No} \\end{array}$$ Thuộc tính nào được chọn làm nút gốc khi áp dụng thuật toán ID3? (Select one)",
+    "type": "multiple_choice",
+    "options": [
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q40_opt_a",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q40",
+        "label": "A",
+        "text": "Income",
+        "orderIndex": 0
+      },
+      {
+        "id": "exam_machine_learning_on_tap2_2026_1_q40_opt_b",
+        "questionId": "exam_machine_learning_on_tap2_2026_1_q40",
+        "label": "B",
+        "text": "Age",
+        "orderIndex": 1
+      }
+    ],
+    "topics": [],
+    "sourcePage": 1,
+    "verificationStatus": "verified",
+    "hasAnswerKey": true,
+    "createdAt": "2026-12-29T15:39:17.386Z",
+    "updatedAt": "2026-12-29T15:39:17.386Z"
+  },
+  {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q1",
     "examId": "exam_network_security_attt_cuoi_ky_2024_1",
     "documentId": "doc_network_security_attt_cuoi_ky_2024_1",
@@ -17854,8 +22420,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:33:34.894Z",
-    "updatedAt": "2026-12-29T01:33:34.894Z"
+    "createdAt": "2026-12-29T15:12:44.166Z",
+    "updatedAt": "2026-12-29T15:12:44.166Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q2",
@@ -17898,8 +22464,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:33:34.894Z",
-    "updatedAt": "2026-12-29T01:33:34.894Z"
+    "createdAt": "2026-12-29T15:12:44.166Z",
+    "updatedAt": "2026-12-29T15:12:44.166Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q3",
@@ -17949,8 +22515,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:33:34.894Z",
-    "updatedAt": "2026-12-29T01:33:34.894Z"
+    "createdAt": "2026-12-29T15:12:44.166Z",
+    "updatedAt": "2026-12-29T15:12:44.166Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q4",
@@ -17993,8 +22559,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:33:34.894Z",
-    "updatedAt": "2026-12-29T01:33:34.894Z"
+    "createdAt": "2026-12-29T15:12:44.166Z",
+    "updatedAt": "2026-12-29T15:12:44.166Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q5",
@@ -18037,8 +22603,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:33:34.894Z",
-    "updatedAt": "2026-12-29T01:33:34.894Z"
+    "createdAt": "2026-12-29T15:12:44.166Z",
+    "updatedAt": "2026-12-29T15:12:44.166Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q6",
@@ -18088,52 +22654,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:33:34.894Z",
-    "updatedAt": "2026-12-29T01:33:34.894Z"
+    "createdAt": "2026-12-29T15:12:44.166Z",
+    "updatedAt": "2026-12-29T15:12:44.166Z"
   },
   {
     "id": "exam_network_security_attt_quiz_4_q7",
     "examId": "exam_network_security_attt_quiz_4",
     "documentId": "doc_network_security_attt_quiz_4",
     "questionNumber": 7,
-    "text": "[Chọn nhiều đáp án] Trong một chương trình viết bằng ngôn ngữ C, các biến cục bộ của một hàm được khai báo như sau. Nếu lỗi tràn bộ đệm xảy ra khi thực thi dòng lệnh `gets(password);`, những giá trị nào có thể bị ghi đè? (Chọn 3 đáp án)\n```c\nint count = 0;\nchar password[12];\nchar username[32];\ngets(password);\n```",
-    "type": "multiple_select",
-    "options": [
-      {
-        "id": "exam_network_security_attt_quiz_4_q7_opt_a",
-        "questionId": "exam_network_security_attt_quiz_4_q7",
-        "label": "A",
-        "text": "Giá trị của biến password",
-        "orderIndex": 0
-      },
-      {
-        "id": "exam_network_security_attt_quiz_4_q7_opt_b",
-        "questionId": "exam_network_security_attt_quiz_4_q7",
-        "label": "B",
-        "text": "Giá trị của biến username",
-        "orderIndex": 1
-      },
-      {
-        "id": "exam_network_security_attt_quiz_4_q7_opt_c",
-        "questionId": "exam_network_security_attt_quiz_4_q7",
-        "label": "C",
-        "text": "Giá trị lưu của con trỏ khung ngăn xếp (EBP/RBP)",
-        "orderIndex": 2
-      },
-      {
-        "id": "exam_network_security_attt_quiz_4_q7_opt_d",
-        "questionId": "exam_network_security_attt_quiz_4_q7",
-        "label": "D",
-        "text": "Địa chỉ trả về của hàm (RIP/EIP)",
-        "orderIndex": 3
-      }
-    ],
+    "text": "[Chọn nhiều đáp án] Trong một chương trình viết bằng ngôn ngữ C, các biến cục bộ của một hàm được khai báo như sau. Nếu lỗi tràn bộ đệm xảy ra khi thực thi dòng lệnh `gets(password);`, những giá trị nào có thể bị ghi đè? (Chọn 3 đáp án)\n```c\nint count = 0;\nchar password[12];\nchar username[32];\ngets(password);\na. Giá trị của biến password\n*** b. Giá trị của biến username [ĐÁP ÁN ĐÚNG] ***\n*** c. Giá trị lưu của con trỏ khung ngăn xếp (EBP/RBP) [ĐÁP ÁN ĐÚNG] ***\n*** d. Địa chỉ trả về của hàm (RIP/EIP) [ĐÁP ÁN ĐÚNG] ***\nGiải thích: password là bộ đệm đích nhận dữ liệu ban đầu, còn khi dữ liệu tràn vượt quá giới hạn của password, các giá trị ở vùng nhớ cao hơn trên stack có thể bị ghi đè bao gồm username (tùy cách trình biên dịch sắp xếp stack), con trỏ khung ngăn xếp đã lưu (EBP/RBP), và địa chỉ trả về (RIP/EIP).",
+    "type": "multiple_choice",
+    "options": [],
     "topics": [],
     "sourcePage": 1,
-    "verificationStatus": "verified",
-    "hasAnswerKey": true,
-    "createdAt": "2026-12-29T01:33:34.894Z",
-    "updatedAt": "2026-12-29T01:33:34.894Z"
+    "verificationStatus": "unverified",
+    "hasAnswerKey": false,
+    "createdAt": "2026-12-29T15:12:44.166Z",
+    "updatedAt": "2026-12-29T15:12:44.166Z"
   },
   {
     "id": "exam_project_managment_qtda_ck_2023_2_q1",
@@ -29822,6 +34359,272 @@ export const GENERATED_QUESTIONS: Question[] = [
 ]
 
 export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
+  "exam_database_database_cuoi_ky_2020_2_q1": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q1",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q1",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q1_opt_b"
+    ],
+    "explanation": "Phép nối tự nhiên $r * t$ ghép theo hai thuộc tính chung $(A, B)$: bộ $(1,5)$ khớp 2 dòng ở $t$, $(9,9)$ khớp 2 dòng ở $t$, $(6,5)$ không khớp dòng nào, $(2,6)$ khớp 1 dòng ở $t$, tạo ra tổng cộng 5 bộ kết quả.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q2": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q2",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q2",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q2_opt_a"
+    ],
+    "explanation": "Truy vấn theo khoảng (`>= 5 and <= 15`) được tối ưu tốt bằng chỉ mục B-tree nhờ duy trì thứ tự khóa, trong khi hàm băm chỉ hỗ trợ tốt phép so sánh bằng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q3": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q3",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q3",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q3_opt_b"
+    ],
+    "explanation": "Có 5 bucket được đánh số từ $0$ đến $4$ (ví dụ $10 \\bmod 5 = 0$, $12 \\bmod 5 = 2$, $17 \\bmod 5 = 2$, $18 \\bmod 5 = 3$), nên $y = 5$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q4": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q4",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q4",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q4_opt_a"
+    ],
+    "explanation": "Bảng `Kháchhàng` dùng dấu chấm phẩy `;` thay vì dấu phẩy `,` giữa các cột; bảng `Hợp đồng` khai báo `primary key` hai lần trên từng cột thay vì khóa chính tổ hợp `PRIMARY KEY (MãN, MãKH)` và thiếu tên cột cục bộ trong `FOREIGN KEY (...) REFERENCES`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q5": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q5",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q5",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q5_opt_d"
+    ],
+    "explanation": "Theo định nghĩa dạng chuẩn 2 (2NF), lược đồ ở dạng 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính (không phụ thuộc vào tập con thực sự của khóa chính).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q6": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q6",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q6",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q6_opt_c"
+    ],
+    "explanation": "Một thuộc tính hoàn toàn có thể vừa là khóa ngoài tham chiếu bảng khác vừa tham gia vào khóa chính (rất phổ biến trong bảng liên kết N-M hoặc thực thể yếu).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q7": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q7",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q7",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q7_opt_b",
+      "exam_database_database_cuoi_ky_2020_2_q7_opt_c"
+    ],
+    "explanation": "Ta có $(AB)^+ = \\{A, B, E, C, D\\}$ và $(AD)^+ = \\{A, D, B, E, C\\}$ đều chứa toàn bộ thuộc tính và tối thiểu; trong khi $(AC)^+ = \\{A, C\\}$ và $(ED)^+ = \\{E, D, B, C\\}$ thiếu thuộc tính nên không phải khóa.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q8": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q8",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q8",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q8_opt_c"
+    ],
+    "explanation": "Lệnh `UPDATE` dùng để cập nhật/chỉnh sửa dữ liệu của các bản ghi đã tồn tại trong bảng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q9": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q9",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q9",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q9_opt_c"
+    ],
+    "explanation": "Phát biểu c sai vì một cột có thể đồng thời tham gia vào cả khóa ngoài và khóa chính của bảng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q10": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q10",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q10",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q10_opt_a"
+    ],
+    "explanation": "Số bản ghi của phép kết nối tự nhiên $R * S$ nằm trong khoảng từ $0$ đến $n \\times m$, do đó các phương án b, c, d đều không chính xác.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q11": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q11",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q11",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q11_opt_a"
+    ],
+    "explanation": "Trigger là thủ tục lưu ở phía máy chủ CSDL (server) và được hệ quản trị CSDL tự động kích hoạt khi có sự kiện (INSERT, UPDATE, DELETE, ...) xảy ra trên bảng/view.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q12": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q12",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q12",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q12_opt_b"
+    ],
+    "explanation": "Truy vấn con lấy danh sách `MãPh` của các phòng có nhân viên ở `'Hà Nội'`, sau đó `NOT IN` lọc ra các phòng không nằm trong danh sách đó.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q13": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q13",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q13",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q13_opt_b"
+    ],
+    "explanation": "Mệnh đề `NOT EXISTS` chọn ra các dòng trong `Acc` không có dòng nào tương ứng trong bảng `Permission`, rồi thực hiện xóa chúng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q14": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q14",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q14",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q14_opt_a",
+      "exam_database_database_cuoi_ky_2020_2_q14_opt_c"
+    ],
+    "explanation": "Ta có $(AB)^+ = \\{A, B, E, G, H, I\\}$ (từ $AB \\rightarrow E$, $B \\rightarrow G$, $GA \\rightarrow HB$, $BH \\rightarrow I$), do đó suy ra được $AB \\rightarrow EI$ và $ABG \\rightarrow EHI$; còn $B^+ = \\{B, G\\}$ không chứa $E$ và $C$ không nằm trong $(AB)^+$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q15": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q15",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q15",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q15_opt_d"
+    ],
+    "explanation": "Tách vế phải $CD \\rightarrow EF$ thành $CD \\rightarrow E$ và $CD \\rightarrow F$; do có $C \\rightarrow D$ nên $D$ dư thừa ở vế trái, rút gọn thành $C \\rightarrow E$ và $C \\rightarrow F$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q16": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q16",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q16",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q16_opt_c"
+    ],
+    "explanation": "Khóa ngoài tự tham chiếu được khai báo trên bảng `Acc` với cột cục bộ là `AccID_parent` tham chiếu tới khóa chính `Acc(AccID)`.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q17": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q17",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q17",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q17_opt_a"
+    ],
+    "explanation": "`CREATE TABLE` là câu lệnh SQL DDL chuẩn để tạo một bảng mới.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q18": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q18",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q18",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q18_opt_b"
+    ],
+    "explanation": "Câu lệnh đúng phải có từ khóa `AS` trong cú pháp `CREATE VIEW ... AS SELECT ...` và có điều kiện kết nối `Hợp đồng.MãN = Nhàchothuê.MãN` giữa hai bảng trong truy vấn con.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q19": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q19",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q19",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q19_opt_a"
+    ],
+    "explanation": "Do liên kết `Sở hữu` giữa `TaiKhoan` (1) và `Doituong` (n) là liên kết 1-n, khóa chính `TKID` của `TaiKhoan` và thuộc tính `ThoiGianTao` của liên kết được chuyển sang bảng `Doituong` (phía n).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q20": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q20",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q20",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q20_opt_c"
+    ],
+    "explanation": "Ký tự `*` đại diện cho tất cả các cột trong bảng `fruit`, trả về toàn bộ dữ liệu hiện có của bảng.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q21": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q21",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q21",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q21_opt_b"
+    ],
+    "explanation": "Giao hai lược đồ là $R_1 \\cap R_2 = B$, ta có $B^+ = \\{B, C, A\\}$ là siêu khóa nên phép tách không mất mát thông tin; đồng thời phủ tối thiểu $\\{A \\rightarrow B, B \\rightarrow C\\}$ được bảo toàn hoàn toàn trong $R_1$ và $R_2$.",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_database_database_cuoi_ky_2020_2_q22": {
+    "id": "sol_exam_database_database_cuoi_ky_2020_2_q22",
+    "questionId": "exam_database_database_cuoi_ky_2020_2_q22",
+    "correctOptionIds": [
+      "exam_database_database_cuoi_ky_2020_2_q22_opt_b"
+    ],
+    "explanation": "Để khớp chuỗi con `'choco'` ở bất kỳ vị trí nào trong `name`, cần dùng toán tử `LIKE` kèm ký tự đại diện `%` ở cả trước và sau (`'%choco%'`).",
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:49:29.429Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
   "exam_database_database_cuoi_ky_2023_1_q1": {
     "id": "sol_exam_database_database_cuoi_ky_2023_1_q1",
     "questionId": "exam_database_database_cuoi_ky_2023_1_q1",
@@ -34175,6 +38978,904 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "verifiedAt": "2026-12-24T10:04:38.150Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
+  "exam_machine_learning_on_tap1_2026_1_q1": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q1",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q1",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q1_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q2": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q2",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q2",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q2_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q3": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q3",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q3",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q3_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q4": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q4",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q4",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q4_opt_a",
+      "exam_machine_learning_on_tap1_2026_1_q4_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q5": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q5",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q5",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q5_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q6": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q6",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q6",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q6_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q7": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q7",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q7",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q7_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q8": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q8",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q8",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q8_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q9": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q9",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q9",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q9_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q10": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q10",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q10",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q10_opt_a",
+      "exam_machine_learning_on_tap1_2026_1_q10_opt_b",
+      "exam_machine_learning_on_tap1_2026_1_q10_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q11": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q11",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q11",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q11_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q12": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q12",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q12",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q12_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q13": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q13",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q13",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q13_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q14": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q14",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q14",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q14_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q15": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q15",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q15",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q15_opt_a",
+      "exam_machine_learning_on_tap1_2026_1_q15_opt_b",
+      "exam_machine_learning_on_tap1_2026_1_q15_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q16": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q16",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q16",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q16_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q17": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q17",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q17",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q17_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q18": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q18",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q18",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q18_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q19": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q19",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q19",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q19_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q20": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q20",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q20",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q20_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q21": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q21",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q21",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q21_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q22": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q22",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q22",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q22_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q23": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q23",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q23",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q23_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q24": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q24",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q24",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q24_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q25": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q25",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q25",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q25_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q26": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q26",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q26",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q26_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q27": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q27",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q27",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q27_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q28": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q28",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q28",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q28_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q29": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q29",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q29",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q29_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q30": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q30",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q30",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q30_opt_a",
+      "exam_machine_learning_on_tap1_2026_1_q30_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q31": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q31",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q31",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q31_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q32": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q32",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q32",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q32_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q33": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q33",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q33",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q33_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q34": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q34",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q34",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q34_opt_a",
+      "exam_machine_learning_on_tap1_2026_1_q34_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q35": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q35",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q35",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q35_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q36": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q36",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q36",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q36_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q37": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q37",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q37",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q37_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q38": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q38",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q38",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q38_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q39": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q39",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q39",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q39_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap1_2026_1_q40": {
+    "id": "sol_exam_machine_learning_on_tap1_2026_1_q40",
+    "questionId": "exam_machine_learning_on_tap1_2026_1_q40",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap1_2026_1_q40_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:44:24.610Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q1": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q1",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q1",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q1_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q2": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q2",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q2",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q2_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q3": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q3",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q3",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q3_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q4": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q4",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q4",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q4_opt_a",
+      "exam_machine_learning_on_tap2_2026_1_q4_opt_b",
+      "exam_machine_learning_on_tap2_2026_1_q4_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q5": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q5",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q5",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q5_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q6": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q6",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q6",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q6_opt_a",
+      "exam_machine_learning_on_tap2_2026_1_q6_opt_b",
+      "exam_machine_learning_on_tap2_2026_1_q6_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q7": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q7",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q7",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q7_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q8": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q8",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q8",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q8_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q9": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q9",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q9",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q9_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q10": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q10",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q10",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q10_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q11": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q11",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q11",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q11_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q12": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q12",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q12",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q12_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q13": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q13",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q13",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q13_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q14": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q14",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q14",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q14_opt_a",
+      "exam_machine_learning_on_tap2_2026_1_q14_opt_b",
+      "exam_machine_learning_on_tap2_2026_1_q14_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q15": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q15",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q15",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q15_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q16": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q16",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q16",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q16_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q17": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q17",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q17",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q17_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q18": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q18",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q18",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q18_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q19": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q19",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q19",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q19_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q20": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q20",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q20",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q20_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q21": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q21",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q21",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q21_opt_c"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q22": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q22",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q22",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q22_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q23": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q23",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q23",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q23_opt_a",
+      "exam_machine_learning_on_tap2_2026_1_q23_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q24": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q24",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q24",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q24_opt_a",
+      "exam_machine_learning_on_tap2_2026_1_q24_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q25": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q25",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q25",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q25_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q26": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q26",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q26",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q26_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q27": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q27",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q27",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q27_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q28": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q28",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q28",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q28_opt_a",
+      "exam_machine_learning_on_tap2_2026_1_q28_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q29": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q29",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q29",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q29_opt_a",
+      "exam_machine_learning_on_tap2_2026_1_q29_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q30": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q30",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q30",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q30_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q31": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q31",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q31",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q31_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q32": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q32",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q32",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q32_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q33": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q33",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q33",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q33_opt_a",
+      "exam_machine_learning_on_tap2_2026_1_q33_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q34": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q34",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q34",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q34_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q35": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q35",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q35",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q35_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q36": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q36",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q36",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q36_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q37": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q37",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q37",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q37_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q38": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q38",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q38",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q38_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q39": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q39",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q39",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q39_opt_b"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
+  "exam_machine_learning_on_tap2_2026_1_q40": {
+    "id": "sol_exam_machine_learning_on_tap2_2026_1_q40",
+    "questionId": "exam_machine_learning_on_tap2_2026_1_q40",
+    "correctOptionIds": [
+      "exam_machine_learning_on_tap2_2026_1_q40_opt_a"
+    ],
+    "isVerified": true,
+    "verifiedBy": "Exam File Marker",
+    "verifiedAt": "2026-12-29T15:39:17.386Z",
+    "sourceNote": "Detected from marked correct answer in exam file."
+  },
   "exam_network_security_attt_cuoi_ky_2024_1_q1": {
     "id": "sol_exam_network_security_attt_cuoi_ky_2024_1_q1",
     "questionId": "exam_network_security_attt_cuoi_ky_2024_1_q1",
@@ -34581,7 +40282,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Biểu thức $roles(s_i) \\subseteq \\{r \\mid (user(s_i), r) \\in UA\\}$ cho biết tập vai trò của phiên làm việc $s_i$ là tập con ($\\subseteq$) của tập vai trò đã gán cho người dùng tạo ra phiên đó qua quan hệ $UA$ (User Assignment). Do đó, phiên có thể chỉ kích hoạt một phần vai trò của user và không thể coi hai tập là một. $UA$ là quan hệ giữa user và role, không phải giữa role và session.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:33:34.894Z",
+    "verifiedAt": "2026-12-29T15:12:44.166Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q2": {
@@ -34593,7 +40294,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Vai trò (Role) là tập hợp các quyền/chức năng công việc, còn Phiên (Session) là một phiên làm việc cụ thể do người dùng khởi tạo để kích hoạt một tập con các vai trò. Hai khái niệm này khác nhau và không thể thay thế cho nhau.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:33:34.894Z",
+    "verifiedAt": "2026-12-29T15:12:44.166Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q3": {
@@ -34607,7 +40308,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Đăng nhập luôn bao hàm xác thực danh tính và có thể dùng nhiều cơ chế khác ngoài mật khẩu (như sinh trắc học). Khi hai máy chủ giao tiếp với nhau, chúng không đăng nhập như người dùng nhưng vẫn cần xác thực lẫn nhau. Giao thức Needham-Schroeder có chức năng xác thực danh tính, và OTP thường là yếu tố bổ sung trong MFA chứ không mặc nhiên thay thế mật khẩu.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:33:34.894Z",
+    "verifiedAt": "2026-12-29T15:12:44.166Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q4": {
@@ -34619,7 +40320,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Không gian mật khẩu là $60^8 \\approx 1.679616 \\times 10^{14}$. Để đạt xác suất thành công 80%, số phép băm cần thực hiện là $0.8 \\times 60^8 \\approx 1.3436928 \\times 10^{14}$. Trong 1 tháng ($30 \\times 24 \\times 3600 = 2,592,000$ giây), tốc độ yêu cầu là $51.84 \\times 10^6$ phép băm/giây. Dùng chip Scorp-4 ($10^7$ phép băm/giây, giá \\$16,000), cần tối thiểu $\\lceil 51.84 / 10 \\rceil = 6$ chip, tổng chi phí là $6 \\times \\$16,000 = \\$96,000\\text{ USD}$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:33:34.894Z",
+    "verifiedAt": "2026-12-29T15:12:44.166Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q5": {
@@ -34631,7 +40332,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "Chip Scorp-2 có tốc độ $100,000$ phép băm/giây. Do hệ thống băm chậm $1,000$ lần mỗi mật khẩu, tốc độ thử là $100$ mật khẩu/giây. Trong 30 ngày ($2,592,000$ giây), Malory thử được $259,200$ mật khẩu, tương ứng $25.92\\%$ từ điển $1$ triệu từ. Nhân với xác suất mật khẩu nằm trong từ điển ($40\\%$), cơ hội thành công là $0.2592 \\times 0.4 \\approx 10\\%$.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:33:34.894Z",
+    "verifiedAt": "2026-12-29T15:12:44.166Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_quiz_4_q6": {
@@ -34646,21 +40347,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "explanation": "SYN Flood, phát tán sâu mạng tạo botnet, flooding lưu lượng lớn và tấn công phản xạ (Reflection/Amplification) đều là các đặc điểm phổ biến của DDoS. Tuy nhiên, không phải mọi cuộc tấn công DDoS đều giả mạo IP nguồn và vẫn có các phương pháp truy vết nguồn gốc.",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:33:34.894Z",
-    "sourceNote": "Detected from marked correct answer in exam file."
-  },
-  "exam_network_security_attt_quiz_4_q7": {
-    "id": "sol_exam_network_security_attt_quiz_4_q7",
-    "questionId": "exam_network_security_attt_quiz_4_q7",
-    "correctOptionIds": [
-      "exam_network_security_attt_quiz_4_q7_opt_b",
-      "exam_network_security_attt_quiz_4_q7_opt_c",
-      "exam_network_security_attt_quiz_4_q7_opt_d"
-    ],
-    "explanation": "`password` là bộ đệm đích nhận dữ liệu ban đầu, còn khi dữ liệu tràn vượt quá giới hạn của `password`, các giá trị ở vùng nhớ cao hơn trên stack có thể bị ghi đè bao gồm `username` (tùy cách trình biên dịch sắp xếp stack), con trỏ khung ngăn xếp đã lưu (`EBP/RBP`), và địa chỉ trả về (`RIP/EIP`).",
-    "isVerified": true,
-    "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-29T01:33:34.894Z",
+    "verifiedAt": "2026-12-29T15:12:44.166Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_project_managment_qtda_ck_2023_2_q1": {

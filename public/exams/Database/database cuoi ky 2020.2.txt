@@ -1,0 +1,198 @@
+Câu 1: [Chọn một đáp án] Cho 2 quan hệ $r(ABC)$ và $t(ABE)$:
+| A | B | C |
+| 1 | 5 | 8 |
+| 9 | 9 | 9 |
+| 6 | 5 | 7 |
+| 2 | 6 | 7 |
+| A | B | E |
+| 1 | 5 | 5 |
+| 1 | 5 | 6 |
+| 9 | 9 | 7 |
+| 2 | 6 | 5 |
+| 9 | 9 | 6 |
+Kết quả của biểu thức đại số quan hệ $r * t$ là?
+a. (A, B, C, E): (1, 5, 8, 5), (9, 9, 9, 7), (9, 9, 9, 6), (2, 6, 7, 5)
+*** b. (A, B, C, E): (1, 5, 8, 5), (1, 5, 8, 6), (9, 9, 9, 7), (9, 9, 9, 6), (2, 6, 7, 5) [ĐÁP ÁN ĐÚNG] ***
+c. (A, B, C, E): (1, 5, 8, 5), (9, 9, 9, 7), (2, 6, 7, 5)
+d. (A, B, C, E): (1, 5, 8, 5)
+Giải thích: Phép nối tự nhiên $r * t$ ghép theo hai thuộc tính chung $(A, B)$: bộ $(1,5)$ khớp 2 dòng ở $t$, $(9,9)$ khớp 2 dòng ở $t$, $(6,5)$ không khớp dòng nào, $(2,6)$ khớp 1 dòng ở $t$, tạo ra tổng cộng 5 bộ kết quả.
+
+Câu 2: [Chọn một đáp án] Cho 1 bảng $R(A1, A2, A3)$. Giả sử câu truy vấn `"select * from R where A3 >= 5 and A3 <= 15"` được thực hiện thường xuyên trên $R$ có số lượng bản ghi lớn. Lựa chọn nào dưới đây là hợp lý để cải tiến thời gian thực thi câu truy vấn?
+*** a. Đánh chỉ mục trên A3 dùng B-tree [ĐÁP ÁN ĐÚNG] ***
+b. Đánh chỉ mục trên A3 dùng hàm băm
+c. Dùng tệp đồng.
+d. Chỉ cần đánh chỉ mục trên khóa chính (A1, A2)
+Giải thích: Truy vấn theo khoảng (`>= 5 and <= 15`) được tối ưu tốt bằng chỉ mục B-tree nhờ duy trì thứ tự khóa, trong khi hàm băm chỉ hỗ trợ tốt phép so sánh bằng.
+
+Câu 3: [Chọn một đáp án] Cho tổ chức tệp băm $h(x) = x \bmod y$ như sau:
+[img: images/hash_20202_q3.svg]
+Hỏi $y$ bằng mấy?
+a. 4
+*** b. 5 [ĐÁP ÁN ĐÚNG] ***
+c. 6
+d. Đáp án khác
+Giải thích: Có 5 bucket được đánh số từ $0$ đến $4$ (ví dụ $10 \bmod 5 = 0$, $12 \bmod 5 = 2$, $17 \bmod 5 = 2$, $18 \bmod 5 = 3$), nên $y = 5$.
+
+Câu 4: [Chọn một đáp án] Cho CSDL gồm các quan hệ: `Kháchhàng(MãKH, Họtên, Sốđiệnthoại, Cơquan)`, `Nhàchothuê(MãN, Địachỉ, Giáthuê, Tênchủnhà)`, `Hợp đồng(MãN, MãKH, Ngàybắtđầu, Ngàykếtthúc)`. Các lệnh tạo các bảng trên như sau:
+```sql
+CREATE TABLE Kháchhàng(
+    MãKH char(8) primary key;
+    Họtên char(30) NOT NULL;
+    Sốđiệnthoại char(11);
+    Cơquan char(30);
+);
+CREATE TABLE Nhàchothuê(
+    MãN char(6) primary key,
+    Địachỉ varchar(70),
+    Giáthuê int,
+    Tênchủnhà char(30),
+);
+CREATE TABLE Hợp đồng(
+    MãN char(6) primary key,
+    MãKH char(8) primary key,
+    Ngàybắtđầu date,
+    Ngàykếtthúc date,
+    foreign key references Nhàchothuê(MãN),
+    foreign key references Kháchhàng(MãKH)
+);
+```
+Hỏi lệnh tạo bảng nào có lỗi?
+*** a. Lệnh tạo bảng Kháchhàng và bảng Hợp đồng [ĐÁP ÁN ĐÚNG] ***
+b. Lệnh tạo bảng Kháchhàng
+c. Lệnh tạo bảng Nhàchothuê
+d. Lệnh tạo bảng Hợp đồng
+Giải thích: Bảng `Kháchhàng` dùng dấu chấm phẩy `;` thay vì dấu phẩy `,` giữa các cột; bảng `Hợp đồng` khai báo `primary key` hai lần trên từng cột thay vì khóa chính tổ hợp `PRIMARY KEY (MãN, MãKH)` và thiếu tên cột cục bộ trong `FOREIGN KEY (...) REFERENCES`.
+
+Câu 5: [Chọn một đáp án] Khẳng định nào sau đây là đúng?
+a. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa phụ thuộc vào tập con thực sự của khóa chính.
+b. Trong quan hệ ở dạng chuẩn 2, các thuộc tính không khóa không phụ thuộc bắc cầu vào khóa chính.
+c. Trong quan hệ ở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khóa chính.
+*** d. Trong quan hệ ở dạng chuẩn 2, tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính. [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Theo định nghĩa dạng chuẩn 2 (2NF), lược đồ ở dạng 1NF và mọi thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính (không phụ thuộc vào tập con thực sự của khóa chính).
+
+Câu 6: [Chọn một đáp án] Phát biểu nào dưới đây là ĐÚNG?
+a. Mỗi khóa ngoài chỉ có 1 thuộc tính
+b. Mỗi bảng chỉ có 1 khóa ngoài.
+*** c. Một trường trong bảng có thể tham gia vừa vào khóa chính và vừa vào khóa ngoài của bảng đó. [ĐÁP ÁN ĐÚNG] ***
+d. Các thuộc tính nằm trong khóa ngoài phải có tên trùng với tên của các thuộc tính mà nó tham chiếu đến.
+Giải thích: Một thuộc tính hoàn toàn có thể vừa là khóa ngoài tham chiếu bảng khác vừa tham gia vào khóa chính (rất phổ biến trong bảng liên kết N-M hoặc thực thể yếu).
+
+Câu 7: [Chọn nhiều đáp án] Cho quan hệ $R(A, B, C, D, E)$ với tập phụ thuộc hàm $F = \{AB \rightarrow E,\ E \rightarrow C,\ ABC \rightarrow D,\ D \rightarrow B\}$. Cho biết các khóa tối thiểu của lược đồ?
+a. ED
+*** b. AD [ĐÁP ÁN ĐÚNG] ***
+*** c. AB [ĐÁP ÁN ĐÚNG] ***
+d. AC
+Giải thích: Ta có $(AB)^+ = \{A, B, E, C, D\}$ và $(AD)^+ = \{A, D, B, E, C\}$ đều chứa toàn bộ thuộc tính và tối thiểu; trong khi $(AC)^+ = \{A, C\}$ và $(ED)^+ = \{E, D, B, C\}$ thiếu thuộc tính nên không phải khóa.
+
+Câu 8: [Chọn một đáp án] Để chỉnh sửa giá trị dữ liệu bản ghi đã có trong bảng, sử dụng lệnh nào?
+a. DELETE
+b. INSERT
+*** c. UPDATE [ĐÁP ÁN ĐÚNG] ***
+d. SELECT
+Giải thích: Lệnh `UPDATE` dùng để cập nhật/chỉnh sửa dữ liệu của các bản ghi đã tồn tại trong bảng.
+
+Câu 9: [Chọn một đáp án] Phát biểu nào dưới đây là chưa chính xác về khóa ngoài?
+a. Mỗi bảng có thể có nhiều khóa ngoài.
+b. Một khóa ngoài có thể có nhiều thuộc tính.
+*** c. Một trường tham gia vào khóa ngoài thì không thể tham gia vào khóa chính của bảng. [ĐÁP ÁN ĐÚNG] ***
+d. Mỗi khóa ngoài của bảng này sẽ chỉ tham chiếu đến khóa chính của duy nhất 1 bảng khác.
+Giải thích: Phát biểu c sai vì một cột có thể đồng thời tham gia vào cả khóa ngoài và khóa chính của bảng.
+
+Câu 10: [Chọn một đáp án] Cho 2 quan hệ $R$ ($n$ bản ghi), $S$ ($m$ bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên $R * S$ là:
+*** a. Đáp án khác [ĐÁP ÁN ĐÚNG] ***
+b. Nhỏ hơn $\min(n, m)$
+c. $n + m$
+d. Nhỏ hơn hoặc bằng $\min(n, m)$
+Giải thích: Số bản ghi của phép kết nối tự nhiên $R * S$ nằm trong khoảng từ $0$ đến $n \times m$, do đó các phương án b, c, d đều không chính xác.
+
+Câu 11: [Chọn một đáp án] Cho biết phát biểu nào dưới đây là đúng?
+*** a. Trigger được tự động kích hoạt khi có sự kiện xảy ra [ĐÁP ÁN ĐÚNG] ***
+b. Trigger được thực thi ở phía ứng dụng (client).
+c. Trigger được gọi tường minh bởi người phát triển hệ thống.
+d. Các xử lý trong trigger không làm thay đổi dữ liệu ở các bảng.
+Giải thích: Trigger là thủ tục lưu ở phía máy chủ CSDL (server) và được hệ quản trị CSDL tự động kích hoạt khi có sự kiện (INSERT, UPDATE, DELETE, ...) xảy ra trên bảng/view.
+
+Câu 12: [Chọn một đáp án] Cho một cơ sở dữ liệu gồm các quan hệ: `NhânViên(MaNV, TênNV, ĐịaChỉ, NămSinh, MãPh, MãCV)`, `Phòng(MãPh, TênPh, ĐịaChỉ, Tel)`, `CôngViệc(MãCV, TênCV, Cấp, KinhPhí)`. Chọn biểu diễn SQL của yêu cầu: Đưa ra tên của các phòng mà không có một nhân viên nào có địa chỉ ở 'Hà Nội'.
+a. `SELECT TênPh FROM Phòng WHERE MãPh NOT IN (SELECT MãPh FROM NhânViên WHERE ĐịaChỉ <> 'Hà Nội')`
+*** b. `SELECT TênPh FROM Phòng WHERE MãPh NOT IN (SELECT MãPh FROM NhânViên WHERE ĐịaChỉ = 'Hà Nội')` [ĐÁP ÁN ĐÚNG] ***
+c. `SELECT TênPh FROM Phòng NATURAL JOIN NhânViên WHERE ĐịaChỉ = 'Hà Nội'`
+d. `SELECT TênPh FROM Phòng WHERE MãPh IN (SELECT MãPh FROM NhânViên WHERE ĐịaChỉ = 'Hà Nội')`
+Giải thích: Truy vấn con lấy danh sách `MãPh` của các phòng có nhân viên ở `'Hà Nội'`, sau đó `NOT IN` lọc ra các phòng không nằm trong danh sách đó.
+
+Câu 13: [Chọn một đáp án] Cho cơ sở dữ liệu gồm các bảng: `Acc(AccID, Password, AccID_parent)`, `Object(ObjectID, name, type, AccID)`, `Permission(AccID, ObjectID, type, expired_date)`. Cho biết kết quả của câu lệnh sau:
+```sql
+Delete from Acc where not exists(select * from Permission p where Acc.AccID = p.AccID);
+```
+a. Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.
+*** b. Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào. [ĐÁP ÁN ĐÚNG] ***
+c. Lỗi cú pháp
+d. Không bao giờ có bản ghi nào được xóa.
+Giải thích: Mệnh đề `NOT EXISTS` chọn ra các dòng trong `Acc` không có dòng nào tương ứng trong bảng `Permission`, rồi thực hiện xóa chúng.
+
+Câu 14: [Chọn nhiều đáp án] Cho lược đồ quan hệ $R(ABEIJGH)$ và tập phụ thuộc hàm $F = \{AB \rightarrow E;\ AC \rightarrow J;\ BH \rightarrow I;\ B \rightarrow G;\ GA \rightarrow HB\}$. Có thể suy ra những phụ thuộc hàm nào?
+*** a. $ABG \rightarrow EHI$ [ĐÁP ÁN ĐÚNG] ***
+b. $AB \rightarrow EHIC$
+*** c. $AB \rightarrow EI$ [ĐÁP ÁN ĐÚNG] ***
+d. $B \rightarrow GE$
+Giải thích: Ta có $(AB)^+ = \{A, B, E, G, H, I\}$ (từ $AB \rightarrow E$, $B \rightarrow G$, $GA \rightarrow HB$, $BH \rightarrow I$), do đó suy ra được $AB \rightarrow EI$ và $ABG \rightarrow EHI$; còn $B^+ = \{B, G\}$ không chứa $E$ và $C$ không nằm trong $(AB)^+$.
+
+Câu 15: [Chọn một đáp án] Cho sơ đồ quan hệ $s(U)$ với $U = \{A, B, C, D, E, F\}$ và $F = \{A \rightarrow B,\ C \rightarrow D,\ CD \rightarrow EF\}$. Phủ tối thiểu của $F$ là:
+a. $F_C = \{A \rightarrow B,\ C \rightarrow D,\ C \rightarrow EF\}$
+b. $F_C = \{A \rightarrow B,\ C \rightarrow E,\ C \rightarrow F\}$
+c. $F_C = \{A \rightarrow B,\ C \rightarrow D,\ CD \rightarrow E,\ CD \rightarrow F\}$
+*** d. $F_C = \{A \rightarrow B,\ C \rightarrow D,\ C \rightarrow E,\ C \rightarrow F\}$ [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Tách vế phải $CD \rightarrow EF$ thành $CD \rightarrow E$ và $CD \rightarrow F$; do có $C \rightarrow D$ nên $D$ dư thừa ở vế trái, rút gọn thành $C \rightarrow E$ và $C \rightarrow F$.
+
+Câu 16: [Chọn một đáp án] Cho cơ sở dữ liệu gồm các bảng `Acc(AccID, Password, AccID_parent)`, `Object(ObjectID, name, type, AccID)`, `Permission(AccID, ObjectID, type, expired_date)`, trong đó `AccID_parent` là khóa ngoài tham chiếu đến `AccID` của bảng `Acc`. Lệnh nào dưới đây để tạo ràng buộc khóa ngoài cho bảng `Acc`?
+a. `alter table Object add constraint fk_acc foreign key (AccID) references Acc(AccID_parent);`
+b. `alter table Acc add constraint fk_acc foreign key (AccID) references Acc(AccID_parent);`
+*** c. `alter table Acc add constraint fk_acc foreign key (AccID_parent) references Acc(AccID);` [ĐÁP ÁN ĐÚNG] ***
+d. `alter table Object add constraint kf_acc foreign key (AccID_parent) references Acc(AccID);`
+Giải thích: Khóa ngoài tự tham chiếu được khai báo trên bảng `Acc` với cột cục bộ là `AccID_parent` tham chiếu tới khóa chính `Acc(AccID)`.
+
+Câu 17: [Chọn một đáp án] Để tạo 1 bảng, dùng câu lệnh:
+*** a. `CREATE TABLE` [ĐÁP ÁN ĐÚNG] ***
+b. `CREAT TABLE`
+c. `ALTER TABLE`
+d. `SELECT TABLE`
+Giải thích: `CREATE TABLE` là câu lệnh SQL DDL chuẩn để tạo một bảng mới.
+
+Câu 18: [Chọn một đáp án] Cho CSDL gồm `Kháchhàng(MãKH, Họtên, Sốđiệnthoại, Cơquan)`, `Nhàchothuê(MãN, Địachỉ, Giáthuê, Tênchủnhà)`, `Hợp đồng(MãN, MãKH, Ngàybắtđầu, Ngàykếtthúc)`. Chỉ ra câu lệnh tạo khung nhìn tên là `KH` chứa thông tin gồm Mã khách hàng, họ tên và số điện thoại của những khách hàng thuê nhà có giá thuê cao hơn 50 triệu đồng (đơn vị tính là triệu đồng).
+a. `CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) AS SELECT MãKH, Họtên, Sốđiệnthoại FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Giáthuê > 50)`
+*** b. `CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) AS SELECT MãKH, Họtên, Sốđiệnthoại FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Hợp đồng.MãN = Nhàchothuê.MãN AND Giáthuê > 50)` [ĐÁP ÁN ĐÚNG] ***
+c. `CREATE VIEW KH(MãKH, Họtên, Sốđiệnthoại) FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Hợp đồng.MãN = Nhàchothuê.MãN AND Giáthuê > 50)`
+d. `CREATE VIEW KH(Mã, Họvàtên, Điệnthoại) SELECT MãKH, Họtên, Sốđiệnthoại FROM Kháchhàng WHERE MãKH IN (SELECT MãKH FROM Hợp đồng, Nhàchothuê WHERE Hợp đồng.MãN = Nhàchothuê.MãN AND Giáthuê > 50)`
+Giải thích: Câu lệnh đúng phải có từ khóa `AS` trong cú pháp `CREATE VIEW ... AS SELECT ...` và có điều kiện kết nối `Hợp đồng.MãN = Nhàchothuê.MãN` giữa hai bảng trong truy vấn con.
+
+Câu 19: [Chọn một đáp án] Cho sơ đồ thực thể liên kết sau:
+[img: images/erd_20202_q19.svg]
+Liệt kê các thuộc tính của bảng tương ứng với tập thực thể `Doituong`:
+*** a. DTuongID, Ten, TKID, ThoiGianTao [ĐÁP ÁN ĐÚNG] ***
+b. DTuongID, Ten
+c. DTuongID, Ten, TKID, ThoiGianTao, TKID_quyen, ThoiHan
+d. DTuongID, Ten, TKID
+Giải thích: Do liên kết `Sở hữu` giữa `TaiKhoan` (1) và `Doituong` (n) là liên kết 1-n, khóa chính `TKID` của `TaiKhoan` và thuộc tính `ThoiGianTao` của liên kết được chuyển sang bảng `Doituong` (phía n).
+
+Câu 20: [Chọn một đáp án] Câu lệnh sau sẽ thực hiện việc gì?
+```sql
+SELECT * FROM fruit
+```
+a. Chọn bảng fruit từ bảng `*`
+b. Chọn bảng `*` từ bảng fruit
+*** c. Chọn tất cả dữ liệu hiện có trong bảng fruit [ĐÁP ÁN ĐÚNG] ***
+d. Chọn cột `*` từ bảng fruit
+Giải thích: Ký tự `*` đại diện cho tất cả các cột trong bảng `fruit`, trả về toàn bộ dữ liệu hiện có của bảng.
+
+Câu 21: [Chọn một đáp án] Lược đồ $R(A, B, C)$, $F = \{A \rightarrow B;\ B \rightarrow C;\ C \rightarrow A\}$ được tách thành $R_1(AB)$ và $R_2(BC)$. Phép tách này có tính chất gì?
+a. Bảo toàn tập phụ thuộc hàm
+*** b. Bảo toàn tập phụ thuộc hàm và không làm mất mát thông tin [ĐÁP ÁN ĐÚNG] ***
+c. Làm mất mát thông tin
+d. Không bảo toàn tập phụ thuộc hàm
+Giải thích: Giao hai lược đồ là $R_1 \cap R_2 = B$, ta có $B^+ = \{B, C, A\}$ là siêu khóa nên phép tách không mất mát thông tin; đồng thời phủ tối thiểu $\{A \rightarrow B, B \rightarrow C\}$ được bảo toàn hoàn toàn trong $R_1$ và $R_2$.
+
+Câu 22: [Chọn một đáp án] Chọn câu truy vấn SELECT trả về tất cả các mặt hàng mà tên chứa chuỗi kí tự `'choco'`. Ghi chú: Ở đây, dấu `%` thay thế cho 1 chuỗi ký tự bất kỳ, dấu `_` thay thế cho 1 ký tự bất kỳ.
+a. `SELECT * FROM items WHERE name LIKE 'choco%'`
+*** b. `SELECT * FROM items WHERE name LIKE '%choco%'` [ĐÁP ÁN ĐÚNG] ***
+c. `SELECT * FROM items WHERE name = '%choco%'`
+d. `SELECT * FROM items WHERE name LIKE '_choco_'`
+Giải thích: Để khớp chuỗi con `'choco'` ở bất kỳ vị trí nào trong `name`, cần dùng toán tử `LIKE` kèm ký tự đại diện `%` ở cả trước và sau (`'%choco%'`).

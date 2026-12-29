@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="1056" height="528" role="img" aria-label="Sơ đồ thực thể liên kết TaiKhoan và Doituong">
+  <rect x="0" y="0" width="880" height="440" rx="12" fill="#FFFFFF"/>
+
+  <g stroke="#2C4268" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Lines from TaiKhoan to attributes -->
+    <line x1="255" y1="122" x2="170" y2="72"/>
+    <line x1="295" y1="122" x2="295" y2="66"/>
+    <line x1="335" y1="122" x2="430" y2="72"/>
+
+    <!-- Recursive relationship Tạo lines -->
+    <line x1="88" y1="166" x2="225" y2="146"/>
+    <line x1="88" y1="234" x2="225" y2="172"/>
+
+    <!-- Relationship Sở hữu lines -->
+    <line x1="365" y1="150" x2="495" y2="150"/>
+    <line x1="555" y1="192" x2="555" y2="262"/>
+    <line x1="615" y1="150" x2="670" y2="96"/>
+
+    <!-- Relationship Có quyền lines -->
+    <line x1="295" y1="178" x2="295" y2="246"/>
+    <line x1="355" y1="294" x2="480" y2="294"/>
+    <line x1="295" y1="342" x2="322" y2="378"/>
+
+    <!-- Lines from Doituong to attributes -->
+    <line x1="630" y1="286" x2="705" y2="236"/>
+    <line x1="630" y1="306" x2="705" y2="334"/>
+  </g>
+
+  <!-- Entities -->
+  <g stroke="#1E3354" stroke-width="2.5" fill="#F8FAFC">
+    <rect x="225" y="122" width="140" height="56"/>
+    <rect x="480" y="262" width="150" height="62"/>
+  </g>
+
+  <!-- Relationships (Diamonds) -->
+  <g stroke="#2C4268" stroke-width="2" fill="#F8FAFC">
+    <!-- Tạo -->
+    <polygon points="36,200 88,166 140,200 88,234"/>
+    <!-- Sở hữu -->
+    <polygon points="495,150 555,108 615,150 555,192"/>
+    <!-- Có quyền -->
+    <polygon points="235,294 295,246 355,294 295,342"/>
+  </g>
+
+  <!-- Attributes (Ovals) -->
+  <g stroke="#2C4268" stroke-width="2" fill="#FFFFFF">
+    <!-- TKID -->
+    <ellipse cx="145" cy="54" rx="54" ry="26"/>
+    <!-- MatKhau -->
+    <ellipse cx="295" cy="44" rx="64" ry="25"/>
+    <!-- Email (multivalued double oval) -->
+    <ellipse cx="445" cy="54" rx="64" ry="28"/>
+    <ellipse cx="445" cy="54" rx="58" ry="22"/>
+    <!-- ThoiGianTao -->
+    <ellipse cx="725" cy="78" rx="82" ry="27"/>
+    <!-- Ten -->
+    <ellipse cx="765" cy="224" rx="66" ry="26"/>
+    <!-- DTuongID -->
+    <ellipse cx="775" cy="342" rx="74" ry="26"/>
+    <!-- ThoiHan -->
+    <ellipse cx="335" cy="402" rx="76" ry="25"/>
+  </g>
+
+  <!-- Entity Labels -->
+  <g font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B" text-anchor="middle" dominant-baseline="central">
+    <text x="295" y="150">TaiKhoan</text>
+    <text x="555" y="293">Doituong</text>
+  </g>
+
+  <!-- Relationship Labels -->
+  <g font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">
+    <text x="88" y="200">Tạo</text>
+    <text x="555" y="140">Sở</text>
+    <text x="555" y="160">hữu</text>
+    <text x="295" y="284">Có</text>
+    <text x="295" y="304">quyền</text>
+  </g>
+
+  <!-- Attribute Labels -->
+  <g font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">
+    <text x="145" y="54" text-decoration="underline">TKID</text>
+    <text x="295" y="44">MatKhau</text>
+    <text x="445" y="54">Email</text>
+    <text x="725" y="78">ThoiGianTao</text>
+    <text x="765" y="224">Ten</text>
+    <text x="775" y="342" text-decoration="underline">DTuongID</text>
+    <text x="335" y="402">ThoiHan</text>
+  </g>
+
+  <!-- Cardinality & Role Labels -->
+  <g font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">
+    <!-- Tạo recursive -->
+    <text x="198" y="138">m</text>
+    <text x="128" y="166" font-size="13" font-weight="600">&lt;tk được tạo&gt;</text>
+    <text x="200" y="198">1</text>
+    <text x="172" y="216" font-size="13" font-weight="600">&lt;tk tạo&gt;</text>
+
+    <!-- Sở hữu -->
+    <text x="378" y="172">1</text>
+    <text x="534" y="250">n</text>
+
+    <!-- Có quyền -->
+    <text x="310" y="198">n</text>
+    <text x="454" y="284">m</text>
+  </g>
+</svg>

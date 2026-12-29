@@ -1,0 +1,264 @@
+Câu 1: Hai nhiệm vụ trọng tâm của Machine Learning (Học máy) và Data Mining (Khai phá dữ liệu) được định nghĩa như thế nào trong bài giảng? (Select one)
+a. Machine Learning nhằm khai phá tri thức mới từ dữ liệu lớn; Data Mining nhằm xây dựng hệ thống tự cải thiện từ kinh nghiệm.
+*** b. Machine Learning nhằm xây dựng hệ thống tự cải thiện từ dữ liệu; Data Mining nhằm tìm ra tri thức mới và hữu dụng từ các tập dữ liệu lớn. [ĐÁP ÁN ĐÚNG] ***
+c. Machine Learning chỉ làm việc với dữ liệu có cấu trúc; Data Mining chỉ làm việc với dữ liệu phi cấu trúc.
+d. Cả hai lĩnh vực hoàn toàn trùng lặp về mục tiêu và các hội thảo khoa học công bố.
+
+Câu 2: Dữ liệu bảng biểu dạng quan hệ dưới đây thuộc loại cấu trúc dữ liệu nào? (Select one)
+Country | Region | Population | Under15 | Over60 | Fertil | LifeExp
+Zimbabwe | Africa | 13724 | 40.24 | 5.68 | 3.64 | 54
+Zambia | Africa | 14075 | 46.73 | 3.95 | 5.77 | 55
+Yemen | Eastern M | 23852 | 40.72 | 4.54 | 4.35 | 64
+Viet Nam | Western P | 90796 | 22.87 | 9.32 | 1.79 | 75
+Venezuela (Bo | Americas | 29955 | 28.84 | 9.17 | 2.44 | 75
+*** a. Dữ liệu có cấu trúc (relational / table-like) [ĐÁP ÁN ĐÚNG] ***
+b. Dữ liệu phi cấu trúc (unstructured text)
+c. Dữ liệu tín hiệu đồ thị 2D/3D
+d. Dữ liệu chuỗi DNA/Genomics
+
+Câu 3: Trong quy trình khai phá dữ liệu hướng tìm tri thức, các giai đoạn (Data collection, Data processing, Data visualization & Grasping) thường chiếm bao nhiêu phần trăm tổng thời gian thực hiện? (Select one)
+a. $10-20\%$ tổng thời gian
+b. $30-50\%$ tổng thời gian
+*** c. $70-90\%$ tổng thời gian [ĐÁP ÁN ĐÚNG] ***
+d. $100\%$ tổng thời gian
+
+Câu 4: Khi học mô hình từ tập quan sát trong quá khứ $\{\{x_1, \ldots, x_N\}; \{y_1, \ldots, y_N\}\}$, biến $y_h$ đại diện cho yếu tố nào tương ứng với $x_h$? (Select one or more)
+*** a. Nhãn (label) [ĐÁP ÁN ĐÚNG] ***
+*** b. Phản hồi (response) [ĐÁP ÁN ĐÚNG] ***
+*** c. Đầu ra (output) [ĐÁP ÁN ĐÚNG] ***
+d. Thuộc tính đầu vào (input feature)
+
+Câu 5: Phát biểu nào sau đây phân biệt đúng giữa bài toán Phân loại (Classification) và Hồi quy (Regression) trong Học có giám sát? (Select one)
+a. Phân loại dự đoán giá trị số thực; Hồi quy dự đoán nhãn thuộc tập rời rạc.
+*** b. Phân loại dự đoán giá trị đầu ra $y$ thuộc tập rời rạc hữu hạn; Hồi quy dự đoán giá trị đầu ra $y$ nhận giá trị số thực. [ĐÁP ÁN ĐÚNG] ***
+c. Phân loại là học không giám sát; Hồi quy là học có giám sát.
+d. Cả hai bài toán đều dự đoán các cấu trúc ẩn không có nhãn.
+
+Câu 6: Những tác vụ nào sau đây thuộc bài toán Học không giám sát (Unsupervised learning)? (Select one or more)
+*** a. Gom nhóm dữ liệu vào các cụm (Clustering) [ĐÁP ÁN ĐÚNG] ***
+*** b. Phát hiện cộng đồng trong mạng xã hội (Community detection) [ĐÁP ÁN ĐÚNG] ***
+*** c. Phát hiện xu hướng và nhu cầu tương lai của người dùng (Trends detection) [ĐÁP ÁN ĐÚNG] ***
+d. Dự đoán giá cổ phiếu chứng khoán theo thời gian
+
+Câu 7: Kỹ thuật LASSO (sử dụng chuẩn $L^1$) có đặc điểm nổi bật nào so với Hồi quy Ridge (sử dụng chuẩn $L^2$)? (Select one)
+a. LASSO luôn tạo ra nghiệm trơn và không bao giờ triệt tiêu trọng số $w$.
+*** b. LASSO tạo ra nghiệm thưa (nhiều thành phần của $w$ có giá trị bằng 0), qua đó thực hiện đồng thời việc hạn chế và lựa chọn đặc trưng. [ĐÁP ÁN ĐÚNG] ***
+c. LASSO giúp giải bài toán tối ưu dễ dàng hơn do hàm mục tiêu hoàn toàn trơn.
+d. LASSO chỉ áp dụng được cho dữ liệu phân loại nhị phân.
+
+Câu 8: Trong thuật toán Online K-means, quy tắc cập nhật tâm cụm $w_t$ khi nhận được quan sát mới $x_t$ tại bước $t$ là: (Select one)
+a. $w_{t+1} = w_t + (x_t - w_t)$
+*** b. $w_{t+1} = w_t + \gamma_t (x_t - w_t)$ với $\gamma_t$ là tốc độ học [ĐÁP ÁN ĐÚNG] ***
+c. $w_{t+1} = \frac{1}{t} \sum_{i=1}^t x_i$
+d. $w_{t+1} = w_t - \gamma_t (x_t + w_t)$
+
+Câu 9: Tốc độ học $\gamma_t = (t + \tau)^{-\kappa}$ trong Online K-means sử dụng tham số $\kappa \in (0.5, 1]$. Ý nghĩa của hằng số $\kappa$ là gì? (Select one)
+*** a. Tốc độ lãng quên; $\kappa$ càng lớn thì mô hình càng nhớ quá khứ lâu và các quan sát mới càng ít đóng góp hơn. [ĐÁP ÁN ĐÚNG] ***
+b. Số lượng cụm $K$ cần phân chia tự động.
+c. Khoảng cách Euclidean giữa các hạt nhân ban đầu.
+d. Hệ số phạt $L^2$ chống overfitting.
+
+Câu 10: Theo lý thuyết của Kontorovich & Weiss (2015), thuật toán $k$-NN với bao nhiêu láng giềng gần nhất có thể đạt đến mức lỗi tối ưu Bayes dưới các điều kiện phù hợp? (Select one)
+*** a. $k = 1$ láng giềng [ĐÁP ÁN ĐÚNG] ***
+b. $k = 100$ láng giềng
+c. $k = N$ (toàn bộ tập học)
+d. $k$-NN không bao giờ đạt mức lỗi tối ưu Bayes
+
+Câu 11: Cho điểm dữ liệu $z$ cần phân loại như hình vẽ bên dưới. Nếu chỉ xét $1$ láng giềng gần nhất thì $z$ thuộc lớp $c_2$, nhưng nếu xét $3$ hoặc $5$ láng giềng gần nhất thì $z$ thuộc lớp nào? (Select one)
+[img: images/knn_example.png]
+a. Lớp $c_2$
+*** b. Lớp $c_1$ [ĐÁP ÁN ĐÚNG] ***
+c. Không xác định
+d. Lớp ngoại lai (Outlier)
+
+Câu 12: Biểu thức ranh giới quyết định phân loại của siêu phẳng SVM tuyến tính được tính theo các Vector hỗ trợ ($SV$) là: (Select one)
+a. $f(x) = \sum_{i=1}^r \alpha_i x_i + b = 0$
+*** b. $\langle w^* \cdot x \rangle + b^* = \sum_{x_i \in SV} \alpha_i y_i \langle x_i \cdot x \rangle + b^* = 0$ [ĐÁP ÁN ĐÚNG] ***
+c. $f(x) = \prod_{i=1}^r \alpha_i y_i x_i = 0$
+d. $f(x) = \sum_{i=1}^r \xi_i y_i + b^* = 0$
+
+Câu 13: Trong thuật toán SVM, lý do khiến biểu thức quyết định chỉ cần tính toán trên các Vector hỗ trợ ($x_i \in SV$) là vì: (Select one)
+a. Tất cả các mẫu dữ liệu huấn luyện đều có $\alpha_i > 0$.
+*** b. Rất nhiều ví dụ học $x_i$ nằm ngoài khoảng lề có giá trị nhân tử Lagrange $\alpha_i = 0$ (đặc điểm thưa thớt - sparsity). [ĐÁP ÁN ĐÚNG] ***
+c. SVM xóa bỏ toàn bộ các mẫu nằm trong khoảng lề.
+d. Các mẫu không phải Support Vector có trọng số $w_i = \infty$.
+
+Câu 14: Phát biểu nào sau đây đúng về các mẫu dữ liệu trong thuật toán Linear SVM? (Select one or more)
+*** a. Siêu phẳng phân tách được xác định hoàn toàn dựa trên tập các vector hỗ trợ. [ĐÁP ÁN ĐÚNG] ***
+*** b. Chỉ đối với các vector hỗ trợ thì hệ số nhân Lagrange $\alpha_i$ mới khác 0. [ĐÁP ÁN ĐÚNG] ***
+*** c. Trong biểu thức đối ngẫu $L_D$, các ví dụ huấn luyện chỉ xuất hiện bên trong các tích vô hướng (dot-products) của các vector. [ĐÁP ÁN ĐÚNG] ***
+d. Số lượng vector hỗ trợ luôn bằng tổng số mẫu dữ liệu $M$.
+
+Câu 15: Cho tập dữ liệu 2D gồm $A(0, 2)$, $B(0, 1)$ và $C(1, 0)$. Khởi tạo 2 tâm cụm K-means tại $A$ và $B$. Khi hội tụ, hai tâm cụm mới thu được là: (Select one)
+a. $A$ và $C$
+b. $A$ và $B$
+*** c. $A$ và trung điểm $BC$ (tọa độ $(0.5, 0.5)$) [ĐÁP ÁN ĐÚNG] ***
+d. $C$ và trung điểm $AB$
+
+Câu 16: Trong mạng nơ-ron nhân tạo, hàm kích hoạt ReLU ($Out = \max(0, Net)$) có ưu điểm gì so với Sigmoid? (Select one)
+*** a. Giúp tính toán lan truyền ngược gradient nhanh hơn và tránh triệt tiêu gradient. [ĐÁP ÁN ĐÚNG] ***
+b. Giới hạn đầu ra nằm trong khoảng $(0, 1)$.
+c. Có đạo hàm liên tục tại mọi điểm trên toàn bộ trục số thực.
+d. Chỉ có thể dùng cho các tầng ẩn của mô hình phân cụm.
+
+Câu 17: Cây quyết định (Decision Tree) là phương pháp thuộc lớp học máy nào? (Select one)
+a. Học không giám sát (Unsupervised learning)
+*** b. Học có giám sát (Supervised learning) [ĐÁP ÁN ĐÚNG] ***
+c. Học bán giám sát (Semi-supervised learning)
+d. Học tăng cường (Reinforcement learning)
+
+Câu 18: Trong các biến cố xác suất, định nghĩa của một "Biến quan sát được" (Observed variable) là gì? (Select one)
+a. Bất kỳ thành phần ẩn nào trong mô hình.
+b. Một sự kiện không thể đo đạc trong thực tế.
+*** c. Một sự kiện mà có thể quan sát hoặc thu thập được trong thực tế. [ĐÁP ÁN ĐÚNG] ***
+d. Một tham số toàn cục của mô hình Bayes.
+
+Câu 19: Để chọn thuộc tính kiểm tra cho nút trung gian của Cây quyết định khi thuộc tính định danh có rất nhiều giá trị có thể (như thuộc tính `Date`), độ đo nào được áp dụng để khắc phục nhược điểm của Information Gain? (Select one)
+a. Entropy
+*** b. Gain Ratio [ĐÁP ÁN ĐÚNG] ***
+c. Variance
+d. Euclidean Distance
+
+Câu 20: Cho trước tập dữ liệu không nhãn $N$ điểm. Chạy K-means 50 lần với các khởi tạo ngẫu nhiên khác nhau (cùng $K$). Cách gợi ý để chọn kết quả tốt nhất là: (Select one)
+*** a. Chọn kết quả mà tổng bình phương khoảng cách $\frac{1}{N} \sum_{i=1}^N \|x_i - m_{z_i}\|^2$ đạt giá trị nhỏ nhất. [ĐÁP ÁN ĐÚNG] ***
+b. Luôn chọn kết quả ở lần chạy thứ 50.
+c. Chọn kết quả có số lượng vòng lặp lớn nhất.
+d. Không thể chọn nếu dữ liệu không có nhãn.
+
+Câu 21: Định nghĩa chính xác về hiện tượng Quá khớp (Overfitting) là: (Select one)
+a. Mô hình đạt độ chính xác kém trên tập huấn luyện nhưng đạt độ chính xác cao trên tập dữ liệu tương lai.
+b. Mô hình đạt độ chính xác kém trên cả tập huấn luyện và tập dữ liệu tương lai.
+*** c. Mô hình đạt độ chính xác cao (xấp xỉ chính xác hơn) trên tập huấn luyện, nhưng đạt độ chính xác thấp (kém chính xác hơn) khi phán đoán dữ liệu trong tương lai. [ĐÁP ÁN ĐÚNG] ***
+d. Mô hình không thể hội tụ trong quá trình huấn luyện.
+
+Câu 22: Phương pháp Bình phương tối thiểu (OLS) có thể áp dụng khi hệ số góc/độ lệch (slope/bias) của hàm hồi quy nhận giá trị âm hay không? (Select one)
+a. Đúng (chỉ áp dụng khi độ lệch dương)
+*** b. Sai (áp dụng cho mọi giá trị độ lệch số thực) [ĐÁP ÁN ĐÚNG] ***
+
+Câu 23: Những phát biểu nào sau đây là SAI khi huấn luyện bộ phân loại SVM tuyến tính từ tập học kích thước $m$? (Select one or more)
+*** a. Số lượng vector hỗ trợ hoàn toàn độc lập với $m$. [ĐÁP ÁN ĐÚNG] ***
+*** b. Luôn luôn không có vector hỗ trợ nào được tạo ra. [ĐÁP ÁN ĐÚNG] ***
+c. Số lượng vector hỗ trợ phụ thuộc vào hằng số phạt $C$.
+d. Số lượng vector hỗ trợ phụ thuộc vào kích thước tập học $m$.
+
+Câu 24: Với Soft-margin SVM, những mẫu dữ liệu nào sẽ có giá trị nhân tử Lagrange $\alpha_i \neq 0$ hoặc biến bù lỗi $\xi_i \neq 0$? (Select one or more)
+*** a. Tất cả các mẫu nằm bên trong lề. [ĐÁP ÁN ĐÚNG] ***
+*** b. Tất cả các mẫu bị phân loại sai lớp. [ĐÁP ÁN ĐÚNG] ***
+c. Tất cả các mẫu nằm đúng phía bên ngoài lề.
+d. Tất cả các mẫu có tọa độ bằng 0.
+
+Câu 25: Trong hồi quy tuyến tính, ta tìm hàm $f(x; w) = w_0 + w_1x_1 + \dots + w_nx_n$ từ không gian hàm $F$, với $w \in W$ (không gian tham số). Mối quan hệ giữa $F$ và $W$ là: (Select one)
+a. $F$ và $W$ là hai không gian trùng nhau.
+*** b. $F$ và $W$ không giao nhau vì chứa các đối tượng toán học thuộc bản chất khác nhau. [ĐÁP ÁN ĐÚNG] ***
+c. $F$ là tập con của $W$.
+d. $F$ và $W$ luôn giao nhau tại điểm gốc.
+
+Câu 26: Mô hình hồi quy $f(x) = w_0 + w_1x_1 + \dots + w_nx_n$ thuộc lớp mô hình nào? (Select one)
+*** a. Mô hình tuyến tính [ĐÁP ÁN ĐÚNG] ***
+b. Mô hình phi tuyến
+c. Mô hình phi tham số
+d. Mô hình đồ thị vô hướng
+
+Câu 27: Định nghĩa đại lượng "Mode" trong thống kê mô tả dữ liệu là: (Select one)
+*** a. Giá trị xuất hiện với tần suất nhiều nhất trong tập dữ liệu. [ĐÁP ÁN ĐÚNG] ***
+b. Giá trị trung bình cộng của các điểm dữ liệu.
+c. Giá trị trung vị nằm ở giữa dãy số đã sắp xếp.
+d. Khoảng biến thiên giữa giá trị lớn nhất và nhỏ nhất.
+
+Câu 28: Khi huấn luyện mạng nơ-ron sâu, nếu thấy lỗi huấn luyện giảm liên tục nhưng lỗi trên tập dữ liệu mới (test error) tăng cao bất thường, giải pháp nào sau đây giúp khắc phục? (Select one or more)
+*** a. Thu thập thêm dữ liệu huấn luyện lớn hơn. [ĐÁP ÁN ĐÚNG] ***
+*** b. Bổ sung thêm thành phần hiệu chỉnh (regularization) vào hàm mục tiêu và thử nghiệm tốc độ học thích hợp. [ĐÁP ÁN ĐÚNG] ***
+c. Tăng thêm nhiều tầng ẩn và nhiều nơ-ron hơn mà không thêm dữ liệu.
+d. Đặt tất cả các trọng số ban đầu bằng 0.
+
+Câu 29: Trong phương pháp Hồi quy Ridge với hàm mục tiêu $\sum_{i=1}^M (y_i - A_i w)^2 + \lambda \|w\|_2^2$, điều gì xảy ra khi $\lambda \to +\infty$ và khi $\lambda \to 0$? (Select one or more)
+*** a. Khi $\lambda \to +\infty$, mô hình có xu hướng bị kém khớp (Underfitting). [ĐÁP ÁN ĐÚNG] ***
+*** b. Khi $\lambda \to 0$, mô hình có xu hướng bị quá khớp (Overfitting). [ĐÁP ÁN ĐÚNG] ***
+c. Khi $\lambda \to +\infty$, mô hình bị quá khớp nặng.
+d. Tham số $\lambda$ không ảnh hưởng đến độ phức tạp của mô hình.
+
+Câu 30: Ưu điểm của phương pháp Lấy mẫu phân tầng (Stratified Sampling) so với phương pháp chia Hold-out ngẫu nhiên là gì? (Select one)
+a. Tăng tốc độ tính toán gấp đôi.
+*** b. Giữ nguyên tỷ lệ phân bố giữa các lớp trong cả tập huấn luyện và tập kiểm thử, tránh ảnh hưởng xấu của sự mất cân bằng lớp. [ĐÁP ÁN ĐÚNG] ***
+c. Tự động sửa các giá trị dữ liệu bị khuyết.
+d. Loại bỏ hoàn toàn các điểm dữ liệu ngoại lai.
+
+Câu 31: Xét tập dữ liệu $2D$ sau đây ($c_1, c_2$ là các nhãn lớp):
+x1 | x2 | Class
+-1 | 1 | $c_2$
+0 | 1 | $c_1$
+0 | 2 | $c_2$
+1 | -1 | $c_2$
+1 | 0 | $c_1$
+1 | 2 | $c_1$
+2 | 2 | $c_2$
+2 | 3 | $c_1$
+
+Áp dụng thuật toán $k$-NN với khoảng cách Euclidean và $k = 7$, nhãn dự đoán cho điểm mới $Z(1, 1)$ là: (Select one)
+*** a. $c_1$ [ĐÁP ÁN ĐÚNG] ***
+b. $c_2$
+c. Không xác định
+d. Cả $c_1$ và $c_2$ có khoảng cách bằng nhau
+
+Câu 32: Thuật toán $k$-NN có đặc điểm gì về chi phí tính toán trong hai giai đoạn Huấn luyện (Training) và Dự đoán (Prediction)? (Select one)
+*** a. Không tốn chi phí xây dựng mô hình ở giai đoạn huấn luyện, nhưng tốn nhiều chi phí tính toán ở giai đoạn dự đoán. [ĐÁP ÁN ĐÚNG] ***
+b. Tốn rất nhiều chi phí ở giai đoạn huấn luyện, dự đoán không tốn chi phí.
+c. Chi phí tính toán ở hai giai đoạn hoàn toàn bằng nhau.
+d. Không tốn chi phí tính toán ở cả hai giai đoạn.
+
+Câu 33: Phát biểu nào sau đây là SAI về phương pháp Cực đại hóa xác suất hậu nghiệm (MAP)? (Select one or more)
+*** a. MAP không cần biết bất kỳ tri thức tiên nghiệm nào về tham số của mô hình. [ĐÁP ÁN ĐÚNG] ***
+*** b. MAP ước lượng phân bố hậu nghiệm đầy đủ thay vì chỉ tìm điểm tham số cực đại. [ĐÁP ÁN ĐÚNG] ***
+c. MAP cần tri thức về phân bố tiên nghiệm $P(\theta)$.
+d. MAP có thể được dùng để học tham số mô hình từ dữ liệu.
+
+Câu 34: Giả sử một cơ sở dữ liệu siêu thị chứa thông tin tên mặt hàng và giá tiền của từng mặt hàng. Thông tin giá tiền có làm thay đổi kết quả tập mục thường xuyên của thuật toán Apriori tiêu chuẩn không? (Select one)
+a. Có, làm thay đổi hoàn toàn tập ứng viên $C_k$.
+*** b. Không, thuật toán Apriori tiêu chuẩn chỉ tính toán dựa trên tần suất xuất hiện của các tập mục trong giao dịch. [ĐÁP ÁN ĐÚNG] ***
+
+Câu 35: Tại sao bước tìm tập mục thường xuyên kích thước 2 ($2$-itemsets) trong thuật toán Apriori thường yêu cầu nhiều tài nguyên nhất? (Select one)
+a. Vì bước này luôn yêu cầu số lần duyệt dữ liệu nhiều nhất.
+*** b. Vì với xác suất cao, số lượng tập ứng viên $C_2$ sinh ra từ $F_1$ là lớn nhất, đòi hỏi bộ nhớ lớn nhất để lưu trữ và đếm tần suất. [ĐÁP ÁN ĐÚNG] ***
+c. Vì thuộc tính Apriori không thể áp dụng cho các tập mục kích thước 2.
+d. Vì độ hỗ trợ $minsup$ tự động tăng lên ở bước này.
+
+Câu 36: Hàm đánh giá Information Gain trong cây quyết định ID3 có xu hướng ưu tiên các thuộc tính nào? (Select one)
+a. Các thuộc tính có ít giá trị rời rạc.
+*** b. Các thuộc tính có nhiều giá trị, giúp làm giảm nhiều nhất độ hỗn tạp (Entropy) của tập dữ liệu khi phân chia. [ĐÁP ÁN ĐÚNG] ***
+c. Các thuộc tính có giá trị liên tục kiểu số thực.
+d. Các thuộc tính có tỉ lệ dữ liệu khuyết cao.
+
+Câu 37: Quá trình Rời rạc hóa dữ liệu (Data Discretization) được hiểu là: (Select one)
+*** a. Chuyển đổi dữ liệu từ dạng thuộc tính liên tục (số thực) sang dạng thuộc tính rời rạc (các khoảng/khoảng giá trị). [ĐÁP ÁN ĐÚNG] ***
+b. Chuyển đổi dữ liệu từ định danh sang số thực liên tục.
+c. Xóa bỏ các tập mục không đạt ngưỡng $minsup$.
+d. Chuẩn hóa dữ liệu về khoảng $[0, 1]$.
+
+Câu 38: Mạng Nơ-ron Nhân tạo (ANN) có thể biểu diễn một hàm phi tuyến theo yếu tố nào? (Select one)
+a. Chỉ theo bộ trọng số $w$.
+*** b. Theo tín hiệu đầu vào $x$. [ĐÁP ÁN ĐÚNG] ***
+c. Theo hằng số phạt $C$.
+d. Theo số lượng giao dịch $M$.
+
+Câu 39: Trong phân tích luật kết hợp $X \rightarrow Y$, chỉ số Độ tin cậy ($Confidence$) được tính theo công thức xác suất nào? (Select one)
+a. $Pr(X)$
+*** b. $Pr(Y|X) = \frac{Support(X \cup Y)}{Support(X)}$ [ĐÁP ÁN ĐÚNG] ***
+c. $Pr(X, Y) = \frac{Support(X \cup Y)}{|T|}$
+d. $Pr(X|Y)$
+
+Câu 40: Cho tập dữ liệu phân loại khách hàng mua máy tính (*Buy a computer*):
+Age | Income | Buy a computer
+Young | Low | No
+Young | High | Yes
+Medium | Low | Yes
+Old | Low | No
+Old | High | Yes
+Old | High | Yes
+Medium | High | Yes
+Young | Low | No
+Young | High | Yes
+Old | Low | No
+
+Thuộc tính nào được chọn làm nút gốc khi áp dụng thuật toán ID3? (Select one)
+*** a. Income [ĐÁP ÁN ĐÚNG] ***
+b. Age

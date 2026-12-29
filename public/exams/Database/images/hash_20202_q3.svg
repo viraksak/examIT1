@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="840" height="504" role="img" aria-label="Sơ đồ tổ chức tệp băm với 5 bucket từ 0 đến 4">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2C4268"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="700" height="420" rx="12" fill="#FFFFFF"/>
+
+  <!-- Input column box: 12, 10, 17, 18 -->
+  <rect x="34" y="24" width="76" height="114" fill="#F4F1E8" stroke="#2C4268" stroke-width="2" rx="3"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">
+    <text x="72" y="42">12</text>
+    <text x="72" y="68">10</text>
+    <text x="72" y="94">17</text>
+    <text x="72" y="120">18</text>
+  </g>
+  <text x="72" y="162" font-family="Georgia, serif" font-size="22" font-style="italic" font-weight="600" fill="#1D4ED8" text-anchor="middle">x</text>
+
+  <!-- Store & hash boxes -->
+  <rect x="166" y="68" width="124" height="38" fill="#F4F1E8" stroke="#2C4268" stroke-width="2" rx="3"/>
+  <text x="228" y="87" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#1E293B" text-anchor="middle" dominant-baseline="central">Store</text>
+
+  <rect x="346" y="68" width="124" height="38" fill="#F4F1E8" stroke="#2C4268" stroke-width="2" rx="3"/>
+  <text x="408" y="87" font-family="Georgia, serif" font-size="19" font-weight="700" fill="#1E293B" text-anchor="middle" dominant-baseline="central">hash</text>
+
+  <!-- Horizontal arrows between input, Store, hash -->
+  <line x1="110" y1="87" x2="162" y2="87" stroke="#2C4268" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="290" y1="87" x2="342" y2="87" stroke="#2C4268" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Distribution bus from hash to 5 buckets -->
+  <line x1="408" y1="106" x2="408" y2="128" stroke="#2C4268" stroke-width="2"/>
+  <line x1="220" y1="128" x2="596" y2="128" stroke="#2C4268" stroke-width="2"/>
+  <line x1="220" y1="128" x2="220" y2="152" stroke="#2C4268" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="314" y1="128" x2="314" y2="152" stroke="#2C4268" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="408" y1="128" x2="408" y2="152" stroke="#2C4268" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="502" y1="128" x2="502" y2="152" stroke="#2C4268" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="596" y1="128" x2="596" y2="152" stroke="#2C4268" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Cylinders (Buckets 0 to 4) -->
+  <g stroke="#2C4268" stroke-width="1.8" fill="#E8E4D9">
+    <!-- Bucket 0 -->
+    <path d="M 190 166 L 190 212 A 30 8 0 0 0 250 212 L 250 166 Z"/>
+    <ellipse cx="220" cy="166" rx="30" ry="8" fill="#F6F3EC"/>
+    <!-- Bucket 1 -->
+    <path d="M 284 166 L 284 212 A 30 8 0 0 0 344 212 L 344 166 Z"/>
+    <ellipse cx="314" cy="166" rx="30" ry="8" fill="#F6F3EC"/>
+    <!-- Bucket 2 -->
+    <path d="M 378 166 L 378 212 A 30 8 0 0 0 438 212 L 438 166 Z"/>
+    <ellipse cx="408" cy="166" rx="30" ry="8" fill="#F6F3EC"/>
+    <!-- Bucket 3 -->
+    <path d="M 472 166 L 472 212 A 30 8 0 0 0 532 212 L 532 166 Z"/>
+    <ellipse cx="502" cy="166" rx="30" ry="8" fill="#F6F3EC"/>
+    <!-- Bucket 4 -->
+    <path d="M 566 166 L 566 212 A 30 8 0 0 0 626 212 L 626 166 Z"/>
+    <ellipse cx="596" cy="166" rx="30" ry="8" fill="#F6F3EC"/>
+  </g>
+
+  <!-- Bucket numbers -->
+  <g font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#1E293B" text-anchor="middle" dominant-baseline="central">
+    <text x="220" y="196">0</text>
+    <text x="314" y="196">1</text>
+    <text x="408" y="196">2</text>
+    <text x="502" y="196">3</text>
+    <text x="596" y="196">4</text>
+  </g>
+
+  <!-- Chain arrows -->
+  <g stroke="#2C4268" stroke-width="1.8" marker-end="url(#arrow)">
+    <!-- Bucket 0 -->
+    <line x1="220" y1="220" x2="220" y2="244"/>
+    <!-- Bucket 1 -->
+    <line x1="314" y1="220" x2="314" y2="244"/>
+    <!-- Bucket 2 -->
+    <line x1="408" y1="220" x2="408" y2="244"/>
+    <line x1="408" y1="288" x2="408" y2="306"/>
+    <line x1="408" y1="350" x2="408" y2="368"/>
+    <!-- Bucket 3 -->
+    <line x1="502" y1="220" x2="502" y2="244"/>
+    <line x1="502" y1="288" x2="502" y2="306"/>
+    <!-- Bucket 4 -->
+    <line x1="596" y1="220" x2="596" y2="244"/>
+  </g>
+
+  <!-- Chain value boxes -->
+  <g fill="#F4F1E8" stroke="#2C4268" stroke-width="1.8">
+    <!-- Bucket 0: 10 -->
+    <rect x="194" y="248" width="52" height="40" rx="2"/>
+    <!-- Bucket 1: 1 -->
+    <rect x="288" y="248" width="52" height="40" rx="2"/>
+    <!-- Bucket 2: 2, 12, 17 -->
+    <rect x="382" y="248" width="52" height="40" rx="2"/>
+    <rect x="382" y="310" width="52" height="40" rx="2"/>
+    <rect x="382" y="372" width="52" height="40" rx="2"/>
+    <!-- Bucket 3: 3, 18 -->
+    <rect x="476" y="248" width="52" height="40" rx="2"/>
+    <rect x="476" y="310" width="52" height="40" rx="2"/>
+    <!-- Bucket 4: 4 -->
+    <rect x="570" y="248" width="52" height="40" rx="2"/>
+  </g>
+
+  <!-- Chain values -->
+  <g font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#1E293B" text-anchor="middle" dominant-baseline="central">
+    <text x="220" y="268">10</text>
+    <text x="314" y="268">1</text>
+    <text x="408" y="268">2</text>
+    <text x="408" y="330">12</text>
+    <text x="408" y="392">17</text>
+    <text x="502" y="268">3</text>
+    <text x="502" y="330">18</text>
+    <text x="596" y="268">4</text>
+  </g>
+</svg>

@@ -1,0 +1,239 @@
+Câu 1: Định lý "Không có bữa trưa miễn phí" (No-free-lunch theorem) của Wolpert và Macready (1997) khẳng định điều gì? (Select one)
+a. Luôn tồn tại một thuật toán học máy vượt trội hơn tất cả các thuật toán khác trên mọi miền ứng dụng.
+*** b. Nếu một thuật toán thể hiện tốt trên một lớp bài toán nhất định thì nó phải trả giá bằng việc giảm hiệu năng trên tập tất cả các bài toán còn lại (Không thuật toán nào đánh bại thuật toán khác trên mọi miền). [ĐÁP ÁN ĐÚNG] ***
+c. Mọi thuật toán học máy đều đạt lỗi thực nghiệm bằng 0 nếu tập dữ liệu đủ lớn.
+d. Độ phức tạp tính toán của mọi giải thuật học máy là như nhau.
+
+Câu 2: Dữ liệu hình ảnh 2D/3D, video, tín hiệu âm thanh (spectrograms) và chuỗi DNA được xếp vào loại cấu trúc dữ liệu nào trong bài giảng? (Select one)
+a. Dữ liệu có cấu trúc (relational / table-like)
+*** b. Dữ liệu phi cấu trúc (unstructured data) [ĐÁP ÁN ĐÚNG] ***
+c. Dữ liệu bảng tính rời rạc
+d. Dữ liệu quan hệ CSDL SQL
+
+Câu 3: Nguyên lý định lý No-free-lunch nhắc nhở chúng ta điều gì khi thiết kế một hệ thống học máy? (Select one)
+a. Chỉ cần chọn thuật toán phức tạp nhất để giải quyết mọi bài toán.
+*** b. Không thể có một thuật toán học máy duy nhất luôn đạt hiệu quả tốt nhất trên mọi tập dữ liệu và bài toán khác nhau. [ĐÁP ÁN ĐÚNG] ***
+c. Tất cả các thuật toán phân loại đều cho kết quả giống nhau trên cùng một tập dữ liệu.
+d. Không cần thử nghiệm chọn mô hình vì các mô hình có độ chính xác như nhau.
+
+Câu 4: Khi xem xét các vấn đề trong Học máy, đâu là các yếu tố ảnh hưởng trực tiếp từ Tập các ví dụ học (Training examples)? (Select one or more)
+*** a. Kích thước tập huấn luyện có đủ lớn hay không. [ĐÁP ÁN ĐÚNG] ***
+*** b. Ảnh hưởng của nhiễu (noise) và giá trị bị thiếu (missing values) đến độ chính xác của mô hình. [ĐÁP ÁN ĐÚNG] ***
+c. Tốc độ lan truyền ngược gradient trong mạng nơ-ron.
+d. Việc chọn hàm kích hoạt ReLU hay Sigmoid.
+
+Câu 5: Phát biểu nào sau đây đúng về định nghĩa Học máy (Machine Learning) theo Tom Mitchell (2006)? (Select one)
+*** a. Xây dựng các hệ thống máy tính có khả năng tự động cải thiện hiệu năng thông qua kinh nghiệm (dữ liệu). [ĐÁP ÁN ĐÚNG] ***
+b. Lập trình thủ công các quy tắc lô-gíc cứng để máy tính xử lý dữ liệu.
+c. Tăng tốc độ tính toán phần cứng của máy tính bằng các lệnh tối ưu.
+d. Lưu trữ tất cả dữ liệu vào cơ sở dữ liệu quan hệ mà không cần dự đoán.
+
+Câu 6: Theo sơ đồ quy trình thực hiện hướng sản phẩm (Business understanding -> Data preparation -> Modeling -> Evaluation -> Deployment), bước nào trực tiếp nhận phản hồi từ người dùng sau khi triển khai? (Select one)
+a. Analytic approach
+b. Data collection
+*** c. Feedback [ĐÁP ÁN ĐÚNG] ***
+d. Data requirements
+
+Câu 7: Tác vụ "Gán nhãn cho ảnh" (Image tagging - ví dụ nhận diện ảnh có `birds`, `nest`, `tree`) thuộc loại bài toán phân loại nào? (Select one)
+a. Phân loại nhị phân (Binary classification)
+b. Phân loại nhiều lớp (Multi-class classification)
+*** c. Phân loại đa nhãn (Multi-label classification) [ĐÁP ÁN ĐÚNG] ***
+d. Hồi quy tuyến tính (Linear regression)
+
+Câu 8: Tác vụ Lọc thư rác (Spam filtering) với đầu ra $y \in \{\text{spam}, \text{normal}\}$ thuộc bài toán nào? (Select one)
+*** a. Phân loại nhiều lớp / nhị phân (Multi-class / Binary classification) [ĐÁP ÁN ĐÚNG] ***
+b. Phân loại đa nhãn (Multi-label classification)
+c. Hồi quy phi tuyến
+d. Phân cụm không giám sát
+
+Câu 9: Hiện tượng Quá khớp (Overfitting) xảy ra khi nào? (Select one)
+a. Hàm $h$ học được có độ chính xác thấp trên tập huấn luyện và độ chính xác thấp trên tập thử nghiệm.
+*** b. Hàm $h$ đạt độ chính xác rất cao trên tập huấn luyện nhưng dự đoán kém chính xác trên tập dữ liệu tương lai (unseen test data). [ĐÁP ÁN ĐÚNG] ***
+c. Hàm $h$ đơn giản hơn nhiều so với phân bố dữ liệu thực tế.
+d. Hàm $h$ không thể hội tụ trong quá trình huấn luyện.
+
+Câu 10: Nguyên nhân nào sau đây có thể gây ra hiện tượng Quá khớp (Overfitting)? (Select one or more)
+*** a. Hàm mục tiêu giả thuyết $h$ quá phức tạp. [ĐÁP ÁN ĐÚNG] ***
+*** b. Nhiễu (error/noise) xuất hiện trong tập dữ liệu huấn luyện do quá trình thu thập. [ĐÁP ÁN ĐÚNG] ***
+*** c. Số lượng ví dụ học quá nhỏ, không đại diện cho toàn bộ phân bố của bài toán. [ĐÁP ÁN ĐÚNG] ***
+d. Áp dụng kỹ thuật Regularization phạt độ lớn trọng số.
+
+Câu 11: Đồ thị minh họa lỗi huấn luyện (Training error) và lỗi kiểm thử (Test error) theo độ phức tạp của mô hình thể hiện điều gì ở vùng Overfitting? (Select one)
+a. Training error cao và Test error thấp.
+b. Cả Training error và Test error đều rất cao.
+*** c. Training error tiếp tục giảm xuống rất thấp nhưng Test error lại tăng lên. [ĐÁP ÁN ĐÚNG] ***
+d. Cả Training error và Test error đều giảm về 0.
+
+Câu 12: Mục tiêu chính của kỹ thuật Hiệu chỉnh (Regularization) trong học máy là gì? (Select one)
+a. Tăng số lượng nút của cây quyết định lên tối đa.
+*** b. Hạn chế không gian chứa hàm $f$ để ngăn ngừa quá khớp và nâng cao khả năng tổng quát hóa với dữ liệu tương lai. [ĐÁP ÁN ĐÚNG] ***
+c. Tăng độ phức tạp của mô hình để đạt lỗi huấn luyện bằng 0.
+d. Xóa bỏ hoàn toàn các thuộc tính kiểu số thực.
+
+Câu 13: Trong bài toán Hồi quy tuyến tính, lỗi thực nghiệm $RSS(f)$ (Residual Sum of Squares) được tính bằng công thức nào? (Select one)
+*** a. $RSS(f) = \sum_{i=1}^M (y_i - f(x_i))^2 = \sum_{i=1}^M (y_i - w_0 - w_1 x_{i1} - \dots - w_n x_{in})^2$ [ĐÁP ÁN ĐÚNG] ***
+b. $RSS(f) = \sum_{i=1}^M |y_i - f(x_i)|$
+c. $RSS(f) = \max_i |y_i - f(x_i)|$
+d. $RSS(f) = \sum_{i=1}^M (y_i - f(x_i))^2 + \lambda \|w\|_2^2$
+
+Câu 14: Công thức nghiệm ma trận của phương pháp Bình phương tối thiểu (OLS) để tìm véctơ trọng số $w^*$ là: (Select one)
+a. $w^* = (A A^T)^{-1} A y$
+*** b. $w^* = (A^T A)^{-1} A^T y$ (với giả thuyết $A^T A$ tồn tại nghịch đảo) [ĐÁP ÁN ĐÚNG] ***
+c. $w^* = (A^T A + \lambda I)^{-1} y$
+d. $w^* = A^T (A A^T)^{-1} y$
+
+Câu 15: Nhược điểm chính của phương pháp Bình phương tối thiểu (OLS) là gì? (Select one or more)
+*** a. Không thể tính toán nếu ma trận $A^T A$ bị suy biến (không tồn tại nghịch đảo). [ĐÁP ÁN ĐÚNG] ***
+*** b. Độ phức tạp tính toán lớn do phải nghịch đảo ma trận khi số chiều $n$ lớn. [ĐÁP ÁN ĐÚNG] ***
+*** c. Dễ bị quá khớp (overfitting) vì chỉ tối thiểu lỗi trên tập dữ liệu đang có. [ĐÁP ÁN ĐÚNG] ***
+d. Không thể dùng cho bài toán hồi quy 1 chiều.
+
+Câu 16: Trong Hồi quy Ridge, nghiệm $w^*$ được xác định bằng công thức ma trận nào sau đây? (Select one)
+a. $w^* = (A^T A)^{-1} A^T y$
+*** b. $w^* = (A^T A + \lambda I_{n+1})^{-1} A^T y$ với $\lambda > 0$ [ĐÁP ÁN ĐÚNG] ***
+c. $w^* = (A A^T + \lambda I)^{-1} y$
+d. $w^* = \lambda (A^T A)^{-1} y$
+
+Câu 17: Tại sao Hồi quy Ridge lại khắc phục được nhược điểm của phương pháp Bình phương tối thiểu (OLS)? (Select one)
+*** a. Ma trận $(A^T A + \lambda I_{n+1})$ luôn luôn tồn tại nghịch đảo với $\lambda > 0$, giúp thuật toán luôn hoạt động được và giảm overfitting. [ĐÁP ÁN ĐÚNG] ***
+b. Ridge xóa bỏ hoàn toàn các thuộc tính nhiễu khỏi tập dữ liệu.
+c. Ridge làm giảm thời gian tính toán nghịch đảo ma trận về 0.
+d. Ridge không cần sử dụng dữ liệu huấn luyện.
+
+Câu 18: Sự khác biệt về mặt toán học giữa Hồi quy Ridge và LASSO nằm ở thành phần hiệu chỉnh nào? (Select one)
+a. Ridge dùng chuẩn $L^1$ ($\|w\|_1$), LASSO dùng chuẩn $L^2$ ($\|w\|_2^2$).
+*** b. Ridge dùng chuẩn $L^2$ ($\|w\|_2^2 = \sum w_j^2$), LASSO dùng chuẩn $L^1$ ($\|w\|_1 = \sum |w_j|$). [ĐÁP ÁN ĐÚNG] ***
+c. Ridge dùng hàm mất mát Hinge, LASSO dùng hàm mất mát Entropy.
+d. Cả hai phương pháp đều dùng chuẩn $L^0$.
+
+Câu 19: Trong giải thuật K-means, công thức cập nhật điểm trung tâm (centroid) $m_i$ của cụm $C_i$ là: (Select one)
+*** a. $m_i = \frac{1}{|C_i|} \sum_{x \in C_i} x$ [ĐÁP ÁN ĐÚNG] ***
+b. $m_i = \max_{x \in C_i} x$
+c. $m_i = \min_{x \in C_i} x$
+d. $m_i = \sum_{x \in C_i} x^2$
+
+Câu 20: Độ phức tạp tính toán tại mỗi bước lặp của giải thuật K-means (với $r$ là số mẫu, $k$ là số cụm, $n$ là số chiều) là: (Select one)
+*** a. $O(r \cdot k \cdot n)$ [ĐÁP ÁN ĐÚNG] ***
+b. $O(r^3)$
+c. $O(2^k)$
+d. $O(k!)$
+
+Câu 21: Phương pháp K-means++ cải tiến K-means tiêu chuẩn ở bước nào? (Select one)
+a. Thay đổi hàm khoảng cách Euclidean thành khoảng cách Manhattan.
+*** b. Khởi tạo $k$ tâm cụm ban đầu bằng cách chọn các hạt nhân tiếp theo sao cho càng xa các hạt nhân đã chọn càng tốt. [ĐÁP ÁN ĐÚNG] ***
+c. Tự động loại bỏ các cụm có ít hơn 5 phần tử.
+d. Sử dụng mạng nơ-ron để tìm tâm cụm.
+
+Câu 22: Nhược điểm của K-means khi làm việc với các tập dữ liệu có dạng hình học phức tạp (như hai vòng tròn đồng tâm hoặc dạng xoắn ốc) là gì? (Select one)
+a. K-means không thể hội tụ.
+*** b. K-means (với khoảng cách Euclidean) chỉ phù hợp với các cụm có dạng hình cầu, nên phân cụm không tốt trên cấu trúc phi hình cầu. [ĐÁP ÁN ĐÚNG] ***
+c. K-means yêu cầu phải có nhãn lớp cho trước.
+d. K-means tính toán chậm hơn thuật toán di truyền.
+
+Câu 23: Trong đánh giá hiệu năng bộ phân loại nhị phân, các chỉ số $TP, FP, TN, FN$ được tổng hợp trong ma trận nào? (Select one)
+a. Ma trận nghịch đảo (Inverse matrix)
+*** b. Ma trận nhầm lẫn (Confusion matrix / Contingency table) [ĐÁP ÁN ĐÚNG] ***
+c. Ma trận Covariance
+d. Ma trận Laplacian
+
+Câu 24: Công thức tính $Precision$ và $Recall$ đối với một lớp $c_i$ là: (Select one)
+*** a. $Precision(c_i) = \frac{TP_i}{TP_i + FP_i}$ và $Recall(c_i) = \frac{TP_i}{TP_i + FN_i}$ [ĐÁP ÁN ĐÚNG] ***
+b. $Precision(c_i) = \frac{TP_i}{TP_i + FN_i}$ và $Recall(c_i) = \frac{TP_i}{TP_i + FP_i}$
+c. $Precision(c_i) = \frac{TN_i}{TN_i + FP_i}$ và $Recall(c_i) = \frac{TP_i}{TP_i + TN_i}$
+d. $Precision(c_i) = \frac{TP_i + TN_i}{TP_i + TN_i + FP_i + FN_i}$
+
+Câu 25: Chỉ số $F_1$-score được tính toán dựa trên Precision và Recall theo dạng trung bình nào? (Select one)
+a. Trung bình cộng (Arithmetic mean)
+b. Trung bình nhân (Geometric mean)
+*** c. Trung bình điều hòa (Harmonic mean): $F_1 = \frac{2 \cdot Precision \cdot Recall}{Precision + Recall}$ [ĐÁP ÁN ĐÚNG] ***
+d. Trung bình trọng số tuyến tính
+
+Câu 26: Phương pháp lấy mẫu Bootstrap (Bootstrap sampling) tạo tập huấn luyện $D_{train}$ kích thước $n$ từ tập $D$ kích thước $n$ bằng cách lấy mẫu có lặp lại. Tỷ lệ các mẫu độc nhất từ $D$ xuất hiện trong $D_{train}$ xấp xỉ là bao nhiêu? (Select one)
+a. $50\%$
+*** b. $63.2\%$ (vì $(1 - \frac{1}{n})^n \approx e^{-1} \approx 0.368$ mẫu nằm ở tập kiểm thử) [ĐÁP ÁN ĐÚNG] ***
+c. $99.9\%$
+d. $100\%$
+
+Câu 27: Giá trị Entropy của một tập $S$ gồm các mẫu thuộc 2 lớp sẽ đạt giá trị bằng $1$ khi nào? (Select one)
+a. Tất cả các mẫu trong $S$ đều thuộc về cùng 1 lớp.
+*** b. Số lượng các mẫu thuộc lớp 1 bằng đúng số lượng các mẫu thuộc lớp 2 ($p_1 = p_2 = 0.5$). [ĐÁP ÁN ĐÚNG] ***
+c. Tập $S$ không chứa mẫu nào.
+d. Độ lẫn tạp của tập $S$ bằng 0.
+
+Câu 28: Công thức tính Information Gain $Gain(S, A)$ của thuộc tính $A$ trên tập $S$ là: (Select one)
+*** a. $Gain(S, A) = Entropy(S) - \sum_{v \in Values(A)} \frac{|S_v|}{|S|} Entropy(S_v)$ [ĐÁP ÁN ĐÚNG] ***
+b. $Gain(S, A) = Entropy(S) + \sum_{v \in Values(A)} Entropy(S_v)$
+c. $Gain(S, A) = \frac{Entropy(S)}{SplitInformation(S, A)}$
+d. $Gain(S, A) = \sum_{v \in Values(A)} \frac{|S_v|}{|S|} Entropy(S_v)$
+
+Câu 29: Kỹ thuật tỉa cây Reduced-Error Pruning thực hiện như thế nào? (Select one)
+*** a. Cắt tỉa các nút trên cây phát triển đầy đủ nếu việc cắt tỉa nút đó không làm giảm hiệu năng của cây trên tập kiểm chứng (validation set). [ĐÁP ÁN ĐÚNG] ***
+b. Dừng phát triển cây ngay khi Entropy bằng 0.5.
+c. Xóa bỏ tất cả các nút lá của cây.
+d. Chuyển tất cả các thuộc tính liên tục thành định danh trước khi phát triển cây.
+
+Câu 30: Trong thuật toán Random Forest, mỗi cây quyết định thành phần được xây dựng dựa trên những yếu tố ngẫu nhiên nào? (Select one or more)
+*** a. Lấy mẫu ngẫu nhiên có trùng lặp từ tập dữ liệu huấn luyện (Bagging / Bootstrap sampling). [ĐÁP ÁN ĐÚNG] ***
+*** b. Chọn ngẫu nhiên một tập con các thuộc tính tại mỗi nút để tìm thuộc tính phân nhánh tốt nhất. [ĐÁP ÁN ĐÚNG] ***
+c. Khởi tạo ngẫu nhiên các trọng số liên kết giống mạng nơ-ron.
+d. Chọn ngẫu nhiên hàm kích hoạt cho các nút lá.
+
+Câu 31: Phương pháp Naïve Bayes đưa ra giả thuyết đơn giản hóa quan trọng nào về các thuộc tính $x_1, x_2, \dots, x_n$? (Select one)
+a. Tất cả các thuộc tính có cùng khoảng giá trị $[0, 1]$.
+*** b. Các thuộc tính hoàn toàn độc lập với nhau khi biết trước nhãn lớp $c$ ($P(x|c) = \prod_{k=1}^V P(x_k|c)$). [ĐÁP ÁN ĐÚNG] ***
+c. Tất cả các thuộc tính đều tuân theo phân phối chuẩn Gaussian với phương sai bằng 1.
+d. Các thuộc tính có quan hệ tuyến tính chặt chẽ với nhau.
+
+Câu 32: Hàm kích hoạt Sigmoid (Logistic function) có công thức toán học là: (Select one)
+*** a. $Out(Net) = \frac{1}{1 + e^{-\alpha(Net + \theta)}}$ [ĐÁP ÁN ĐÚNG] ***
+b. $Out(Net) = \max(0, Net)$
+c. $Out(Net) = \tanh(Net)$
+d. $Out(Net) = \text{sign}(Net)$
+
+Câu 33: Đạo hàm của hàm Sigmoid $y = \sigma(x)$ có tính chất đặc biệt nào thuận lợi cho việc tính toán lan truyền ngược? (Select one)
+a. Đạo hàm của nó luôn bằng 1.
+*** b. Đạo hàm có thể biểu diễn qua chính giá trị hàm Sigmoid: $\sigma'(x) = \sigma(x)(1 - \sigma(x))$. [ĐÁP ÁN ĐÚNG] ***
+c. Đạo hàm bằng 0 tại mọi điểm $x > 0$.
+d. Đạo hàm không tồn tại tại $x = 0$.
+
+Câu 34: Một Mạng nơ-ron lan truyền tiến nhiều tầng (Multi-layer Feedforward Neural Network) sử dụng các hàm kích hoạt phi tuyến có khả năng xấp xỉ các hàm nào? (Select one or more)
+*** a. Bất kỳ hàm nhị phân (Boolean function) nào sử dụng 1 tầng ẩn. [ĐÁP ÁN ĐÚNG] ***
+*** b. Bất kỳ hàm liên tục bị giới hạn (bounded continuous function) nào sử dụng 1 tầng ẩn. [ĐÁP ÁN ĐÚNG] ***
+c. Chỉ các hàm số tuyến tính đơn giản.
+d. Không xấp xỉ được các hàm phi tuyến phức tạp.
+
+Câu 35: Kỹ thuật "Momentum" trong huấn luyện mạng nơ-ron (với công thức $\Delta w^{(t)} = -\eta \nabla E^{(t)} + \alpha \Delta w^{(t-1)}$) có tác dụng gì? (Select one)
+a. Tăng số lượng nơ-ron ở tầng ẩn.
+*** b. Giúp giảm dao động và tăng tốc độ hội tụ của giải thuật Gradient Descent. [ĐÁP ÁN ĐÚNG] ***
+c. Tự động tỉa bỏ các nơ-ron không hoạt động.
+d. Chuyển bài toán mạng nơ-ron thành bài toán cây quyết định.
+
+Câu 36: Khoảng cách lề (margin) giữa hai siêu phẳng song song $H_+: \langle w \cdot x \rangle + b = 1$ và $H_-: \langle w \cdot x \rangle + b = -1$ trong Hard-margin SVM được tính bằng: (Select one)
+a. $\frac{1}{\|w\|}$
+*** b. $\frac{2}{\|w\|}$ [ĐÁP ÁN ĐÚNG] ***
+c. $\|w\|^2$
+d. $2 \|w\|$
+
+Câu 37: Hàm mục tiêu tối ưu trong Hard-margin SVM tương đương với việc cực tiểu hóa biểu thức nào? (Select one)
+*** a. $\frac{1}{2} \|w\|^2 = \frac{1}{2} \langle w \cdot w \rangle$ với ràng buộc $y_i(\langle w \cdot x_i \rangle + b) \ge 1, \forall i$ [ĐÁP ÁN ĐÚNG] ***
+b. $\sum_{i=1}^r \xi_i$
+c. $\frac{1}{2} \|w\|_1$
+d. $\max_i (\langle w \cdot x_i \rangle + b)$
+
+Câu 38: Trong bài toán khai phá luật kết hợp $X \rightarrow Y$, tính chất Apriori khẳng định rằng: (Select one)
+*** a. Mọi tập con của một tập mục thường xuyên đều là tập mục thường xuyên. [ĐÁP ÁN ĐÚNG] ***
+b. Mọi tập cha của một tập mục thường xuyên đều là tập mục thường xuyên.
+c. Độ tin cậy của luật luôn lớn hơn độ hỗ trợ.
+d. Tập ứng viên $C_k$ luôn có kích thước nhỏ hơn tập $F_k$.
+
+Câu 39: Nếu tập $A = \{1, 2\}$ không phải là tập mục thường xuyên ($support(A) < minsup$), thì tập $B = \{1, 2, 3\}$ có thể là tập mục thường xuyên hay không? (Select one)
+a. Có thể, nếu item 3 xuất hiện rất nhiều lần.
+*** b. Không thể, vì theo tính chất Apriori, tập cha của một tập không thường xuyên chắc chắn không phải là tập thường xuyên. [ĐÁP ÁN ĐÚNG] ***
+c. Luôn luôn là tập thường xuyên.
+d. Phụ thuộc vào giá trị $minconf$.
+
+Câu 40: Thuật toán khai phá luật kết hợp Apriori gồm 2 bước chính là: (Select one)
+*** a. Bước 1: Tìm tất cả các tập mục thường xuyên (đạt ngưỡng $minsup$); Bước 2: Sinh các luật kết hợp mạnh (đạt ngưỡng $minconf$) từ các tập mục thường xuyên đó. [ĐÁP ÁN ĐÚNG] ***
+b. Bước 1: Phân cụm dữ liệu K-means; Bước 2: Huấn luyện mạng nơ-ron lan truyền ngược.
+c. Bước 1: Chuẩn hóa dữ liệu; Bước 2: Tìm các điểm ngoại lai (outliers).
+d. Bước 1: Xây dựng cây quyết định ID3; Bước 2: Cắt tỉa các luật.
