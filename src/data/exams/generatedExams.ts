@@ -872,12 +872,12 @@ export const GENERATED_EXAMS: Exam[] = [
         "examId": "exam_machine_learning_on_tap4_2026_1",
         "fileName": "on tap4 2026.1.txt",
         "mimeType": "text/plain",
-        "fileSize": 16048,
+        "fileSize": 15888,
         "pageCount": 1,
         "isScanned": false,
         "ocrApplied": false,
         "storageUrl": "/exams/Machine%20Learning/on%20tap4%202026.1.txt",
-        "uploadedAt": "2026-12-30T15:01:06.073Z"
+        "uploadedAt": "2026-12-30T15:17:53.274Z"
       }
     ],
     "pages": [
@@ -885,11 +885,11 @@ export const GENERATED_EXAMS: Exam[] = [
         "id": "doc_machine_learning_on_tap4_2026_1_p1",
         "documentId": "doc_machine_learning_on_tap4_2026_1",
         "pageNumber": 1,
-        "extractedText": "# Single Choice\n\nCâu 1: Định nghĩa về một bài toán Học máy theo bộ ba $(T, P, E)$ là gì? (Select one)\n\n*** a. Một máy tính có khả năng học nếu nó tự cải thiện tiêu chí đánh giá hiệu năng P cho một công việc T cụ thể, dựa vào kinh nghiệm E của nó. [ĐÁP ÁN ĐÚNG] ***\n\nb. Một máy tính có khả năng tính toán nhanh hơn nhờ tối ưu hóa phần cứng E.\n\nc. Một máy tính dự đoán kết quả T mà không cần đến dữ liệu kinh nghiệm E.\n\nd. Một thuật toán phân cụm dữ liệu tự động thay đổi số lượng cụm K.\n\n\n\n# Fill in the blank\n\nCâu 2: Cho tập dữ liệu 1D gồm các điểm: $x_1 = 2, x_2 = 4, x_3 = 6, x_4 = 8$. Giá trị trung bình $\\mu$ (mean) của tập dữ liệu này bằng bao nhiêu? (Fill in the blank)\n\nFill: 5 | 5.0\n\n\n\n# Single Choice\n\nCâu 3: Trong thuật toán K-means, nếu khoảng cách Euclidean từ mẫu $x(2, 3)$ đến hai tâm cụm $m_1(0, 0)$ và $m_2(4, 5)$ lần lượt được tính toán, điểm $x$ sẽ được gán vào cụm nào? (Select one)\n\na. Cụm 1 (tâm $m_1$)\n\n*** b. Cụm 2 (tâm $m_2$) [ĐÁP ÁN ĐÚNG] ***\n\nc. Cả hai cụm cùng lúc\n\nd. Không gán vào cụm nào vì là outlier\n\nGiải thích: $d(x, m_1) = \\sqrt{(2-0)^2 + (3-0)^2} = \\sqrt{13} \\approx 3.61$, trong khi $d(x, m_2) = \\sqrt{(2-4)^2 + (3-5)^2} = \\sqrt{8} \\approx 2.83$. Vì $d(x, m_2) < d(x, m_1)$ nên $x$ được gán vào Cụm 2.\n\n\n\n# Fill in the blank\n\nCâu 4: Khoảng cách Manhattan giữa hai điểm $A(1, 5)$ và $B(4, 1)$ trong không gian 2D bằng bao nhiêu? (Fill in the blank)\n\nFill: 7 | 7.0\n\n\n\n# Multiple Choice\n\nCâu 5: Những thuộc tính nào sau đây phù hợp để áp dụng hàm khoảng cách Hamming? (Select one or more)\n\n*** a. Các thuộc tính kiểu nhị phân (Binary attributes: 0 hoặc 1) [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Các thuộc tính kiểu chuỗi ký tự hoặc định danh (Categorical attributes) [ĐÁP ÁN ĐÚNG] ***\n\nc. Các thuộc tính số thực liên tục có biên độ rộng\n\nd. Ma trận hệ số hồi quy trong Ridge Regression\n\n\n\n# Single Choice\n\nCâu 6: Hàm mất mát $L_1$-norm trong LASSO Regression có tác dụng gì đối với các trọng số $w$? (Select one)\n\na. Giữ nguyên tất cả các trọng số khác 0\n\n*** b. Ép nhiều trọng số $w_j = 0$, giúp lựa chọn thuộc tính và làm thưa mô hình [ĐÁP ÁN ĐÚNG] ***\n\nc. Làm tăng số lượng thuộc tính lên gấp đôi\n\nd. Giảm thời gian tính toán về 0\n\n\n\n# Fill in the blank\n\nCâu 7: Cho một mô hình phân loại với bảng kết quả: $TP = 80, FP = 20, FN = 10, TN = 890$. Giá trị Precision cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân, ví dụ 0.8) (Fill in the blank)\n\nFill: 0.8 | 0.80\n\n\n\n# Fill in the blank\n\nCâu 8: Cho cùng bảng kết quả ở Câu 7 ($TP = 80, FP = 20, FN = 10, TN = 890$). Giá trị Recall cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân làm tròn 3 chữ số, ví dụ 0.889) (Fill in the blank)\n\nFill: 0.889 | 0.888\n\n\n\n# Single Choice\n\nCâu 9: Trong cây quyết định ID3, nếu một tập $S$ chứa 10 mẫu trong đó cả 10 mẫu đều thuộc cùng nhãn lớp `Yes`, giá trị Entropy $Entropy(S)$ bằng bao nhiêu? (Select one)\n\n*** a. 0 [ĐÁP ÁN ĐÚNG] ***\n\nb. 1\n\nc. 0.5\n\nd. Log2(10)\n\n\n\n# Fill in the blank\n\nCâu 10: Xét tập $S$ gồm 5 mẫu lớp `Yes` và 5 mẫu lớp `No`. Giá trị $Entropy(S)$ bằng bao nhiêu? (Fill in the blank)\n\nFill: 1 | 1.0\n\n\n\n# Multiple Choice\n\nCâu 11: Những phương pháp nào sau đây giúp hạn chế hiện tượng Quá khớp (Overfitting) trong Cây quyết định? (Select one or more)\n\n*** a. Dừng sớm quá trình phát triển cây (Early stopping) [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Cắt tỉa cây sau khi phát triển đầy đủ (Post-pruning / Reduced-Error Pruning) [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Chuyển cây thành tập các luật và tiến hành cắt tỉa các luật (Rule post-pruning) [ĐÁP ÁN ĐÚNG] ***\n\nd. Tăng độ sâu của cây lên tối đa mà không kiểm tra validation set\n\n\n\n# Single Choice\n\nCâu 12: Kỹ thuật Bagging trong Rừng ngẫu nhiên (Random Forest) tạo tập dữ liệu huấn luyện cho mỗi cây bằng cách nào? (Select one)\n\na. Chia đều tập dữ liệu gốc thành các phần không giao nhau.\n\n*** b. Lấy mẫu ngẫu nhiên có lặp lại (Bootstrap sampling) từ tập dữ liệu gốc. [ĐÁP ÁN ĐÚNG] ***\n\nc. Lọc bỏ toàn bộ các mẫu có giá trị khuyết.\n\nd. Sử dụng thuật toán phân cụm K-means để nhóm dữ liệu.\n\n\n\n# Fill in the blank\n\nCâu 13: Cho ma trận dữ liệu $A$ có kích thước $M \\times (n+1)$. Trong phương pháp OLS, ma trận $A^T A$ sẽ có kích thước là bao nhiêu? (Nhập dưới dạng $a \\times b$, ví dụ $(n+1) \\times (n+1)$ hoặc $k \\times k$ với $k=n+1$) (Fill in the blank)\n\nFill: (n+1)x(n+1) | (n+1) x (n+1)\n\n\n\n# Single Choice\n\nCâu 14: Trong giải thuật Perceptron nhị phân, nếu một mẫu $x$ có nhãn thực tế $d = 1$ nhưng Perceptron dự đoán $Out = -1$, quy tắc cập nhật trọng số $w$ sẽ làm cho giá trị $Net(w, x)$ thay đổi như thế nào? (Select one)\n\n*** a. Tăng giá trị $Net(w, x)$ lên [ĐÁP ÁN ĐÚNG] ***\n\nb. Giảm giá trị $Net(w, x)$ đi\n\nc. Giữ nguyên giá trị $Net(w, x)$\n\nd. Đặt $Net(w, x) = 0$\n\n\n\n# Single Choice\n\nCâu 15: Điều kiện hội tụ của thuật toán Perceptron học theo quy tắc Delta/Perceptron rule là gì? (Select one)\n\na. Tập dữ liệu có số chiều lớn hơn 100.\n\n*** b. Tập dữ liệu huấn luyện phải phân tách tuyến tính (Linearly separable) và tốc độ học $\\eta$ đủ nhỏ. [ĐÁP ÁN ĐÚNG] ***\n\nc. Tất cả các trọng số ban đầu được đặt bằng 0.\n\nd. Hàm kích hoạt phải là hàm ReLU.\n\n\n\n# Fill in the blank\n\nCâu 16: Trong mạng nơ-ron, hàm kích hoạt Sigmoid có công thức $\\sigma(z) = \\frac{1}{1 + e^{-z}}$. Nếu $z = 0$, giá trị đầu ra $\\sigma(0)$ bằng bao nhiêu? (Fill in the blank)\n\nFill: 0.5\n\n\n\n# Single Choice\n\nCâu 17: Tại sao hàm kích hoạt ReLU lại được ưa chuộng hơn Sigmoid trong các tầng ẩn của Mạng Nơ-ron sâu (Deep Neural Networks)? (Select one)\n\n*** a. Giúp tránh hiện tượng triệt tiêu gradient (vanishing gradient) và tính toán đạo hàm rất nhanh. [ĐÁP ÁN ĐÚNG] ***\n\nb. Giới hạn giá trị đầu ra luôn nằm trong khoảng $(-1, 1)$.\n\nc. Giúp mô hình luôn hội tụ về nghiệm tối ưu toàn cục.\n\nd. Có đạo hàm bằng 0 tại tất cả các điểm trên trục số.\n\n\n\n# Multiple Choice\n\nCâu 18: Những điều kiện Karush-Kuhn-Tucker (KKT) nào sau đây đóng vai trò quyết định trong việc xác định các Vector hỗ trợ (Support Vectors) của SVM? (Select one or more)\n\n*** a. Ràng buộc bất đẳng thức $y_i(\\langle w \\cdot x_i \\rangle + b) - 1 + \\xi_i \\ge 0$ [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Ràng buộc bổ sung $\\alpha_i [y_i(\\langle w \\cdot x_i \\rangle + b) - 1 + \\xi_i] = 0$ [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Ràng buộc $\\alpha_i \\ge 0$ [ĐÁP ÁN ĐÚNG] ***\n\nd. Ràng buộc $\\alpha_i = \\infty$\n\n\n\n# Fill in the blank\n\nCâu 19: Trong Hard-margin SVM, nếu khoảng cách lề $margin = 0.4$, độ dài $\\|w\\|$ của vector trọng số bằng bao nhiêu? (Fill in the blank)\n\nFill: 5 | 5.0\n\n\n\n# Single Choice\n\nCâu 20: Kỹ thuật Kernel Trick trong SVM cho phép thay thế tích vô hướng $\\langle \\phi(x_i) \\cdot \\phi(x_j) \\rangle$ bằng hàm nhân $K(x_i, x_j)$. Lợi ích lớn nhất của kỹ thuật này là gì? (Select one)\n\na. Giảm số lượng lớp cần phân loại từ 10 xuống 2.\n\n*** b. Tránh việc tính toán trực tiếp tọa độ của $\\phi(x)$ trong không gian đặc trưng số chiều rất lớn (hoặc vô hạn chiều). [ĐÁP ÁN ĐÚNG] ***\n\nc. Tự động tìm giá trị $C$ tối ưu.\n\nd. Chuyển bài toán tối ưu lồi thành bài toán phân cụm.\n\n\n\n# Single Choice\n\nCâu 21: Hàm nhân Gaussian RBF (Radial Basis Function) có công thức là: (Select one)\n\n*** a. $K(x, z) = \\exp\\left(-\\frac{\\|x - z\\|^2}{2\\sigma^2}\\right)$ [ĐÁP ÁN ĐÚNG] ***\n\nb. $K(x, z) = (\\langle x \\cdot z \\rangle + \\theta)^d$\n\nc. $K(x, z) = \\tanh(\\beta \\langle x \\cdot z \\rangle - \\lambda)$\n\nd. $K(x, z) = \\|x - z\\|_1$\n\n\n\n# Fill in the blank\n\nCâu 22: Trong bài toán khai phá luật kết hợp $X \\rightarrow Y$, CSDL có 200 giao dịch. Nếu tập $X \\cup Y$ xuất hiện trong 40 giao dịch, độ hỗ trợ $Support(X \\rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill in the blank)\n\nFill: 20 | 20%\n\n\n\n# Fill in the blank\n\nCâu 23: Cho luật $X \\rightarrow Y$. Biết $Support(X \\cup Y) = 20\\%$ và $Support(X) = 25\\%$. Độ tin cậy $Confidence(X \\rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill in the blank)\n\nFill: 80 | 80%\n\n\n\n# Single Choice\n\nCâu 24: Thuật toán Apriori sử dụng nguyên lý xén bớt (Pruning) nào sau đây? (Select one)\n\n*** a. Nếu một tập mục không đạt ngưỡng $minsup$, tất cả các tập cha của nó cũng chắc chắn không đạt $minsup$ và bị loại bỏ. [ĐÁP ÁN ĐÚNG] ***\n\nb. Nếu một tập mục không đạt ngưỡng $minsup$, các tập con của nó sẽ bị loại bỏ.\n\nc. Loại bỏ tất cả các luật có độ tin cậy $conf = 100\\%$.\n\nd. Loại bỏ các giao dịch có độ dài lớn hơn 10.\n\n\n\n# Multiple Choice\n\nCâu 25: Những tiêu chí nào sau đây thường được dùng để đánh giá hiệu năng của một hệ thống Học máy? (Select one or more)\n\n*** a. Độ chính xác (Accuracy / Precision / Recall / F1) [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Tính hiệu quả (Thời gian tính toán và bộ nhớ) [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Khả năng xử lý nhiễu (Robustness) và khả năng mở rộng (Scalability) [ĐÁP ÁN ĐÚNG] ***\n\n*** d. Khả năng diễn giải (Interpretability) [ĐÁP ÁN ĐÚNG] ***\n\n\n\n# Fill in the blank\n\nCâu 26: Cho 2 điểm $A(2, 3)$ và $B(5, 7)$. Khoảng cách Manhattan $d(A, B) = |2-5| + |3-7|$ bằng bao nhiêu? (Fill in the blank)\n\nFill: 7 | 7.0\n\n\n\n# Single Choice\n\nCâu 27: Phương pháp đánh giá Leave-One-Out Cross-Validation (LOOCV) đối với tập dữ liệu gồm $N$ mẫu sẽ thực hiện bao nhiêu lần lặp (folds)? (Select one)\n\na. 5 lần\n\nb. 10 lần\n\n*** c. $N$ lần [ĐÁP ÁN ĐÚNG] ***\n\nd. 1 lần\n\n\n\n# Single Choice\n\nCâu 28: Kỹ thuật lặp trong thuật toán EM (Expectation-Maximization) gồm 2 bước: (Select one)\n\n*** a. Bước E: Tính kỳ vọng của hàm log-likelihood theo biến ẩn; Bước M: Cực đại hóa kỳ vọng đó để cập nhật tham số. [ĐÁP ÁN ĐÚNG] ***\n\nb. Bước E: Phân cụm K-means; Bước M: Tỉa cây quyết định.\n\nc. Bước E: Tính khoảng cách Euclidean; Bước M: Tính trọng số OLS.\n\nd. Bước E: Khởi tạo trọng số ngẫu nhiên; Bước M: Lan truyền ngược gradient.\n\n\n\n# Fill in the blank\n\nCâu 29: Nếu một bộ phân loại dự đoán đúng 90 mẫu trong tổng số 100 mẫu kiểm thử, độ chính xác Accuracy của bộ phân loại này bằng bao nhiêu (biểu diễn dạng số thập phân)? (Fill in the blank)\n\nFill: 0.9 | 0.90\n\n\n\n# Single Choice\n\nCâu 30: Phương pháp k-NN xử lý trọng số của các láng giềng dựa trên khoảng cách như thế nào để các láng giềng gần hơn có ảnh hưởng lớn hơn? (Select one)\n\n*** a. Gán trọng số $v(x, z)$ tỷ lệ nghịch với khoảng cách $d(x, z)$, ví dụ $v(x, z) = \\frac{1}{\\alpha + d(x, z)}$ [ĐÁP ÁN ĐÚNG] ***\n\nb. Gán trọng số tỷ lệ thuận với khoảng cách $d(x, z)$\n\nc. Gán trọng số bằng 0 cho tất cả láng giềng gần nhất\n\nd. Nhân khoảng cách với số lượng thuộc tính\n\n\n\n# Multiple Choice\n\nCâu 31: Những thành phần nào sau đây bắt buộc phải có trong kiến trúc Mạng Nơ-ron Lan truyền tiến (Feedforward Neural Network)? (Select one or more)\n\n*** a. Tầng đầu vào (Input layer) [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Tầng đầu ra (Output layer) [ĐÁP ÁN ĐÚNG] ***\n\nc. Ít nhất 10 tầng ẩn (Hidden layers)\n\nd. Các vòng lặp phản hồi khép kín (Closed loops)\n\n\n\n# Fill in the blank\n\nCâu 32: Cho hàm $f(x) = w_1 x_1 + w_2 x_2 + b$. Nếu $w_1 = 2, w_2 = -1, b = 3$, tại điểm $x(1, 4)$, giá trị $Net = f(x)$ bằng bao nhiêu? (Fill in the blank)\n\nFill: 1 | 1.0\n\n\n\n# Single Choice\n\nCâu 33: Kỹ thuật \"Early Stopping\" trong quá trình huấn luyện cây quyết định hoặc mạng nơ-ron nhằm mục đích gì? (Select one)\n\na. Giảm số lượng mẫu trong tập kiểm thử\n\n*** b. Ngừng quá trình huấn luyện sớm để tránh mô hình bị Quá khớp (Overfitting) [ĐÁP ÁN ĐÚNG] ***\n\nc. Tăng tốc độ tính toán phần cứng\n\nd. Khởi tạo lại các trọng số bằng 0\n\n\n\n# Multiple Choice\n\nCâu 34: Khi sử dụng thuật toán ID3, điều kiện dừng phát triển cây quyết định tại một nhánh là gì? (Select one or more)\n\n*** a. Tất cả các mẫu dữ liệu tại nhánh đó thuộc cùng một nhãn lớp. [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Tất cả các thuộc tính kiểm tra đã được sử dụng hết trên đường đi. [ĐÁP ÁN ĐÚNG] ***\n\nc. Giá trị Entropy tại nhánh đó đạt mức cực đại ($Entropy = 1$).\n\nd. Tập dữ liệu huấn luyện bị thiếu 50% số mẫu.\n\n\n\n# Fill in the blank\n\nCâu 35: Cho tập mẫu gồm 4 điểm thuộc lớp A và 4 điểm thuộc lớp B. Giá trị Entropy của tập mẫu này bằng bao nhiêu? (Fill in the blank)\n\nFill: 1 | 1.0\n\n\n\n# Single Choice\n\nCâu 36: Ưu điểm chính của thuật toán Online K-means so với K-means tiêu chuẩn là gì? (Select one)\n\na. Tự động tính toán các nhân tử Lagrange.\n\n*** b. Cho phép phân cụm dữ liệu luồng (stream data) hoặc dữ liệu cực lớn (big data) bằng cách cập nhật tâm cụm theo từng mẫu/minibatch. [ĐÁP ÁN ĐÚNG] ***\n\nc. Đảm bảo luôn tìm được tối ưu toàn cục.\n\nd. Không cần tính khoảng cách giữa các điểm.\n\n\n\n# Multiple Choice\n\nCâu 37: Những nguyên nhân nào sau đây khiến bài toán tối ưu trong máy vector hỗ trợ (SVM) được chuyển sang dạng đối ngẫu (Dual formulation)? (Select one or more)\n\n*** a. Dạng đối ngẫu dễ giải quyết hơn nhờ các thuật toán tối ưu lồi bậc hai có ràng buộc bất đẳng thức. [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Cho phép áp dụng Kernel Trick bằng cách đưa bài toán về dạng chỉ phụ thuộc vào tích vô hướng giữa các mẫu. [ĐÁP ÁN ĐÚNG] ***\n\nc. Dạng đối ngẫu giúp xóa bỏ toàn bộ các mẫu bị phân loại sai.\n\nd. Dạng đối ngẫu không cần sử dụng dữ liệu huấn luyện.\n\n\n\n# Fill in the blank\n\nCâu 38: Cho hai vector $x = (1, 2)$ và $z = (3, 4)$. Giá trị tích vô hướng $\\langle x \\cdot z \\rangle = 1 \\cdot 3 + 2 \\cdot 4$ bằng bao nhiêu? (Fill in the blank)\n\nFill: 11 | 11.0\n\n\n\n# Single Choice\n\nCâu 39: Thuật toán Naïve Bayes dự đoán nhãn lớp $c_z$ cho mẫu mới $z$ bằng cách cực đại hóa biểu thức nào? (Select one)\n\n*** a. $c_z = \\arg\\max_{c} P(c) \\prod_{k=1}^V P(z_k | c)$ [ĐÁP ÁN ĐÚNG] ***\n\nb. $c_z = \\arg\\min_{c} P(c) \\sum_{k=1}^V P(z_k | c)$\n\nc. $c_z = \\arg\\max_{c} \\frac{P(c)}{P(z)}$\n\nd. $c_z = \\arg\\max_{c} \\|z - m_c\\|^2$\n\n\n\n# Fill in the blank\n\nCâu 40: Trong công thức chỉ số $F_1$-score, nếu $Precision = 0.6$ và $Recall = 0.6$, giá trị $F_1$ bằng bao nhiêu? (Fill in the blank)\n\nFill: 0.6 | 0.60"
+        "extractedText": "# QCM (Single Choice)\n\nCâu 1: Định nghĩa về một bài toán Học máy theo bộ ba $(T, P, E)$ là gì? (Select one)\n\n*** a. Một máy tính có khả năng học nếu nó tự cải thiện tiêu chí đánh giá hiệu năng P cho một công việc T cụ thể, dựa vào kinh nghiệm E của nó. [ĐÁP ÁN ĐÚNG] ***\n\nb. Một máy tính có khả năng tính toán nhanh hơn nhờ tối ưu hóa phần cứng E.\n\nc. Một máy tính dự đoán kết quả T mà không cần đến dữ liệu kinh nghiệm E.\n\nd. Một thuật toán phân cụm dữ liệu tự động thay đổi số lượng cụm K.\n\n\n\n# Fill\n\nCâu 2: Cho tập dữ liệu 1D gồm các điểm: $x_1 = 2, x_2 = 4, x_3 = 6, x_4 = 8$. Giá trị trung bình $\\mu$ (mean) của tập dữ liệu này bằng bao nhiêu? (Fill answer)\n\nFill: 5 | 5.0\n\n\n\n# QCM (Single Choice)\n\nCâu 3: Trong thuật toán K-means, nếu khoảng cách Euclidean từ mẫu $x(2, 3)$ đến hai tâm cụm $m_1(0, 0)$ và $m_2(4, 5)$ lần lượt được tính toán, điểm $x$ sẽ được gán vào cụm nào? (Select one)\n\na. Cụm 1 (tâm $m_1$)\n\n*** b. Cụm 2 (tâm $m_2$) [ĐÁP ÁN ĐÚNG] ***\n\nc. Cả hai cụm cùng lúc\n\nd. Không gán vào cụm nào vì là outlier\n\nGiải thích: $d(x, m_1) = \\sqrt{(2-0)^2 + (3-0)^2} = \\sqrt{13} \\approx 3.61$, trong khi $d(x, m_2) = \\sqrt{(2-4)^2 + (3-5)^2} = \\sqrt{8} \\approx 2.83$. Vì $d(x, m_2) < d(x, m_1)$ nên $x$ được gán vào Cụm 2.\n\n\n\n# Fill\n\nCâu 4: Khoảng cách Manhattan giữa hai điểm $A(1, 5)$ và $B(4, 1)$ trong không gian 2D bằng bao nhiêu? (Fill answer)\n\nFill: 7 | 7.0\n\n\n\n# QCM (Multiple Choice)\n\nCâu 5: Những thuộc tính nào sau đây phù hợp để áp dụng hàm khoảng cách Hamming? (Select one or more)\n\n*** a. Các thuộc tính kiểu nhị phân (Binary attributes: 0 hoặc 1) [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Các thuộc tính kiểu chuỗi ký tự hoặc định danh (Categorical attributes) [ĐÁP ÁN ĐÚNG] ***\n\nc. Các thuộc tính số thực liên tục có biên độ rộng\n\nd. Ma trận hệ số hồi quy trong Ridge Regression\n\n\n\n# QCM (Single Choice)\n\nCâu 6: Hàm mất mát $L_1$-norm trong LASSO Regression có tác dụng gì đối với các trọng số $w$? (Select one)\n\na. Giữ nguyên tất cả các trọng số khác 0\n\n*** b. Ép nhiều trọng số $w_j = 0$, giúp lựa chọn thuộc tính và làm thưa mô hình [ĐÁP ÁN ĐÚNG] ***\n\nc. Làm tăng số lượng thuộc tính lên gấp đôi\n\nd. Giảm thời gian tính toán về 0\n\n\n\n# Fill\n\nCâu 7: Cho một mô hình phân loại với bảng kết quả: $TP = 80, FP = 20, FN = 10, TN = 890$. Giá trị Precision cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân, ví dụ 0.8) (Fill answer)\n\nFill: 0.8 | 0.80\n\n\n\n# Fill\n\nCâu 8: Cho cùng bảng kết quả ở Câu 7 ($TP = 80, FP = 20, FN = 10, TN = 890$). Giá trị Recall cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân làm tròn 3 chữ số, ví dụ 0.889) (Fill answer)\n\nFill: 0.889 | 0.888\n\n\n\n# QCM (Single Choice)\n\nCâu 9: Trong cây quyết định ID3, nếu một tập $S$ chứa 10 mẫu trong đó cả 10 mẫu đều thuộc cùng nhãn lớp `Yes`, giá trị Entropy $Entropy(S)$ bằng bao nhiêu? (Select one)\n\n*** a. 0 [ĐÁP ÁN ĐÚNG] ***\n\nb. 1\n\nc. 0.5\n\nd. Log2(10)\n\n\n\n# Fill\n\nCâu 10: Xét tập $S$ gồm 5 mẫu lớp `Yes` và 5 mẫu lớp `No`. Giá trị $Entropy(S)$ bằng bao nhiêu? (Fill answer)\n\nFill: 1 | 1.0\n\n\n\n# QCM (Multiple Choice)\n\nCâu 11: Những phương pháp nào sau đây giúp hạn chế hiện tượng Quá khớp (Overfitting) trong Cây quyết định? (Select one or more)\n\n*** a. Dừng sớm quá trình phát triển cây (Early stopping) [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Cắt tỉa cây sau khi phát triển đầy đủ (Post-pruning / Reduced-Error Pruning) [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Chuyển cây thành tập các luật và tiến hành cắt tỉa các luật (Rule post-pruning) [ĐÁP ÁN ĐÚNG] ***\n\nd. Tăng độ sâu của cây lên tối đa mà không kiểm tra validation set\n\n\n\n# QCM (Single Choice)\n\nCâu 12: Kỹ thuật Bagging trong Rừng ngẫu nhiên (Random Forest) tạo tập dữ liệu huấn luyện cho mỗi cây bằng cách nào? (Select one)\n\na. Chia đều tập dữ liệu gốc thành các phần không giao nhau.\n\n*** b. Lấy mẫu ngẫu nhiên có lặp lại (Bootstrap sampling) từ tập dữ liệu gốc. [ĐÁP ÁN ĐÚNG] ***\n\nc. Lọc bỏ toàn bộ các mẫu có giá trị khuyết.\n\nd. Sử dụng thuật toán phân cụm K-means để nhóm dữ liệu.\n\n\n\n# Fill\n\nCâu 13: Cho ma trận dữ liệu $A$ có kích thước $M \\times (n+1)$. Trong phương pháp OLS, ma trận $A^T A$ sẽ có kích thước là bao nhiêu? (Nhập dưới dạng $a \\times b$, ví dụ $(n+1) \\times (n+1)$ hoặc $k \\times k$ với $k=n+1$) (Fill answer)\n\nFill: (n+1)x(n+1) | (n+1) x (n+1)\n\n\n\n# QCM (Single Choice)\n\nCâu 14: Trong giải thuật Perceptron nhị phân, nếu một mẫu $x$ có nhãn thực tế $d = 1$ nhưng Perceptron dự đoán $Out = -1$, quy tắc cập nhật trọng số $w$ sẽ làm cho giá trị $Net(w, x)$ thay đổi như thế nào? (Select one)\n\n*** a. Tăng giá trị $Net(w, x)$ lên [ĐÁP ÁN ĐÚNG] ***\n\nb. Giảm giá trị $Net(w, x)$ đi\n\nc. Giữ nguyên giá trị $Net(w, x)$\n\nd. Đặt $Net(w, x) = 0$\n\n\n\n# QCM (Single Choice)\n\nCâu 15: Điều kiện hội tụ của thuật toán Perceptron học theo quy tắc Delta/Perceptron rule là gì? (Select one)\n\na. Tập dữ liệu có số chiều lớn hơn 100.\n\n*** b. Tập dữ liệu huấn luyện phải phân tách tuyến tính (Linearly separable) và tốc độ học $\\eta$ đủ nhỏ. [ĐÁP ÁN ĐÚNG] ***\n\nc. Tất cả các trọng số ban đầu được đặt bằng 0.\n\nd. Hàm kích hoạt phải là hàm ReLU.\n\n\n\n# Fill\n\nCâu 16: Trong mạng nơ-ron, hàm kích hoạt Sigmoid có công thức $\\sigma(z) = \\frac{1}{1 + e^{-z}}$. Nếu $z = 0$, giá trị đầu ra $\\sigma(0)$ bằng bao nhiêu? (Fill answer)\n\nFill: 0.5\n\n\n\n# QCM (Single Choice)\n\nCâu 17: Tại sao hàm kích hoạt ReLU lại được ưa chuộng hơn Sigmoid trong các tầng ẩn của Mạng Nơ-ron sâu (Deep Neural Networks)? (Select one)\n\n*** a. Giúp tránh hiện tượng triệt tiêu gradient (vanishing gradient) và tính toán đạo hàm rất nhanh. [ĐÁP ÁN ĐÚNG] ***\n\nb. Giới hạn giá trị đầu ra luôn nằm trong khoảng $(-1, 1)$.\n\nc. Giúp mô hình luôn hội tụ về nghiệm tối ưu toàn cục.\n\nd. Có đạo hàm bằng 0 tại tất cả các điểm trên trục số.\n\n\n\n# QCM (Multiple Choice)\n\nCâu 18: Những điều kiện Karush-Kuhn-Tucker (KKT) nào sau đây đóng vai trò quyết định trong việc xác định các Vector hỗ trợ (Support Vectors) của SVM? (Select one or more)\n\n*** a. Ràng buộc bất đẳng thức $y_i(\\langle w \\cdot x_i \\rangle + b) - 1 + \\xi_i \\ge 0$ [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Ràng buộc bổ sung $\\alpha_i [y_i(\\langle w \\cdot x_i \\rangle + b) - 1 + \\xi_i] = 0$ [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Ràng buộc $\\alpha_i \\ge 0$ [ĐÁP ÁN ĐÚNG] ***\n\nd. Ràng buộc $\\alpha_i = \\infty$\n\n\n\n# Fill\n\nCâu 19: Trong Hard-margin SVM, nếu khoảng cách lề $margin = 0.4$, độ dài $\\|w\\|$ của vector trọng số bằng bao nhiêu? (Fill answer)\n\nFill: 5 | 5.0\n\n\n\n# QCM (Single Choice)\n\nCâu 20: Kỹ thuật Kernel Trick trong SVM cho phép thay thế tích vô hướng $\\langle \\phi(x_i) \\cdot \\phi(x_j) \\rangle$ bằng hàm nhân $K(x_i, x_j)$. Lợi ích lớn nhất của kỹ thuật này là gì? (Select one)\n\na. Giảm số lượng lớp cần phân loại từ 10 xuống 2.\n\n*** b. Tránh việc tính toán trực tiếp tọa độ của $\\phi(x)$ trong không gian đặc trưng số chiều rất lớn (hoặc vô hạn chiều). [ĐÁP ÁN ĐÚNG] ***\n\nc. Tự động tìm giá trị $C$ tối ưu.\n\nd. Chuyển bài toán tối ưu lồi thành bài toán phân cụm.\n\n\n\n# QCM (Single Choice)\n\nCâu 21: Hàm nhân Gaussian RBF (Radial Basis Function) có công thức là: (Select one)\n\n*** a. $K(x, z) = \\exp\\left(-\\frac{\\|x - z\\|^2}{2\\sigma^2}\\right)$ [ĐÁP ÁN ĐÚNG] ***\n\nb. $K(x, z) = (\\langle x \\cdot z \\rangle + \\theta)^d$\n\nc. $K(x, z) = \\tanh(\\beta \\langle x \\cdot z \\rangle - \\lambda)$\n\nd. $K(x, z) = \\|x - z\\|_1$\n\n\n\n# Fill\n\nCâu 22: Trong bài toán khai phá luật kết hợp $X \\rightarrow Y$, CSDL có 200 giao dịch. Nếu tập $X \\cup Y$ xuất hiện trong 40 giao dịch, độ hỗ trợ $Support(X \\rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill answer)\n\nFill: 20 | 20%\n\n\n\n# Fill\n\nCâu 23: Cho luật $X \\rightarrow Y$. Biết $Support(X \\cup Y) = 20\\%$ và $Support(X) = 25\\%$. Độ tin cậy $Confidence(X \\rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill answer)\n\nFill: 80 | 80%\n\n\n\n# QCM (Single Choice)\n\nCâu 24: Thuật toán Apriori sử dụng nguyên lý xén bớt (Pruning) nào sau đây? (Select one)\n\n*** a. Nếu một tập mục không đạt ngưỡng $minsup$, tất cả các tập cha của nó cũng chắc chắn không đạt $minsup$ và bị loại bỏ. [ĐÁP ÁN ĐÚNG] ***\n\nb. Nếu một tập mục không đạt ngưỡng $minsup$, các tập con của nó sẽ bị loại bỏ.\n\nc. Loại bỏ tất cả các luật có độ tin cậy $conf = 100\\%$.\n\nd. Loại bỏ các giao dịch có độ dài lớn hơn 10.\n\n\n\n# QCM (Multiple Choice)\n\nCâu 25: Những tiêu chí nào sau đây thường được dùng để đánh giá hiệu năng của một hệ thống Học máy? (Select one or more)\n\n*** a. Độ chính xác (Accuracy / Precision / Recall / F1) [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Tính hiệu quả (Thời gian tính toán và bộ nhớ) [ĐÁP ÁN ĐÚNG] ***\n\n*** c. Khả năng xử lý nhiễu (Robustness) và khả năng mở rộng (Scalability) [ĐÁP ÁN ĐÚNG] ***\n\n*** d. Khả năng diễn giải (Interpretability) [ĐÁP ÁN ĐÚNG] ***\n\n\n\n# Fill\n\nCâu 26: Cho 2 điểm $A(2, 3)$ và $B(5, 7)$. Khoảng cách Manhattan $d(A, B) = |2-5| + |3-7|$ bằng bao nhiêu? (Fill answer)\n\nFill: 7 | 7.0\n\n\n\n# QCM (Single Choice)\n\nCâu 27: Phương pháp đánh giá Leave-One-Out Cross-Validation (LOOCV) đối với tập dữ liệu gồm $N$ mẫu sẽ thực hiện bao nhiêu lần lặp (folds)? (Select one)\n\na. 5 lần\n\nb. 10 lần\n\n*** c. $N$ lần [ĐÁP ÁN ĐÚNG] ***\n\nd. 1 lần\n\n\n\n# QCM (Single Choice)\n\nCâu 28: Kỹ thuật lặp trong thuật toán EM (Expectation-Maximization) gồm 2 bước: (Select one)\n\n*** a. Bước E: Tính kỳ vọng của hàm log-likelihood theo biến ẩn; Bước M: Cực đại hóa kỳ vọng đó để cập nhật tham số. [ĐÁP ÁN ĐÚNG] ***\n\nb. Bước E: Phân cụm K-means; Bước M: Tỉa cây quyết định.\n\nc. Bước E: Tính khoảng cách Euclidean; Bước M: Tính trọng số OLS.\n\nd. Bước E: Khởi tạo trọng số ngẫu nhiên; Bước M: Lan truyền ngược gradient.\n\n\n\n# Fill\n\nCâu 29: Nếu một bộ phân loại dự đoán đúng 90 mẫu trong tổng số 100 mẫu kiểm thử, độ chính xác Accuracy của bộ phân loại này bằng bao nhiêu (biểu diễn dạng số thập phân)? (Fill answer)\n\nFill: 0.9 | 0.90\n\n\n\n# QCM (Single Choice)\n\nCâu 30: Phương pháp k-NN xử lý trọng số của các láng giềng dựa trên khoảng cách như thế nào để các láng giềng gần hơn có ảnh hưởng lớn hơn? (Select one)\n\n*** a. Gán trọng số $v(x, z)$ tỷ lệ nghịch với khoảng cách $d(x, z)$, ví dụ $v(x, z) = \\frac{1}{\\alpha + d(x, z)}$ [ĐÁP ÁN ĐÚNG] ***\n\nb. Gán trọng số tỷ lệ thuận với khoảng cách $d(x, z)$\n\nc. Gán trọng số bằng 0 cho tất cả láng giềng gần nhất\n\nd. Nhân khoảng cách với số lượng thuộc tính\n\n\n\n# QCM (Multiple Choice)\n\nCâu 31: Những thành phần nào sau đây bắt buộc phải có trong kiến trúc Mạng Nơ-ron Lan truyền tiến (Feedforward Neural Network)? (Select one or more)\n\n*** a. Tầng đầu vào (Input layer) [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Tầng đầu ra (Output layer) [ĐÁP ÁN ĐÚNG] ***\n\nc. Ít nhất 10 tầng ẩn (Hidden layers)\n\nd. Các vòng lặp phản hồi khép kín (Closed loops)\n\n\n\n# Fill\n\nCâu 32: Cho hàm $f(x) = w_1 x_1 + w_2 x_2 + b$. Nếu $w_1 = 2, w_2 = -1, b = 3$, tại điểm $x(1, 4)$, giá trị $Net = f(x)$ bằng bao nhiêu? (Fill answer)\n\nFill: 1 | 1.0\n\n\n\n# QCM (Single Choice)\n\nCâu 33: Kỹ thuật \"Early Stopping\" trong quá trình huấn luyện cây quyết định hoặc mạng nơ-ron nhằm mục đích gì? (Select one)\n\na. Giảm số lượng mẫu trong tập kiểm thử\n\n*** b. Ngừng quá trình huấn luyện sớm để tránh mô hình bị Quá khớp (Overfitting) [ĐÁP ÁN ĐÚNG] ***\n\nc. Tăng tốc độ tính toán phần cứng\n\nd. Khởi tạo lại các trọng số bằng 0\n\n\n\n# QCM (Multiple Choice)\n\nCâu 34: Khi sử dụng thuật toán ID3, điều kiện dừng phát triển cây quyết định tại một nhánh là gì? (Select one or more)\n\n*** a. Tất cả các mẫu dữ liệu tại nhánh đó thuộc cùng một nhãn lớp. [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Tất cả các thuộc tính kiểm tra đã được sử dụng hết trên đường đi. [ĐÁP ÁN ĐÚNG] ***\n\nc. Giá trị Entropy tại nhánh đó đạt mức cực đại ($Entropy = 1$).\n\nd. Tập dữ liệu huấn luyện bị thiếu 50% số mẫu.\n\n\n\n# Fill\n\nCâu 35: Cho tập mẫu gồm 4 điểm thuộc lớp A và 4 điểm thuộc lớp B. Giá trị Entropy của tập mẫu này bằng bao nhiêu? (Fill answer)\n\nFill: 1 | 1.0\n\n\n\n# QCM (Single Choice)\n\nCâu 36: Ưu điểm chính của thuật toán Online K-means so với K-means tiêu chuẩn là gì? (Select one)\n\na. Tự động tính toán các nhân tử Lagrange.\n\n*** b. Cho phép phân cụm dữ liệu luồng (stream data) hoặc dữ liệu cực lớn (big data) bằng cách cập nhật tâm cụm theo từng mẫu/minibatch. [ĐÁP ÁN ĐÚNG] ***\n\nc. Đảm bảo luôn tìm được tối ưu toàn cục.\n\nd. Không cần tính khoảng cách giữa các điểm.\n\n\n\n# QCM (Multiple Choice)\n\nCâu 37: Những nguyên nhân nào sau đây khiến bài toán tối ưu trong máy vector hỗ trợ (SVM) được chuyển sang dạng đối ngẫu (Dual formulation)? (Select one or more)\n\n*** a. Dạng đối ngẫu dễ giải quyết hơn nhờ các thuật toán tối ưu lồi bậc hai có ràng buộc bất đẳng thức. [ĐÁP ÁN ĐÚNG] ***\n\n*** b. Cho phép áp dụng Kernel Trick bằng cách đưa bài toán về dạng chỉ phụ thuộc vào tích vô hướng giữa các mẫu. [ĐÁP ÁN ĐÚNG] ***\n\nc. Dạng đối ngẫu giúp xóa bỏ toàn bộ các mẫu bị phân loại sai.\n\nd. Dạng đối ngẫu không cần sử dụng dữ liệu huấn luyện.\n\n\n\n# Fill\n\nCâu 38: Cho hai vector $x = (1, 2)$ và $z = (3, 4)$. Giá trị tích vô hướng $\\langle x \\cdot z \\rangle = 1 \\cdot 3 + 2 \\cdot 4$ bằng bao nhiêu? (Fill answer)\n\nFill: 11 | 11.0\n\n\n\n# QCM (Single Choice)\n\nCâu 39: Thuật toán Naïve Bayes dự đoán nhãn lớp $c_z$ cho mẫu mới $z$ bằng cách cực đại hóa biểu thức nào? (Select one)\n\n*** a. $c_z = \\arg\\max_{c} P(c) \\prod_{k=1}^V P(z_k | c)$ [ĐÁP ÁN ĐÚNG] ***\n\nb. $c_z = \\arg\\min_{c} P(c) \\sum_{k=1}^V P(z_k | c)$\n\nc. $c_z = \\arg\\max_{c} \\frac{P(c)}{P(z)}$\n\nd. $c_z = \\arg\\max_{c} \\|z - m_c\\|^2$\n\n\n\n# Fill\n\nCâu 40: Trong công thức chỉ số $F_1$-score, nếu $Precision = 0.6$ và $Recall = 0.6$, giá trị $F_1$ bằng bao nhiêu? (Fill answer)\n\nFill: 0.6 | 0.60"
       }
     ],
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1",
@@ -35126,7 +35126,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q1_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q1",
         "label": "D",
-        "text": "Một thuật toán phân cụm dữ liệu tự động thay đổi số lượng cụm K. # Fill in the blank",
+        "text": "Một thuật toán phân cụm dữ liệu tự động thay đổi số lượng cụm K. # Fill",
         "orderIndex": 3
       }
     ],
@@ -35134,23 +35134,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q2",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 2,
-    "text": "Cho tập dữ liệu 1D gồm các điểm: $x_1 = 2, x_2 = 4, x_3 = 6, x_4 = 8$. Giá trị trung bình $\\mu$ (mean) của tập dữ liệu này bằng bao nhiêu? (Fill in the blank) # Single Choice",
+    "text": "Cho tập dữ liệu 1D gồm các điểm: $x_1 = 2, x_2 = 4, x_3 = 6, x_4 = 8$. Giá trị trung bình $\\mu$ (mean) của tập dữ liệu này bằng bao nhiêu? (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q3",
@@ -35193,23 +35193,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q4",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 4,
-    "text": "Khoảng cách Manhattan giữa hai điểm $A(1, 5)$ và $B(4, 1)$ trong không gian 2D bằng bao nhiêu? (Fill in the blank) # Multiple Choice",
+    "text": "Khoảng cách Manhattan giữa hai điểm $A(1, 5)$ và $B(4, 1)$ trong không gian 2D bằng bao nhiêu? (Fill answer) # QCM (Multiple Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q5",
@@ -35244,7 +35244,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q5_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q5",
         "label": "D",
-        "text": "Ma trận hệ số hồi quy trong Ridge Regression # Single Choice",
+        "text": "Ma trận hệ số hồi quy trong Ridge Regression # QCM (Single Choice)",
         "orderIndex": 3
       }
     ],
@@ -35252,8 +35252,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q6",
@@ -35288,7 +35288,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q6_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q6",
         "label": "D",
-        "text": "Giảm thời gian tính toán về 0 # Fill in the blank",
+        "text": "Giảm thời gian tính toán về 0 # Fill",
         "orderIndex": 3
       }
     ],
@@ -35296,38 +35296,38 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q7",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 7,
-    "text": "Cho một mô hình phân loại với bảng kết quả: $TP = 80, FP = 20, FN = 10, TN = 890$. Giá trị Precision cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân, ví dụ 0.8) (Fill in the blank) # Fill in the blank",
+    "text": "Cho một mô hình phân loại với bảng kết quả: $TP = 80, FP = 20, FN = 10, TN = 890$. Giá trị Precision cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân, ví dụ 0.8) (Fill answer) # Fill",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q8",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 8,
-    "text": "Cho cùng bảng kết quả ở Câu 7 ($TP = 80, FP = 20, FN = 10, TN = 890$). Giá trị Recall cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân làm tròn 3 chữ số, ví dụ 0.889) (Fill in the blank) # Single Choice",
+    "text": "Cho cùng bảng kết quả ở Câu 7 ($TP = 80, FP = 20, FN = 10, TN = 890$). Giá trị Recall cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân làm tròn 3 chữ số, ví dụ 0.889) (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q9",
@@ -35362,7 +35362,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q9_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q9",
         "label": "D",
-        "text": "Log2(10) # Fill in the blank",
+        "text": "Log2(10) # Fill",
         "orderIndex": 3
       }
     ],
@@ -35370,23 +35370,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q10",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 10,
-    "text": "Xét tập $S$ gồm 5 mẫu lớp `Yes` và 5 mẫu lớp `No`. Giá trị $Entropy(S)$ bằng bao nhiêu? (Fill in the blank) # Multiple Choice",
+    "text": "Xét tập $S$ gồm 5 mẫu lớp `Yes` và 5 mẫu lớp `No`. Giá trị $Entropy(S)$ bằng bao nhiêu? (Fill answer) # QCM (Multiple Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q11",
@@ -35421,7 +35421,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q11_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q11",
         "label": "D",
-        "text": "Tăng độ sâu của cây lên tối đa mà không kiểm tra validation set # Single Choice",
+        "text": "Tăng độ sâu của cây lên tối đa mà không kiểm tra validation set # QCM (Single Choice)",
         "orderIndex": 3
       }
     ],
@@ -35429,8 +35429,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q12",
@@ -35465,7 +35465,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q12_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q12",
         "label": "D",
-        "text": "Sử dụng thuật toán phân cụm K-means để nhóm dữ liệu. # Fill in the blank",
+        "text": "Sử dụng thuật toán phân cụm K-means để nhóm dữ liệu. # Fill",
         "orderIndex": 3
       }
     ],
@@ -35473,23 +35473,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q13",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 13,
-    "text": "Cho ma trận dữ liệu $A$ có kích thước $M \\times (n+1)$. Trong phương pháp OLS, ma trận $A^T A$ sẽ có kích thước là bao nhiêu? (Nhập dưới dạng $a \\times b$, ví dụ $(n+1) \\times (n+1)$ hoặc $k \\times k$ với $k=n+1$) (Fill in the blank) # Single Choice",
+    "text": "Cho ma trận dữ liệu $A$ có kích thước $M \\times (n+1)$. Trong phương pháp OLS, ma trận $A^T A$ sẽ có kích thước là bao nhiêu? (Nhập dưới dạng $a \\times b$, ví dụ $(n+1) \\times (n+1)$ hoặc $k \\times k$ với $k=n+1$) (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q14",
@@ -35524,7 +35524,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q14_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q14",
         "label": "D",
-        "text": "Đặt $Net(w, x) = 0$ # Single Choice",
+        "text": "Đặt $Net(w, x) = 0$ # QCM (Single Choice)",
         "orderIndex": 3
       }
     ],
@@ -35532,8 +35532,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q15",
@@ -35568,7 +35568,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q15_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q15",
         "label": "D",
-        "text": "Hàm kích hoạt phải là hàm ReLU. # Fill in the blank",
+        "text": "Hàm kích hoạt phải là hàm ReLU. # Fill",
         "orderIndex": 3
       }
     ],
@@ -35576,23 +35576,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q16",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 16,
-    "text": "Trong mạng nơ-ron, hàm kích hoạt Sigmoid có công thức $\\sigma(z) = \\frac{1}{1 + e^{-z}}$. Nếu $z = 0$, giá trị đầu ra $\\sigma(0)$ bằng bao nhiêu? (Fill in the blank) # Single Choice",
+    "text": "Trong mạng nơ-ron, hàm kích hoạt Sigmoid có công thức $\\sigma(z) = \\frac{1}{1 + e^{-z}}$. Nếu $z = 0$, giá trị đầu ra $\\sigma(0)$ bằng bao nhiêu? (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q17",
@@ -35627,7 +35627,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q17_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q17",
         "label": "D",
-        "text": "Có đạo hàm bằng 0 tại tất cả các điểm trên trục số. # Multiple Choice",
+        "text": "Có đạo hàm bằng 0 tại tất cả các điểm trên trục số. # QCM (Multiple Choice)",
         "orderIndex": 3
       }
     ],
@@ -35635,8 +35635,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q18",
@@ -35671,7 +35671,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q18_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q18",
         "label": "D",
-        "text": "Ràng buộc $\\alpha_i = \\infty$ # Fill in the blank",
+        "text": "Ràng buộc $\\alpha_i = \\infty$ # Fill",
         "orderIndex": 3
       }
     ],
@@ -35679,23 +35679,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q19",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 19,
-    "text": "Trong Hard-margin SVM, nếu khoảng cách lề $margin = 0.4$, độ dài $\\ | w\\ | $ của vector trọng số bằng bao nhiêu? (Fill in the blank) # Single Choice",
+    "text": "Trong Hard-margin SVM, nếu khoảng cách lề $margin = 0.4$, độ dài $\\ | w\\ | $ của vector trọng số bằng bao nhiêu? (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q20",
@@ -35730,7 +35730,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q20_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q20",
         "label": "D",
-        "text": "Chuyển bài toán tối ưu lồi thành bài toán phân cụm. # Single Choice",
+        "text": "Chuyển bài toán tối ưu lồi thành bài toán phân cụm. # QCM (Single Choice)",
         "orderIndex": 3
       }
     ],
@@ -35738,8 +35738,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q21",
@@ -35774,7 +35774,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q21_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q21",
         "label": "D",
-        "text": "$K(x, z) = \\|x - z\\|_1$ # Fill in the blank",
+        "text": "$K(x, z) = \\|x - z\\|_1$ # Fill",
         "orderIndex": 3
       }
     ],
@@ -35782,38 +35782,38 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q22",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 22,
-    "text": "Trong bài toán khai phá luật kết hợp $X \\rightarrow Y$, CSDL có 200 giao dịch. Nếu tập $X \\cup Y$ xuất hiện trong 40 giao dịch, độ hỗ trợ $Support(X \\rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill in the blank) # Fill in the blank",
+    "text": "Trong bài toán khai phá luật kết hợp $X \\rightarrow Y$, CSDL có 200 giao dịch. Nếu tập $X \\cup Y$ xuất hiện trong 40 giao dịch, độ hỗ trợ $Support(X \\rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill answer) # Fill",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q23",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 23,
-    "text": "Cho luật $X \\rightarrow Y$. Biết $Support(X \\cup Y) = 20\\%$ và $Support(X) = 25\\%$. Độ tin cậy $Confidence(X \\rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill in the blank) # Single Choice",
+    "text": "Cho luật $X \\rightarrow Y$. Biết $Support(X \\cup Y) = 20\\%$ và $Support(X) = 25\\%$. Độ tin cậy $Confidence(X \\rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q24",
@@ -35848,7 +35848,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q24_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q24",
         "label": "D",
-        "text": "Loại bỏ các giao dịch có độ dài lớn hơn 10. # Multiple Choice",
+        "text": "Loại bỏ các giao dịch có độ dài lớn hơn 10. # QCM (Multiple Choice)",
         "orderIndex": 3
       }
     ],
@@ -35856,8 +35856,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q25",
@@ -35892,7 +35892,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q25_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q25",
         "label": "D",
-        "text": "Khả năng diễn giải (Interpretability) # Fill in the blank",
+        "text": "Khả năng diễn giải (Interpretability) # Fill",
         "orderIndex": 3
       }
     ],
@@ -35900,23 +35900,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q26",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 26,
-    "text": "Cho 2 điểm $A(2, 3)$ và $B(5, 7)$. Khoảng cách Manhattan $d(A, B) = | 2-5 | + | 3-7 | $ bằng bao nhiêu? (Fill in the blank) # Single Choice",
+    "text": "Cho 2 điểm $A(2, 3)$ và $B(5, 7)$. Khoảng cách Manhattan $d(A, B) = | 2-5 | + | 3-7 | $ bằng bao nhiêu? (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q27",
@@ -35951,7 +35951,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q27_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q27",
         "label": "D",
-        "text": "1 lần # Single Choice",
+        "text": "1 lần # QCM (Single Choice)",
         "orderIndex": 3
       }
     ],
@@ -35959,8 +35959,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q28",
@@ -35995,7 +35995,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q28_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q28",
         "label": "D",
-        "text": "Bước E: Khởi tạo trọng số ngẫu nhiên; Bước M: Lan truyền ngược gradient. # Fill in the blank",
+        "text": "Bước E: Khởi tạo trọng số ngẫu nhiên; Bước M: Lan truyền ngược gradient. # Fill",
         "orderIndex": 3
       }
     ],
@@ -36003,23 +36003,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q29",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 29,
-    "text": "Nếu một bộ phân loại dự đoán đúng 90 mẫu trong tổng số 100 mẫu kiểm thử, độ chính xác Accuracy của bộ phân loại này bằng bao nhiêu (biểu diễn dạng số thập phân)? (Fill in the blank) # Single Choice",
+    "text": "Nếu một bộ phân loại dự đoán đúng 90 mẫu trong tổng số 100 mẫu kiểm thử, độ chính xác Accuracy của bộ phân loại này bằng bao nhiêu (biểu diễn dạng số thập phân)? (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q30",
@@ -36054,7 +36054,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q30_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q30",
         "label": "D",
-        "text": "Nhân khoảng cách với số lượng thuộc tính # Multiple Choice",
+        "text": "Nhân khoảng cách với số lượng thuộc tính # QCM (Multiple Choice)",
         "orderIndex": 3
       }
     ],
@@ -36062,8 +36062,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q31",
@@ -36098,7 +36098,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q31_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q31",
         "label": "D",
-        "text": "Các vòng lặp phản hồi khép kín (Closed loops) # Fill in the blank",
+        "text": "Các vòng lặp phản hồi khép kín (Closed loops) # Fill",
         "orderIndex": 3
       }
     ],
@@ -36106,23 +36106,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q32",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 32,
-    "text": "Cho hàm $f(x) = w_1 x_1 + w_2 x_2 + b$. Nếu $w_1 = 2, w_2 = -1, b = 3$, tại điểm $x(1, 4)$, giá trị $Net = f(x)$ bằng bao nhiêu? (Fill in the blank) # Single Choice",
+    "text": "Cho hàm $f(x) = w_1 x_1 + w_2 x_2 + b$. Nếu $w_1 = 2, w_2 = -1, b = 3$, tại điểm $x(1, 4)$, giá trị $Net = f(x)$ bằng bao nhiêu? (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q33",
@@ -36157,7 +36157,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q33_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q33",
         "label": "D",
-        "text": "Khởi tạo lại các trọng số bằng 0 # Multiple Choice",
+        "text": "Khởi tạo lại các trọng số bằng 0 # QCM (Multiple Choice)",
         "orderIndex": 3
       }
     ],
@@ -36165,8 +36165,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q34",
@@ -36201,7 +36201,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q34_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q34",
         "label": "D",
-        "text": "Tập dữ liệu huấn luyện bị thiếu 50% số mẫu. # Fill in the blank",
+        "text": "Tập dữ liệu huấn luyện bị thiếu 50% số mẫu. # Fill",
         "orderIndex": 3
       }
     ],
@@ -36209,23 +36209,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q35",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 35,
-    "text": "Cho tập mẫu gồm 4 điểm thuộc lớp A và 4 điểm thuộc lớp B. Giá trị Entropy của tập mẫu này bằng bao nhiêu? (Fill in the blank) # Single Choice",
+    "text": "Cho tập mẫu gồm 4 điểm thuộc lớp A và 4 điểm thuộc lớp B. Giá trị Entropy của tập mẫu này bằng bao nhiêu? (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q36",
@@ -36260,7 +36260,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q36_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q36",
         "label": "D",
-        "text": "Không cần tính khoảng cách giữa các điểm. # Multiple Choice",
+        "text": "Không cần tính khoảng cách giữa các điểm. # QCM (Multiple Choice)",
         "orderIndex": 3
       }
     ],
@@ -36268,8 +36268,8 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q37",
@@ -36304,7 +36304,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q37_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q37",
         "label": "D",
-        "text": "Dạng đối ngẫu không cần sử dụng dữ liệu huấn luyện. # Fill in the blank",
+        "text": "Dạng đối ngẫu không cần sử dụng dữ liệu huấn luyện. # Fill",
         "orderIndex": 3
       }
     ],
@@ -36312,23 +36312,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q38",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 38,
-    "text": "Cho hai vector $x = (1, 2)$ và $z = (3, 4)$. Giá trị tích vô hướng $\\langle x \\cdot z \\rangle = 1 \\cdot 3 + 2 \\cdot 4$ bằng bao nhiêu? (Fill in the blank) # Single Choice",
+    "text": "Cho hai vector $x = (1, 2)$ và $z = (3, 4)$. Giá trị tích vô hướng $\\langle x \\cdot z \\rangle = 1 \\cdot 3 + 2 \\cdot 4$ bằng bao nhiêu? (Fill answer) # QCM (Single Choice)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q39",
@@ -36363,7 +36363,7 @@ export const GENERATED_QUESTIONS: Question[] = [
         "id": "exam_machine_learning_on_tap4_2026_1_q39_opt_d",
         "questionId": "exam_machine_learning_on_tap4_2026_1_q39",
         "label": "D",
-        "text": "$c_z = \\arg\\max_{c} \\|z - m_c\\|^2$ # Fill in the blank",
+        "text": "$c_z = \\arg\\max_{c} \\|z - m_c\\|^2$ # Fill",
         "orderIndex": 3
       }
     ],
@@ -36371,23 +36371,23 @@ export const GENERATED_QUESTIONS: Question[] = [
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_machine_learning_on_tap4_2026_1_q40",
     "examId": "exam_machine_learning_on_tap4_2026_1",
     "documentId": "doc_machine_learning_on_tap4_2026_1",
     "questionNumber": 40,
-    "text": "Trong công thức chỉ số $F_1$-score, nếu $Precision = 0.6$ và $Recall = 0.6$, giá trị $F_1$ bằng bao nhiêu? (Fill in the blank)",
+    "text": "Trong công thức chỉ số $F_1$-score, nếu $Precision = 0.6$ và $Recall = 0.6$, giá trị $F_1$ bằng bao nhiêu? (Fill answer)",
     "type": "fill_blank",
     "options": [],
     "topics": [],
     "sourcePage": 1,
     "verificationStatus": "verified",
     "hasAnswerKey": true,
-    "createdAt": "2026-12-30T15:01:06.073Z",
-    "updatedAt": "2026-12-30T15:01:06.073Z"
+    "createdAt": "2026-12-30T15:17:53.274Z",
+    "updatedAt": "2026-12-30T15:17:53.274Z"
   },
   {
     "id": "exam_network_security_attt_cuoi_ky_2024_1_q1",
@@ -59053,7 +59053,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q2": {
@@ -59066,7 +59066,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q3": {
@@ -59075,10 +59075,10 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     "correctOptionIds": [
       "exam_machine_learning_on_tap4_2026_1_q3_opt_b"
     ],
-    "explanation": "$d(x, m_1) = \\sqrt{(2-0)^2 + (3-0)^2} = \\sqrt{13} \\approx 3.61$, trong khi $d(x, m_2) = \\sqrt{(2-4)^2 + (3-5)^2} = \\sqrt{8} \\approx 2.83$. Vì $d(x, m_2) < d(x, m_1)$ nên $x$ được gán vào Cụm 2.\n# Fill in the blank",
+    "explanation": "$d(x, m_1) = \\sqrt{(2-0)^2 + (3-0)^2} = \\sqrt{13} \\approx 3.61$, trong khi $d(x, m_2) = \\sqrt{(2-4)^2 + (3-5)^2} = \\sqrt{8} \\approx 2.83$. Vì $d(x, m_2) < d(x, m_1)$ nên $x$ được gán vào Cụm 2.\n# Fill",
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q4": {
@@ -59091,7 +59091,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q5": {
@@ -59103,7 +59103,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q6": {
@@ -59114,7 +59114,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q7": {
@@ -59127,7 +59127,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q8": {
@@ -59140,7 +59140,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q9": {
@@ -59151,7 +59151,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q10": {
@@ -59164,7 +59164,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q11": {
@@ -59177,7 +59177,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q12": {
@@ -59188,7 +59188,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q13": {
@@ -59201,7 +59201,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q14": {
@@ -59212,7 +59212,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q15": {
@@ -59223,7 +59223,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q16": {
@@ -59235,7 +59235,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q17": {
@@ -59246,7 +59246,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q18": {
@@ -59259,7 +59259,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q19": {
@@ -59272,7 +59272,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q20": {
@@ -59283,7 +59283,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q21": {
@@ -59294,7 +59294,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q22": {
@@ -59307,7 +59307,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q23": {
@@ -59320,7 +59320,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q24": {
@@ -59331,7 +59331,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q25": {
@@ -59345,7 +59345,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q26": {
@@ -59358,7 +59358,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q27": {
@@ -59369,7 +59369,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q28": {
@@ -59380,7 +59380,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q29": {
@@ -59393,7 +59393,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q30": {
@@ -59404,7 +59404,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q31": {
@@ -59416,7 +59416,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q32": {
@@ -59429,7 +59429,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q33": {
@@ -59440,7 +59440,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q34": {
@@ -59452,7 +59452,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q35": {
@@ -59465,7 +59465,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q36": {
@@ -59476,7 +59476,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q37": {
@@ -59488,7 +59488,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q38": {
@@ -59501,7 +59501,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q39": {
@@ -59512,7 +59512,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_machine_learning_on_tap4_2026_1_q40": {
@@ -59525,7 +59525,7 @@ export const GENERATED_SOLUTIONS: Record<string, QuestionSolution> = {
     ],
     "isVerified": true,
     "verifiedBy": "Exam File Marker",
-    "verifiedAt": "2026-12-30T15:01:06.073Z",
+    "verifiedAt": "2026-12-30T15:17:53.274Z",
     "sourceNote": "Detected from marked correct answer in exam file."
   },
   "exam_network_security_attt_cuoi_ky_2024_1_q1": {

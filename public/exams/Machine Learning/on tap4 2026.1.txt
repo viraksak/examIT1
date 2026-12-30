@@ -1,4 +1,4 @@
-# Single Choice
+# QCM (Single Choice)
 
 Câu 1: Định nghĩa về một bài toán Học máy theo bộ ba $(T, P, E)$ là gì? (Select one)
 
@@ -12,15 +12,15 @@ d. Một thuật toán phân cụm dữ liệu tự động thay đổi số lư
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 2: Cho tập dữ liệu 1D gồm các điểm: $x_1 = 2, x_2 = 4, x_3 = 6, x_4 = 8$. Giá trị trung bình $\mu$ (mean) của tập dữ liệu này bằng bao nhiêu? (Fill in the blank)
+Câu 2: Cho tập dữ liệu 1D gồm các điểm: $x_1 = 2, x_2 = 4, x_3 = 6, x_4 = 8$. Giá trị trung bình $\mu$ (mean) của tập dữ liệu này bằng bao nhiêu? (Fill answer)
 
 Fill: 5 | 5.0
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 3: Trong thuật toán K-means, nếu khoảng cách Euclidean từ mẫu $x(2, 3)$ đến hai tâm cụm $m_1(0, 0)$ và $m_2(4, 5)$ lần lượt được tính toán, điểm $x$ sẽ được gán vào cụm nào? (Select one)
 
@@ -36,15 +36,15 @@ Giải thích: $d(x, m_1) = \sqrt{(2-0)^2 + (3-0)^2} = \sqrt{13} \approx 3.61$, 
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 4: Khoảng cách Manhattan giữa hai điểm $A(1, 5)$ và $B(4, 1)$ trong không gian 2D bằng bao nhiêu? (Fill in the blank)
+Câu 4: Khoảng cách Manhattan giữa hai điểm $A(1, 5)$ và $B(4, 1)$ trong không gian 2D bằng bao nhiêu? (Fill answer)
 
 Fill: 7 | 7.0
 
 
 
-# Multiple Choice
+# QCM (Multiple Choice)
 
 Câu 5: Những thuộc tính nào sau đây phù hợp để áp dụng hàm khoảng cách Hamming? (Select one or more)
 
@@ -58,7 +58,7 @@ d. Ma trận hệ số hồi quy trong Ridge Regression
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 6: Hàm mất mát $L_1$-norm trong LASSO Regression có tác dụng gì đối với các trọng số $w$? (Select one)
 
@@ -72,23 +72,23 @@ d. Giảm thời gian tính toán về 0
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 7: Cho một mô hình phân loại với bảng kết quả: $TP = 80, FP = 20, FN = 10, TN = 890$. Giá trị Precision cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân, ví dụ 0.8) (Fill in the blank)
+Câu 7: Cho một mô hình phân loại với bảng kết quả: $TP = 80, FP = 20, FN = 10, TN = 890$. Giá trị Precision cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân, ví dụ 0.8) (Fill answer)
 
 Fill: 0.8 | 0.80
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 8: Cho cùng bảng kết quả ở Câu 7 ($TP = 80, FP = 20, FN = 10, TN = 890$). Giá trị Recall cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân làm tròn 3 chữ số, ví dụ 0.889) (Fill in the blank)
+Câu 8: Cho cùng bảng kết quả ở Câu 7 ($TP = 80, FP = 20, FN = 10, TN = 890$). Giá trị Recall cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân làm tròn 3 chữ số, ví dụ 0.889) (Fill answer)
 
 Fill: 0.889 | 0.888
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 9: Trong cây quyết định ID3, nếu một tập $S$ chứa 10 mẫu trong đó cả 10 mẫu đều thuộc cùng nhãn lớp `Yes`, giá trị Entropy $Entropy(S)$ bằng bao nhiêu? (Select one)
 
@@ -102,15 +102,15 @@ d. Log2(10)
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 10: Xét tập $S$ gồm 5 mẫu lớp `Yes` và 5 mẫu lớp `No`. Giá trị $Entropy(S)$ bằng bao nhiêu? (Fill in the blank)
+Câu 10: Xét tập $S$ gồm 5 mẫu lớp `Yes` và 5 mẫu lớp `No`. Giá trị $Entropy(S)$ bằng bao nhiêu? (Fill answer)
 
 Fill: 1 | 1.0
 
 
 
-# Multiple Choice
+# QCM (Multiple Choice)
 
 Câu 11: Những phương pháp nào sau đây giúp hạn chế hiện tượng Quá khớp (Overfitting) trong Cây quyết định? (Select one or more)
 
@@ -124,7 +124,7 @@ d. Tăng độ sâu của cây lên tối đa mà không kiểm tra validation s
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 12: Kỹ thuật Bagging trong Rừng ngẫu nhiên (Random Forest) tạo tập dữ liệu huấn luyện cho mỗi cây bằng cách nào? (Select one)
 
@@ -138,15 +138,15 @@ d. Sử dụng thuật toán phân cụm K-means để nhóm dữ liệu.
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 13: Cho ma trận dữ liệu $A$ có kích thước $M \times (n+1)$. Trong phương pháp OLS, ma trận $A^T A$ sẽ có kích thước là bao nhiêu? (Nhập dưới dạng $a \times b$, ví dụ $(n+1) \times (n+1)$ hoặc $k \times k$ với $k=n+1$) (Fill in the blank)
+Câu 13: Cho ma trận dữ liệu $A$ có kích thước $M \times (n+1)$. Trong phương pháp OLS, ma trận $A^T A$ sẽ có kích thước là bao nhiêu? (Nhập dưới dạng $a \times b$, ví dụ $(n+1) \times (n+1)$ hoặc $k \times k$ với $k=n+1$) (Fill answer)
 
 Fill: (n+1)x(n+1) | (n+1) x (n+1)
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 14: Trong giải thuật Perceptron nhị phân, nếu một mẫu $x$ có nhãn thực tế $d = 1$ nhưng Perceptron dự đoán $Out = -1$, quy tắc cập nhật trọng số $w$ sẽ làm cho giá trị $Net(w, x)$ thay đổi như thế nào? (Select one)
 
@@ -160,7 +160,7 @@ d. Đặt $Net(w, x) = 0$
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 15: Điều kiện hội tụ của thuật toán Perceptron học theo quy tắc Delta/Perceptron rule là gì? (Select one)
 
@@ -174,15 +174,15 @@ d. Hàm kích hoạt phải là hàm ReLU.
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 16: Trong mạng nơ-ron, hàm kích hoạt Sigmoid có công thức $\sigma(z) = \frac{1}{1 + e^{-z}}$. Nếu $z = 0$, giá trị đầu ra $\sigma(0)$ bằng bao nhiêu? (Fill in the blank)
+Câu 16: Trong mạng nơ-ron, hàm kích hoạt Sigmoid có công thức $\sigma(z) = \frac{1}{1 + e^{-z}}$. Nếu $z = 0$, giá trị đầu ra $\sigma(0)$ bằng bao nhiêu? (Fill answer)
 
 Fill: 0.5
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 17: Tại sao hàm kích hoạt ReLU lại được ưa chuộng hơn Sigmoid trong các tầng ẩn của Mạng Nơ-ron sâu (Deep Neural Networks)? (Select one)
 
@@ -196,7 +196,7 @@ d. Có đạo hàm bằng 0 tại tất cả các điểm trên trục số.
 
 
 
-# Multiple Choice
+# QCM (Multiple Choice)
 
 Câu 18: Những điều kiện Karush-Kuhn-Tucker (KKT) nào sau đây đóng vai trò quyết định trong việc xác định các Vector hỗ trợ (Support Vectors) của SVM? (Select one or more)
 
@@ -210,15 +210,15 @@ d. Ràng buộc $\alpha_i = \infty$
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 19: Trong Hard-margin SVM, nếu khoảng cách lề $margin = 0.4$, độ dài $\|w\|$ của vector trọng số bằng bao nhiêu? (Fill in the blank)
+Câu 19: Trong Hard-margin SVM, nếu khoảng cách lề $margin = 0.4$, độ dài $\|w\|$ của vector trọng số bằng bao nhiêu? (Fill answer)
 
 Fill: 5 | 5.0
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 20: Kỹ thuật Kernel Trick trong SVM cho phép thay thế tích vô hướng $\langle \phi(x_i) \cdot \phi(x_j) \rangle$ bằng hàm nhân $K(x_i, x_j)$. Lợi ích lớn nhất của kỹ thuật này là gì? (Select one)
 
@@ -232,7 +232,7 @@ d. Chuyển bài toán tối ưu lồi thành bài toán phân cụm.
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 21: Hàm nhân Gaussian RBF (Radial Basis Function) có công thức là: (Select one)
 
@@ -246,23 +246,23 @@ d. $K(x, z) = \|x - z\|_1$
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 22: Trong bài toán khai phá luật kết hợp $X \rightarrow Y$, CSDL có 200 giao dịch. Nếu tập $X \cup Y$ xuất hiện trong 40 giao dịch, độ hỗ trợ $Support(X \rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill in the blank)
+Câu 22: Trong bài toán khai phá luật kết hợp $X \rightarrow Y$, CSDL có 200 giao dịch. Nếu tập $X \cup Y$ xuất hiện trong 40 giao dịch, độ hỗ trợ $Support(X \rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill answer)
 
 Fill: 20 | 20%
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 23: Cho luật $X \rightarrow Y$. Biết $Support(X \cup Y) = 20\%$ và $Support(X) = 25\%$. Độ tin cậy $Confidence(X \rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill in the blank)
+Câu 23: Cho luật $X \rightarrow Y$. Biết $Support(X \cup Y) = 20\%$ và $Support(X) = 25\%$. Độ tin cậy $Confidence(X \rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill answer)
 
 Fill: 80 | 80%
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 24: Thuật toán Apriori sử dụng nguyên lý xén bớt (Pruning) nào sau đây? (Select one)
 
@@ -276,7 +276,7 @@ d. Loại bỏ các giao dịch có độ dài lớn hơn 10.
 
 
 
-# Multiple Choice
+# QCM (Multiple Choice)
 
 Câu 25: Những tiêu chí nào sau đây thường được dùng để đánh giá hiệu năng của một hệ thống Học máy? (Select one or more)
 
@@ -290,15 +290,15 @@ Câu 25: Những tiêu chí nào sau đây thường được dùng để đánh
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 26: Cho 2 điểm $A(2, 3)$ và $B(5, 7)$. Khoảng cách Manhattan $d(A, B) = |2-5| + |3-7|$ bằng bao nhiêu? (Fill in the blank)
+Câu 26: Cho 2 điểm $A(2, 3)$ và $B(5, 7)$. Khoảng cách Manhattan $d(A, B) = |2-5| + |3-7|$ bằng bao nhiêu? (Fill answer)
 
 Fill: 7 | 7.0
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 27: Phương pháp đánh giá Leave-One-Out Cross-Validation (LOOCV) đối với tập dữ liệu gồm $N$ mẫu sẽ thực hiện bao nhiêu lần lặp (folds)? (Select one)
 
@@ -312,7 +312,7 @@ d. 1 lần
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 28: Kỹ thuật lặp trong thuật toán EM (Expectation-Maximization) gồm 2 bước: (Select one)
 
@@ -326,15 +326,15 @@ d. Bước E: Khởi tạo trọng số ngẫu nhiên; Bước M: Lan truyền n
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 29: Nếu một bộ phân loại dự đoán đúng 90 mẫu trong tổng số 100 mẫu kiểm thử, độ chính xác Accuracy của bộ phân loại này bằng bao nhiêu (biểu diễn dạng số thập phân)? (Fill in the blank)
+Câu 29: Nếu một bộ phân loại dự đoán đúng 90 mẫu trong tổng số 100 mẫu kiểm thử, độ chính xác Accuracy của bộ phân loại này bằng bao nhiêu (biểu diễn dạng số thập phân)? (Fill answer)
 
 Fill: 0.9 | 0.90
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 30: Phương pháp k-NN xử lý trọng số của các láng giềng dựa trên khoảng cách như thế nào để các láng giềng gần hơn có ảnh hưởng lớn hơn? (Select one)
 
@@ -348,7 +348,7 @@ d. Nhân khoảng cách với số lượng thuộc tính
 
 
 
-# Multiple Choice
+# QCM (Multiple Choice)
 
 Câu 31: Những thành phần nào sau đây bắt buộc phải có trong kiến trúc Mạng Nơ-ron Lan truyền tiến (Feedforward Neural Network)? (Select one or more)
 
@@ -362,15 +362,15 @@ d. Các vòng lặp phản hồi khép kín (Closed loops)
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 32: Cho hàm $f(x) = w_1 x_1 + w_2 x_2 + b$. Nếu $w_1 = 2, w_2 = -1, b = 3$, tại điểm $x(1, 4)$, giá trị $Net = f(x)$ bằng bao nhiêu? (Fill in the blank)
+Câu 32: Cho hàm $f(x) = w_1 x_1 + w_2 x_2 + b$. Nếu $w_1 = 2, w_2 = -1, b = 3$, tại điểm $x(1, 4)$, giá trị $Net = f(x)$ bằng bao nhiêu? (Fill answer)
 
 Fill: 1 | 1.0
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 33: Kỹ thuật "Early Stopping" trong quá trình huấn luyện cây quyết định hoặc mạng nơ-ron nhằm mục đích gì? (Select one)
 
@@ -384,7 +384,7 @@ d. Khởi tạo lại các trọng số bằng 0
 
 
 
-# Multiple Choice
+# QCM (Multiple Choice)
 
 Câu 34: Khi sử dụng thuật toán ID3, điều kiện dừng phát triển cây quyết định tại một nhánh là gì? (Select one or more)
 
@@ -398,15 +398,15 @@ d. Tập dữ liệu huấn luyện bị thiếu 50% số mẫu.
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 35: Cho tập mẫu gồm 4 điểm thuộc lớp A và 4 điểm thuộc lớp B. Giá trị Entropy của tập mẫu này bằng bao nhiêu? (Fill in the blank)
+Câu 35: Cho tập mẫu gồm 4 điểm thuộc lớp A và 4 điểm thuộc lớp B. Giá trị Entropy của tập mẫu này bằng bao nhiêu? (Fill answer)
 
 Fill: 1 | 1.0
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 36: Ưu điểm chính của thuật toán Online K-means so với K-means tiêu chuẩn là gì? (Select one)
 
@@ -420,7 +420,7 @@ d. Không cần tính khoảng cách giữa các điểm.
 
 
 
-# Multiple Choice
+# QCM (Multiple Choice)
 
 Câu 37: Những nguyên nhân nào sau đây khiến bài toán tối ưu trong máy vector hỗ trợ (SVM) được chuyển sang dạng đối ngẫu (Dual formulation)? (Select one or more)
 
@@ -434,15 +434,15 @@ d. Dạng đối ngẫu không cần sử dụng dữ liệu huấn luyện.
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 38: Cho hai vector $x = (1, 2)$ và $z = (3, 4)$. Giá trị tích vô hướng $\langle x \cdot z \rangle = 1 \cdot 3 + 2 \cdot 4$ bằng bao nhiêu? (Fill in the blank)
+Câu 38: Cho hai vector $x = (1, 2)$ và $z = (3, 4)$. Giá trị tích vô hướng $\langle x \cdot z \rangle = 1 \cdot 3 + 2 \cdot 4$ bằng bao nhiêu? (Fill answer)
 
 Fill: 11 | 11.0
 
 
 
-# Single Choice
+# QCM (Single Choice)
 
 Câu 39: Thuật toán Naïve Bayes dự đoán nhãn lớp $c_z$ cho mẫu mới $z$ bằng cách cực đại hóa biểu thức nào? (Select one)
 
@@ -456,8 +456,8 @@ d. $c_z = \arg\max_{c} \|z - m_c\|^2$
 
 
 
-# Fill in the blank
+# Fill
 
-Câu 40: Trong công thức chỉ số $F_1$-score, nếu $Precision = 0.6$ và $Recall = 0.6$, giá trị $F_1$ bằng bao nhiêu? (Fill in the blank)
+Câu 40: Trong công thức chỉ số $F_1$-score, nếu $Precision = 0.6$ và $Recall = 0.6$, giá trị $F_1$ bằng bao nhiêu? (Fill answer)
 
 Fill: 0.6 | 0.60
