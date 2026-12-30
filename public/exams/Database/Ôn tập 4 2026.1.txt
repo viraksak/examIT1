@@ -1,0 +1,303 @@
+Câu 1: [Chọn một đáp án] Khi chuyển đổi một mối liên kết bậc 3 (Ternary Relationship) giữa `NhaCungCap(MaNCC)`, `DuAn(MaDA)` và `VatTu(MaVT)` kèm thuộc tính `SoLuong` sang mô hình quan hệ, ta cần:
+*** a. Tạo một bảng mới chứa khóa chính của cả 3 thực thể và thuộc tính `SoLuong` [ĐÁP ÁN ĐÚNG] ***
+b. Chỉ đưa `MaVT` vào bảng `DuAn`
+c. Gộp cả 3 bảng thành 1 bảng duy nhất
+d. Bỏ qua thuộc tính `SoLuong`
+Giải thích: Mối liên kết bậc 3 được chuyển thành **một bảng quan hệ mới** có khóa chính tổ hợp `(MaNCC, MaDA, MaVT)` (hoặc tập khóa phù hợp) cùng thuộc tính `SoLuong`.
+
+Câu 2: [Chọn một đáp án] Cho lược đồ $R(A, B, C)$ với $F = \{A \to B\}$. Phép tách $R$ thành $R_1(A, B)$ và $R_2(A, C)$ có tính chất nào?
+*** a. Kết nối không mất thông tin (Lossless) và bảo toàn phụ thuộc hàm [ĐÁP ÁN ĐÚNG] ***
+b. Mất thông tin (Lossy) nhưng bảo toàn phụ thuộc hàm
+c. Kết nối không mất thông tin nhưng mất phụ thuộc hàm
+d. Vừa mất thông tin vừa mất phụ thuộc hàm
+Giải thích: Giao của hai lược đồ là $A$, và $A \to B$ suy ra $A \to R_1$, nên phép tách **không mất thông tin**. Đồng thời PTH $A \to B$ nằm trọn trong $R_1(A, B)$ nên **bảo toàn phụ thuộc hàm**.
+
+Câu 3: [Chọn một đáp án] Cho lược đồ $R(A, B, C, D)$ với phủ tối thiểu $F = \{A \to B, B \to C, C \to D\}$. Phép tách thu được từ **thuật toán tổng hợp 3NF** (đạt 3NF, bảo toàn PTH và không mất thông tin) là gì?
+a. $R_1(A, B),\; R_2(C, D)$
+*** b. $R_1(A, B),\; R_2(B, C),\; R_3(C, D)$ [ĐÁP ÁN ĐÚNG] ***
+c. $R_1(A, B, C),\; R_2(B, C, D)$
+d. $R_1(A, B),\; R_2(B, C),\; R_3(C, D),\; R_4(A, D)$
+Giải thích: Bước 1: Tạo 3 lược đồ từ $F$: $R_1(A, B)$, $R_2(B, C)$, $R_3(C, D)$. Bước 2: Khóa ứng viên duy nhất của $R$ là $A$, đã nằm trong $R_1(A, B)$. Kết luận: Phép tách gồm **$R_1(A, B), R_2(B, C), R_3(C, D)$**.
+
+Câu 4: [Chọn một đáp án] Một nút trong của cây **B+Tree** có bậc $m = 5$ (tối đa $5$ con trỏ con). Số khóa tối đa có thể chứa trong một nút đó là bao nhiêu?
+a. 3 khóa
+*** b. 4 khóa [ĐÁP ÁN ĐÚNG] ***
+c. 5 khóa
+d. 6 khóa
+Giải thích: Trong B+Tree bậc $m$, mỗi nút có tối đa $m$ con trỏ nhánh con và **$m - 1$ khóa**. Với $m = 5$, số khóa tối đa là $5 - 1 = 4$.
+
+Câu 5: [Chọn một đáp án] Phát biểu nào sau đây là sai về khóa ngoài (foreign key)?
+a. Một bảng có thể có nhiều khóa ngoài.
+b. Giá trị khóa ngoài có thể NULL nếu thuộc tính cho phép NULL.
+*** c. Thuộc tính tham gia khóa ngoài không được phép đồng thời thuộc khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***
+d. Khóa ngoài tham chiếu đến khóa chính hoặc khóa ứng viên (candidate key) của bảng được tham chiếu.
+Giải thích: Phát biểu 'Thuộc tính tham gia khóa ngoài không được phép đồng thời thuộc khóa chính' là SAI; các thuộc tính vừa thuộc PK vừa là FK cực kỳ phổ biến (ví dụ `DangKy.MaSV`).
+
+Câu 6: [Chọn một đáp án] Trong chuẩn ANSI SQL, mức cô lập nào ngăn chặn được `Dirty Read` nhưng **vẫn có thể xảy ra** `Unrepeatable Read` và `Phantom Read`?
+*** a. `READ COMMITTED` [ĐÁP ÁN ĐÚNG] ***
+b. `READ UNCOMMITTED`
+c. `REPEATABLE READ`
+d. `SERIALIZABLE`
+Giải thích: `READ COMMITTED` chỉ cho phép đọc dữ liệu đã xác nhận (ngăn `Dirty Read`), nhưng không giữ khóa đọc đến cuối giao dịch nên vẫn gặp `Unrepeatable Read` và `Phantom Read`.
+
+Câu 7: [Chọn một đáp án] Khi thêm một cột mới vào bảng cơ sở mà các khung nhìn (View) và chương trình ứng dụng hiện có vẫn chạy bình thường không cần sửa lại, tính chất nào đang được đảm bảo?
+*** a. Độc lập dữ liệu logic (Logical Data Independence) [ĐÁP ÁN ĐÚNG] ***
+b. Độc lập dữ liệu vật lý (Physical Data Independence)
+c. Toàn vẹn tham chiếu (Referential Integrity)
+d. Tính nguyên tố (Atomicity)
+Giải thích: Thay đổi cấu trúc logic (bổ sung cột/tách bảng) mà không làm hỏng giao diện lược đồ ngoài là **Độc lập dữ liệu logic (Logical Data Independence)**.
+
+Câu 8: [Chọn một đáp án] Thuật toán **Partition-Hash Join** KHÔNG áp dụng trực tiếp được cho điều kiện kết nối nào sau đây?
+*** a. Kết nối bất đẳng thức như `R.A < S.B` [ĐÁP ÁN ĐÚNG] ***
+b. Kết nối bằng `R.A = S.B`
+c. Kết nối tự nhiên $R \bowtie S$
+d. Kết nối trên khóa ngoại bằng khóa chính
+Giải thích: Hash Join chỉ hỗ trợ **equi-join** (`R.A = S.B`), không áp dụng trực tiếp cho non-equi join như `R.A < S.B`.
+
+Câu 9: [Chọn một đáp án] Truy vấn trả về tên và tuổi hiện tại của nhân viên (tuổi = năm hiện tại - NamSinh):
+a. SELECT TenNV, YEAR(NamSinh) AS Tuoi FROM NhanVien;
+b. SELECT TenNV, NamSinh - YEAR(GETDATE()) AS Tuoi FROM NhanVien;
+*** c. SELECT TenNV, YEAR(GETDATE()) - NamSinh AS Tuoi FROM NhanVien; [ĐÁP ÁN ĐÚNG] ***
+d. SELECT TenNV, DATEPART(GETDATE()) - NamSinh AS Tuoi FROM NhanVien;
+Giải thích: `SELECT TenNV, YEAR(GETDATE()) - NamSinh AS Tuoi FROM NhanVien;` tách phần năm của ngày hiện tại rồi trừ `NamSinh` (trong MySQL 8.4 dùng `CURDATE()` thay `GETDATE()`). B bị ngược dấu (ra số âm); D thiếu tham số phần ngày cho `DATEPART`.
+
+Câu 10: [Chọn một đáp án] Chọn câu truy vấn SELECT trả về tất cả các mặt hàng mà tên bắt đầu bởi chuỗi kí tự 'choco'.
+Ghi chú: Ở đây, dấu % thay thế cho 1 chuỗi ký tự bất kỳ, dấu _ thay thế cho 1 ký tự bất kỳ.
+*** a. SELECT * FROM items WHERE name LIKE 'choco%' [ĐÁP ÁN ĐÚNG] ***
+b. SELECT * FROM items WHERE name LIKE 'choco_'
+c. SELECT * FROM items WHERE name = 'choco%'
+d. SELECT * FROM items WHERE name LIKE '%choco%'
+Giải thích: `SELECT * FROM items WHERE name LIKE 'choco%'` khớp mọi tên bắt đầu bằng `'choco'`.
+
+Câu 11: [Chọn một đáp án] Cho cơ sở dữ liệu gồm các bảng sau (Khóa ngoài in nghiêng, Khóa chính in đậm và gạch chân):
+Acc(AccID, Password, AccID_parent)                  [AccID: bold+underlined; AccID_parent: italic]
+Object(ObjectID, name, type, AccID)                 [ObjectID: bold+underlined; AccID: italic]
+Permission(AccID, ObjectID, type, expired_date)     [AccID, ObjectID, type, expired_date: bold+underlined; AccID, ObjectID: italic]
+Trong đó:
+- Acc: lưu thông tin tài khoản; AccID_parent là khóa ngoài tham chiếu đến AccID của bảng Acc
+- Object: lưu thông tin về các đối tượng, miền giá trị của type : DOM(type) = {'table', 'view'}
+- Permission: lưu thông tin về quyền hạn của các tài khoản trên các đối tượng, với miền giá trị của type :
+DOM(type) = {'r', 'w'}
+Giả sử các cột trong các bảng và các khóa chính đã được tạo. Lệnh nào dưới đây để tạo ràng buộc khóa
+ngoài cho bảng Acc?
+a. alter table Object add constraint fk_acc foreign key (AccID) references Acc(AccID_parent);
+b. alter table Acc add constraint fk_acc foreign key (AccID) references Acc(AccID_parent);
+c. alter table Object add constraint kf_acc foreign key (AccID_parent) references Acc(AccID);
+*** d. alter table Acc add constraint fk_acc foreign key (AccID_parent) references Acc(AccID); [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Phải chạy `ALTER TABLE Acc ADD CONSTRAINT fk_acc FOREIGN KEY (AccID_parent) REFERENCES Acc(AccID);` (đặt trên bảng `Acc`, cột khóa ngoài là `AccID_parent` trỏ tới khóa chính `AccID`).
+
+Câu 12: [Chọn một đáp án] Cho bảng `A(id)` có 3 dòng `{1, 2, 3}` và bảng `B(id)` có 2 dòng `{2, 4}`. Kết quả của phép kết nối `A LEFT JOIN B ON A.id = B.id` có bao nhiêu dòng?
+a. 1 dòng
+b. 2 dòng
+*** c. 3 dòng [ĐÁP ÁN ĐÚNG] ***
+d. 4 dòng
+Giải thích: `A LEFT JOIN B` giữ lại cả 3 dòng của `A`: `(1, NULL)`, `(2, 2)`, `(3, NULL)` → tổng cộng **3 dòng**.
+
+Câu 13: [Chọn một đáp án] Cho CSDL gồm các quan hệ sau:
+NhanVien( $\underline{\text{NV}}$ , HoTen, NamSinh)
+DuAn( $\underline{\text{DA}}$ , TenDA, KinhPhi)
+ThamGia( $\underline{\text{NV}}$, $\underline{\text{DA}}$ , MucLuong) -- (NV, DA) là khoá chính, NV và DA là khoá ngoài
+Câu lệnh SQL nào sau đây đưa ra HoTen nhân viên và Số dự án họ tham gia
+*** a. SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV [ĐÁP ÁN ĐÚNG] ***
+b. SELECT HoTen, SUM(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV
+c. SELECT HoTen, COUNT(NV) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUPBY NhanVien.DA
+d. SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NV
+Giải thích: `SELECT HoTen, COUNT(DA) FROM NhanVien, ThamGia WHERE NhanVien.NV = ThamGia.NV GROUP BY NhanVien.NV` là câu đúng: dùng `COUNT(DA)` (không dùng `SUM(DA)`), đúng từ khóa `GROUP BY`, và định danh rõ `NhanVien.NV` để tránh lỗi `Column 'NV' in group statement is ambiguous` (đã xác nhận chạy thành công trên MySQL 8.4 với `ONLY_FULL_GROUP_BY`).
+
+Câu 14: [Chọn một đáp án] Cho $R(A, B, C, D)$ với $F = \{AB \to C, C \to D\}$. Khóa ứng viên duy nhất là $AB$. Những PTH nào vi phạm BCNF?
+*** a. Chỉ $C \to D$ vi phạm BCNF [ĐÁP ÁN ĐÚNG] ***
+b. Chỉ $AB \to C$ vi phạm BCNF
+c. Cả $AB \to C$ và $C \to D$ đều vi phạm BCNF
+d. Không có PTH nào vi phạm BCNF (đạt BCNF)
+Giải thích: Vì khóa duy nhất là $AB$, $AB$ là siêu khóa nên $AB \to C$ thỏa BCNF. Ngược lại $C^+ = \{C, D\} \neq ABCD$, nên $C \to D$ **vi phạm BCNF**.
+
+Câu 15: [Chọn một đáp án] Cho 3 bảng $R(A,B), S(B,C), U(C,D)$ với $T(R)=1.000, T(S)=10.000, T(U)=200$; $V(R,B)=V(S,B)=100$ và $V(S,C)=V(U,C)=200$ (giả thiết phân bố đều và **bao hàm miền giá trị**). Thứ tự Join nào tạo ra quan hệ trung gian **ước lượng nhỏ hơn**?
+*** a. $R \bowtie (S \bowtie U)$ (kết nối $S \bowtie U$ trước) [ĐÁP ÁN ĐÚNG] ***
+b. $(R \bowtie S) \bowtie U$ (kết nối $R \bowtie S$ trước)
+c. Hai thứ tự tạo kích thước trung gian bằng nhau
+d. Không thể thực hiện $R \bowtie (S \bowtie U)$ vì $R$ và $U$ không có thuộc tính chung
+Giải thích: Kết nối $S \bowtie U$ trước tạo trung gian $10.000$ bộ, nhỏ hơn $10$ lần so với $R \bowtie S$ ($100.000$ bộ). Do đó chọn $R \bowtie (S \bowtie U)$.
+
+Câu 16: [Chọn một đáp án] Cho lược đồ $R(A, B, C, D)$ với khóa ứng viên duy nhất là $A$ và tập PTH $F = \{A \to B, B \to C, A \to D\}$. Dạng chuẩn cao nhất của $R$ là gì?
+*** a. 2NF (chưa đạt 3NF) [ĐÁP ÁN ĐÚNG] ***
+b. 1NF (chưa đạt 2NF)
+c. 3NF (chưa đạt BCNF)
+d. BCNF
+Giải thích: Vì khóa chỉ có 1 thuộc tính $A$, $R$ tự động đạt **2NF**. Tuy nhiên $B \to C$ là phụ thuộc bắc cầu vi phạm 3NF, nên dạng chuẩn cao nhất là **2NF**.
+
+Câu 17: [Chọn một đáp án] Mô hình hoạt động của Trigger trong cơ sở dữ liệu gồm 3 thành phần **ECA**. Chữ **E** trong ECA là viết tắt của từ tiếng Anh nào?
+a. `Entity` (Thực thể)
+*** b. `Event` (Sự kiện) [ĐÁP ÁN ĐÚNG] ***
+c. `Execution` (Thực thi)
+d. `Expression` (Biểu thức)
+Giải thích: Mô hình **ECA** viết tắt của **Event** (Sự kiện) – **Condition** (Điều kiện) – **Action** (Hành động).
+
+Câu 18: [Chọn một đáp án] Cho bảng: SinhVien(MaSV, HoTen, Lop, DiemTB)
+Người quản trị thực hiện các lệnh sau:
+GRANT SELECT, UPDATE(DiemTB) ON SinhVien TO GiangVien WITH GRANT OPTION;
+Sau đó người dùng GiangVien thực hiện:
+GRANT SELECT ON SinhVien TO TroGiang;
+Phát biểu nào sau đây là **đúng nhất**?
+a. Lệnh thứ hai sai vì GiangVien chỉ được quyền sử dụng bảng, không được cấp quyền cho người khác.
+*** b. Lệnh thứ hai đúng vì GiangVien được cấp quyền SELECT kèm theo WITH GRANT OPTION. [ĐÁP ÁN ĐÚNG] ***
+c. Lệnh thứ hai sai vì muốn cấp quyền cho người khác thì bắt buộc phải có quyền UPDATE trên tất cả các cột.
+d. Lệnh thứ hai đúng, nhưng TroGiang sẽ tự động có cả quyền UPDATE(DiemTB).
+Giải thích: Vì `GiangVien` được cấp `SELECT` kèm `WITH GRANT OPTION`, câu lệnh cấp lại `SELECT` cho `TroGiang` hoàn toàn hợp lệ và chỉ truyền đúng quyền `SELECT` (không tự cấp `UPDATE(DiemTB)`).
+
+Câu 19: [Chọn một đáp án] Cho sơ đồ quan hệ R(ABCDEGH), tập phụ thuộc hàm F
+F = {AB→H, BC→D, CD→H, AE→D, AB→E, BD→G}, kết quả tính (AB)⁺ là?
+a. ABCDEGH
+*** b. ABDEGH [ĐÁP ÁN ĐÚNG] ***
+c. ABDEH
+d. ABEH
+Giải thích: `X_0 = AB` -> `AB→H,E` cho `ABEH` -> `AE→D` cho `ABDEH` -> `BD→G` cho `ABDEGH`. Không có phụ thuộc nào có `C` ở vế phải nên `(AB)^+ = ABDEGH`.
+
+Câu 20: [Chọn một đáp án] Cho lược đồ quan hệ R(ABCDE) và tập phụ thuộc hàm: F= {AB->D; C->B; CB->E; E->DC}
+Phép tách lược đồ R thành các lược đồ con R1(ABC), R2(CBE), R3(DE) thỏa mãn các tiêu chí nào dưới đây?
+a. Bảo toàn thông tin, bảo toàn tập phụ thuộc hàm.
+b. Không bảo toàn thông tin, bảo toàn tập phụ thuộc hàm
+c. Không bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm
+*** d. Bảo toàn thông tin, không bảo toàn tập phụ thuộc hàm. [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Dòng `R1(ABC)` được điền `D` (nhờ `AB→D`) và `E` (nhờ `CB→E`), nên phép tách bảo toàn thông tin (không mất mát). Tuy nhiên `AB→D` bị mất khi bảo toàn FD: trên hình chiếu lên `R1(ABC)` không có `D`, chỉ có `AB→C` (`C→B`), nên `(AB)_{proj}^+ = {A, B, C, E}` (nhờ `R2(CBE)`), không chứa `D` (`R3(DE)` cần `D` trước mới ra `E`).
+
+Câu 21: [Chọn nhiều đáp án] Những khẳng định nào sau đây **ĐÚNG** về dạng chuẩn 3NF và BCNF?
+*** a. Mọi lược đồ đạt chuẩn BCNF đều chắc chắn đạt chuẩn 3NF. [ĐÁP ÁN ĐÚNG] ***
+*** b. Mọi lược đồ đều có thể phân rã về 3NF vừa không mất mát thông tin vừa bảo toàn PTH. [ĐÁP ÁN ĐÚNG] ***
+c. Mọi lược đồ đều có thể phân rã về BCNF vừa không mất mát thông tin vừa bảo toàn PTH.
+*** d. Trong BCNF, với mọi PTH không tầm thường $X \to Y$, $X$ phải là siêu khóa. [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Các khẳng định đúng là: mọi lược đồ đạt BCNF đều chắc chắn đạt 3NF (và 2NF, 1NF); mọi lược đồ đều có thể phân rã về 3NF vừa không mất mát thông tin vừa bảo toàn PTH (thuật toán tổng hợp 3NF); và trong BCNF, với mọi PTH không tầm thường $X \to Y$, $X$ phải là siêu khóa. Khẳng định sai là cho rằng mọi lược đồ đều phân rã về BCNF vừa không mất mát thông tin vừa bảo toàn PTH — BCNF luôn đạt không mất mát thông tin nhưng không phải lúc nào cũng bảo toàn PTH.
+
+Câu 22: [Chọn một đáp án] Cho $B(R) = 100$ block, $B(S) = 500$ block và bộ đệm có $M = 12$ trang (dùng $M - 2 = 10$ trang cho vòng ngoài $R$, $1$ trang cho $S$, $1$ trang xuất). Tổng số block I/O theo công thức $B(R) + \lceil \frac{B(R)}{M-2} \rceil \cdot B(S)$ là bao nhiêu?
+a. 600 block I/O
+b. 5.000 block I/O
+*** c. 5.100 block I/O [ĐÁP ÁN ĐÚNG] ***
+d. 50.100 block I/O
+Giải thích: Số block I/O $= 100 + \lceil 100 / 10 \rceil \times 500 = 100 + 10 \times 500 = 5.100$ block I/O.
+
+Câu 23: [Chọn một đáp án] Giả sử bảng `SinhVien` có $T = 4.000$ bộ và cột `MaKhoa` có $V(\text{SinhVien}, \text{MaKhoa}) = 8$ giá trị phân biệt (phân bố đều). Số bộ ước lượng của $\sigma_{MaKhoa='CNTT'}(\text{SinhVien})$ là bao nhiêu?
+a. 320 bộ
+*** b. 500 bộ [ĐÁP ÁN ĐÚNG] ***
+c. 800 bộ
+d. 3.200 bộ
+Giải thích: Với giả thiết phân bố đều, $T(\sigma_{MaKhoa='CNTT'}(\text{SinhVien})) \approx \frac{4.000}{8} = 500$ bộ.
+
+Câu 24: [Chọn một đáp án] Nguyên tắc **Write-Ahead Logging (WAL)** trong phục hồi dữ liệu yêu cầu điều gì?
+*** a. Phải ghi bản ghi nhật ký xuống đĩa trước khi ghi trang dữ liệu đã sửa xuống đĩa [ĐÁP ÁN ĐÚNG] ***
+b. Ghi trang dữ liệu xuống đĩa trước rồi mới ghi nhật ký
+c. Chỉ ghi nhật ký sau khi hệ thống khởi động lại
+d. Xóa toàn bộ nhật ký trước khi `COMMIT`
+Giải thích: WAL bắt buộc **bản ghi nhật ký (log record)** phải được ghi an toàn xuống đĩa **trước** khi trang dữ liệu tương ứng được ghi xuống đĩa.
+
+Câu 25: [Chọn một đáp án] Cho 2 quan hệ R(ABC), S(DEC)
+Kết quả khi thực hiện biểu thức Đại số quan hệ $\Pi_{AE}(R \bowtie_{R.B > S.E} S)$ là gì?
+[img: images/vis-tbl-20232-119a22.svg]
+a. | A | E | |---|---| | 1 | 5 | | 6 | 5 | | 2 | 8 |
+b. | A | E | |---|---| | 9 | 5 | | 9 | 8 | | 2 | 5 | | 2 | 8 |
+*** c. | A | E | |---|---| | 9 | 5 | | 9 | 8 | | 2 | 5 | [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Các giá trị `B` gồm `{5, 9, 5, 8}`, còn `E` gồm `{10, 5, 8}`. `B=9 > E∈{5,8}` cho `(9,5), (9,8)`; `B=8 > E=5` cho `(2,5)`. Chiếu `(A, E)` thu được 3 bộ: `(9, 5), (9, 8), (2, 5)`.
+
+Câu 26: [Chọn một đáp án] Phát biểu nào dưới đây là ĐÚNG về khóa ngoài?
+a. Khóa ngoài luôn tham gia vào khóa chính.
+b. Một bảng luôn có ít nhất 1 khóa ngoài.
+c. Một bảng chỉ có nhiều nhất 1 khóa ngoài.
+*** d. Khóa ngoài của một bảng có thể tham chiếu đến khóa chính của chính bảng đó. [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Khóa ngoài có thể tham chiếu đến khóa chính của chính bảng đó (liên kết đệ quy). Một bảng có thể có 0, 1 hoặc nhiều khóa ngoài, và khóa ngoài không nhất thiết thuộc khóa chính.
+
+Câu 27: [Chọn một đáp án] Câu truy vấn đưa ra mã nhóm Zalo và số lượng thành viên của mỗi nhóm Zalo là:
+a. SELECT MãNZ, SUM(MãND) FROM ThamGia GROUP BY MãNZ
+*** b. SELECT MãNZ, COUNT(MãNZ) FROM ThamGia GROUP BY MãNZ [ĐÁP ÁN ĐÚNG] ***
+c. SELECT MãNZ, COUNT(*) FROM NhómZalo GROUP BY MãNZ
+d. SELECT MãNZ, SUM(*) FROM NhómZalo GROUP BY MãNZ
+Giải thích: Trên bảng `ThamGia`, gom theo `MãNZ` và dùng `COUNT(MãNZ)` (hoặc `COUNT(*)`) để đếm số lượt thành viên tham gia từng nhóm. Đếm trên `NhómZalo` chỉ luôn ra `1` vì `MãNZ` là khóa chính của `NhómZalo`.
+
+Câu 28: [Chọn một đáp án] Cho quan hệ $R(A, B, C, D)$ và quan hệ $S(E, F, G)$. Bậc (số thuộc tính) của $R \times S$ là bao nhiêu?
+a. 4
+b. 6
+*** c. 7 [ĐÁP ÁN ĐÚNG] ***
+d. 12
+Giải thích: Bậc (số thuộc tính) của phép tích Đề-các $R \times S$ bằng tổng số thuộc tính của hai quan hệ: $\text{deg}(R \times S) = \text{deg}(R) + \text{deg}(S) = 4 + 3 = 7$ thuộc tính.
+
+Câu 29: [Chọn một đáp án] Cho lược đồ quan hệ R(ABCDEFG), tập phụ thuộc hàm
+F = {B -> A; D -> C; D -> EB; DF -> G}
+Tách về dạng chuẩn 3, bảo toàn tập phụ thuộc hàm là:
+*** a. R1(BA), R2(DBCE), R3(DFG) [ĐÁP ÁN ĐÚNG] ***
+b. R1(BA), R2(DC), R3(DE), R4(DFG)
+c. R1(BA), R2(DBCFG)
+Giải thích: Tổng hợp 3NF từ phủ tối thiểu `{B→A, D→C, D→E, D→B, DF→G}` cho 3 quan hệ `R1(BA)`, `R2(DBCE)` (gộp các FD cùng vế trái `D`), `R3(DFG)`. Phép tách này bảo toàn FD, không mất mát (vì `DFG` chứa khóa `DF`), và mọi quan hệ đều đạt 3NF/BCNF. Tách `DC, DE` bỏ sót `D→B`; gộp `DBCFG` lại vi phạm 3NF vì `D→C,B,E` phụ thuộc bộ phận vào khóa `DF`.
+
+Câu 30: [Chọn một đáp án] Chỉ những dữ liệu hợp lệ được lưu trữ là tính chất nào của một giao dịch?
+a. Tính cô lập
+b. Tính nguyên tố
+*** c. Tính nhất quán [ĐÁP ÁN ĐÚNG] ***
+d. Tính bền vững
+Giải thích: Tính nhất quán (Consistency) đảm bảo mọi ràng buộc toàn vẹn đều thỏa mãn, chỉ dữ liệu hợp lệ mới được ghi nhận sau giao dịch.
+
+Câu 31: [Chọn một đáp án] Hai cây truy vấn đại số quan hệ được gọi là **tương đương** khi nào?
+*** a. Luôn trả về cùng một kết quả trên mọi thể hiện CSDL hợp lệ [ĐÁP ÁN ĐÚNG] ***
+b. Có số lượng nút lá và thứ tự nhánh giống hệt nhau
+c. Có thời gian chạy bằng nhau tuyệt đối
+d. Cùng sử dụng thuật toán Nested-Loop Join
+Giải thích: Hai cây truy vấn tương đương khi chúng luôn trả về **cùng một tập kết quả** trên mọi thể hiện CSDL hợp lệ (dù chi phí thực thi khác nhau).
+
+Câu 32: [Chọn một đáp án] Cho `A = {1, 2}` và `B = {2, NULL}`. Câu lệnh `SELECT x FROM A WHERE x NOT IN (SELECT y FROM B);` trả về kết quả gì trong SQL chuẩn?
+*** a. Tập rỗng (0 dòng) do `NULL` làm biểu thức `NOT IN` thành `UNKNOWN` [ĐÁP ÁN ĐÚNG] ***
+b. Trả về dòng `1`
+c. Trả về cả `1` và `2`
+d. Báo lỗi chia cho 0
+Giải thích: Vì `B` chứa `NULL`, phép so sánh `1 <> NULL` trả về `UNKNOWN`, làm toàn bộ điều kiện `NOT IN` thành `UNKNOWN`. Kết quả trả về **0 dòng (rỗng)**.
+
+Câu 33: [Chọn một đáp án] Khẳng định nào sau đây là đúng?
+a. Trong quan hệở dạng chuẩn 2, các thuộc tính không khoá phụ thuộc vào tập con thực sự của khoá chính.
+b. Trong quan hệở dạng chuẩn 2, các thuộc tính không khoá không phụ thuộc bắc cầu vào khoá chính.
+c. Trong quan hệở dạng chuẩn 2, cần ít nhất một thuộc tính không khóa phụ thuộc hàm đầy đủ vào khoá chính.
+*** d. Trong quan hệở dạng chuẩn 2, tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khoá chính. [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Quan hệ đạt dạng chuẩn 2 (2NF) khi đạt 1NF và tất cả các thuộc tính không khóa đều phụ thuộc hàm đầy đủ vào khóa chính (không phụ thuộc bộ phận vào tập con thực sự của bất kỳ khóa tối thiểu nào).
+
+Câu 34: [Chọn một đáp án] Cho biểu thức $\sigma_{MaKhoa='CNTT' \land TinChi \ge 3}(\text{SinhVien} \bowtie \text{DangKy} \bowtie \text{MonHoc})$, biết `MaKhoa` chỉ thuộc `SinhVien` và `TinChi` chỉ thuộc `MonHoc`. Biểu thức tối ưu Heuristic tương đương là gì?
+*** a. $(\sigma_{MaKhoa='CNTT'}(\text{SinhVien})) \bowtie \text{DangKy} \bowtie (\sigma_{TinChi \ge 3}(\text{MonHoc}))$ [ĐÁP ÁN ĐÚNG] ***
+b. $(\sigma_{MaKhoa='CNTT'}(\text{SinhVien} \bowtie \text{DangKy})) \bowtie \text{MonHoc}$
+c. $\sigma_{MaKhoa='CNTT'}(\text{SinhVien}) \bowtie \sigma_{TinChi \ge 3}(\text{DangKy}) \bowtie \text{MonHoc}$
+d. $\text{SinhVien} \bowtie \text{DangKy} \bowtie \text{MonHoc}$
+Giải thích: Tách điều kiện AND rồi đẩy `MaKhoa='CNTT'` xuống `SinhVien` và `TinChi >= 3` xuống `MonHoc` giúp giảm kích thước hai bảng lá trước khi thực hiện phép Join.
+
+Câu 35: [Chọn nhiều đáp án] Những phát biểu nào sau đây **ĐÚNG** về giao dịch và phục hồi CSDL?
+*** a. Atomicity bảo đảm giao dịch hoặc thực hiện toàn bộ, hoặc hủy bỏ hoàn toàn. [ĐÁP ÁN ĐÚNG] ***
+*** b. Giao dịch đã COMMIT trước khi hệ thống gặp sự cố sẽ được Redo. [ĐÁP ÁN ĐÚNG] ***
+*** c. Giao dịch đang chạy dở (chưa COMMIT) khi gặp sự cố sẽ bị Undo. [ĐÁP ÁN ĐÚNG] ***
+d. Mức cô lập `READ UNCOMMITTED` ngăn chặn được hiện tượng Dirty Read.
+Giải thích: Các phát biểu đúng là: `Atomicity` bảo đảm giao dịch hoặc thực hiện toàn bộ hoặc hủy bỏ hoàn toàn (all-or-nothing); giao dịch đã `COMMIT` trước sự cố được `Redo` (bảo đảm `Durability`); giao dịch đang chạy dở chưa `COMMIT` khi gặp sự cố phải `Undo` (bảo đảm `Atomicity`). Phát biểu sai là `READ UNCOMMITTED` ngăn chặn được `Dirty Read` — ngược lại, `READ UNCOMMITTED` là mức cô lập thấp nhất cho phép đọc dữ liệu chưa `COMMIT` nên **không** ngăn được `Dirty Read`.
+
+Câu 36: [Chọn một đáp án] Cho 2 quan hệ khả hợp $U(K)$ và $V(K)$ với $U = \{1, 2, 3, 4\}$ và $V = \{3, 4, 5\}$. Kết quả của $U \cap V$ có bao nhiêu bộ?
+a. 1 bộ
+*** b. 2 bộ [ĐÁP ÁN ĐÚNG] ***
+c. 3 bộ
+d. 5 bộ
+Giải thích: Phép giao lấy các phần tử xuất hiện đồng thời ở cả hai tập hợp $U$ và $V$: $U \cap V = \{3, 4\}$, gồm **2 bộ**.
+
+Câu 37: [Chọn một đáp án] Thứ tự đúng khi viết câu lệnh truy vấn trong ngôn ngữ SQL là gì?
+a. SELECT, GROUP BY, HAVING, FROM, ORDER BY
+b. SELECT, GROUP BY, HAVING, WHERE, ORDER BY
+*** c. SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY [ĐÁP ÁN ĐÚNG] ***
+d. SELECT, FROM , GROUP BY, HAVING, WHERE , ORDER BY
+Giải thích: Thứ tự viết cú pháp chuẩn của câu truy vấn SQL là: `SELECT, FROM, WHERE, GROUP BY, HAVING, ORDER BY`.
+
+Câu 38: [Chọn một đáp án] Trong SQL, để đếm số lượng giá trị **khác `NULL`** ở cột `Diem` (bỏ qua các dòng có `Diem IS NULL`), ta viết biểu thức nào?
+a. `COUNT(*)`
+*** b. `COUNT(Diem)` [ĐÁP ÁN ĐÚNG] ***
+c. `SUM(Diem)`
+d. `COUNT(IS NOT NULL)`
+Giải thích: `COUNT(TenCot)` chỉ đếm các dòng mà `TenCot IS NOT NULL`, còn `COUNT(*)` đếm tất cả các dòng.
+
+Câu 39: [Chọn một đáp án] Giả sử phân bố đều và **bao hàm miền giá trị (containment of value sets)** trên thuộc tính kết nối: quan hệ $R(A, B)$ có $T(R) = 2.000$ bộ với $V(R, B) = 100$; quan hệ $S(B, C)$ có $T(S) = 5.000$ bộ với $V(S, B) = 200$. Số bộ ước lượng của $R \bowtie_B S$ là bao nhiêu?
+a. 10.000 bộ
+*** b. 50.000 bộ [ĐÁP ÁN ĐÚNG] ***
+c. 100.000 bộ
+d. 500.000 bộ
+Giải thích: Theo công thức ước lượng chuẩn với giả thiết phân bố đều: $T(R \bowtie_B S) \approx \frac{2.000 \times 5.000}{\max(100, 200)} = \frac{10.000.000}{200} = 50.000$ bộ.
+
+Câu 40: [Chọn một đáp án] Phát biểu nào sau đây phân biệt ĐÚNG giữa **Siêu khóa (Superkey)** và **Khóa ứng viên (Candidate Key)**?
+*** a. Khóa ứng viên là siêu khóa tối thiểu (không chứa tập con thực sự nào cũng là siêu khóa) [ĐÁP ÁN ĐÚNG] ***
+b. Mọi siêu khóa đều là khóa ứng viên
+c. Khóa ứng viên luôn chỉ gồm đúng 1 thuộc tính
+d. Siêu khóa không thể xác định duy nhất một bộ trong quan hệ
+Giải thích: **Khóa ứng viên** là **siêu khóa tối thiểu**: nó xác định duy nhất mỗi bộ và không có tập con thực sự nào của nó giữ được tính chất này.

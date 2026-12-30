@@ -1,0 +1,353 @@
+Câu 1: [Chọn nhiều đáp án] Chọn TẤT CẢ các phép biến đổi tương đương ĐÚNG trong đại số quan hệ:
+*** a. $\sigma_{P_1 \land P_2}(R) \equiv \sigma_{P_1}(\sigma_{P_2}(R))$ [ĐÁP ÁN ĐÚNG] ***
+*** b. $\sigma_P(R \cup S) \equiv \sigma_P(R) \cup \sigma_P(S)$ [ĐÁP ÁN ĐÚNG] ***
+c. $\pi_L(R - S) \equiv \pi_L(R) - \pi_L(S)$
+*** d. $R \bowtie S \equiv S \bowtie R$ [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Tách phép chọn hội, phân phối $\sigma$ qua $\cup$, và giao hoán $\bowtie$ đều luôn đúng. Phép chiếu $\pi$ KHÔNG phân phối qua phép trừ (ví dụ $R=\{(1,2)\}, S=\{(1,3)\}$, $\pi_A(R-S)=\{1\}$ còn $\pi_A(R)-\pi_A(S)=\emptyset$).
+
+Câu 2: [Chọn một đáp án] Cho lược đồ $R(A, B, C)$ với tập PTH $F = \{AB \to C, C \to B\}$. Dạng chuẩn cao nhất của $R$ là gì?
+*** a. 3NF (nhưng chưa đạt BCNF) [ĐÁP ÁN ĐÚNG] ***
+b. BCNF
+c. 2NF (chưa đạt 3NF)
+d. 1NF (chưa đạt 2NF)
+Giải thích: Các khóa ứng viên là $AB$ và $AC$, nên cả $A, B, C$ đều là thuộc tính khóa. Mọi PTH đều có vế phải là thuộc tính khóa nên $R$ đạt **3NF**, nhưng $C \to B$ có vế trái $C$ không là siêu khóa nên $R$ **chưa đạt BCNF**.
+
+Câu 3: [Chọn một đáp án] Cho quan hệ $R(A, B)$ có $3$ bộ: $\{(1, 10), (2, 20), (3, 30)\}$ và quan hệ $S(B, C)$ có $3$ bộ: $\{(10, 100), (10, 101), (40, 400)\}$. Kết quả của phép kết nối tự nhiên $R \bowtie S$ có bao nhiêu bộ?
+a. 1 bộ
+*** b. 2 bộ [ĐÁP ÁN ĐÚNG] ***
+c. 3 bộ
+d. 9 bộ
+Giải thích: Giá trị $B=10$ trong $R$ ghép với 2 bộ có $B=10$ trong $S$ tạo ra $(1, 10, 100)$ và $(1, 10, 101)$. Các giá trị $B=20, 30, 40$ không khớp. Vậy kết quả có **2 bộ**.
+
+Câu 4: [Chọn một đáp án] Khẳng định đúng về 2NF:
+*** a. Trong 2NF, mọi thuộc tính không khóa phụ thuộc đầy đủ vào khóa chính [ĐÁP ÁN ĐÚNG] ***
+b. Trong 2NF, tồn tại thuộc tính không khóa phụ thuộc bộ phận vào khóa chính
+c. Trong 2NF, không có phụ thuộc bắc cầu
+d. 2NF mạnh hơn BCNF
+Giải thích: Trong 2NF, mọi thuộc tính không khóa đều phải phụ thuộc hàm đầy đủ vào khóa chính (không phụ thuộc bộ phận). Các phát biểu còn lại nhầm lẫn định nghĩa 2NF, 3NF và thứ tự độ mạnh chuẩn hóa.
+
+Câu 5: [Chọn một đáp án] Cho quan hệ $R$ có $50$ bộ. Số bộ **tối đa** có thể có trong kết quả của $\sigma_{P}(R)$ là bao nhiêu?
+a. 1 bộ
+b. 25 bộ
+*** c. 50 bộ [ĐÁP ÁN ĐÚNG] ***
+d. 100 bộ
+Giải thích: Phép chọn $\sigma_P(R)$ không bao giờ sinh thêm bộ mới; số bộ kết quả nằm trong đoạn $[0, |R|]$, nên tối đa là **50 bộ**.
+
+Câu 6: [Chọn một đáp án] Cho ba quan hệ:
+r(A,B,C)
+(1,2,5)
+(2,3,5)
+(3,4,6)
+s(D,E,C)
+(7,8,5)
+(9,10,5)
+(7,8,6)
+t(D,E)
+(7,8)
+(9,10)
+Kết quả của (r * s) ÷ t là:
+a. (A,B,C) = (1,2,5)
+b. (A,B,C) = (3,4,6)
+*** c. (A,B,C) = (1,2,5), (2,3,5) [ĐÁP ÁN ĐÚNG] ***
+d. (A,B,C) = (1,2,5), (2,3,5), (3,4,6)
+Giải thích: Sau khi kết nối `r * s`, các bộ có `C = 5` là `(1,2,5)` và `(2,3,5)` đều đi đủ với mọi bộ `{(7,8), (9,10)}` của `t`, còn `(3,4,6)` thiếu `(9,10)`. Kết quả là `(1,2,5), (2,3,5)`.
+
+Câu 7: [Chọn một đáp án] Cho bảng Employee(Id, Name, Dept) với Id có kiểu là INT IDENTITY(1,1). Lệnh thêm dữ liệu hợp lệ:
+a. INSERT INTO Employee VALUES ('Lan','HR');
+*** b. INSERT INTO Employee(Name,Dept) VALUES ('Lan','HR'); [ĐÁP ÁN ĐÚNG] ***
+c. INSERT INTO Employee(Id,Name,Dept) VALUES (1,'Lan','HR');
+d. INSERT INTO Employee(Dept,Name) VALUES ('Lan');
+Giải thích: `INSERT INTO Employee(Name,Dept) VALUES ('Lan','HR');` chỉ định rõ danh sách cột không tự tăng và đủ số giá trị. Lệnh `INSERT INTO Employee VALUES ('Lan','HR')` thiếu tên cột (2 giá trị cho 3 cột); chèn tường minh `Id = 1` vào cột `IDENTITY` bị lỗi nếu chưa bật `IDENTITY_INSERT`; còn `(Dept, Name) VALUES ('Lan')` thiếu giá trị cho cột thứ hai.
+
+Câu 8: [Chọn một đáp án] Thuộc tính có giá trị được tính toán từ các thuộc tính khác (ví dụ `Tuoi` tính từ `NgaySinh` và ngày hiện tại), thường vẽ bằng hình elip nét đứt trong mô hình ER, được gọi là gì?
+a. Thuộc tính đa trị (Multivalued Attribute)
+b. Thuộc tính phức hợp (Composite Attribute)
+*** c. Thuộc tính suy diễn (Derived Attribute) [ĐÁP ÁN ĐÚNG] ***
+d. Thuộc tính khóa bộ phận (Partial Key)
+Giải thích: Thuộc tính tính toán từ các thuộc tính khác gọi là **thuộc tính suy diễn (derived attribute)**, ký hiệu bằng hình elip nét đứt trong sơ đồ ER.
+
+Câu 9: [Chọn một đáp án] Giả sử có chỉ mục được tạo trên thuộc tính A của quan hệ R, phát biểu dưới đây đúng?
+*** a. Khi thực hiện câu lệnh truy vấn trên thuộc tính A, chỉ mục này có thể không được sử dụng [ĐÁP ÁN ĐÚNG] ***
+b. Mọi phép so sánh áp dụng trên thuộc tính A đều có thể sử dụng chỉ mục này.
+c. Chỉ mục này không làm phát sinh không gian lưu trữ của hệ thống.
+d. Không thể tạo thêm 1 chỉ mục khác trên quan hệ R.
+Giải thích: Khi truy vấn trên thuộc tính A, chỉ mục trên A có thể KHÔNG được sử dụng (ví dụ: bảng nhỏ, độ chọn lọc kém, hoặc biểu thức hàm trên A làm Optimizer chọn Table Scan). Các phương án khác đều sai.
+
+Câu 10: [Chọn một đáp án] Cho các lược đồ quan hệ:
+HoaDon( **IDHoaDon** , so_mathang, tong_soluong)
+DongHoaDon( **IDSanpham, IDHoaDon** , soluong, dongia, tongtien)
+Hãy cho biết câu lệnh nào cho phép cập nhật đúng số mặt hàng (so_mathang) có trong từng hóa đơn (HoaDon)
+a. Update HoaDon set so_mathang = (select sum(IDSanPham) from DongHoaDon where IDHoaDon = HoaDon.IDHoaDon);
+b. Update HoaDon set so_mathang = (select count(IDSanPham) from DongHoaDon);
+c. Update HoaDon set so_mathang = (select count(IDSanPham) from DongHoaDon) where DongHoaDon.IDHoaDon = HoaDon.IDHoaDon;
+*** d. Update HoaDon set so_mathang = (select count(IDSanPham) from DongHoaDon where IDHoaDon = HoaDon.IDHoaDon); [ĐÁP ÁN ĐÚNG] ***
+Giải thích: `Update HoaDon set so_mathang = (select count(IDSanPham) from DongHoaDon where IDHoaDon = HoaDon.IDHoaDon);` gắn đúng truy vấn con tương quan theo từng `HoaDon.IDHoaDon`.
+
+Câu 11: [Chọn một đáp án] Cho truy vấn: $\pi_{HoTen, TenDA}(\sigma_{Luong > 20 \land DiaDiem='HaNoi'}(\text{NhanVien} \bowtie_{MaNV} \text{PhanCong} \bowtie_{MaDA} \text{DuAn}))$. Biết `Luong` thuộc `NhanVien`, `DiaDiem` thuộc `DuAn`. Biểu thức tối ưu Heuristic hợp lệ sau khi đẩy cả phép chọn và phép chiếu là?
+a. $\pi_{HoTen}(\sigma_{Luong > 20}(\text{NhanVien})) \bowtie_{MaNV} \text{PhanCong} \bowtie_{MaDA} \pi_{TenDA}(\sigma_{DiaDiem='HaNoi'}(\text{DuAn}))$
+*** b. $\pi_{MaNV, HoTen}(\sigma_{Luong > 20}(\text{NhanVien})) \bowtie_{MaNV} \pi_{MaNV, MaDA}(\text{PhanCong}) \bowtie_{MaDA} \pi_{MaDA, TenDA}(\sigma_{DiaDiem='HaNoi'}(\text{DuAn}))$ [ĐÁP ÁN ĐÚNG] ***
+c. $\sigma_{Luong > 20}(\pi_{HoTen}(\text{NhanVien})) \bowtie_{MaNV} \text{PhanCong} \bowtie_{MaDA} \text{DuAn}$
+d. $\pi_{HoTen, TenDA}(\text{NhanVien} \bowtie_{MaNV} \sigma_{Luong > 20 \land DiaDiem='HaNoi'}(\text{PhanCong} \bowtie_{MaDA} \text{DuAn}))$
+Giải thích: 1. Tách $\sigma_{Luong > 20}$ đẩy xuống `NhanVien`, $\sigma_{DiaDiem='HaNoi'}$ đẩy xuống `DuAn`. 2. Đẩy phép chiếu xuống: `NhanVien` giữ `(MaNV, HoTen)`, `PhanCong` giữ `(MaNV, MaDA)`, `DuAn` giữ `(MaDA, TenDA)`. 3. Nhờ lọc sớm số dòng và thu hẹp số cột, kích thước quan hệ trung gian trước phép $\bowtie$ giảm mạnh, từ đó giảm I/O.
+
+Câu 12: [Chọn một đáp án] Giao thức **Strict 2PL (Khóa 2 pha chặt)** bổ sung điều kiện nào so với Basic 2PL để tránh hiện tượng **cuộn ngược dây chuyền (Cascading Rollback)**?
+*** a. Giữ toàn bộ khóa ghi (`LX`) cho đến khi giao dịch `COMMIT` hoặc `ABORT` [ĐÁP ÁN ĐÚNG] ***
+b. Nhả khóa `LX` ngay sau khi vừa ghi xong
+c. Không cho phép dùng khóa đọc (`LS`)
+d. Tự động hủy mọi giao dịch chạy quá 1 giây
+Giải thích: **Strict 2PL** yêu cầu giữ mọi **khóa độc quyền (`LX`)** cho đến khi giao dịch kết thúc (`COMMIT` hoặc `ABORT`), ngăn không cho giao dịch khác đọc dữ liệu chưa xác nhận.
+
+Câu 13: [Chọn một đáp án] Cho sơ đồ quan hệ R(ABCD) và tập phụ thuộc hàm F = {AB→C, AC→B, BC→D}, hãy cho biết R ở dạng chuẩn cao nhất nào?
+a. dạng chuẩn 1
+*** b. dạng chuẩn 2 [ĐÁP ÁN ĐÚNG] ***
+c. dạng chuẩn 3
+Giải thích: Các khóa tối thiểu là `AB` và `AC`, nên thuộc tính không khóa duy nhất là `D`. `D` không phụ thuộc vào tập con thực sự của `AB` (`A+={A}, B+={B}`) hay `AC` (`A+={A}, C+={C}`), nên `R` đạt 2NF. Tuy nhiên `BC→D` có `BC` không chứa khóa nào và `D` là thuộc tính không khóa, nên `R` vi phạm 3NF. Dạng chuẩn cao nhất là `2NF`.
+
+Câu 14: [Chọn một đáp án] Cho sơ đồ thực thể liên kết sau:
+Liệt kê các thuộc tính của bảng tương ứng với tập thực thể Doituong
+[img: images/vis-er-taikhoan-doituong.svg]
+*** a. DTuongID, Ten, TKID, ThoiGianTao [ĐÁP ÁN ĐÚNG] ***
+b. DTuongID, Ten
+c. DTuongID, Ten, TKID, ThoiGianTao, TKID_quyen, ThoiHan
+d. DTuongID, Ten, TKID
+Giải thích: `Doituong` đứng ở phía `n` của liên kết 1:n `Sở hữu` (có thuộc tính `ThoiGianTao`), nên hấp thụ khóa ngoài `TKID` và `ThoiGianTao`: `(DTuongID, Ten, TKID, ThoiGianTao)`.
+
+Câu 15: [Chọn một đáp án] Trong các mô hình tổ chức bộ nhớ sau, mô hình nào phải quét toàn bộ tệp để tìm kiếm một bản ghi?
+*** a. Tổ chức tệp đống [ĐÁP ÁN ĐÚNG] ***
+b. Cây cân bằng
+c. Tổ chức tệp chỉ dẫn
+d. Tổ chức tệp băm
+Giải thích: Tổ chức tệp đống (Heap file) lưu bản ghi không theo thứ tự khóa và không có cấu trúc chỉ đường, nên thao tác tìm kiếm một bản ghi theo điều kiện giá trị phải quét toàn bộ tệp.
+
+Câu 16: [Chọn một đáp án] Cho quan hệ R(ABCF), S(BDEG), T(ACHK), hãy cho biết sơ đồ quan hệ của phép toán: (S × T) ÷ R
+a. ABCD
+b. EGHK
+c. BDEG
+*** d. Không có đáp án đúng [ĐÁP ÁN ĐÚNG] ***
+Giải thích: `S × T` có tập thuộc tính `{A, B, C, D, E, G, H, K}`. Do `R(ABCF)` chứa thuộc tính `F` không nằm trong `attr(S × T)`, phép chia `(S × T) ÷ R` không thỏa điều kiện thuộc tính bị chia là tập con của số bị chia (và `ABCD` / `EGHK` / `BDEG` đều không đúng). Chọn 'Không có đáp án đúng'.
+
+Câu 17: [Chọn một đáp án] Cho các quan hệ $R1\ (ABCD)$, $R2\ (CDE)$, $R3\ (BC)$, hãy cho biết biểu thức nào khả hợp với biểu thức $\sigma_{A \neq 11}\ ((R1 * R2) \div R3)$
+a. $\sigma_{A \neq 11}\ (\Pi_{ACDE}\ ((R1 \div R3) * R2))$
+b. $\sigma_{A \neq 11}\ ((R1 \div R3) * R2)$
+*** c. $(\sigma_{A \neq 11}\ (R1) * R2) \div R3$ [ĐÁP ÁN ĐÚNG] ***
+d. $(\sigma_{A \neq 11}\ (R1) \div R3) * R2$
+Giải thích: Biểu thức gốc cho lược đồ `{A,D,E}`. Các biểu thức `σ_{A≠11}(R1 ÷ R3 * R2)`, `R1 ÷ R3 * R2`, hay `(R1 ÷ R3) * R2` đều làm còn dư thuộc tính `C` (`{A,C,D,E}`), chỉ `(σ_{A≠11}(R1) * R2) ÷ R3` thực hiện phép chia sau khi join nên cho lược đồ `{A,D,E}` khả hợp.
+
+Câu 18: [Chọn một đáp án] Cho cơ sở dữ liệu:
+NhanVien($\underline{\text{MaNV}}$,TenNV,Luong,*MaPhong*)
+PhongBan($\underline{\text{MaPhong}}$,TenPhong)
+Tạo view hiển thị nhân viên lương > 30 và tên phòng:
+a. CREATE VIEW V AS SELECT TenNV, Luong, TenPhong FROM NhanVien, PhongBan WHERE Luong>30;
+*** b. CREATE VIEW V AS SELECT TenNV, Luong, TenPhong FROM NhanVien JOIN PhongBan ON NhanVien.MaPhong = PhongBan.MaPhong WHERE Luong>30; [ĐÁP ÁN ĐÚNG] ***
+c. CREATE VIEW V AS SELECT TenNV, Luong FROM NhanVien WHERE Luong>30;
+d. CREATE VIEW V AS SELECT * FROM NhanVien WHERE Luong>30;
+Giải thích: `CREATE VIEW V AS SELECT TenNV, Luong, TenPhong FROM NhanVien JOIN PhongBan ON NhanVien.MaPhong = PhongBan.MaPhong WHERE Luong>30;` vừa đầy đủ 3 cột yêu cầu vừa có điều kiện nối đúng theo `MaPhong`.
+
+Câu 19: [Chọn một đáp án] Câu lệnh để người dùng uA có thể xem dữ liệu bảng KhachHang, và uA được phép cấp lại quyền đó cho người dùng khác là?
+a. GRANT SELECT KhachHang TO uA;
+b. GRANT VIEW ON KhachHang TO uA WITH GRANT OPTION;
+c. GRANT SELECT ON KhachHang TO PUBLIC;
+*** d. GRANT SELECT ON KhachHang TO uA WITH GRANT OPTION; [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Câu lệnh chuẩn: `GRANT SELECT ON KhachHang TO uA WITH GRANT OPTION;` (cần có `ON`, dùng `SELECT` chứ không phải `VIEW`, và chỉ định `TO uA`).
+
+Câu 20: [Chọn một đáp án] Cho cơ sở dữ liệu sau:
+Yêu cầu truy vấn: Đưa ra danh sách sinh viên đã đăng ký môn 'He phan tan', sắp xếp theo học kỳ đăng ký. Hãy chọn câu lệnh SQL cho phép thực hiện yêu cầu trên.
+[img: images/vis-tbl-sinhvien-dangky.svg]
+*** a. SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE s.MaSV = d.MaSV AND m.MaMH = d.MaMH AND TenMH ='He phan tan' ORDER BY Hocky; [ĐÁP ÁN ĐÚNG] ***
+b. SELECT s.* FROM Sinhvien s, DangKy d WHERE s.MaSV = d.MaSV AND TenMH ='He phan tan' ORDER BY Hocky;
+c. SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE s.MaSV = d.MaSV AND  TenMH ='He phan tan' ORDER BY Hocky;
+d. SELECT s.* FROM Sinhvien s, DangKy d, Monhoc m WHERE  m.MaMH = d.MaMH AND TenMH ='He phan tan' ORDER BY Hocky;
+Giải thích: Câu `FROM Sinhvien s, DangKy d, Monhoc m WHERE s.MaSV = d.MaSV AND m.MaMH = d.MaMH AND TenMH ='He phan tan' ORDER BY Hocky` nối đủ 3 bảng qua `MaSV`, `MaMH` và sắp xếp theo `Hocky`.
+
+Câu 21: [Chọn một đáp án] Câu truy vấn đưa ra danh sách (MãNZ, Tên Nhóm) của các nhóm Zalo mà người dùng với MãND = ‘1756498’ tham gia
+*** a. SELECT (MãNZ, TênNhóm) FROM NhómZalo WHERE MãNZ in (SELECT MãNZ FROM ThamGia WHERE MãND = ‘1756498’) [ĐÁP ÁN ĐÚNG] ***
+b. SELECT * FROM ThamGia WHERE MãND = ‘1756498’
+c. SELECT (MãNZ, TênNhóm) FROM NhómZalo, ThamGia WHERE MãND = ‘1756498’
+d. SELECT (MãNZ, TênNhóm) FROM NhómZalo NATURAL JOIN NgườiDùng WHERE MãND = ‘1756498’
+Giải thích: Truy vấn `SELECT (MãNZ, TênNhóm) FROM NhómZalo WHERE MãNZ in (SELECT MãNZ FROM ThamGia WHERE MãND = '1756498')` chọn đúng các nhóm người dùng tham gia. Lưu ý cú pháp: đề in `SELECT (MãNZ, TênNhóm)` theo ký hiệu bộ; khi chạy trên MySQL 8.4/SQL chuẩn cần bỏ dấu ngoặc đơn thành `SELECT MãNZ, TênNhóm`.
+
+Câu 22: [Chọn một đáp án] Tìm phủ tối thiểu của tập phụ thuộc hàm F = { A -> BC; A->B; B->C; AB->C}
+a. A->BC
+b. A->B, AB->C
+c. AB->C
+*** d. A->B, B->C [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Sau khi tách RHS và rút gọn `AB→C` thành `A→C` (nhờ `A→B`), tập còn `{A→B, B→C, A→C}`. Do `A→B→C` suy ra `A→C`, loại `A→C` thu được phủ tối thiểu `{A→B, B→C}`.
+
+Câu 23: [Chọn một đáp án] Cho cơ sở dữ liệu sau:
+Cho câu lệnh truy vấn SQL sau, nhận định nào dưới đây là đúng?
+```sql
+SELECT  s.*
+FROM Sinhvien s, DangKy d
+WHERE s.MaSV = d.MaSV AND MaLop = 'NN01' AND TenMH = 'Database';
+```
+[img: images/vis-tbl-sinhvien-dangky.svg]
+a. Câu truy vấn đưa ra thông tin sinh viên thuộc lớp có mã số 'NN01' mà đã từng đăng ký môn Database.
+*** b. Câu truy vấn không thực thi được [ĐÁP ÁN ĐÚNG] ***
+c. Câu truy vấn đưa ra thông tin sinh viên cũng như điểm số của sinh viên thuộc lớp có mã số 'NN01' mà đã từng đăng ký môn Database.
+d. Câu lệnh vẫn được thực thi nhưng kết quả khác 2 phương án được đưa ra trong đáp án
+Giải thích: Câu truy vấn không thực thi được vì `FROM` chỉ liệt kê `Sinhvien` và `DangKy`, nhưng `WHERE` lại tham chiếu `TenMH` vốn nằm ở bảng `Monhoc` (`Unknown column 'TenMH' in 'where clause'`).
+
+Câu 24: [Chọn một đáp án] Phát biểu nào sau đây ĐÚNG về khả năng tách lược đồ bất kỳ về **3NF** so với **BCNF**?
+*** a. Mọi lược đồ đều tách được về 3NF vừa không mất thông tin vừa bảo toàn PTH; còn BCNF luôn không mất thông tin nhưng có thể không bảo toàn PTH [ĐÁP ÁN ĐÚNG] ***
+b. Mọi lược đồ đều tách được về BCNF vừa không mất thông tin vừa bảo toàn PTH
+c. Tách về 3NF luôn làm mất thông tin
+d. BCNF yếu hơn 3NF (mọi lược đồ 3NF đều là BCNF)
+Giải thích: Thuật toán tổng hợp **3NF** luôn đảm bảo **cả lossless join và dependency preservation**. Thuật toán tách **BCNF** đảm bảo **lossless join** nhưng **không phải lúc nào cũng bảo toàn PTH**.
+
+Câu 25: [Chọn một đáp án] Cho U = {A,B,C,D,E,G,H}, và tập phụ thuộc hàm
+F = {A→D, AB→DE, CE→G, E→H}
+Hãy cho biết, phụ thuộc hàm nào không được dẫn xuất từ F ?
+a. AB→E
+b. AB→H
+c. AB→D
+*** d. AB→G [ĐÁP ÁN ĐÚNG] ***
+Giải thích: `(AB)^+ = {A, B, D, E, H}` vì `A→D`, `AB→DE`, `E→H`. Không có `C` nên không kích hoạt được `CE→G`, do đó `AB→G` không thể dẫn xuất từ `F`.
+
+Câu 26: [Chọn một đáp án] Lựa chọn nào đầy đủ nhất về các kiểu ràng buộc của kết nối?
+a. 1-n; n-2; n-m
+*** b. 1-n; n-m; đệ quy; 1-1 [ĐÁP ÁN ĐÚNG] ***
+c. n-m; n-1
+d. 5-n, đệ quy
+Giải thích: Phân loại đầy đủ gồm các kiểu: `1-n`, `n-m`, liên kết đệ quy và `1-1` (không có khái niệm `n-2` hay `5-n`).
+
+Câu 27: [Chọn một đáp án] Hãy chọn từ/cụm từ tương ứng để hoàn thiện khẳng định sau:
+Khi cấp quyền READ, người sử dụng chỉ được quyền.......
+a. đọc và ghi.
+b. sửa đổi, bổ sung và cập nhật dữ liệu.
+c. sử dụng các câu truy vấn và cập nhật, lưu trữ dữ liệu.
+*** d. truy vấn, không được phép sửa đổi, bổ sung. [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Quyền READ chỉ cho phép thực hiện các câu truy vấn đọc dữ liệu, không cho phép sửa đổi, bổ sung hay cập nhật dữ liệu.
+
+Câu 28: [Chọn một đáp án] Xét lịch biểu $S$: $R_1(A), W_2(A), R_2(B), W_1(B)$. Kết luận nào sau đây ĐÚNG về tính khả tuần tự xung đột (Conflict-Serializability) của $S$?
+*** a. $S$ KHÔNG khả tuần tự xung đột vì đồ thị phụ thuộc có chu trình $T_1 \to T_2 \to T_1$ [ĐÁP ÁN ĐÚNG] ***
+b. $S$ khả tuần tự xung đột và tương đương lịch tuần tự $T_1 \to T_2$
+c. $S$ khả tuần tự xung đột và tương đương lịch tuần tự $T_2 \to T_1$
+d. Đồ thị phụ thuộc không có cạnh nào
+Giải thích: Đồ thị phụ thuộc có cả cung $T_1 \to T_2$ (do xung đột trên $A$) và $T_2 \to T_1$ (do xung đột trên $B$), tạo thành **chu trình** nên $S$ **không** khả tuần tự xung đột.
+
+Câu 29: [Chọn một đáp án] Cho 2 quan hệ R (n bản ghi), S (m bản ghi), số lượng bản ghi sau khi thực hiện phép kết nối tự nhiên R * S là:
+a. Nhỏ hơn hoặc bằng min(n, m)
+b. Nhỏ hơn min(n, m)
+c. n + m
+*** d. Đáp án khác [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Số bản ghi của R * S nằm trong đoạn `[0, n × m]`, hoàn toàn có thể lớn hơn `min(n, m)` và lớn hơn `n + m`. Do đó chọn 'Đáp án khác'.
+
+Câu 30: [Chọn một đáp án] Phát biểu nào sau đây mô tả ĐÚNG nhất về **tập thực thể yếu (Weak Entity Set)** trong mô hình ER?
+*** a. Không có đủ thuộc tính để tự tạo khóa chính duy nhất và phải dựa vào khóa của tập thực thể chủ (Identifying Entity Set) [ĐÁP ÁN ĐÚNG] ***
+b. Chỉ có một thuộc tính duy nhất và không bao giờ tham gia vào bất kỳ mối liên kết nào
+c. Luôn có bậc tham gia là tùy chọn (partial participation) trong liên kết định danh
+d. Không thể chuyển đổi sang mô hình quan hệ bằng cách thêm khóa ngoài
+Giải thích: Tập thực thể yếu không có khóa chính độc lập mà dùng **khóa cục bộ (discriminator)** kết hợp với **khóa chính của tập thực thể chủ** thông qua liên kết định danh (tham gia toàn bộ).
+
+Câu 31: [Chọn một đáp án] Hãy cho biết nhận định đúng về khung nhìn (View).
+a. Không thể cập nhật giá trị cho bản ghi trong khung nhìn.
+*** b. Có thể sử dụng trigger để cập nhật giá trị của các bản ghi trong khung hình. [ĐÁP ÁN ĐÚNG] ***
+c. Không thể định nghĩa khung nhìn thông qua một khung nhìn khác.
+d. Khung nhìn sẽ không còn tồn tại trong CSDL sau khi người dùng đóng kết nối.
+Giải thích: Có thể sử dụng trigger (như `INSTEAD OF TRIGGER`) để xử lý cập nhật qua View. Các phát biểu khác sai vì View tồn tại bền vững trong schema, có thể định nghĩa lồng từ View khác và vẫn cập nhật được khi thỏa điều kiện.
+
+Câu 32: [Chọn nhiều đáp án] Cho lược đồ quan hệ R(ABEIJGH) và tập phụ thuộc hàm F ={AB->E; AC->J; BH->I; B->G; GA->HB}
+Có thể suy ra những phụ thuộc hàm nào?
+*** a. ABG->EHI [ĐÁP ÁN ĐÚNG] ***
+b. AB-> EHIC
+*** c. AB->EI [ĐÁP ÁN ĐÚNG] ***
+d. B -> GE
+Giải thích: Tính toán: `(AB)^+ = (ABG)^+ = ABEGHI`, còn `(B)^+ = BG`. Do đó suy diễn được `ABG→EHI` và `AB→EI`. Ngược lại, `AB→EHIC` sai vì `C` không nằm trong `R(ABEIJGH)` và không có trong `(AB)^+`; còn `B→GE` sai vì `(B)^+ = BG` không chứa `E`.
+
+Câu 33: [Chọn một đáp án] Cho quan hệ **R** xác định trên {A,B,C,D}, **S** xác định trên {B,D,E,G}, **T** xác định trên {A,C,H,K}, hãy cho biết sơ đồ quan hệ của phép toán: (S*T)÷R
+a. {B,D,H,K}
+*** b. {E,G,H,K} [ĐÁP ÁN ĐÚNG] ***
+c. {A,B,C,D}
+d. {A,C,E,G}
+Giải thích: Phép chia `(S * T) ÷ R` cho kết quả trên phần thuộc tính `attr(S * T) \ attr(R) = {A,B,C,D,E,G,H,K} \ {A,B,C,D} = {E,G,H,K}`.
+
+Câu 34: [Chọn một đáp án] Trong Đại số Quan hệ, phép toán nào dùng để trả lời câu hỏi dạng "tìm các đối tượng liên kết với TẤT CẢ các đối tượng trong một tập khác"?
+a. Phép kết nối tự nhiên ($\bowtie$)
+*** b. Phép chia ($\div$) [ĐÁP ÁN ĐÚNG] ***
+c. Phép giao ($\cap$)
+d. Phép tích Đề-các ($\times$)
+Giải thích: Phép toán Đại số Quan hệ dùng để giải các truy vấn dạng *'tìm các đối tượng liên quan đến TẤT CẢ các đối tượng trong một tập cho trước'* là **phép chia** (`division`, ký hiệu $\div$).
+
+Câu 35: [Chọn một đáp án] Cho cơ sở dữ liệu sau:
+| Quan hệ (PK bold+underlined; FK italic) | Mô tả |
+|---|---|
+| Sinhvien($\underline{\textbf{MaSV}}$, HotenSV, Gioitinh, QueQuan, *Malop*) | thông tin sinh viên. Khóa chính: MaSV. Khóa ngoài: MaLop |
+| Lop($\underline{\textbf{Malop}}$, Tenlop, Khoa) | Thông tin về lớp quản lý sinh viên: mã lớp, tên lớp và khóa |
+| Dangky($\underline{\textbf{*MaSV*, *MaMH*, Hocky}}$, Diem) | thông tin đăng ký môn học của sinh viên có chỉ rõ học kỳ đăng ký và điểm đạt được. Khóa chính: {MaSV, MaMH, Hockỳ}. Các khóa ngoài: MaSV, Mã MH. |
+| Monhoc($\underline{\textbf{MaMH}}$, TenMH, soTinChi) | thông tin về môn học: mã môn học, tên môn học và số tín chỉ. |
+**Sinhvien**
+| MaSV | HotenSV | Gioi tinh | Quequan | Malop |
+|---|---|---|---|---|
+| 20110945 | Hoang Van Hai | M | Ha Noi | TH02 |
+| 20111011 | Do Duc Anh | M | Hai Phong | TH01 |
+| 20110949 | Hoai An | F | Da Nang | TH01 |
+| 20111010 | Nguyen Hoai | F | Ha Noi | NN01 |
+**Lop**
+| Malop | Tenlop | Khoa |
+|---|---|---|
+| NN01 | Ngoại ngữ - Anh 1 | 55 |
+| TH02 | Tin 2 | 55 |
+| TH01 | Tin 1 | 56 |
+**Dangky**
+| MaSV | MaMH | Hocky | Diem |
+|---|---|---|---|
+| 20110945 | IT4322 | 20151 | 9 |
+| 20110945 | TA0001 | 20152 | 10 |
+| 20110949 | IT4321 | 20152 | 8 |
+| 20111010 | TA0001 | 20151 | 4 |
+| 20111011 | IT4322 | 20152 | NULL |
+**Monhoc**
+| MaMH | TenMH | SoTinChi |
+|---|---|---|
+| TA0001 | Tieng Anh | 4 |
+| IT4531 | Toan roi rac | 3 |
+| IT4321 | Co so du lieu | 3 |
+| IT4322 | He phan tan | 2 |
+Hãy cho biết kết quả của câu lệnh truy vấn sau (giả sử: % thay thế cho chuỗi ký tự bất kỳ, _ thay thế cho 1 ký tự bất kỳ):
+SELECT * FROM Sinhvien WHERE Quequan LIKE '%Ha %'
+[img: images/vis-tbl-sinhvien-dangky.svg]
+*** a. | | | | | | |---|---|---|---|---| | 20110945 | Hoang Van Hai | M | Ha Noi | TH02 | | 20111010 | Nguyen Hoai | F | Ha Noi | NN01 | [ĐÁP ÁN ĐÚNG] ***
+b. Rỗng: không có bản ghi nào thỏa mãn điều kiện
+c. | | | | | | |---|---|---|---|---| | 20110945 | Hoang Van Hai | M | Ha Noi | TH02 | | 20111011 | Do Duc Anh | M | Hai Phong | TH01 | | 20110949 | Hoai An | F | Da Nang | TH01 | | 20111010 | Nguyen Hoai | F | Ha Noi | NN01 |
+d. | | | | | | |---|---|---|---|---| | 20110945 | Hoang Van Hai | M | Ha Noi | TH02 | | 20111011 | Do Duc Anh | M | Hai Phong | TH01 | | 20111010 | Nguyen Hoai | F | Ha Noi | NN01 |
+Giải thích: `Quequan LIKE '%Ha %'` chỉ khớp với các dòng có `'Ha '` (theo sau bởi dấu cách), tức hai sinh viên quê `'Ha Noi'` (`20110945` và `20111010`), loại `'Hai Phong'` và `'Da Nang'`.
+
+Câu 36: [Chọn một đáp án] Xét lịch biểu $S$ gồm 3 giao dịch: $W_1(A), R_2(A), W_2(B), R_3(B), W_3(C)$. Thứ tự tuần tự tương đương của $S$ là gì?
+*** a. $T_1 \to T_2 \to T_3$ [ĐÁP ÁN ĐÚNG] ***
+b. $T_3 \to T_2 \to T_1$
+c. $T_2 \to T_1 \to T_3$
+d. Không khả tuần tự xung đột
+Giải thích: Đồ thị phụ thuộc chỉ có các cung $T_1 \to T_2 \to T_3$ (không chu trình), nên $S$ tương đương tuần tự với **$T_1 \to T_2 \to T_3$**.
+
+Câu 37: [Chọn nhiều đáp án] Cho lược đồ quan hệ r(ABCDEGH) và tập phụ thuộc hàm
+F = {BG-> E; I->H; BC->IH; A->CD}.
+Các phụ thuộc hàm nào sau đây KHÔNG suy diễn được từ F ?
+*** a. B->E [ĐÁP ÁN ĐÚNG] ***
+*** b. B->I [ĐÁP ÁN ĐÚNG] ***
+*** c. C->I [ĐÁP ÁN ĐÚNG] ***
+d. BGC->I
+Giải thích: `(B)^+ = B` nên `B→E` và `B→I` đều KHÔNG suy diễn được; `(C)^+ = C` nên `C→I` KHÔNG suy diễn được. Chỉ có `BGC→I` suy diễn được vì `BC ⊆ BGC` và `BC→IH` cho `I`.
+
+Câu 38: [Chọn một đáp án] Một tệp băm tĩnh có $B = 10$ bucket (đánh số $0..9$) với hàm băm $h(k) = k \bmod 10$. Khóa $k = 247$ sẽ được ánh xạ vào bucket số mấy?
+a. Bucket 2
+b. Bucket 4
+*** c. Bucket 7 [ĐÁP ÁN ĐÚNG] ***
+d. Bucket 9
+Giải thích: Áp dụng hàm băm $h(247) = 247 \bmod 10 = 7$, nên bản ghi được đặt vào **bucket 7**.
+
+Câu 39: [Chọn một đáp án] Cho hai quan hệ `R(A,B,C)` và `S(B,D)`. Xét biểu thức:
+`E = π_{A,D}(σ_{C>10}(R * S))`
+(trong đó `*` là phép nối tự nhiên theo thuộc tính chung `B`).
+Biểu thức nào sau đây tương đương với `E`?
+*** a. π_{A,D}((σ_{C>10}(R)) * S) [ĐÁP ÁN ĐÚNG] ***
+b. π_{A,D}(R * σ_{C>10}(S))
+c. σ_{C>10}(π_{A,D}(R * S))
+d. π_{A,D}(σ_{C>10}(R) ∩ S)
+Giải thích: Vì `C` chỉ xuất hiện ở `R(A,B,C)`, phép chọn `σ_{C>10}` giao hoán với phép kết nối tự nhiên và có thể đẩy thẳng xuống `R`: `π_{A,D}((σ_{C>10}(R)) * S)`.
+
+Câu 40: [Chọn một đáp án] Chọn câu SQL đúng để liệt kê MaSV, HoTen của sinh viên đăng ký ít nhất 2 môn trong cùng học kỳ 1 năm 2024.
+*** a. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.HocKy = 1 AND dk.NamHoc = 2024 GROUP BY sv.MaSV, sv.HoTen HAVING COUNT(*) >= 2; [ĐÁP ÁN ĐÚNG] ***
+b. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE sv.MaSV IN ( SELECT MaSV FROM DangKy WHERE HocKy = 1 OR NamHoc = 2024 GROUP BY MaSV HAVING COUNT(*) >= 2 );
+c. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.HocKy = 1 AND dk.NamHoc = 2024 HAVING COUNT(*) >= 2;
+d. SELECT sv.MaSV, sv.HoTen FROM SinhVien sv WHERE NOT EXISTS ( SELECT 1 FROM DangKy dk WHERE dk.MaSV = sv.MaSV AND dk.HocKy=1 AND dk.NamHoc=2024 GROUP BY dk.MaSV HAVING COUNT(*) >= 2 );
+Giải thích: Câu `JOIN DangKy dk ON sv.MaSV = dk.MaSV WHERE dk.HocKy = 1 AND dk.NamHoc = 2024 GROUP BY sv.MaSV, sv.HoTen HAVING COUNT(*) >= 2` kết hợp đúng điều kiện `AND`, `GROUP BY` và `HAVING COUNT(*) >= 2`.

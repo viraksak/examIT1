@@ -1,0 +1,335 @@
+Câu 1: [Chọn một đáp án] Biện pháp tăng hiệu quả tổng thể khi thiết kế giao dịch:
+*** a. Giảm phạm vi và thời gian giữ khóa (lock) [ĐÁP ÁN ĐÚNG] ***
+b. Đặt nhập liệu người dùng bên trong transaction
+c. Luôn dùng mức SERIALIZABLE
+d. Đọc/ghi càng nhiều bản ghi càng tốt trong transaction
+Giải thích: Thu hẹp phạm vi câu lệnh trong transaction giúp giảm phạm vi và thời gian giữ khóa (lock), nâng cao mức độ xử lý đồng thời và hiệu quả tổng thể của hệ thống.
+
+Câu 2: [Chọn một đáp án] Lệnh nào trong SQL xóa **toàn bộ cấu trúc bảng** (cột, ràng buộc, chỉ mục và dữ liệu) khỏi cơ sở dữ liệu?
+*** a. `DROP TABLE` [ĐÁP ÁN ĐÚNG] ***
+b. `DELETE FROM`
+c. `TRUNCATE TABLE`
+d. `ALTER TABLE`
+Giải thích: `DROP TABLE <tên_bảng>` xóa hoàn toàn cả dữ liệu lẫn định nghĩa cấu trúc bảng khỏi lược đồ CSDL.
+
+Câu 3: [Chọn một đáp án] Câu lệnh sau sẽ thực hiện việc gì?
+`SELECT * FROM fruit`
+a. Chọn bảng fruit từ bảng *
+b. Chọn bảng * từ bảng fruit
+*** c. Chọn tất cả dữ liệu hiện có trong bảng fruit [ĐÁP ÁN ĐÚNG] ***
+d. Chọn cột * từ bảng fruit
+Giải thích: `SELECT * FROM fruit` truy xuất tất cả các cột và mọi bản ghi (dữ liệu) hiện có trong bảng `fruit`.
+
+Câu 4: [Chọn một đáp án] Cho lược đồ quan hệ R(ABCDEGH) và tập phụ thuộc hàm
+F={ AB->C; D->EG; C->A; BE->C; ACD->B; CE-> AG; BC->D; CG->BD; G-> H}.
+Tính (BE)+
+a. BDEGH
+b. ABCDEH
+c. ACDGH
+*** d. ABCDEGH [ĐÁP ÁN ĐÚNG] ***
+Giải thích: `BE` -> `BE→C` cho `BEC` -> `C→A` cho `ABCE` -> `BC→D` cho `ABCDE` -> `D→EG` cho `ABCDEG` -> `G→H` cho `ABCDEGH`.
+
+Câu 5: [Chọn một đáp án] Với bảng `DangKy(MaSV, MaMH)` (khóa `(MaSV, MaMH)`) và `MonBatBuoc(MaMH)` có $k \ge 1$ môn, câu truy vấn SQL nào tìm đúng các `MaSV` đã đăng ký **đủ tất cả** $k$ môn bắt buộc?
+*** a. `SELECT dk.MaSV FROM DangKy dk JOIN MonBatBuoc m ON dk.MaMH = m.MaMH GROUP BY dk.MaSV HAVING COUNT(DISTINCT dk.MaMH) = (SELECT COUNT(*) FROM MonBatBuoc)` [ĐÁP ÁN ĐÚNG] ***
+b. `SELECT MaSV FROM DangKy WHERE MaMH IN (SELECT MaMH FROM MonBatBuoc)`
+c. `SELECT DISTINCT MaSV FROM DangKy`
+d. `SELECT MaSV FROM DangKy GROUP BY MaSV HAVING COUNT(*) >= 1`
+Giải thích: Lọc các dòng đăng ký thuộc `MonBatBuoc`, gom nhóm theo `MaSV`, rồi kiểm tra `HAVING COUNT(DISTINCT dk.MaMH) = (SELECT COUNT(*) FROM MonBatBuoc)`.
+
+Câu 6: [Chọn một đáp án] Biểu thức $\sigma_P(R - S)$ có tương đương với $\sigma_P(R) - \sigma_P(S)$ (hoặc $\sigma_P(R) - S$) với mọi thể hiện hợp lệ không?
+*** a. Có, luôn tương đương ($\sigma_P$ phân phối qua phép trừ) [ĐÁP ÁN ĐÚNG] ***
+b. Không, phép chọn không phân phối qua phép trừ
+c. Chỉ đúng khi $R$ và $S$ rỗng
+d. Chỉ đúng khi $P$ là hằng số `TRUE`
+Giải thích: Đúng: $\sigma_P(R - S) \equiv \sigma_P(R) - \sigma_P(S) \equiv \sigma_P(R) - S$. Phép chọn phân phối qua phép trừ (khác với phép chiếu $\pi$).
+
+Câu 7: [Chọn nhiều đáp án] Cho lược đồ quan hệ R(U, F)
+U = {A, B, C, D, E, G, I, J}
+F = { AB->DE; BCE->G; IJ->AC; GJ->BCD}
+Xác định các khoá tối thiểu của R
+a. IJ
+*** b. IJG [ĐÁP ÁN ĐÚNG] ***
+*** c. IJB [ĐÁP ÁN ĐÚNG] ***
+d. IJE
+Giải thích: TN = `{I, J}` với `(IJ)+ = {A,C,I,J}` chưa đủ `U`. Thử thêm các phần tử còn lại: `(IJG)+ = {A,B,C,D,E,G,I,J} = U` và `(IJB)+ = {A,B,C,D,E,G,I,J} = U`, trong khi `(IJE)+ = {A,C,E,I,J}` không phủ được `B,D,G`. Vậy cả `IJG` và `IJB` đều là khóa tối thiểu.
+
+Câu 8: [Chọn một đáp án] Cho sơ đồ quan hệ R(ABCDEGHK), tập phụ thuộc hàm F
+F = {ABC → GH, AB → CH, BD → AGK, BEG → CK}, một khóa tối thiểu của R là?
+a. BDH
+b. BDEH
+c. BEH
+*** d. BDE [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Ba thuộc tính `B, D, E` chỉ xuất hiện ở vế trái (không xuất hiện ở vế phải), nên `TN = BDE`. Kiểm tra: `BD→AGK` cho `A,G,K`; `AB→CH` cho `C,H`. Vậy `(BDE)^+ = ABCDEGHK = U` và `BDE` là khóa tối thiểu duy nhất.
+
+Câu 9: [Chọn một đáp án] Cho tập thực thể `NhanVien(MaNV, HoTen, {SoDienThoai})` trong đó `MaNV` là khóa chính và `SoDienThoai` là thuộc tính **đa trị** (một nhân viên có thể có nhiều số điện thoại). Khi chuyển sang mô hình quan hệ chuẩn 1NF, cần tạo tối thiểu bao nhiêu bảng?
+a. 1 bảng
+*** b. 2 bảng [ĐÁP ÁN ĐÚNG] ***
+c. 3 bảng
+d. 4 bảng
+Giải thích: Theo quy tắc chuyển đổi ER sang quan hệ, mỗi thuộc tính đa trị phải tách thành **1 bảng riêng** chứa khóa chính của thực thể chủ và giá trị thuộc tính đa trị. Do đó tổng cộng cần **2 bảng**.
+
+Câu 10: [Chọn một đáp án] Trong câu lệnh tạo bảng sau, lỗi cú pháp nằm ở đâu?
+```sql
+CREATE TABLE DonHang(
+MaDH INT PRIMARY KEY,
+NgayDat DATE NOT NULL;
+MaKH CHAR(8)
+);
+```
+a. Thiếu dấu phẩy giữa các khai báo cột
+b. Thiếu NOT NULL cho MaKH
+c. Không có lỗi
+*** d. Dấu chấm phẩy sau khai báo cột NgayDat [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Các khai báo cột trong `CREATE TABLE` phải phân tách bằng dấu phẩy `,`. Lỗi nằm ở dấu chấm phẩy `;` sau `NgayDat DATE NOT NULL;`.
+
+Câu 11: [Chọn một đáp án] R(A,B,C,D,E), F={AB→E, E→C, AC→D, D→B}. Tập khóa tối thiểu là:
+a. {AB, AC}
+b. {AB, AC, AD}
+*** c. {AB, AC, AD, AE} [ĐÁP ÁN ĐÚNG] ***
+d. {AC, AE}
+Giải thích: Vì `AB→E→C`, `AC→D`, `D→B`, `E→C` tạo chu trình nối `B → E → C → D → B` khi đi cùng `A`: `(AB)^+ = (AC)^+ = (AD)^+ = (AE)^+ = ABCDE`. Vậy tập khóa tối thiểu gồm `{AB, AC, AD, AE}`.
+
+Câu 12: [Chọn một đáp án] Trường hợp nào không nên đánh chỉ mục cho bảng dữ liệu?
+a. Các bảng có kích thước nhỏ
+b. Các cột được cập nhật dữ liệu thường xuyên, các cột có nhiều giá trị NULL
+*** c. Tất cả các phương án chọn khác của câu hỏi này [ĐÁP ÁN ĐÚNG] ***
+d. Các bảng được cập nhật và thêm dữ liệu thường xuyên
+Giải thích: Cả ba trường hợp nêu ra (bảng nhỏ — quét tuần tự nhanh hơn dùng index; cột cập nhật liên tục/nhiều NULL; bảng INSERT/UPDATE thường xuyên làm chậm thao tác ghi do phải cập nhật index) đều là lý do không nên đánh index -> chọn 'Tất cả các phương án chọn khác của câu hỏi này'.
+
+Câu 13: [Chọn một đáp án] Cho sơ đồ quan hệ R(U) với tập thuộc tính U = {A, B, C, D, E, G}, tập phụ thuộc hàm F = {AC→BD, ACD→EG, AD→EG}, hãy cho biết tập phụ thuộc hàm nào dưới đây có thể suy diễn ra tập F?
+a. G1 = {ACE→BD, ACD→EG, AD→EG}
+*** b. G2 = {AC→BDE, AD→EG} [ĐÁP ÁN ĐÚNG] ***
+c. G3 = {AC→BD, ACD→EG, ABD→EG}
+d. G4 = {AC→BDE, ABD→EG}
+Giải thích: Với `G2 = {AC→BDE, AD→EG}`: `(AC)_{G2}^+ = ABCDEG` (suy ra `AC→BD` và `ACD→EG`) và `(AD)_{G2}^+ = ADEG` (suy ra `AD→EG`). Trong `G1`, `(AC)^+ = AC`; trong `G3, G4`, `(AD)^+ = AD`, đều không suy ra được `F`.
+
+Câu 14: [Chọn một đáp án] Trong quy trình xử lý một câu truy vấn SQL của DBMS, thứ tự 3 giai đoạn chính là gì?
+*** a. Phân tích & Biên dịch (Parsing/Translation) → Tối ưu hóa (Optimization) → Thực thi (Evaluation) [ĐÁP ÁN ĐÚNG] ***
+b. Tối ưu hóa → Phân tích cú pháp → Thực thi
+c. Thực thi → Phân tích cú pháp → Tối ưu hóa
+d. Phân tích cú pháp → Thực thi → Tối ưu hóa
+Giải thích: Quy trình chuẩn gồm 3 bước: (1) Phân tích & biên dịch SQL sang ĐSQH, (2) Tối ưu hóa chọn kế hoạch chi phí thấp nhất, (3) Thực thi kế hoạch trên dữ liệu.
+
+Câu 15: [Chọn một đáp án] Cho 2 quan hệ r(ABC), s(DEC)
+| r (A | B | C) |
+|---|---|---|
+| 1 | 5 | 8 |
+| 9 | 9 | 9 |
+| 6 | 5 | 7 |
+| 2 | 6 | 7 |
+| s (D | E | C) |
+|---|---|---|
+| 2 | 3 | 8 |
+| 4 | 6 | 8 |
+| 6 | 5 | 7 |
+Kết quả khi thực hiện phép kết nối bằng: r ⋈_{r.C=s.C} s là gì?
+[img: images/vis-tbl-20192-q2.svg]
+a. (A  B  C  D  E) 1  5  8  2  3 1  5  8  4  6 6  5  7  6  5 2  6  7  6  5
+*** b. (A  B  C  C  D  E) 1  5  8  8  2  3 1  5  8  8  4  6 6  5  7  7  6  5 2  6  7  7  6  5 [ĐÁP ÁN ĐÚNG] ***
+c. (A  B  C  D  E) 1  5  8  2  3 1  5  8  4  6 6  5  7  6  5
+d. (A  B  C  D  E) 1  5  8  2  3 6  5  7  6  5 2  6  7  6  5
+Giải thích: Theo định nghĩa `r ⋈_{r.C=s.C} s = σ_{r.C=s.C}(r × s)`, cả hai cột `C` từ `r` và `s` đều được giữ lại nên kết quả có lược đồ 6 cột `(A, B, C, C, D, E)` với 4 bộ khớp hoàn chỉnh.
+
+Câu 16: [Chọn một đáp án] Ngay sau khi giao dịch thực hiện xong câu lệnh cuối cùng nhưng chưa hoàn tất việc ghi nhật ký/dữ liệu ra đĩa để xác nhận bền vững, giao dịch đang ở trạng thái nào?
+*** a. Partially Committed [ĐÁP ÁN ĐÚNG] ***
+b. Active
+c. Committed
+d. Aborted
+Giải thích: Sau khi chạy xong lệnh cuối cùng, giao dịch vào trạng thái **`Partially Committed`** trước khi được xác nhận hẳn sang `Committed`.
+
+Câu 17: [Chọn một đáp án] Cho quan hệ R(A, B, C, D, E) với tập phụ thuộc hàm F = {AB -->E, B --> C, ABC--> D, A-> C}
+Một khóa tối thiểu của R là:
+*** a. AB [ĐÁP ÁN ĐÚNG] ***
+b. BC
+c. A
+d. ABC
+Giải thích: `TN = {A, B}`. Từ `(AB)^+`: `AB→E` thêm `E`, `B→C` thêm `C`, `ABC→D` thêm `D` -> `(AB)^+ = ABCDE = U`. Vậy `AB` là khóa tối thiểu duy nhất.
+
+Câu 18: [Chọn một đáp án] Điểm khác biệt bắt buộc của **Phủ tối thiểu (Minimal Cover)** so với một **Phủ không dư (Non-redundant Cover)** bất kỳ là gì?
+*** a. Phủ tối thiểu yêu cầu thêm vế phải chỉ gồm 1 thuộc tính và vế trái không chứa thuộc tính dư thừa [ĐÁP ÁN ĐÚNG] ***
+b. Phủ tối thiểu cho phép vế phải có nhiều thuộc tính
+c. Phủ tối thiểu luôn có số PTH nhiều hơn tập gốc
+d. Hai khái niệm này hoàn toàn đồng nhất
+Giải thích: Phủ tối thiểu bắt buộc vế phải chỉ có **1 thuộc tính**, vế trái **không có thuộc tính dư**, và **không có PTH dư**.
+
+Câu 19: [Chọn một đáp án] Cho sơ đồ quan hệ R(ABCDEGH), tập phụ thuộc hàm
+F = {A→D, AB→DE, CE→G, AE→H, AD→E},
+phép tách ρ = {R1(ADEH), R2(ABC), R3(CEG)}. Khi thực hiện kiểm tra tính bảo toàn dữ liệu (kẻ bảng và đổi giá trị theo thuật toán) thì có hàng số mấy toàn giá trị aⱼ (j = 1..7)?
+a. Hàng tương ứng với R1(ADEH)
+*** b. Hàng tương ứng với R2(ABC) [ĐÁP ÁN ĐÚNG] ***
+c. Hàng tương ứng với R3(CEG)
+d. Không có hàng nào có toàn giá trị aⱼ (j = 1..7)
+Giải thích: Trên bảng Chase, dòng 2 (`R2(ABC)`) khởi đầu có `A, B, C`: áp dụng `A→D` điền `a4` (dòng 2 khớp dòng 1 ở `A`); `AD→E` điền `a5`; `AE→H` điền `a7`; `CE→G` điền `a6`. Cuối cùng hàng 2 (`R2(ABC)`) mang toàn giá trị `a_1..a_7`.
+
+Câu 20: [Chọn một đáp án] Hãy tìm biểu thức đại số quan hệ tương đương và tối ưu hơn so với biểu thức sau:
+Π_{HọTên, TênNhóm}(σ_{NămSinh=2007 ∧ NgàyTạo='30/06/2026'}(NgườiDùng * ThamGia * NhómZalo))
+*** a. Π_{HọTên, TênNhóm}(σ_{NămSinh=2007}(NgườiDùng) * ThamGia * σ_{NgàyTạo='30/06/2026'}(NhómZalo)) [ĐÁP ÁN ĐÚNG] ***
+b. Π_{HọTên, TênNhóm}(σ_{NămSinh=2007}(NgườiDùng * ThamGia) * σ_{NgàyTạo='30/06/2026'}(NhómZalo))
+c. Π_{HọTên, TênNhóm}(σ_{NămSinh=2007}(NgườiDùng) * σ_{NgàyTạo='30/06/2026'}(NhómZalo) * ThamGia)
+d. Π_{HọTên, TênNhóm}(σ_{NămSinh=2007 ∧ NgàyTạo='30/06/2026'}(NgườiDùng * NhómZalo) * ThamGia)
+Giải thích: Đẩy `σ_{NămSinh=2007}` xuống `NgườiDùng` và `σ_{NgàyTạo='30/06/2026'}` xuống `NhómZalo`, sau đó join tuần tự qua bảng nối `ThamGia` (tránh tích Đề-các `NgườiDùng * NhómZalo`).
+
+Câu 21: [Chọn một đáp án] Phát biểu nào sau đây ĐÚNG về **Giao thức khóa 2 pha (Two-Phase Locking — 2PL)**?
+*** a. Bảo đảm mọi lịch biểu hợp lệ đều khả tuần tự xung đột, nhưng vẫn có thể xảy ra Deadlock [ĐÁP ÁN ĐÚNG] ***
+b. Loại bỏ hoàn toàn khả năng xảy ra Deadlock
+c. Cho phép giao dịch xin thêm khóa mới sau khi đã nhả một khóa bất kỳ
+d. Chỉ sử dụng khóa đọc (`LS`), không bao giờ dùng khóa ghi (`LX`)
+Giải thích: 2PL bảo đảm tính **khả tuần tự xung đột**, nhưng **không** tự ngăn được Deadlock (cần cơ chế phát hiện/phá vỡ hoặc phòng tránh Deadlock riêng).
+
+Câu 22: [Chọn một đáp án] Cho sơ đồ quan hệ s(U) với:
+U = {A, B, C, D, E, F}
+F = {A → B, C → D, CD → EF}
+Phủ tối thiểu của F là:
+a. FC ={A → B, C → D, CD → E, CD → F}
+b. FC ={A → B, C →E, C → F}
+c. FC ={A → B, C → D, C → EF}
+*** d. FC ={A → B, C → D, C → E, C → F} [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Tách vế phải thành `{A→B, C→D, CD→E, CD→F}`. Do `C→D` nên rút gọn `D` ở vế trái còn `{A→B, C→D, C→E, C→F}`; không còn phụ thuộc nào dư thừa nên đây là phủ tối thiểu.
+
+Câu 23: [Chọn một đáp án] Cho cơ sở dữ liệu gồm các bảng sau (Khóa ngoài in nghiêng, Khóa chính in đậm và gạch chân):
+Acc( $\underline{\textbf{AccID}}$ , Password, *AccID_parent* )
+Object( $\underline{\textbf{ObjectID}}$ , name, type, *AccID* )
+Permission( $\underline{\textbf{\textit{AccID}}}$ , $\underline{\textbf{\textit{ObjectID}}}$ , $\underline{\textbf{type}}$ , expired_date)
+Trong đó:
+- Acc: lưu thông tin tài khoản; AccID_parent là khóa ngoài tham chiếu đến AccID của bảng Acc
+- Object: lưu thông tin về các đối tượng, miền giá trị của type : DOM(type) = {'table', 'view'}
+- Permission: lưu thông tin về quyền hạn của các tài khoản trên các đối tượng, với miền giá trị của type :
+DOM(type) = {'r', 'w'}
+Cho biết kết quả của câu lệnh sau:
+Delete from Acc where not exists(select * from Permission p  where Acc.AccID = p.AccID);
+*** a. Xóa các tài khoản (trên bảng Acc) mà chưa được trao quyền trên đối tượng (Object) nào. [ĐÁP ÁN ĐÚNG] ***
+b. Không bao giờ có bản ghi nào được xóa.
+c. Xóa các tài khoản (trên bảng Acc) mà đã được trao quyền trên 1 đối tượng (Object) nào đó.
+d. Lỗi cú pháp
+Giải thích: Câu lệnh xóa các tài khoản trên bảng `Acc` mà chưa có bản ghi phân quyền nào tương ứng trong `Permission` (chưa được trao quyền trên đối tượng `Object` nào).
+
+Câu 24: [Chọn một đáp án] Phát biểu nào sau đây là đúng?
+a. K không là khóa tối thiểu của r nếu K là 1 khóa của r và bất kì tập con thực sự nào của K đều không phải là khóa của r.
+b. Một quan hệ chỉ được có 1 khóa tối thiểu.
+c. Tất cả các phương án lựa chọn khác đều sai.
+*** d. Một quan hệ có thể có nhiều khóa tối thiểu. [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Một lược đồ quan hệ hoàn toàn có thể có nhiều hơn một khóa tối thiểu. Nhận định thêm chữ 'không là khóa tối thiểu' sai định nghĩa; còn nhận định chỉ được có 1 khóa tối thiểu sai với ví dụ nhiều khóa.
+
+Câu 25: [Chọn một đáp án] Cho 3 quan hệ r(ABC), s(DEC), t(DE)
+Kết quả khi thực hiện biểu thức đại số quan hệ (r * s) ÷ t là
+[img: images/vis-tbl-20252-q27.svg]
+*** a. `(A  B  C)` / `1  5  8` [ĐÁP ÁN ĐÚNG] ***
+b. `(A  B  C)` / `6  5  7`
+c. `(A  B  C)` / `9  9  9`
+d. `(A  B  C)` / `6  5  7` and `2  6  7`
+Giải thích: r * s = {(1,5,8,2,3), (1,5,8,4,6), (6,5,7,6,5), (2,6,7,6,5)}. Chỉ có `(A,B,C) = (1,5,8)` liên kết với cả `(2,3)` và `(4,6)` trong `t`, nên `(r * s) ÷ t = {(1, 5, 8)}`.
+
+Câu 26: [Chọn một đáp án] Kiến trúc của một Hệ quản trị cơ sở dữ liệu bao gồm:
+a. Bộ xử lý câu hỏi, các truy vấn, bộ quản lý lưu trữ
+b. Bộ xử lý câu hỏi, ngôn ngữ dữ liệu, bộ quản lý lưu trữ
+c. Bộ xử lý câu hỏi, sơ đồ dữ liệu, bộ quản lý lưu trữ
+*** d. Bộ xử lý câu hỏi, bộ quản trị giao dịch, bộ quản lý lưu trữ [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Kiến trúc lõi của một DBMS bao gồm: Bộ xử lý câu hỏi (Query Processor), Bộ quản trị giao dịch (Transaction Manager) và Bộ quản lý lưu trữ (Storage Manager).
+
+Câu 27: [Chọn một đáp án] Thuộc tính `DiaChi` gồm các thành phần con (`SoNha`, `TenDuong`, `QuanHuyen`, `ThanhPho`) trong mô hình ER thuộc loại nào, và khi chuyển sang bảng quan hệ chuẩn thì xử lý ra sao?
+*** a. Thuộc tính phức hợp; trải phẳng thành các cột đơn (`SoNha`, `TenDuong`, `QuanHuyen`, `ThanhPho`) trong bảng [ĐÁP ÁN ĐÚNG] ***
+b. Thuộc tính đa trị; bắt buộc tách thành bảng riêng
+c. Thuộc tính suy diễn; không cần lưu trong bảng
+d. Khóa cục bộ của thực thể yếu
+Giải thích: `DiaChi` là **thuộc tính phức hợp (Composite Attribute)**; khi chuyển sang mô hình quan hệ, ta tách thành các cột đơn (`SoNha`, `TenDuong`, `QuanHuyen`, `ThanhPho`).
+
+Câu 28: [Chọn một đáp án] Cho lược đồ quan hệ R(U, F). Với U = ABCDE và F = { AB ->CD; E -> C; D ->CE; A ->E}. Tìm (AD)+
+a. EC
+b. ABD
+*** c. ACED [ĐÁP ÁN ĐÚNG] ***
+d. ACE
+Giải thích: Bắt đầu `{A,D}` -> dùng `A→E` và `D→CE` thu được `{A,C,D,E}` (`AB` không thỏa vì thiếu `B`). Vậy `(AD)+ = ACED`.
+
+Câu 29: [Chọn một đáp án] Bảng R($\underline{\text{A1,A2}}$,A3) rất lớn. Truy vấn thường xuyên:
+SELECT * FROM R WHERE A3 BETWEEN 100 AND 200;
+Chọn giải pháp hợp lý nhất:
+*** a. Đánh Index B-tree trên A3 [ĐÁP ÁN ĐÚNG] ***
+b. Đánh Index hash trên A3
+c. Không đánh index, dùng heap file
+d. Chỉ đánh index khóa chính (A1,A2)
+Giải thích: Chỉ mục B-tree trên `A3` sắp xếp khóa theo thứ tự tăng dần nên tìm điểm đầu `100` rồi duyệt tuần tự lá tới `200` rất nhanh. Hash index không hỗ trợ truy vấn khoảng hiệu quả, còn chỉ mục khóa chính `(A1, A2)` không giúp lọc trên `A3`.
+
+Câu 30: [Chọn một đáp án] Cho lược đồ quan hệ $R(M, N, P, Q, K)$ và tập phụ thuộc hàm $F = \{M \to N, NP \to Q, Q \to K\}$. Bao đóng $(MP)^+$ bằng tập nào?
+a. `MP`
+b. `MNP`
+c. `MNPQ`
+*** d. `MNPQK` [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Khởi tạo $X = \{M, P\}$. Áp dụng $M \to N$ được $\{M, N, P\}$; áp dụng $NP \to Q$ được $\{M, N, P, Q\}$; áp dụng $Q \to K$ được $\{M, N, P, Q, K\}$. Vậy $(MP)^+ = MNPQK$.
+
+Câu 31: [Chọn một đáp án] Cho lược đồ quan hệ R(U, F):
+với U = {A, B, C, D, E, G, H, I} và tập phụ thuộc hàm F = {BG-> E; I->H; BC->IH; A->CD}
+Bao đóng của ABGE với sơ đồ này là?
+a. ABGE
+b. ABGEIH
+*** c. BGACDEIH [ĐÁP ÁN ĐÚNG] ***
+d. BGA
+Giải thích: `{A, B, G, E}` --(`A→CD`)--> `{A, B, C, D, E, G}` --(`BC→IH`)--> `{A, B, C, D, E, G, H, I}` (tức `BGACDEIH`).
+
+Câu 32: [Chọn một đáp án] Cho cây toán tử:
+Biểu thức đúng với cây trên là:
+[img: images/vis-qtree-product-supplier.svg]
+a. σ_{Price≥200}(π_{ProductName,Price}(Product ⋈_{SupplierID} Supplier))
+*** b. π_{ProductName,Price}(σ_{Price≥200}(Product ⋈_{SupplierID} Supplier)) [ĐÁP ÁN ĐÚNG] ***
+c. π_{ProductName,Price}(Product) ⋈_{SupplierID} σ_{Price≥200}(Supplier)
+d. σ_{Price≥200}(Product) ⋈_{SupplierID} π_{ProductName,Price}(Supplier)
+Giải thích: Thứ tự từ dưới lên: đầu tiên thực hiện `Product ⋈_{SupplierID} Supplier`, tiếp theo chọn `σ_{Price≥200}(...)`, cuối cùng chiếu `π_{ProductName,Price}(...)` → biểu thức tương ứng là `π_{ProductName, Price}(σ_{Price≥200}(Product ⋈_{SupplierID} Supplier))`.
+
+Câu 33: [Chọn một đáp án] Trong hệ quản trị cơ sở dữ liệu, **khung nhìn — VIEW** — được hiểu đúng nhất là gì?
+a. Một bảng vật lý được lưu riêng trên đĩa, luôn chứa bản sao đầy đủ dữ liệu từ các bảng gốc.
+*** b. Một bảng ảo được định nghĩa bởi một câu truy vấn, cho phép người dùng xem hoặc thao tác với dữ liệu theo một góc nhìn nhất định từ một hoặc nhiều bảng. [ĐÁP ÁN ĐÚNG] ***
+c. Một loại chỉ mục đặc biệt dùng để tăng tốc mọi câu truy vấn SELECT.
+d. Một cơ chế sao lưu dữ liệu tự động khi bảng gốc bị thay đổi.
+Giải thích: Khung nhìn (View) chuẩn là một bảng ảo được định nghĩa từ câu lệnh truy vấn SELECT, cung cấp góc nhìn tùy biến mà không lưu bản sao dữ liệu vật lý riêng.
+
+Câu 34: [Chọn nhiều đáp án] Chọn TẤT CẢ các điều kiện bắt buộc để hai quan hệ $R$ và $S$ có thể thực hiện được các phép toán tập hợp ($R \cup S$, $R \cap S$, $R - S$):
+*** a. $R$ và $S$ phải có cùng bậc (cùng số lượng thuộc tính) [ĐÁP ÁN ĐÚNG] ***
+*** b. Các thuộc tính tương ứng theo vị trí của $R$ và $S$ phải có cùng miền giá trị (domain) [ĐÁP ÁN ĐÚNG] ***
+c. $R$ và $S$ bắt buộc phải có cùng số lượng bộ (dòng)
+d. $R$ và $S$ bắt buộc phải có khóa chính giống hệt nhau
+Giải thích: Điều kiện khả hợp (Union-Compatibility) yêu cầu hai quan hệ có **cùng bậc** và **cùng miền giá trị tương ứng**. Số dòng và khóa chính không cần giống nhau.
+
+Câu 35: [Chọn một đáp án] Cho các sơ đồ quan hệ sau:
+SinhVien($\underline{\text{MaSV}}$, HoTen, NgaySinh, `*MaLop*`)
+Lop($\underline{\text{MaLop}}$, TenLop, `*MaKhoa*`)
+Khoa($\underline{\text{MaKhoa}}$, TenKhoa)
+Phát biểu nào sau đây là **đúng nhất**?
+a. SinhVien.MaLop là khóa chính của bảng SinhVien.
+*** b. Lop.MaKhoa là khóa ngoài tham chiếu đến bảng Khoa. [ĐÁP ÁN ĐÚNG] ***
+c. Khoa.MaKhoa là khóa ngoài tham chiếu đến bảng Lop.
+d. SinhVien.MaSV là khóa ngoài tham chiếu đến bảng Lop.
+Giải thích: Trong `Lop(MaLop, TenLop, MaKhoa)`, `MaKhoa` in nghiêng nên là khóa ngoài tham chiếu tới khóa chính `Khoa.MaKhoa`.
+
+Câu 36: [Chọn một đáp án] Khi tạo khung nhìn `CREATE VIEW SV_CNTT AS SELECT * FROM SinhVien WHERE MaKhoa = 'CNTT' WITH CHECK OPTION;`, tác dụng của `WITH CHECK OPTION` là gì?
+*** a. Từ chối các lệnh `INSERT`/`UPDATE` qua View nếu bản ghi mới không thỏa mãn điều kiện `MaKhoa = 'CNTT'` [ĐÁP ÁN ĐÚNG] ***
+b. Cho phép xóa toàn bộ bảng `SinhVien` qua View
+c. Biến View thành bảng vật lý (Materialized View)
+d. Tự động cấp quyền `SELECT` cho mọi người dùng
+Giải thích: `WITH CHECK OPTION` kiểm tra mọi thao tác `INSERT`/`UPDATE` thực hiện qua View phải thỏa mãn điều kiện `WHERE` (`MaKhoa = 'CNTT'`), nếu không sẽ từ chối.
+
+Câu 37: [Chọn một đáp án] Đảm bảo tính không thể chia cắt là tính chất nào của một giao dịch?
+a. Tính nhất quán
+b. Tính cách ly
+c. Tính bền vững
+*** d. Tính nguyên tố [ĐÁP ÁN ĐÚNG] ***
+Giải thích: Tính nguyên tố (Atomicity) đảm bảo giao dịch là một đơn vị xử lý không thể chia cắt.
+
+Câu 38: [Chọn một đáp án] Cho các quan hệ R1(ABCD), R2(DCE), R3(BC), hãy cho biết trong các biểu thức dưới đây, biểu thức nào cho quan hệ kết quả khả hợp với quan hệ S(ACDE)
+a. π_{ACDE} (R1 * R2) * R3
+b. (R1 * R2) ÷ R3
+*** c. (R1 ÷ R3) * R2 [ĐÁP ÁN ĐÚNG] ***
+d. R1 * π_{CDE} (R2 * R3)
+Giải thích: `R1(ABCD) ÷ R3(BC)` cho lược đồ `{A, D}`; kết nối tự nhiên với `R2(DCE)` cho lược đồ `{A, C, D, E}`, khớp chính xác với `S(ACDE)`.
+
+Câu 39: [Chọn một đáp án] Cho lược đồ $R(A, B, C)$ với $F = \{A \to C\}$. Phép tách $R$ thành $R_1(A, B)$ và $R_2(B, C)$ có kết nối không mất thông tin hay không?
+*** a. Mất thông tin (Lossy Join) [ĐÁP ÁN ĐÚNG] ***
+b. Không mất thông tin (Lossless Join)
+c. Không mất thông tin và bảo toàn PTH
+d. Không xác định được
+Giải thích: Vì $R_1 \cap R_2 = \{B\}$ không phải siêu khóa của $R_1$ cũng không phải siêu khóa của $R_2$ ($B^+ = \{B\}$), phép tách này **mất thông tin (Lossy)**.
+
+Câu 40: [Chọn một đáp án] Cho sơ đồ quan hệ R(U) với tập thuộc tính U = {A, B, C, D, E, G, H}, tập phụ thuộc hàm F = {AB→CD, ABC→GH, AD→EG}, hãy cho biết tập phụ thuộc hàm nào dưới đây không thể được suy diễn ra từ F?
+a. {AB→C, AB→D, AB→G, AB→H}
+b. {AB→D, AB→G, AD→E, AD→G}
+c. {AD→A, AD→D, AD→E, AD→G}
+*** d. {AB→G, AB→H, AD→G, AD→H} [ĐÁP ÁN ĐÚNG] ***
+Giải thích: `(AD)^+ = ADEG`, không chứa `H`! Do đó `AD→H` trong `{AB→G, AB→H, AD→G, AD→H}` không thể suy diễn được từ `F`. Ba tập còn lại đều gồm toàn các FD nằm trong `F^+`.
