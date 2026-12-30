@@ -1,0 +1,232 @@
+# Single Choice
+Câu 1: Định nghĩa về một bài toán Học máy theo bộ ba $(T, P, E)$ là gì? (Select one)
+a. Một máy tính có khả năng học nếu nó tự cải thiện tiêu chí đánh giá hiệu năng P cho công việc T dựa trên kinh nghiệm E.
+*** a. Một máy tính có khả năng học nếu nó tự cải thiện tiêu chí đánh giá hiệu năng P cho một công việc T cụ thể, dựa vào kinh nghiệm E của nó. [ĐÁP ÁN ĐÚNG] ***
+b. Một máy tính có khả năng tính toán nhanh hơn nhờ tối ưu hóa phần cứng E.
+c. Một máy tính dự đoán kết quả T mà không cần đến dữ liệu kinh nghiệm E.
+d. Một thuật toán phân cụm dữ liệu tự động thay đổi số lượng cụm K.
+
+# Fill in the blank
+Câu 2: Cho tập dữ liệu 1D gồm các điểm: $x_1 = 2, x_2 = 4, x_3 = 6, x_4 = 8$. Giá trị trung bình $\mu$ (mean) của tập dữ liệu này bằng bao nhiêu? (Fill in the blank)
+Fill: 5 | 5.0
+
+# Single Choice
+Câu 3: Trong thuật toán K-means, nếu khoảng cách Euclidean từ mẫu $x(2, 3)$ đến hai tâm cụm $m_1(0, 0)$ và $m_2(4, 5)$ lần lượt được tính toán, điểm $x$ sẽ được gán vào cụm nào? (Select one)
+*** a. Cụm 1 (tâm $m_1$) [ĐÁP ÁN ĐÚNG] ***
+b. Cụm 2 (tâm $m_2$)
+c. Cả hai cụm cùng lúc
+d. Không gán vào cụm nào vì là outlier
+
+# Fill in the blank
+Câu 4: Khoảng cách Manhattan giữa hai điểm $A(1, 5)$ and $B(4, 1)$ trong không gian 2D bằng bao nhiêu? (Fill in the blank)
+Fill: 7 | 7.0
+
+# Multiple Choice
+Câu 5: Những thuộc tính nào sau đây phù hợp để áp dụng hàm khoảng cách Hamming? (Select one or more)
+*** a. Các thuộc tính kiểu nhị phân (Binary attributes: 0 hoặc 1) [ĐÁP ÁN ĐÚNG] ***
+*** b. Các thuộc tính kiểu chuỗi ký tự hoặc định danh (Categorical attributes) [ĐÁP ÁN ĐÚNG] ***
+c. Các thuộc tính số thực liên tục có biên độ rộng
+d. Ma trận hệ số hồi quy trong Ridge Regression
+
+# Single Choice
+Câu 6: Hàm mất mát $L_1$-norm trong LASSO Regression có tác dụng gì đối với các trọng số $w$? (Select one)
+a. Giữ nguyên tất cả các trọng số khác 0
+*** b. Ép nhiều trọng số $w_j = 0$, giúp lựa chọn thuộc tính và làm thưa mô hình [ĐÁP ÁN ĐÚNG] ***
+c. Làm tăng số lượng thuộc tính lên gấp đôi
+d. Giảm thời gian tính toán về 0
+
+# Fill in the blank
+Câu 7: Cho một mô hình phân loại với bảng kết quả: $TP = 80, FP = 20, FN = 10, TN = 890$. Giá trị Precision cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân, ví dụ 0.8) (Fill in the blank)
+Fill: 0.8 | 0.80
+
+# Fill in the blank
+Câu 8: Cho cùng bảng kết quả ở Câu 7 ($TP = 80, FP = 20, FN = 10, TN = 890$). Giá trị Recall cho lớp Dương (Positive) bằng bao nhiêu? (Nhập dưới dạng số thập phân làm tròn 3 chữ số, ví dụ 0.889) (Fill in the blank)
+Fill: 0.889 | 0.888
+
+# Single Choice
+Câu 9: Trong cây quyết định ID3, nếu một tập $S$ chứa 10 mẫu trong đó cả 10 mẫu đều thuộc cùng nhãn lớp `Yes`, giá trị Entropy $Entropy(S)$ bằng bao nhiêu? (Select one)
+*** a. 0 [ĐÁP ÁN ĐÚNG] ***
+b. 1
+c. 0.5
+d. Log2(10)
+
+# Fill in the blank
+Câu 10: Xét tập $S$ gồm 5 mẫu lớp `Yes` và 5 mẫu lớp `No`. Giá trị $Entropy(S)$ bằng bao nhiêu? (Fill in the blank)
+Fill: 1 | 1.0
+
+# Multiple Choice
+Câu 11: Những phương pháp nào sau đây giúp hạn chế hiện tượng Quá khớp (Overfitting) trong Cây quyết định? (Select one or more)
+*** a. Dừng sớm quá trình phát triển cây (Early stopping) [ĐÁP ÁN ĐÚNG] ***
+*** b. Cắt tỉa cây sau khi phát triển đầy đủ (Post-pruning / Reduced-Error Pruning) [ĐÁP ÁN ĐÚNG] ***
+*** c. Chuyển cây thành tập các luật và tiến hành cắt tỉa các luật (Rule post-pruning) [ĐÁP ÁN ĐÚNG] ***
+d. Tăng độ sâu của cây lên tối đa mà không kiểm tra validation set
+
+# Single Choice
+Câu 12: Kỹ thuật Bagging trong Rừng ngẫu nhiên (Random Forest) tạo tập dữ liệu huấn luyện cho mỗi cây bằng cách nào? (Select one)
+a. Chia đều tập dữ liệu gốc thành các phần không giao nhau.
+*** b. Lấy mẫu ngẫu nhiên có lặp lại (Bootstrap sampling) từ tập dữ liệu gốc. [ĐÁP ÁN ĐÚNG] ***
+c. Lọc bỏ toàn bộ các mẫu có giá trị khuyết.
+d. Sử dụng thuật toán phân cụm K-means để nhóm dữ liệu.
+
+# Fill in the blank
+Câu 13: Cho ma trận dữ liệu $A$ có kích thước $M \times (n+1)$. Trong phương pháp OLS, ma trận $A^T A$ sẽ có kích thước là bao nhiêu? (Nhập dưới dạng $a \times b$, ví dụ $(n+1) \times (n+1)$ hoặc $k \times k$ với $k=n+1$) (Fill in the blank)
+Fill: (n+1)x(n+1) | (n+1) x (n+1)
+
+# Single Choice
+Câu 14: Trong giải thuật Perceptron nhị phân, nếu một mẫu $x$ có nhãn thực tế $d = 1$ nhưng Perceptron dự đoán $Out = -1$, quy tắc cập nhật trọng số $w$ sẽ làm cho giá trị $Net(w, x)$ thay đổi như thế nào? (Select one)
+*** a. Tăng giá trị $Net(w, x)$ lên [ĐÁP ÁN ĐÚNG] ***
+b. Giảm giá trị $Net(w, x)$ đi
+c. Giữ nguyên giá trị $Net(w, x)$
+d. Đặt $Net(w, x) = 0$
+
+# Single Choice
+Câu 15: Điều kiện hội tụ của thuật toán Perceptron học theo quy tắc Delta/Perceptron rule là gì? (Select one)
+a. Tập dữ liệu có số chiều lớn hơn 100.
+*** b. Tập dữ liệu huấn luyện phải phân tách tuyến tính (Linearly separable) và tốc độ học $\eta$ đủ nhỏ. [ĐÁP ÁN ĐÚNG] ***
+c. Tất cả các trọng số ban đầu được đặt bằng 0.
+d. Hàm kích hoạt phải là hàm ReLU.
+
+# Fill in the blank
+Câu 16: Trong mạng nơ-ron, hàm kích hoạt Sigmoid có công thức $\sigma(z) = \frac{1}{1 + e^{-z}}$. Nếu $z = 0$, giá trị đầu ra $\sigma(0)$ bằng bao nhiêu? (Fill in the blank)
+Fill: 0.5
+
+# Single Choice
+Câu 17: Tại sao hàm kích hoạt ReLU lại được ưa chuộng hơn Sigmoid trong các tầng ẩn của Mạng Nơ-ron sâu (Deep Neural Networks)? (Select one)
+*** a. Giúp tránh hiện tượng triệt tiêu gradient (vanishing gradient) và tính toán đạo hàm rất nhanh. [ĐÁP ÁN ĐÚNG] ***
+b. Giới hạn giá trị đầu ra luôn nằm trong khoảng $(-1, 1)$.
+c. Giúp mô hình luôn hội tụ về nghiệm tối ưu toàn cục.
+d. Có đạo hàm bằng 0 tại tất cả các điểm trên trục số.
+
+# Multiple Choice
+Câu 18: Những điều kiện Karush-Kuhn-Tucker (KKT) nào sau đây đóng vai trò quyết định trong việc xác định các Vector hỗ trợ (Support Vectors) của SVM? (Select one or more)
+*** a. Ràng buộc bất đẳng thức $y_i(\langle w \cdot x_i \rangle + b) - 1 + \xi_i \ge 0$ [ĐÁP ÁN ĐÚNG] ***
+*** b. Ràng buộc bổ sung $\alpha_i [y_i(\langle w \cdot x_i \rangle + b) - 1 + \xi_i] = 0$ [ĐÁP ÁN ĐÚNG] ***
+*** c. Ràng buộc $\alpha_i \ge 0$ [ĐÁP ÁN ĐÚNG] ***
+d. Ràng buộc $\alpha_i = \infty$
+
+# Fill in the blank
+Câu 19: Trong Hard-margin SVM, nếu khoảng cách lề $margin = 0.4$, độ dài $\|w\|$ của vector trọng số bằng bao nhiêu? (Fill in the blank)
+Fill: 5 | 5.0
+
+# Single Choice
+Câu 20: Kỹ thuật Kernel Trick trong SVM cho phép thay thế tích vô hướng $\langle \phi(x_i) \cdot \phi(x_j) \rangle$ bằng hàm nhân $K(x_i, x_j)$. Lợi ích lớn nhất của kỹ thuật này là gì? (Select one)
+a. Giảm số lượng lớp cần phân loại từ 10 xuống 2.
+*** b. Tránh việc tính toán trực tiếp tọa độ của $\phi(x)$ trong không gian đặc trưng số chiều rất lớn (hoặc vô hạn chiều). [ĐÁP ÁN ĐÚNG] ***
+c. Tự động tìm giá trị $C$ tối ưu.
+d. Chuyển bài toán tối ưu lồi thành bài toán phân cụm.
+
+# Single Choice
+Câu 21: Hàm nhân Gaussian RBF (Radial Basis Function) có công thức là: (Select one)
+*** a. $K(x, z) = \exp\left(-\frac{\|x - z\|^2}{2\sigma^2}\right)$ [ĐÁP ÁN ĐÚNG] ***
+b. $K(x, z) = (\langle x \cdot z \rangle + \theta)^d$
+c. $K(x, z) = \tanh(\beta \langle x \cdot z \rangle - \lambda)$
+d. $K(x, z) = \|x - z\|_1$
+
+# Fill in the blank
+Câu 22: Trong bài toán khai phá luật kết hợp $X \rightarrow Y$, CSDL có 200 giao dịch. Nếu tập $X \cup Y$ xuất hiện trong 40 giao dịch, độ hỗ trợ $Support(X \rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill in the blank)
+Fill: 20 | 20%
+
+# Fill in the blank
+Câu 23: Cho luật $X \rightarrow Y$. Biết $Support(X \cup Y) = 20\%$ và $Support(X) = 25\%$. Độ tin cậy $Confidence(X \rightarrow Y)$ của luật bằng bao nhiêu %? (Fill in số nguyên) (Fill in the blank)
+Fill: 80 | 80%
+
+# Single Choice
+Câu 24: Thuật toán Apriori sử dụng nguyên lý xén bớt (Pruning) nào sau đây? (Select one)
+*** a. Nếu một tập mục không đạt ngưỡng $minsup$, tất cả các tập cha của nó cũng chắc chắn không đạt $minsup$ và bị loại bỏ. [ĐÁP ÁN ĐÚNG] ***
+b. Nếu một tập mục không đạt $minsup$, các tập con của nó sẽ bị loại bỏ.
+c. Loại bỏ tất cả các luật có độ tin cậy $conf = 100\%$.
+d. Loại bỏ các giao dịch có độ dài lớn hơn 10.
+
+# Multiple Choice
+Câu 25: Những tiêu chí nào sau đây thường được dùng để đánh giá hiệu năng của một hệ thống Học máy? (Select one or more)
+*** a. Độ chính xác (Accuracy / Precision / Recall / F1) [ĐÁP ÁN ĐÚNG] ***
+*** b. Tính hiệu quả (Thời gian tính toán và bộ nhớ) [ĐÁP ÁN ĐÚNG] ***
+*** c. Khả năng xử lý nhiễu (Robustness) và khả năng mở rộng (Scalability) [ĐÁP ÁN ĐÚNG] ***
+*** d. Khả năng diễn giải (Interpretability) [ĐÁP ÁN ĐÚNG] ***
+
+# Fill in the blank
+Câu 26: Cho 2 điểm $A(2, 3)$ và $B(5, 7)$. Khoảng cách Manhattan $d(A, B) = |2-5| + |3-7|$ bằng bao nhiêu? (Fill in the blank)
+Fill: 7 | 7.0
+
+# Single Choice
+Câu 27: Phương pháp đánh giá Leave-One-Out Cross-Validation (LOOCV) đối với tập dữ liệu gồm $N$ mẫu sẽ thực hiện bao nhiêu lần lặp (folds)? (Select one)
+a. 5 lần
+b. 10 lần
+*** c. $N$ lần [ĐÁP ÁN ĐÚNG] ***
+d. 1 lần
+
+# Single Choice
+Câu 28: Kỹ thuật lặp trong thuật toán EM (Expectation-Maximization) gồm 2 bước: (Select one)
+*** a. Bước E: Tính kỳ vọng của hàm log-likelihood theo biến ẩn; Bước M: Cực đại hóa kỳ vọng đó để cập nhật tham số. [ĐÁP ÁN ĐÚNG] ***
+b. Bước E: Phân cụm K-means; Bước M: Tỉa cây quyết định.
+c. Bước E: Tính khoảng cách Euclidean; Bước M: Tính trọng số OLS.
+d. Bước E: Khởi tạo trọng số ngẫu nhiên; Bước M: Lan truyền ngược gradient.
+
+# Fill in the blank
+Câu 29: Nếu một bộ phân loại dự đoán đúng 90 mẫu trong tổng số 100 mẫu kiểm thử, độ chính xác Accuracy của bộ phân loại này bằng bao nhiêu (biểu diễn dạng số thập phân)? (Fill in the blank)
+Fill: 0.9 | 0.90
+
+# Single Choice
+Câu 30: Phương pháp k-NN xử lý trọng số của các láng giềng dựa trên khoảng cách như thế nào để các láng giềng gần hơn có ảnh hưởng lớn hơn? (Select one)
+*** a. Gán trọng số $v(x, z)$ tỷ lệ nghịch với khoảng cách $d(x, z)$, ví dụ $v(x, z) = \frac{1}{\alpha + d(x, z)}$ [ĐÁP ÁN ĐÚNG] ***
+b. Gán trọng số tỷ lệ thuận với khoảng cách $d(x, z)$
+c. Gán trọng số bằng 0 cho tất cả láng giềng gần nhất
+d. Nhân khoảng cách với số lượng thuộc tính
+
+# Multiple Choice
+Câu 31: Những thành phần nào sau đây bắt buộc phải có trong kiến trúc Mạng Nơ-ron Lan truyền tiến (Feedforward Neural Network)? (Select one or more)
+*** a. Tầng đầu vào (Input layer) [ĐÁP ÁN ĐÚNG] ***
+*** b. Tầng đầu ra (Output layer) [ĐÁP ÁN ĐÚNG] ***
+c. Ít nhất 10 tầng ẩn (Hidden layers)
+d. Các vòng lặp phản hồi khép kín (Closed loops)
+
+# Fill in the blank
+Câu 32: Cho hàm $f(x) = w_1 x_1 + w_2 x_2 + b$. Nếu $w_1 = 2, w_2 = -1, b = 3$, tại điểm $x(1, 4)$, giá trị $Net = f(x)$ bằng bao nhiêu? (Fill in the blank)
+Fill: 1 | 1.0
+
+# Single Choice
+Câu 33: Kỹ thuật "Early Stopping" trong quá trình huấn luyện cây quyết định hoặc mạng nơ-ron nhằm mục đích gì? (Select one)
+a. Giảm số lượng mẫu trong tập kiểm thử
+*** b. Ngừng quá trình huấn luyện sớm để tránh mô hình bị Quá khớp (Overfitting) [ĐÁP ÁN ĐÚNG] ***
+c. Tăng tốc độ tính toán phần cứng
+d. Khởi tạo lại các trọng số bằng 0
+
+# Single Choice
+Câu 34: Khi sử dụng thuật toán ID3, điều kiện dừng phát triển cây quyết định tại một nhánh là gì? (Select one or more)
+*** a. Tất cả các mẫu dữ liệu tại nhánh đó thuộc cùng một nhãn lớp. [ĐÁP ÁN ĐÚNG] ***
+*** b. Tất cả các thuộc tính kiểm tra đã được sử dụng hết trên đường đi. [ĐÁP ÁN ĐÚNG] ***
+c. Giá trị Entropy tại nhánh đó đạt mức cực đại ($Entropy = 1$).
+d. Tập dữ liệu huấn luyện bị thiếu 50% số mẫu.
+
+# Fill in the blank
+Câu 35: Cho tập mẫu gồm 4 điểm thuộc lớp A và 4 điểm thuộc lớp B. Giá trị Entropy của tập mẫu này bằng bao nhiêu? (Fill in the blank)
+Fill: 1 | 1.0
+
+# Single Choice
+Câu 36: Ưu điểm chính của thuật toán Online K-means so với K-means tiêu chuẩn là gì? (Select one)
+a. Tự động tính toán các nhân tử Lagrange.
+*** b. Cho phép phân cụm dữ liệu luồng (stream data) hoặc dữ liệu cực lớn (big data) bằng cách cập nhật tâm cụm theo từng mẫu/minibatch. [ĐÁP ÁN ĐÚNG] ***
+c. Đảm bảo luôn tìm được tối ưu toàn cục.
+d. Không cần tính khoảng cách giữa các điểm.
+
+# Multiple Choice
+Câu 37: Những nguyên nhân nào sau đây khiến bài toán tối ưu trong máy vector hỗ trợ (SVM) được chuyển sang dạng đối ngẫu (Dual formulation)? (Select one or more)
+*** a. Dạng đối ngẫu dễ giải quyết hơn nhờ các thuật toán tối ưu lồi bậc hai có ràng buộc bất đẳng thức. [ĐÁP ÁN ĐÚNG] ***
+*** b. Cho phép áp dụng Kernel Trick bằng cách đưa bài toán về dạng chỉ phụ thuộc vào tích vô hướng giữa các mẫu. [ĐÁP ÁN ĐÚNG] ***
+c. Dạng đối ngẫu giúp xóa bỏ toàn bộ các mẫu bị phân loại sai.
+d. Dạng đối ngẫu không cần sử dụng dữ liệu huấn luyện.
+
+# Fill in the blank
+Câu 38: Cho hai vector $x = (1, 2)$ và $z = (3, 4)$. Giá trị tích vô hướng $\langle x \cdot z \rangle = 1 \cdot 3 + 2 \cdot 4$ bằng bao nhiêu? (Fill in the blank)
+Fill: 11 | 11.0
+
+# Single Choice
+Câu 39: Thuật toán Naïve Bayes dự đoán nhãn lớp $c_z$ cho mẫu mới $z$ bằng cách cực đại hóa biểu thức nào? (Select one)
+*** a. $c_z = \arg\max_{c} P(c) \prod_{k=1}^V P(z_k | c)$ [ĐÁP ÁN ĐÚNG] ***
+b. $c_z = \arg\min_{c} P(c) \sum_{k=1}^V P(z_k | c)$
+c. $c_z = \arg\max_{c} \frac{P(c)}{P(z)}$
+d. $c_z = \arg\max_{c} \|z - m_c\|^2$
+
+# Fill in the blank
+Câu 40: Trong công thức chỉ số $F_1$-score, nếu $Precision = 0.6$ và $Recall = 0.6$, giá trị $F_1$ bằng bao nhiêu? (Fill in the blank)
+Fill: 0.6 | 0.60

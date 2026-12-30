@@ -1,0 +1,238 @@
+# Single Choice
+Câu 1: Trong quy trình khai phá dữ liệu hướng tìm tri thức, khoảng thời gian dành cho các bước Thu thập, Tiền xử lý và Trực quan hóa dữ liệu chiếm khoảng bao nhiêu phần trăm tổng thời gian? (Select one)
+a. 10 - 20%
+b. 30 - 50%
+*** c. 70 - 90% [ĐÁP ÁN ĐÚNG] ***
+d. 50 - 60%
+
+Câu 2: Cho hai điểm dữ liệu trong không gian 2 chiều $X(1, 7)$ và $Y(4, 3)$. Giá trị khoảng cách Euclidean giữa $X$ và $Y$ là bao nhiêu? (Select one)
+a. 3
+b. 4
+*** c. 5 [ĐÁP ÁN ĐÚNG] ***
+d. 7
+
+Câu 3: Phát biểu nào sau đây là SAI về định lý "Không có bữa trưa miễn phí" (No-free-lunch theorem)? (Select one)
+a. Không có thuật toán nào đánh bại tất cả các thuật toán khác trên mọi miền ứng dụng.
+*** b. Luôn tồn tại một thuật toán phân loại tối ưu tuyệt đối cho mọi tập dữ liệu trong thực tế. [ĐÁP ÁN ĐÚNG] ***
+c. Nếu một thuật toán thể hiện tốt trên bài toán này thì nó sẽ giảm hiệu năng trên các bài toán khác.
+d. Sự lựa chọn mô hình học máy phụ thuộc vào bản chất của từng tập dữ liệu cụ thể.
+
+# Multiple Choice
+Câu 4: Những cách nào sau đây được xem là giải pháp phù hợp để xử lý dữ liệu bị khuyết (missing values)? (Select one or more)
+*** a. Điền thủ công các giá trị thiếu [ĐÁP ÁN ĐÚNG] ***
+*** b. Sử dụng giá trị trung bình (mean) hoặc trung vị (median) của các mẫu thuộc cùng lớp [ĐÁP ÁN ĐÚNG] ***
+*** c. Gán cho một giá trị nhãn đặc biệt hoặc dùng mô hình dự đoán (hồi quy, cây quyết định) [ĐÁP ÁN ĐÚNG] ***
+d. Chuẩn hóa dữ liệu về khoảng [0, 1]
+
+# Single Choice
+Câu 5: Phương pháp Hồi quy tuyến tính (Linear Regression) cực tiểu hóa hàm lỗi nào sau đây để tìm véctơ trọng số $w^*$? (Select one)
+a. Lỗi tuyệt đối trung bình (MAE)
+*** b. Tổng bình phương các sai số dư (Residual Sum of Squares - RSS) [ĐÁP ÁN ĐÚNG] ***
+c. Hàm mất mát Hinge (Hinge loss)
+d. Hàm Entropy cross-entropy
+
+Câu 6: Kỹ thuật LASSO (L1 regularization) có điểm khác biệt quan trọng nào so với Hồi quy Ridge (L2 regularization)? (Select one)
+a. LASSO làm tăng số lượng biến đầu vào.
+*** b. LASSO tạo ra nghiệm thưa (nhiều trọng số $w_i = 0$), giúp tự động lựa chọn đặc trưng. [ĐÁP ÁN ĐÚNG] ***
+c. LASSO chỉ sử dụng được cho bài toán phân loại nhị phân.
+d. LASSO luôn đảm bảo ma trận $A^T A$ có nghịch đảo.
+
+# Fill in the blank
+Câu 7: Cho ma trận nhầm lẫn (Confusion Matrix) của một bộ phân loại nhị phân như sau: $TP = 70$, $FP = 10$, $FN = 20$, $TN = 900$. Hãy tính giá trị độ chính xác Accuracy của mô hình (nhập kết quả dưới dạng số thập phân, ví dụ 0.95)? (Fill in the blank)
+Fill: 0.97
+
+# Single Choice
+Câu 8: Giá trị chỉ số $F_1$-score được tính toán dựa trên Precision và Recall theo công thức trung bình nào? (Select one)
+a. Trung bình cộng (Arithmetic mean)
+b. Trung bình nhân (Geometric mean)
+*** c. Trung bình điều hòa (Harmonic mean): $F_1 = \frac{2 \cdot Precision \cdot Recall}{Precision + Recall}$ [ĐÁP ÁN ĐÚNG] ***
+d. Trung bình bình phương (RMS)
+
+Câu 9: Giải thuật K-means phân cụm dữ liệu dựa trên nguyên lý nào? (Select one)
+a. Cực đại hóa xác suất hậu nghiệm Bayes.
+*** b. Cực tiểu hóa tổng khoảng cách bình phương từ các điểm dữ liệu đến tâm cụm tương ứng. [ĐÁP ÁN ĐÚNG] ***
+c. Tìm siêu phẳng phân tách có lề cực đại.
+d. Xây dựng cây tiền tố FP-tree.
+
+# Multiple Choice
+Câu 10: Những phát biểu nào sau đây là SAI về thuật toán K-means? (Select one or more)
+*** a. K-means tự động điều chỉnh và tìm số lượng cụm $K$ tối ưu trong quá trình chạy. [ĐÁP ÁN ĐÚNG] ***
+*** b. K-means không bị ảnh hưởng bởi các điểm dữ liệu ngoại lai (outliers). [ĐÁP ÁN ĐÚNG] ***
+c. Kết quả phân cụm của K-means phụ thuộc vào cách khởi tạo các tâm cụm ban đầu.
+d. K-means hoạt động tốt nhất với các cụm có dạng hình cầu.
+
+# Fill in the blank
+Câu 11: Cho tập mẫu $S$ gồm 8 mẫu nhãn Pos ($+$) và 8 mẫu nhãn Neg ($-$). Giá trị Entropy $Entropy(S)$ của tập $S$ bằng bao nhiêu? (Fill in the blank)
+Fill: 1 | 1.0
+
+# Single Choice
+Câu 12: Trong thuật toán ID3, thước đo Information Gain $Gain(S, A)$ của thuộc tính $A$ thể hiện điều gì? (Select one)
+*** a. Mức độ giảm Entropy (độ hỗn tạp) của tập dữ liệu $S$ khi được phân chia theo các giá trị của thuộc tính $A$. [ĐÁP ÁN ĐÚNG] ***
+b. Tỷ lệ phần trăm các mẫu được phân loại đúng ở nút gốc.
+c. Khoảng cách giữa các nút lá trong cây quyết định.
+d. Độ phức tạp tính toán của thuật toán.
+
+Câu 13: Thuật toán C4.5 cải tiến ID3 bằng cách sử dụng chỉ số nào để khắc phục nhược điểm ưu tiên thuộc tính có nhiều giá trị? (Select one)
+a. Gini Index
+*** b. Gain Ratio [ĐÁP ÁN ĐÚNG] ***
+c. Variance
+d. Mean Squared Error
+
+Câu 14: Kỹ thuật Bagging (Bootstrap Aggregating) trong Rừng ngẫu nhiên (Random Forest) có tác dụng chính là gì? (Select one)
+a. Tăng số lượng thuộc tính đầu vào ở mỗi nút.
+*** b. Giảm phương sai (variance) và giảm hiện tượng quá khớp (overfitting) của mô hình. [ĐÁP ÁN ĐÚNG] ***
+c. Chuyển đổi các bài toán phân loại thành hồi quy.
+d. Tự động tỉa bớt các cây yếu.
+
+# Fill in the blank
+Câu 15: Cho tập dữ liệu 2D gồm các điểm $A(0, 2)$, $B(0, 1)$ và $C(1, 0)$. Khởi tạo 2 tâm cụm K-means tại $A$ và $B$. Khi thuật toán hội tụ, tâm cụm chứa điểm $B$ và $C$ sẽ có tọa độ $(x, y)$ là bao nhiêu? (Nhập dưới dạng x, y, ví dụ: 0.5, 0.5)? (Fill in the blank)
+Fill: 0.5, 0.5 | 0.5,0.5
+
+# Single Choice
+Câu 16: Trong bộ phân loại Naïve Bayes, giả thuyết "Naïve" (ngây thơ) có nghĩa là gì? (Select one)
+a. Giả thiết tập dữ liệu không chứa bất kỳ nhiễu nào.
+*** b. Giả thiết các thuộc tính đầu vào hoàn toàn độc lập với nhau khi biết trước nhãn lớp. [ĐÁP ÁN ĐÚNG] ***
+c. Giả thiết tất cả các thuộc tính đều có phân bố chuẩn Gaussian.
+d. Giả thiết không cần sử dụng dữ liệu huấn luyện.
+
+Câu 17: Thuật toán Expectation-Maximization (EM) thường được sử dụng để huấn luyện mô hình nào sau đây? (Select one)
+a. Cây quyết định C4.5
+b. Máy Vector hỗ trợ Soft-margin
+*** c. Mô hình hỗn hợp Gaussian (Gaussian Mixture Model - GMM) [ĐÁP ÁN ĐÚNG] ***
+d. Hồi quy tuyến tính OLS
+
+Câu 18: Hàm kích hoạt ReLU (Rectified Linear Unit) có công thức biểu diễn là: (Select one)
+*** a. $Out(Net) = \max(0, Net)$ [ĐÁP ÁN ĐÚNG] ***
+b. $Out(Net) = \frac{1}{1 + e^{-Net}}$
+c. $Out(Net) = \tanh(Net)$
+d. $Out(Net) = \text{sign}(Net)$
+
+# Multiple Choice
+Câu 19: Trong giải thuật Lan truyền ngược (Backpropagation), những yếu tố nào ảnh hưởng đến việc cập nhật trọng số $\Delta w$? (Select one or more)
+*** a. Tốc độ học $\eta$ (Learning rate) [ĐÁP ÁN ĐÚNG] ***
+*** b. Tín hiệu lỗi $\delta$ tại nơ-ron nhận [ĐÁP ÁN ĐÚNG] ***
+*** c. Giá trị đầu ra (hoặc đầu vào) $x$ từ nơ-ron trước [ĐÁP ÁN ĐÚNG] ***
+d. Số lượng cụm $K$ khởi tạo
+
+# Single Choice
+Câu 20: Trong thuật toán Hard-margin SVM, khoảng cách lề (margin) giữa hai siêu phẳng song song $H_+$ và $H_-$ được tính bằng công thức: (Select one)
+a. $\frac{1}{\|w\|}$
+*** b. $\frac{2}{\|w\|}$ [ĐÁP ÁN ĐÚNG] ***
+c. $\|w\|^2$
+d. $\frac{1}{2\|w\|}$
+
+# Fill in the blank
+Câu 21: Trong mô hình Soft-margin SVM với hàm mục tiêu $\frac{1}{2}\|w\|^2 + C \sum_i \xi_i$, nếu đặt $C = 100000$ (rất lớn), mô hình sẽ tiến sát đến loại SVM nào? (Fill in the blank)
+Fill: Hard-margin SVM | Hard margin SVM | Hard margin
+
+# Single Choice
+Câu 22: Kỹ thuật "Kernel Trick" trong SVM cho phép làm gì? (Select one)
+a. Giảm số lượng mẫu huấn luyện xuống 50%.
+*** b. Tính tích vô hướng trong không gian đặc trưng nhiều chiều $\langle \phi(x_i) \cdot \phi(x_j) \rangle$ thông qua hàm nhân $K(x_i, x_j)$ mà không cần ánh xạ trực tiếp. [ĐÁP ÁN ĐÚNG] ***
+c. Chuyển đổi bài toán phân loại nhị phân thành phân cụm K-means.
+d. Tự động điền các giá trị thiếu trong tập dữ liệu.
+
+Câu 23: Trong khai phá luật kết hợp $X \rightarrow Y$, chỉ số Độ hỗ trợ (Support) của luật được định nghĩa là: (Select one)
+*** a. Tỷ lệ phần trăm các giao dịch chứa cả $X$ và $Y$ trên tổng số giao dịch trong CSDL. [ĐÁP ÁN ĐÚNG] ***
+b. Tỷ lệ giao dịch chứa $Y$ trong số các giao dịch đã chứa $X$.
+c. Tổng số giao dịch chỉ chứa $X$.
+d. Độ tương quan giữa $X$ và $Y$.
+
+Câu 24: Thuật toán Apriori dựa trên tính chất quan trọng nào để xén bớt (prune) không gian tìm kiếm? (Select one)
+*** a. Mọi tập con của một tập mục thường xuyên đều phải là tập mục thường xuyên. [ĐÁP ÁN ĐÚNG] ***
+b. Mọi tập cha của một tập mục thường xuyên đều là tập mục thường xuyên.
+c. Tập ứng viên $C_k$ luôn có số lượng lớn hơn tập $C_{k-1}$.
+d. Độ tin cậy của mọi luật luôn bằng 100%.
+
+# Fill in the blank
+Câu 25: Cho CSDL gồm 100 giao dịch. Nếu ngưỡng độ hỗ trợ tối thiểu $minsup = 20\%$, thì một tập mục $A$ được gọi là tập mục thường xuyên nếu tổng số giao dịch chứa $A$ (Support count) đạt ít nhất là bao nhiêu? (Fill in the blank)
+Fill: 20
+
+# Single Choice
+Câu 26: Phương pháp lấy mẫu phân tầng (Stratified Sampling) giải quyết nhược điểm nào của phương pháp chia Hold-out ngẫu nhiên? (Select one)
+a. Giảm thời gian huấn luyện mô hình.
+*** b. Đảm bảo tỷ lệ phân bố giữa các nhãn lớp trong tập huấn luyện và kiểm thử tương đồng với dữ liệu gốc. [ĐÁP ÁN ĐÚNG] ***
+c. Tự động loại bỏ điểm ngoại lai.
+d. Khắc phục nhược điểm thiếu bộ nhớ của thuật toán Apriori.
+
+Câu 27: Trong mô hình $k$-NN, nếu tăng số lượng láng giềng $k$ lên quá lớn (ví dụ $k = N$), hiện tượng gì sẽ xảy ra? (Select one)
+a. Mô hình bị quá khớp (Overfitting).
+*** b. Mô hình bị kém khớp (Underfitting) và luôn dự đoán theo lớp chiếm đa số. [ĐÁP ÁN ĐÚNG] ***
+c. Độ chính xác đạt 100% trên tập test.
+d. Ranh giới phân loại trở nên rất phức tạp.
+
+# Multiple Choice
+Câu 28: Những phát biểu nào sau đây đúng về hàm mất mát Hinge Loss trong Soft-margin SVM? (Select one or more)
+*** a. Có công thức $L(y, f(x)) = \max(0, 1 - y \cdot f(x))$. [ĐÁP ÁN ĐÚNG] ***
+*** b. Cho giá trị bằng 0 đối với các mẫu nằm đúng phía bên ngoài lề. [ĐÁP ÁN ĐÚNG] ***
+c. Bằng 0 đối với tất cả các mẫu nằm trong khoảng lề.
+d. Được sử dụng để thay thế hàm khoảng cách Euclidean trong K-means.
+
+# Fill in the blank
+Câu 29: Cho tập dữ liệu 1D gồm các điểm: $x_1 = 1, x_2 = 2, x_3 = 9$. Giá trị trung bình (mean) của tập dữ liệu này bằng bao nhiêu? (Fill in the blank)
+Fill: 4 | 4.0
+
+# Single Choice
+Câu 30: Trong hồi quy tuyến tính, nếu tăng hệ số phạt $\lambda$ trong Hồi quy Ridge lên rất lớn ($\lambda \to +\infty$), các trọng số $w_i$ sẽ tiến dần về đâu? (Select one)
+*** a. Tiến dần về 0 [ĐÁP ÁN ĐÚNG] ***
+b. Tiến dần về $+\infty$
+c. Tiến dần về 1
+d. Không bị ảnh hưởng
+
+Câu 31: Khái niệm "Lazy Learning" (Học lười biếng) dùng để chỉ thuật toán nào sau đây vì nó không xây dựng mô hình rõ ràng ở giai đoạn huấn luyện? (Select one)
+a. Decision Tree
+b. Support Vector Machine
+*** c. $k$-Nearest Neighbors ($k$-NN) [ĐÁP ÁN ĐÚNG] ***
+d. Perceptron
+
+# Multiple Choice
+Câu 32: Những mô hình học máy nào sau đây có khả năng thực hiện bài toán Hồi quy (Regression)? (Select one or more)
+*** a. Hồi quy tuyến tính OLS [ĐÁP ÁN ĐÚNG] ***
+*** b. Cây quyết định (Decision Tree for Regression) [ĐÁP ÁN ĐÚNG] ***
+*** c. $k$-NN cho hồi quy [ĐÁP ÁN ĐÚNG] ***
+*** d. Mạng nơ-ron nhân tạo (ANN) [ĐÁP ÁN ĐÚNG] ***
+
+# Fill in the blank
+Câu 33: Tính giá trị Precision cho lớp Dương (Positive) nếu mô hình dự đoán đúng 40 mẫu Dương ($TP=40$) và đoán nhầm 10 mẫu Âm thành Dương ($FP=10$)? (Nhập kết quả số thập phân, ví dụ 0.8) (Fill in the blank)
+Fill: 0.8 | 0.80
+
+# Single Choice
+Câu 34: Kỹ thuật Post-pruning (Tỉa cây sau khi phát triển đầy đủ) trong cây quyết định nhằm mục đích chính là gì? (Select one)
+a. Rút ngắn thời gian thu thập dữ liệu.
+*** b. Giảm bớt độ phức tạp của cây để khắc phục hiện tượng quá khớp (Overfitting). [ĐÁP ÁN ĐÚNG] ***
+c. Chuyển cây quyết định thành mô hình K-means.
+d. Tăng số lượng thuộc tính kiểm tra ở mỗi nhánh.
+
+Câu 35: Thuật toán Online K-means thích hợp cho loại dữ liệu nào sau đây? (Select one)
+a. Dữ liệu bảng nhỏ có dưới 100 mẫu.
+*** b. Dữ liệu cực lớn (Big Data) hoặc dữ liệu luồng (Data Streams) đến liên tục. [ĐÁP ÁN ĐÚNG] ***
+c. Dữ liệu chỉ chứa văn bản phi cấu trúc.
+d. Dữ liệu thiếu nhãn lớp hoàn toàn.
+
+# Fill in the blank
+Câu 36: Cho luật kết hợp $X \rightarrow Y$. Biết rằng có 30 giao dịch chứa cả $X$ và $Y$, và có 40 giao dịch chứa $X$. Độ tin cậy Confidence của luật này bằng bao nhiêu %? (Fill in số nguyên, ví dụ 75) (Fill in the blank)
+Fill: 75 | 75%
+
+# Single Choice
+Câu 37: Trọng số $w_0$ (Bias) trong nơ-ron nhân tạo có vai trò gì về mặt hình học? (Select one)
+a. Thay đổi độ dốc của hàm kích hoạt.
+*** b. Dịch chuyển đường/mặt phẳng quyết định ra khỏi gốc tọa độ, giúp phân tách dữ liệu linh hoạt hơn. [ĐÁP ÁN ĐÚNG] ***
+c. Triệt tiêu nhiễu ở dữ liệu đầu vào.
+d. Đảm bảo mô hình luôn đạt lỗi bằng 0.
+
+Câu 38: Phương pháp cross-validation $k$-fold với $k = N$ (trong đó $N$ là tổng số mẫu dữ liệu) còn được gọi là gì? (Select one)
+a. Stratified Hold-out
+*** b. Leave-One-Out Cross-Validation (LOOCV) [ĐÁP ÁN ĐÚNG] ***
+c. Random Sub-sampling
+d. Bootstrap 0.632
+
+# Multiple Choice
+Câu 39: Những hàm nhân (Kernel functions) nào sau đây thường được sử dụng trong Non-linear SVM? (Select one or more)
+*** a. Hàm nhân đa thức (Polynomial Kernel) [ĐÁP ÁN ĐÚNG] ***
+*** b. Hàm nhân Gaussian RBF (Radial Basis Function) [ĐÁP ÁN ĐÚNG] ***
+*** c. Hàm nhân Sigmoid [ĐÁP ÁN ĐÚNG] ***
+d. Hàm nhân Hamming
+
+# Fill in the blank
+Câu 40: Cho một mô hình dự đoán hồi quy. Giá trị thực tế của 2 mẫu là $y = [3, 5]$, giá trị dự đoán của mô hình là $\hat{y} = [2, 7]$. Hãy tính lỗi tuyệt đối trung bình MAE (Mean Absolute Error) của mô hình? (Fill in the blank)
+Fill: 1.5 | 1.50
