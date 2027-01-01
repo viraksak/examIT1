@@ -1,0 +1,207 @@
+# Fill in the blank
+Câu 1: Cho tập dữ liệu 1D gồm các điểm: $x_1 = 3, x_2 = 5, x_3 = 7, x_4 = 9$. Giá trị trung bình $\mu$ (mean) của tập dữ liệu này bằng bao nhiêu? (Fill in the blank)
+Fill: 6 | 6.0
+
+# Fill in the blank
+Câu 2: Trong không gian 2D, cho hai điểm dữ liệu $A(2, 5)$ và $B(5, 9)$. Khoảng cách Euclidean $d(A, B)$ bằng bao nhiêu? (Fill in the blank)
+Fill: 5 | 5.0
+
+# Fill in the blank
+Câu 3: Tính khoảng cách Manhattan $d(A, B) = |x_A - x_B| + |y_A - y_B|$ giữa hai điểm $A(1, 8)$ và $B(4, 2)$ trong không gian 2D? (Fill in the blank)
+Fill: 9 | 9.0
+
+# Fill in the blank
+Câu 4: Kết quả của một bộ phân loại nhị phân trên tập kiểm thử được thống kê như sau: $TP = 70$, $FP = 10$, $FN = 20$, $TN = 900$. Hãy tính độ chính xác Accuracy của mô hình? (Biểu diễn dưới dạng số thập phân) (Fill in the blank)
+Fill: 0.97
+
+# Fill in the blank
+Câu 5: Cho kết quả mô hình ở Câu 4 ($TP = 70, FP = 10, FN = 20, TN = 900$). Giá trị độ chính xác Precision đối với lớp Dương (Positive) bằng bao nhiêu? (Biểu diễn dưới dạng số thập phân, ví dụ 0.875) (Fill in the blank)
+Fill: 0.875
+
+# Fill in the blank
+Câu 6: Cho kết quả mô hình ở Câu 4 ($TP = 70, FP = 10, FN = 20, TN = 900$). Giá trị độ thu hồi Recall đối với lớp Dương (Positive) bằng bao nhiêu? (Biểu diễn dưới dạng số thập phân, ví dụ 0.778) (Fill in the blank)
+Fill: 0.778
+
+# Fill in the blank
+Câu 7: Một bộ phân loại có $Precision = 0.6$ và $Recall = 0.6$. Giá trị chỉ số $F_1$-score ($F_1 = \frac{2 \cdot Precision \cdot Recall}{Precision + Recall}$) bằng bao nhiêu? (Biểu diễn dạng số thập phân) (Fill in the blank)
+Fill: 0.6 | 0.60
+
+# Fill in the blank
+Câu 8: Cho tập mẫu $S$ gồm 6 mẫu thuộc nhãn `Yes` và 6 mẫu thuộc nhãn `No`. Giá trị Entropy $Entropy(S)$ bằng bao nhiêu? (Fill in the blank)
+Fill: 1 | 1.0
+
+# Fill in the blank
+Câu 9: Cho tập mẫu $S$ gồm 12 mẫu hoàn toàn thuộc nhãn `Yes` (0 mẫu nhãn `No`). Giá trị Entropy $Entropy(S)$ bằng bao nhiêu? (Fill in the blank)
+Fill: 0 | 0.0
+
+# Fill in the blank
+Câu 10: Cho tập mẫu $S$ gồm 4 mẫu nhãn `Yes` và 1 mẫu nhãn `No`. Biết $\log_2(0.8) \approx -0.322$ và $\log_2(0.2) \approx -2.322$. Hãy tính giá trị $Entropy(S) = -p_+ \log_2(p_+) - p_- \log_2(p_-)$ (làm tròn 3 chữ số thập phân)? (Fill in the blank)
+Fill: 0.722
+
+# Fill in the blank
+Câu 11: Trong thuật toán ID3, nút gốc có $S = \{9+, 5-\}$ với $Entropy(S) = 0.940$. Sau khi chia theo thuộc tính $A$, ta thu được $S_{v1} = \{6+, 2-\}$ ($Entropy=0.811$, chiếm 8 mẫu) và $S_{v2} = \{3+, 3-\}$ ($Entropy=1.000$, chiếm 6 mẫu). Hãy tính độ tăng thông tin $Gain(S, A) = Entropy(S) - \sum \frac{|S_v|}{|S|} Entropy(S_v)$ (làm tròn 3 chữ số thập phân)? (Fill in the blank)
+Fill: 0.048
+
+# Fill in the blank
+Câu 12: Trong mô hình Hard-margin SVM, nếu khoảng cách lề $margin = 0.4$, độ dài $\|w\|$ của vector trọng số bằng bao nhiêu? (Fill in the blank)
+Fill: 5 | 5.0
+
+# Fill in the blank
+Câu 13: Cho nơ-ron có hàm đầu vào tổng thể $Net(w, x) = w_1 x_1 + w_2 x_2 + w_0$. Với $w_1 = 2, w_2 = -3, w_0 = 4$, tại điểm đầu vào $x = (3, 1)$, giá trị $Net$ bằng bao nhiêu? (Fill in the blank)
+Fill: 7 | 7.0
+
+# Fill in the blank
+Câu 14: Cho nơ-ron sử dụng hàm kích hoạt Sigmoid $\sigma(z) = \frac{1}{1 + e^{-z}}$. Tại điểm có đầu vào tổng thể $z = 0$, giá trị đầu ra $Out = \sigma(0)$ bằng bao nhiêu? (Fill in the blank)
+Fill: 0.5
+
+# Fill in the blank
+Câu 15: Cho nơ-ron sử dụng hàm kích hoạt ReLU $Out = \max(0, Net)$. Nếu $Net = -4.2$, giá trị đầu ra $Out$ bằng bao nhiêu? (Fill in the blank)
+Fill: 0 | 0.0
+
+# Fill in the blank
+Câu 16: Trong thuật toán Lan truyền ngược (Backpropagation), nơ-ron đầu ra có giá trị mong muốn $d = 1.0$ và giá trị dự đoán thực tế $Out = 0.7$. Biết đạo hàm hàm kích hoạt $f'(Net) = 0.2$. Tín hiệu lỗi $\delta = (d - Out) f'(Net)$ tại nơ-ron này bằng bao nhiêu? (Fill in the blank)
+Fill: 0.06
+
+# Fill in the blank
+Câu 17: Trong cập nhật trọng số Perceptron/Delta rule: $w_{\text{mới}} = w_{\text{cũ}} + \eta \cdot \delta \cdot x$. Nếu $w_{\text{cũ}} = 0.4$, tốc độ học $\eta = 0.1$, tín hiệu lỗi $\delta = 2$, và đầu vào $x = 3$, giá trị trọng số mới $w_{\text{mới}}$ bằng bao nhiêu? (Fill in the blank)
+Fill: 1.0 | 1
+
+# Fill in the blank
+Câu 18: Cho CSDL giao dịch gồm 100 giao dịch. Ngưỡng độ hỗ trợ tối thiểu $minsup = 20\%$. Số lượng giao dịch tối thiểu (Support count) mà một tập mục cần đạt để trở thành tập mục thường xuyên là bao nhiêu? (Fill in the blank)
+Fill: 20
+
+# Fill in the blank
+Câu 19: Trong CSDL gồm 200 giao dịch, tập mục $\{A, B\}$ xuất hiện trong 40 giao dịch. Giá trị Độ hỗ trợ $Support(\{A, B\})$ bằng bao nhiêu %? (Nhập số nguyên) (Fill in the blank)
+Fill: 20 | 20%
+
+# Fill in the blank
+Câu 20: Cho luật kết hợp $X \rightarrow Y$. Biết $Support(\{X, Y\}) = 20\%$ và $Support(\{X\}) = 25\%$. Giá trị Độ tin cậy $Confidence(X \rightarrow Y) = \frac{Support(\{X, Y\})}{Support(\{X\})}$ bằng bao nhiêu %? (Nhập số nguyên) (Fill in the blank)
+Fill: 80 | 80%
+
+# Fill in the blank
+Câu 21: Cho tập dữ liệu 2D gồm các điểm $A(0, 2)$, $B(0, 1)$ và $C(1, 0)$. Khởi tạo 2 tâm cụm K-means tại $A$ và $B$. Khi thuật toán hội tụ, tâm cụm chứa điểm $B$ và $C$ sẽ có tọa độ $(x, y)$ là bao nhiêu? (Nhập dưới dạng x, y) (Fill in the blank)
+Fill: 0.5, 0.5 | 0.5,0.5
+
+# Fill in the blank
+Câu 22: Cho hai vector $x = (1, 2)$ và $z = (3, 4)$. Giá trị tích vô hướng $\langle x \cdot z \rangle = 1 \cdot 3 + 2 \cdot 4$ bằng bao nhiêu? (Fill in the blank)
+Fill: 11 | 11.0
+
+# Fill in the blank
+Câu 23: Trong đánh giá mô hình bằng $k$-fold cross-validation với tập dữ liệu gồm $N = 50$ mẫu, nếu chọn $k = N$ (Leave-One-Out Cross-Validation), mô hình sẽ được huấn luyện tổng cộng bao nhiêu lần? (Fill in the blank)
+Fill: 50
+
+# Fill in the blank
+Câu 24: Cho bài toán Hồi quy với giá trị thực tế $y = [3, 5]$ và giá trị dự đoán $\hat{y} = [2, 7]$. Hãy tính lỗi tuyệt đối trung bình MAE (Mean Absolute Error)? (Fill in the blank)
+Fill: 1.5 | 1.50
+
+# Single Choice
+Câu 25: Theo định lý "Không có bữa trưa miễn phí" (No-free-lunch theorem) của Wolpert và Macready (1997), phát biểu nào sau đây là ĐÚNG? (Select one)
+a. Tồn tại một thuật toán học máy duy nhất luôn đạt hiệu năng tối ưu trên mọi tập dữ liệu.
+*** b. Không có thuật toán học máy nào có thể đánh bại thuật toán khác trên mọi miền ứng dụng. [ĐÁP ÁN ĐÚNG] ***
+c. Tất cả các thuật toán phân loại đều cho kết quả giống hệt nhau trên cùng một tập dữ liệu.
+d. Độ phức tạp tính toán của mọi giải thuật học máy luôn bằng nhau.
+
+# Single Choice
+Câu 26: Trong quy trình xây dựng mô hình học máy hướng sản phẩm, bước nào trực tiếp nhận phản hồi từ người dùng sau khi triển khai hệ thống? (Select one)
+a. Data requirements
+b. Modeling
+*** c. Feedback [ĐÁP ÁN ĐÚNG] ***
+d. Analytic approach
+
+# Single Choice
+Câu 27: Phương pháp Bình phương tối thiểu (OLS) học véctơ trọng số $w^*$ bằng cách cực tiểu hóa hàm lỗi nào sau đây? (Select one)
+a. Lỗi tuyệt đối trung bình MAE
+*** b. Tổng bình phương các sai số dư $RSS(f) = \sum_{i=1}^M (y_i - f(x_i))^2$ [ĐÁP ÁN ĐÚNG] ***
+c. Hàm mất mát Hinge Loss
+d. Hàm Entropy Cross-entropy
+
+# Multiple Choice
+Câu 28: Nhược điểm chính của phương pháp Bình phương tối thiểu (OLS) trong hồi quy tuyến tính là gì? (Select one or more)
+*** a. Không thể tính toán nghiệm nếu ma trận $A^T A$ bị suy biến (không tồn tại nghịch đảo). [ĐÁP ÁN ĐÚNG] ***
+*** b. Độ phức tạp tính toán lớn do phải tính ma trận nghịch đảo khi số chiều $n$ lớn. [ĐÁP ÁN ĐÚNG] ***
+*** c. Dễ bị quá khớp (overfitting) vì chỉ tập trung tối thiểu lỗi trên tập huấn luyện. [ĐÁP ÁN ĐÚNG] ***
+d. Không thể áp dụng cho bài toán hồi quy 1 chiều.
+
+# Single Choice
+Câu 29: Hồi quy Ridge khắc phục nhược điểm của OLS bằng cách bổ sung đại lượng phạt nào vào hàm mục tiêu? (Select one)
+a. Chuẩn $L^1$: $\lambda \|w\|_1$
+*** b. Chuẩn $L^2$: $\lambda \|w\|_2^2 = \lambda \sum_{j=0}^n w_j^2$ [ĐÁP ÁN ĐÚNG] ***
+c. Hàm mất mát Hinge Loss
+d. Hệ số Entropy
+
+# Single Choice
+Câu 30: Trong Hồi quy Ridge, khi tham số phạt $\lambda \to +\infty$, mô hình sẽ có xu hướng bị hiện tượng gì? (Select one)
+*** a. Kém khớp (Underfitting) [ĐÁP ÁN ĐÚNG] ***
+b. Quá khớp (Overfitting)
+c. Đạt lỗi thực nghiệm bằng 0
+d. Không bị ảnh hưởng
+
+# Single Choice
+Câu 31: Phương pháp K-means++ cải tiến K-means tiêu chuẩn ở bước nào? (Select one)
+a. Thay đổi hàm khoảng cách từ Euclidean sang Manhattan.
+*** b. Khởi tạo các tâm cụm ban đầu bằng cách chọn các hạt nhân tiếp theo sao cho càng xa các hạt nhân đã chọn càng tốt. [ĐÁP ÁN ĐÚNG] ***
+c. Tự động tìm số lượng cụm $K$.
+d. Sử dụng thuật toán lan truyền ngược.
+
+# Multiple Choice
+Câu 32: Phát biểu nào sau đây ĐÚNG về hiện tượng Quá khớp (Overfitting)? (Select one or more)
+*** a. Mô hình đạt độ chính xác rất cao trên tập huấn luyện nhưng dự đoán kém trên dữ liệu mới trong tương lai. [ĐÁP ÁN ĐÚNG] ***
+*** b. Nguyên nhân có thể do hàm giả thuyết quá phức tạp, tập huấn luyện quá nhỏ hoặc chứa nhiều nhiễu. [ĐÁP ÁN ĐÚNG] ***
+c. Mô hình có độ chính xác thấp trên cả tập huấn luyện và tập kiểm thử.
+d. Overfitting luôn được khắc phục bằng cách tăng số lượng tầng ẩn trong mạng nơ-ron.
+
+# Single Choice
+Câu 33: Kỹ thuật Lấy mẫu phân tầng (Stratified Sampling) được dùng để làm gì trong đánh giá mô hình? (Select one)
+a. Tự động tính toán các nhân tử Lagrange.
+*** b. Đảm bảo tỷ lệ phân bố giữa các nhãn lớp trong tập train và test tương đồng với tập dữ liệu gốc. [ĐÁP ÁN ĐÚNG] ***
+c. Giảm thời gian tính toán của $k$-NN.
+d. Điền các giá trị thiếu thủ công.
+
+# Single Choice
+Câu 34: Thuận toán Naïve Bayes dựa trên giả thuyết quan trọng nào về các thuộc tính đầu vào? (Select one)
+a. Các thuộc tính tuân theo phân bố đều.
+*** b. Các thuộc tính hoàn toàn độc lập có điều kiện với nhau khi biết nhãn lớp $c$. [ĐÁP ÁN ĐÚNG] ***
+c. Các thuộc tính có quan hệ tuyến tính chặt chẽ.
+d. Tất cả các thuộc tính phải là số thực liên tục.
+
+# Multiple Choice
+Câu 35: Những phát biểu nào sau đây ĐÚNG về thuật toán Rừng ngẫu nhiên (Random Forest)? (Select one or more)
+*** a. Kết hợp nhiều cây quyết định phát triển đầy đủ để giảm hiện tượng quá khớp (overfitting). [ĐÁP ÁN ĐÚNG] ***
+*** b. Sử dụng lấy mẫu Bootstrap (Bagging) để tạo dữ liệu cho mỗi cây. [ĐÁP ÁN ĐÚNG] ***
+*** c. Chọn ngẫu nhiên một tập con thuộc tính tại mỗi nút để tìm thuộc tính phân nhánh. [ĐÁP ÁN ĐÚNG] ***
+d. Cần cắt tỉa (pruning) sâu từng cây thành phần để đạt độ chính xác cao nhất.
+
+# Single Choice
+Câu 36: Lý do chính khiến bài toán tối ưu SVM được chuyển sang dạng đối ngẫu (Dual formulation) là gì? (Select one)
+a. Để xóa bỏ tất cả các mẫu vi phạm lề.
+*** b. Giúp giải bài toán tối ưu lồi bậc hai dễ dàng hơn và cho phép áp dụng Kernel Trick dựa trên tích vô hướng $\langle x_i \cdot x_j \rangle$. [ĐÁP ÁN ĐÚNG] ***
+c. Để giảm số chiều dữ liệu về 1D.
+d. Để không cần dùng đến các Support Vectors.
+
+# Single Choice
+Câu 37: Trong Soft-margin SVM, tham số phạt $C$ trong hàm mục tiêu $\frac{1}{2}\|w\|^2 + C \sum \xi_i$ đóng vai trò gì? (Select one)
+a. Xác định số lượng cụm $K$.
+*** b. Xác định mức độ phạt đối với các lỗi vi phạm lề; $C$ càng lớn thì mức phạt càng cao (tiến gần đến Hard-margin). [ĐÁP ÁN ĐÚNG] ***
+c. Xác định tốc độ học $\eta$.
+d. Xác định số lượng tầng ẩn trong mạng nơ-ron.
+
+# Multiple Choice
+Câu 38: Những phát biểu nào sau đây SAI về thuật toán Apriori? (Select one or more)
+*** a. Một tập con của tập mục thường xuyên có thể không phải là tập mục thường xuyên. [ĐÁP ÁN ĐÚNG] ***
+*** b. Thuật toán Apriori tự động điều chỉnh ngưỡng $minsup$ ở mỗi bước lặp. [ĐÁP ÁN ĐÚNG] ***
+c. Bước tìm các 2-itemsets thường yêu cầu bộ nhớ lớn nhất do số lượng tập ứng viên $C_2$ rất lớn.
+d. Thuật toán Apriori dùng cho bài toán phân tích giỏ hàng (Market Basket Analysis).
+
+# Single Choice
+Câu 39: Trong mạng nơ-ron, thành phần Momentum được bổ sung vào Gradient Descent ($\Delta w^{(t)} = -\eta \nabla E^{(t)} + \alpha \Delta w^{(t-1)}$) nhằm mục đích gì? (Select one)
+a. Tăng số lượng trọng số của mạng.
+*** b. Giảm dao động trong quá trình tìm kiếm và giúp mô hình hội tụ nhanh hơn. [ĐÁP ÁN ĐÚNG] ***
+c. Chuyển hàm kích hoạt từ Sigmoid sang ReLU.
+d. Loại bỏ bước lan truyền ngược.
+
+# Single Choice
+Câu 40: Thuật toán $k$-NN thuộc nhóm mô hình nào sau đây? (Select one)
+a. Mô hình tham số (Parametric model)
+*** b. Mô hình phi tham số / Học lười biếng (Non-parametric model / Lazy learning) [ĐÁP ÁN ĐÚNG] ***
+c. Mô hình đồ thị vô hướng
+d. Mô hình cây quyết định cắt tỉa
