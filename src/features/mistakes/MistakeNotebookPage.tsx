@@ -9,6 +9,7 @@ import {
 import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useExamStore } from '@/app/providers/ExamStoreProvider'
+import { CopyQuestionButton } from '@/components/shared/CopyQuestionButton'
 import { EmptyState } from '@/components/shared/EmptyState'
 import { MathText } from '@/components/shared/MathText'
 import { Badge } from '@/components/ui/Badge'
@@ -188,7 +189,8 @@ export function MistakeNotebookPage() {
                     </span>
                   </div>
 
-                  <div className="flex items-center gap-1.5">
+                  <div className="flex items-center gap-1.5 shrink-0">
+                    <CopyQuestionButton question={q} displayNumber={q.questionNumber} />
                     <button
                       type="button"
                       onClick={() => toggleBookmark(q.id)}

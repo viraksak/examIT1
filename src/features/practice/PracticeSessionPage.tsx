@@ -2,7 +2,6 @@ import {
   Check,
   CheckCircle2,
   Clock,
-  Copy,
   Eye,
   EyeOff,
   Flag,
@@ -18,6 +17,7 @@ import {
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { useExamStore } from '@/app/providers/ExamStoreProvider'
+import { CopyQuestionButton } from '@/components/shared/CopyQuestionButton'
 import { EmptyState } from '@/components/shared/EmptyState'
 import { MathText } from '@/components/shared/MathText'
 import { Badge } from '@/components/ui/Badge'
@@ -48,7 +48,6 @@ export function PracticeSessionPage() {
     session?.remainingSeconds ?? null,
   )
   const [confirmSubmitOpen, setConfirmSubmitOpen] = useState(false)
-  const [copiedQuestionId, setCopiedQuestionId] = useState<string | null>(null)
   const [showAllAnswers, setShowAllAnswers] = useState(false)
   const [shuffledIds, setShuffledIds] = useState<string[] | null>(null)
   const submittedRef = useRef(false)
@@ -172,37 +171,6 @@ export function PracticeSessionPage() {
     if (session.mode !== 'practice') return
     setCurrentIndex(idx)
     updateSessionAnswer(session.id, q.id, [], false, '')
-  }
-
-  const handleCopyQuestion = async (q: Question, idx: number, orderedOptions: Question['options']) => {
-    const lines = [
-      `Question #${idx + 1}: ${q.text}`,
-      ...orderedOptions.map((opt, optIdx) => {
-        const letter = String.fromCharCode(65 + optIdx)
-        return `${letter}. ${opt.text}`
-      }),
-    ]
-    const payload = lines.join('\n')
-    try {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(payload)
-      } else {
-        const ta = document.createElement('textarea')
-        ta.value = payload
-        ta.style.position = 'fixed'
-        ta.style.opacity = '0'
-        document.body.appendChild(ta)
-        ta.select()
-        document.execCommand('copy')
-        document.body.removeChild(ta)
-      }
-      setCopiedQuestionId(q.id)
-      window.setTimeout(() => {
-        setCopiedQuestionId((prev) => (prev === q.id ? null : prev))
-      }, 1800)
-    } catch {
-      // Ignore clipboard errors
-    }
   }
 
   const handleShuffleQuestions = () => {
@@ -389,35 +357,23 @@ export function PracticeSessionPage() {
               >
                 {/* Header: clean edX / HUST exam style */}
                 <div className="space-y-1">
-                  <div className="flex items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
                     <h2 className="font-display text-base sm:text-lg font-bold text-[var(--muted)] tracking-tight">
                       Question #{idx + 1}
                     </h2>
 
-                    <div className="print:hidden flex items-center gap-1">
-                      <Button
-                        size="xs"
-                        variant="ghost"
-                        onClick={() => void handleCopyQuestion(q, idx, orderedOptions)}
-                        aria-label={`Copy question ${idx + 1}`}
-                      >
-                        {copiedQuestionId === q.id ? (
-                          <>
-                            <Check className="h-3.5 w-3.5 text-[var(--success-strong)]" />
-                            <span className="text-[var(--success-strong)]">Copied</span>
-                          </>
-                        ) : (
-                          <>
-                            <Copy className="h-3.5 w-3.5" />
-                            Copy
-                          </>
-                        )}
-                      </Button>
+                    <div className="print:hidden flex items-center gap-1 shrink-0">
+                      <CopyQuestionButton
+                        question={q}
+                        displayNumber={idx + 1}
+                        orderedOptions={orderedOptions}
+                      />
 
                       <Button
                         size="xs"
                         variant={isFlagged ? 'danger' : 'ghost'}
                         onClick={() => toggleSessionFlag(session.id, q.id)}
+                        className="shrink-0"
                       >
                         <Flag className={`h-3.5 w-3.5 ${isFlagged ? 'fill-current' : ''}`} />
                         {isFlagged ? 'Flagged' : 'Flag'}

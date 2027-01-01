@@ -19,6 +19,7 @@ import {
 import { useMemo, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useExamStore } from '@/app/providers/ExamStoreProvider'
+import { CopyQuestionButton } from '@/components/shared/CopyQuestionButton'
 import { EmptyState } from '@/components/shared/EmptyState'
 import { MathText } from '@/components/shared/MathText'
 import { VerificationStatusBadge } from '@/components/shared/StatusBadge'
@@ -558,6 +559,7 @@ export function QuestionExplorerPage() {
 
                   {/* Card Actions */}
                   <div className="flex items-center gap-1.5 shrink-0">
+                    <CopyQuestionButton question={q} displayNumber={q.questionNumber} />
                     <Button
                       size="xs"
                       variant="ghost"

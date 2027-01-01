@@ -13,6 +13,7 @@ import {
 import { useMemo, useRef } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { useExamStore } from '@/app/providers/ExamStoreProvider'
+import { CopyQuestionButton } from '@/components/shared/CopyQuestionButton'
 import { EmptyState } from '@/components/shared/EmptyState'
 import { MathText } from '@/components/shared/MathText'
 import { Badge } from '@/components/ui/Badge'
@@ -231,9 +232,12 @@ export function ResultsPage() {
                     <Badge tone="neutral">Unverified / Not Graded</Badge>
                   )}
                 </div>
-                <span className="text-xs text-[var(--muted)] inline-flex items-center gap-1">
-                  <FileText className="h-3.5 w-3.5" /> Source PDF p.{q.sourcePage}
-                </span>
+                <div className="flex items-center gap-2 shrink-0">
+                  <CopyQuestionButton question={q} displayNumber={idx + 1} />
+                  <span className="text-xs text-[var(--muted)] inline-flex items-center gap-1">
+                    <FileText className="h-3.5 w-3.5" /> Source PDF p.{q.sourcePage}
+                  </span>
+                </div>
               </div>
 
               <div className="text-sm sm:text-[15px] font-medium">
